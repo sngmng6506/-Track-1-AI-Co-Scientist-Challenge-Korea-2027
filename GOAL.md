@@ -65,3 +65,9 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [Task3 제공 관측 산포의 재현성과 실제 개선 여력](research/DOT_TASK3_VARIANCE_DECISION_2026_12_26.md): 동일 160그룹×40 제공 MC 관측. 기존 B_RBF MARE9.286%, 직접 SD 9.985–10.355%, bounded shared AVT9.471%, offset nonlinear QMC9.296% (1310720 모델 기하 멤버십). n40 가정 보정9.132%는 1.79% 상대 개선뿐이며 RMSE·proper score 악화; 숨은 sigma 대상 불명, 미채택. 256 half split 순위 일치55.54%, observed joint covariance 기존 −.821992 vs label−.821860, 추가 auxiliary fit gate 실패. n 공식 test input NN15/20, p19/20. Task3 반복 head 확대 STOP, 기존 잔차+기하 유지 및 실제 독립 평가 우선. 정확한 모집단 산포·공식 점수 미확인.
+
+
+[Task2·Task4 관측 방향성 및 고정 후보 비선형 FO3 검증](research/DOT_TASK2_TASK4_OBSERVED_AND_NONLINEAR_2026_12_26.md): 제공 보류 206 secant offset vs B_RBF Ioff −81.83%, Ieff proxy−38.18%, 16/16 수치 gate; 방향 이미 일치. Tsh 5fold +52–57µV, held 오차 sensitivity 모든 5 경계 포함. 1200 인공 n/p 보류쌍 timing proxy MARE .033087→.020414%, top5 25/25 양쪽·regret0, 실용 선택 차 미입증. 기존 risk-first16 공급 nonlinear helper model MC 2모델×4seed×2000×16=256000, raw 모든16 통과, stress empirical all4 0, strict speed0; worst-tape/model 최고 reference 대비4.01% proxy improvement. 기존 speed-first5 in-box stressed risk alone >target 양 seed, support-only 해결 불가. Width 가상 재배분 최대1.23% gain 대비 최소9.58–11.53% 필요, 낮은 Vg 구동력 병목. 추가 동일 proxy optimizer STOP, 진짜 독립 평가 또는 새 물리 근거 우선. 공식 점수/실제 안전 미검증.
+
+
+[누적 가설 지도](HYPOTHESIS_LEDGER.md): 가설 ID·사전 잠금·실험 수치/반례·원인·다음 검증을 연결하고 매 유의미한 연구 뒤 갱신한다. 다음 실질 가설 H4a는 안전 후보의 낮은 게이트 전압 구동력 부족과 관측된 누설/전류 trade-off. 제공 관측의 fixed input-only secant에서 먼저 새로운 방향을 확인하며 기존 proxy 탐색 반복은 중단한다.

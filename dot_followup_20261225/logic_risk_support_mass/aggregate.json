@@ -1,0 +1,845 @@
+{
+  "scope": "Immutable prior speed-first 5 and risk-first 16, same offset model, exact per-node conditional leakage solver and two already used q4096 seeds. Different frozen populations (not matched design change). No new design/rule/official risk/circuit evidence. OOD means nominal geometry bound only, not a training hull, physical failure or unknown oracle estimate.",
+  "source_sha256": "3c47a84b38a08b9d975a9aa77cb058e9fe9bdf03e9e70b26022c36d9f21ecde7",
+  "lock_sha256": "5ddeddb447b54fbaf69704fe3bd9a1de16f2f7c31e2f48fbb3be81b61f8fade4",
+  "old_common_seed_fingerprints_pass": true,
+  "new_both_seed_fingerprints_pass": true,
+  "old_speed_first": {
+    "points": 5,
+    "delay_ps_stats": {
+      "min": 6.592802166247778,
+      "mean": 6.740797015707796,
+      "median": 6.83800002861372,
+      "max": 6.841181319813347
+    },
+    "analytic_any_geom_width_box_exit_pct_stats": {
+      "min": 24.80655461397546,
+      "mean": 41.298631914389276,
+      "median": 25.478935868837095,
+      "max": 71.5654416612781
+    },
+    "nominal_full8D_NN_both": 4,
+    "by_seed": {
+      "271208": {
+        "geom_node_exit_pct_stats": {
+          "min": 24.8046875,
+          "mean": 41.279296875,
+          "median": 25.5126953125,
+          "max": 71.533203125
+        },
+        "analytic_minus_q4096_exit_abs_max_pct": 0.1017495543905067,
+        "axis_exit_node_mean_pct": {
+          "Lg": 25.546875000000004,
+          "Tsh": 6.752929687500001,
+          "Tis": 9.736328125,
+          "W": 8.7744140625
+        },
+        "caps": {
+          "stress": {
+            "risk_pct_stats": {
+              "min": 0.8222526706454698,
+              "mean": 1.633900848156451,
+              "median": 1.8451517799240098,
+              "max": 1.8765599744975898
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.45298596258994006,
+              "mean": 1.3671928370272812,
+              "median": 1.710248931566628,
+              "max": 1.8760260845667076
+            },
+            "outside_contribution_pct_stats": {
+              "min": 0.0005338899308819277,
+              "mean": 0.2667080111291696,
+              "median": 0.15231079768071604,
+              "max": 0.7865916222720778
+            },
+            "out_risk_share_pct_stats": {
+              "min": 0.028450459251901376,
+              "mean": 19.43081941770405,
+              "median": 8.177498701867911,
+              "max": 44.9091527748587
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 0.0011151491013951008,
+              "mean": 0.34570501949061205,
+              "median": 0.3239365056368565,
+              "max": 0.7188688302222527
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 0.002092644169275001,
+              "mean": 0.5096426938934736,
+              "median": 0.5162172137185835,
+              "max": 1.3264221016164803
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 1.5912783042610588,
+              "mean": 2.2620288358069076,
+              "median": 2.311504521988918,
+              "max": 2.6009972439965887
+            },
+            "inside_alone_exceeds_target": 5,
+            "passing_total": 0,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": null,
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 26.5428305487612,
+              "mean": 42.64648971202728,
+              "median": 27.388721397066707,
+              "max": 71.98618908758993
+            }
+          },
+          "raw": {
+            "risk_pct_stats": {
+              "min": 0.33991015994696544,
+              "mean": 0.7485616792908809,
+              "median": 0.8308121942866602,
+              "max": 0.8893430577520505
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.23709828773217984,
+              "mean": 0.6274474708068924,
+              "median": 0.8063176675612103,
+              "max": 0.8893223194044019
+            },
+            "outside_contribution_pct_stats": {
+              "min": 2.0738347648543813e-05,
+              "mean": 0.12111420848398843,
+              "median": 0.07223263496854941,
+              "max": 0.4061073571684011
+            },
+            "out_risk_share_pct_stats": {
+              "min": 0.0023318726635099775,
+              "mean": 18.38127379047835,
+              "median": 8.221798428679344,
+              "max": 50.49876308116181
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 9.140048258121404e-05,
+              "mean": 0.34371340515020204,
+              "median": 0.3256913574842417,
+              "max": 0.8515559225213618
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 8.128638465878991e-05,
+              "mean": 0.24262417334148342,
+              "median": 0.14372608484360475,
+              "max": 0.6848150411534668
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.8328941565617569,
+              "mean": 1.0311969139756356,
+              "median": 1.0724255645138818,
+              "max": 1.193924687079787
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 5,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 0.3301880505467202,
+              "mean": 0.5699750957471738,
+              "median": 0.48110054239661915,
+              "max": 0.9227740562652661
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 25.611101254566105,
+              "mean": 41.90674434580689,
+              "median": 26.4020176319044,
+              "max": 71.77030141273218
+            }
+          },
+          "sensitivity": {
+            "risk_pct_stats": {
+              "min": 0.505324690352056,
+              "mean": 1.0390245078260956,
+              "median": 1.1460924419539185,
+              "max": 1.2112551429648517
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.31450621301856607,
+              "mean": 0.8690534624523261,
+              "median": 1.0960304774426892,
+              "max": 1.2111694495543315
+            },
+            "outside_contribution_pct_stats": {
+              "min": 8.569341052015304e-05,
+              "mean": 0.16997104537376923,
+              "median": 0.10147364382594544,
+              "max": 0.5329948985515447
+            },
+            "out_risk_share_pct_stats": {
+              "min": 0.007074761334791681,
+              "mean": 18.980989739856874,
+              "median": 8.473761553191512,
+              "max": 46.50540209853117
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 0.000277303563897672,
+              "mean": 0.3470040009541,
+              "median": 0.33567241123667735,
+              "max": 0.7842162494672034
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 0.00033588536793353765,
+              "mean": 0.33330911381644274,
+              "median": 0.26675511370579347,
+              "max": 0.8987843163718102
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 1.1048177088542424,
+              "mean": 1.436038364515416,
+              "median": 1.4767724103063875,
+              "max": 1.6260078877006037
+            },
+            "inside_alone_exceeds_target": 3,
+            "passing_total": 1,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 0.6915324465249074,
+              "mean": 0.6915324465249074,
+              "median": 0.6915324465249074,
+              "max": 0.6915324465249074
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 25.91515112884367,
+              "mean": 42.14835033745233,
+              "median": 26.723864762054333,
+              "max": 71.84770933801856
+            }
+          }
+        }
+      },
+      "271220": {
+        "geom_node_exit_pct_stats": {
+          "min": 24.8291015625,
+          "mean": 41.3134765625,
+          "median": 25.537109375,
+          "max": 71.5576171875
+        },
+        "analytic_minus_q4096_exit_abs_max_pct": 0.058173506162906286,
+        "axis_exit_node_mean_pct": {
+          "Lg": 25.551757812499996,
+          "Tsh": 6.752929687500001,
+          "Tis": 9.7314453125,
+          "W": 8.7841796875
+        },
+        "caps": {
+          "stress": {
+            "risk_pct_stats": {
+              "min": 0.7747562851286909,
+              "mean": 1.6639077726462765,
+              "median": 1.8857205267163988,
+              "max": 1.9301980821467601
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.46888918329174906,
+              "mean": 1.39708562375939,
+              "median": 1.7469484038440837,
+              "max": 1.9000574413365785
+            },
+            "outside_contribution_pct_stats": {
+              "min": 0.029290484564260744,
+              "mean": 0.26682214888688677,
+              "median": 0.17258609928810661,
+              "max": 0.796226417934943
+            },
+            "out_risk_share_pct_stats": {
+              "min": 1.5615309687107077,
+              "mean": 18.77491100440952,
+              "median": 8.991039181973033,
+              "max": 42.22398847836749
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 0.0611475224458801,
+              "mean": 0.3489737671131196,
+              "median": 0.35479091030213433,
+              "max": 0.712019171706024
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 0.11796836261082794,
+              "mean": 0.5374278926807132,
+              "median": 0.42744170901539186,
+              "max": 1.3426691675016575
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 1.6485580212557975,
+              "mean": 2.317032962720205,
+              "median": 2.367989499318113,
+              "max": 2.67700532067717
+            },
+            "inside_alone_exceeds_target": 5,
+            "passing_total": 0,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": null,
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 26.609140544043086,
+              "mean": 42.71056218625938,
+              "median": 27.43716681633658,
+              "max": 72.02650637079175
+            }
+          },
+          "raw": {
+            "risk_pct_stats": {
+              "min": 0.3068062071470734,
+              "mean": 0.682308924260148,
+              "median": 0.7545276320799779,
+              "max": 0.8042737464653629
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.18756139978092154,
+              "mean": 0.5630830904590235,
+              "median": 0.7174098069308067,
+              "max": 0.77912787994546
+            },
+            "outside_contribution_pct_stats": {
+              "min": 0.024997473724512154,
+              "mean": 0.11922583380112454,
+              "median": 0.07339116229197638,
+              "max": 0.35334985910307926
+            },
+            "out_risk_share_pct_stats": {
+              "min": 3.126530814963766,
+              "mean": 20.26486143949753,
+              "median": 9.133596091443872,
+              "max": 46.83060554442691
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 0.1224308816261146,
+              "mean": 0.3902614502912732,
+              "median": 0.36041627736564646,
+              "max": 0.789700124783749
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 0.09846794384849254,
+              "mean": 0.25024870101095464,
+              "median": 0.16664166870411395,
+              "max": 0.5958505652063453
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.6594433420623644,
+              "mean": 0.9247715779163423,
+              "median": 0.977975041052839,
+              "max": 1.0463304250021652
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 5,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 0.41393775998370136,
+              "mean": 0.7923683676012914,
+              "median": 0.7752814293954557,
+              "max": 1.037462908983102
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 25.546511369430807,
+              "mean": 41.876559652959024,
+              "median": 26.316237254945463,
+              "max": 71.74517858728092
+            }
+          },
+          "sensitivity": {
+            "risk_pct_stats": {
+              "min": 0.4490379026193105,
+              "mean": 1.0007819654477228,
+              "median": 1.1221710447412574,
+              "max": 1.1743910617040112
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.2819128927182643,
+              "mean": 0.832031928791152,
+              "median": 1.0603627963485407,
+              "max": 1.1480946627602058
+            },
+            "outside_contribution_pct_stats": {
+              "min": 0.02595634838339399,
+              "mean": 0.16875003665657093,
+              "median": 0.11103973547377938,
+              "max": 0.5133326905808298
+            },
+            "out_risk_share_pct_stats": {
+              "min": 2.2391518295149497,
+              "mean": 19.413211918894476,
+              "median": 9.474455555832973,
+              "max": 45.74460310541969
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 0.08768227431829095,
+              "mean": 0.3698576164452573,
+              "median": 0.37386676258855356,
+              "max": 0.7713869671461467
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 0.10297327922928007,
+              "mean": 0.3489725693822641,
+              "median": 0.23355306740180323,
+              "max": 0.8656281188221814
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.991171852853228,
+              "mean": 1.3721337554035862,
+              "median": 1.4210775153427875,
+              "max": 1.5418346684150173
+            },
+            "inside_alone_exceeds_target": 3,
+            "passing_total": 1,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 0.7699559027196534,
+              "mean": 0.7699559027196534,
+              "median": 0.7699559027196534,
+              "max": 0.7699559027196534
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 25.889464358848542,
+              "mean": 42.14550849129115,
+              "median": 26.685204037760208,
+              "max": 71.83953008021827
+            }
+          }
+        }
+      }
+    },
+    "classes": {
+      "A": {
+        "eligible_support": 2,
+        "speed_guard": 2,
+        "eligible_speed_guard": 2,
+        "joint_by_both_seeds": {
+          "stress": 0,
+          "raw": 2,
+          "sensitivity": 1
+        },
+        "best_delay_ps_on_stress_both_seed_support": null
+      },
+      "B": {
+        "eligible_support": 3,
+        "speed_guard": 3,
+        "eligible_speed_guard": 3,
+        "joint_by_both_seeds": {
+          "stress": 0,
+          "raw": 3,
+          "sensitivity": 0
+        },
+        "best_delay_ps_on_stress_both_seed_support": null
+      }
+    }
+  },
+  "new_risk_first": {
+    "points": 16,
+    "delay_ps_stats": {
+      "min": 7.460305350113656,
+      "mean": 7.7988942794493035,
+      "median": 7.841903364443551,
+      "max": 8.126607695703635
+    },
+    "analytic_any_geom_width_box_exit_pct_stats": {
+      "min": 16.49854757604747,
+      "mean": 33.19720748492673,
+      "median": 30.060449229849965,
+      "max": 68.76359511220555
+    },
+    "nominal_full8D_NN_both": 14,
+    "by_seed": {
+      "271208": {
+        "geom_node_exit_pct_stats": {
+          "min": 16.455078125,
+          "mean": 33.17413330078125,
+          "median": 30.04150390625,
+          "max": 68.8232421875
+        },
+        "analytic_minus_q4096_exit_abs_max_pct": 0.10070403716374576,
+        "axis_exit_node_mean_pct": {
+          "Lg": 21.6827392578125,
+          "Tsh": 8.3709716796875,
+          "Tis": 2.11029052734375,
+          "W": 5.572509765625
+        },
+        "caps": {
+          "stress": {
+            "risk_pct_stats": {
+              "min": 0.050088492019280666,
+              "mean": 0.061006796803043495,
+              "median": 0.059443247079077596,
+              "max": 0.08050920935318019
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.00311662229527362,
+              "mean": 0.04448377488081586,
+              "median": 0.050666056464939394,
+              "max": 0.07017188848862273
+            },
+            "outside_contribution_pct_stats": {
+              "min": 4.561655169362604e-08,
+              "mean": 0.016523021922227637,
+              "median": 0.007860731129245816,
+              "max": 0.06239751492601501
+            },
+            "out_risk_share_pct_stats": {
+              "min": 8.896020525436083e-05,
+              "mean": 25.56825280638623,
+              "median": 15.071939110279516,
+              "max": 94.88764581822021
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 1.660806748960173e-06,
+              "mean": 1.0446439701689634,
+              "median": 0.3756993349327241,
+              "max": 5.134211324589564
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 8.516198529493722e-08,
+              "mean": 0.06825374507054602,
+              "median": 0.02155224866491135,
+              "max": 0.3129946970397787
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.003823206026187705,
+              "mean": 0.07210623279784036,
+              "median": 0.07289502383343864,
+              "max": 0.13797036489764158
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 16,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 0.078130007805443,
+              "mean": 0.16896362238797902,
+              "median": 0.16098581630665926,
+              "max": 0.3194504429882513
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 16.51078445072521,
+              "mean": 33.21861707566207,
+              "median": 30.085261996703426,
+              "max": 68.8535555558757
+            }
+          },
+          "raw": {
+            "risk_pct_stats": {
+              "min": 0.01139880360089535,
+              "mean": 0.01825922812425966,
+              "median": 0.016014224122045145,
+              "max": 0.02829908663840409
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.00010602972640979212,
+              "mean": 0.012012983645916433,
+              "median": 0.012603691357508382,
+              "max": 0.02527376617442188
+            },
+            "outside_contribution_pct_stats": {
+              "min": 3.877852966210147e-10,
+              "mean": 0.006246244478343231,
+              "median": 0.0008198685663161554,
+              "max": 0.023195569217306262
+            },
+            "out_risk_share_pct_stats": {
+              "min": 2.939295253366566e-06,
+              "mean": 35.75245496148667,
+              "median": 3.377624452523793,
+              "max": 99.477209759176
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 5.487398978026187e-08,
+              "mean": 1.413954345162285,
+              "median": 0.15223697814851944,
+              "max": 5.382544929637845
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 8.106693377429062e-10,
+              "mean": 0.026133218070205688,
+              "median": 0.0037421841120726875,
+              "max": 0.11034733044609343
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.0001300682118522038,
+              "mean": 0.020134751110978993,
+              "median": 0.01772555168809753,
+              "max": 0.06887315514332304
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 16,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 1.43317872817892,
+              "mean": 3.5658361651237183,
+              "median": 3.289815770575748,
+              "max": 5.98084221862351
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 16.4708880385769,
+              "mean": 33.18614628442717,
+              "median": 30.048711969218182,
+              "max": 68.82669004675634
+            }
+          },
+          "sensitivity": {
+            "risk_pct_stats": {
+              "min": 0.02525579769654159,
+              "mean": 0.031666899158622044,
+              "median": 0.03090991798257902,
+              "max": 0.04116782766882135
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.00048815467819091025,
+              "mean": 0.02109471252869762,
+              "median": 0.02585294614209434,
+              "max": 0.03801244699162067
+            },
+            "outside_contribution_pct_stats": {
+              "min": 3.074414337457518e-09,
+              "mean": 0.010572186629924424,
+              "median": 0.0023694574710301816,
+              "max": 0.033895686625089266
+            },
+            "out_risk_share_pct_stats": {
+              "min": 1.1642719489438295e-05,
+              "mean": 32.39924597075676,
+              "median": 7.645062562351051,
+              "max": 98.58027881793319
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 2.1735906576453626e-07,
+              "mean": 1.2887676835107282,
+              "median": 0.34818911461782254,
+              "max": 5.334013501165844
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 6.035521641162873e-09,
+              "mean": 0.04338108227964267,
+              "median": 0.010860778073456565,
+              "max": 0.1834038737336402
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.0005988264635729166,
+              "mean": 0.034490933770575286,
+              "median": 0.03486492569362204,
+              "max": 0.08503687735688437
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 16,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 1.4139602346273696,
+              "mean": 3.5154118466637203,
+              "median": 3.2409553845495025,
+              "max": 5.894116755391347
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 16.48504880167766,
+              "mean": 33.19522801330994,
+              "median": 30.058810175368617,
+              "max": 68.83251822549022
+            }
+          }
+        }
+      },
+      "271220": {
+        "geom_node_exit_pct_stats": {
+          "min": 16.50390625,
+          "mean": 33.2183837890625,
+          "median": 30.1025390625,
+          "max": 68.84765625
+        },
+        "analytic_minus_q4096_exit_abs_max_pct": 0.09801276235616996,
+        "axis_exit_node_mean_pct": {
+          "Lg": 21.69189453125,
+          "Tsh": 8.380126953125,
+          "Tis": 2.117919921875,
+          "W": 5.56793212890625
+        },
+        "caps": {
+          "stress": {
+            "risk_pct_stats": {
+              "min": 0.06124580398581896,
+              "mean": 0.08004022601875428,
+              "median": 0.07983308887806634,
+              "max": 0.10167755020676704
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.00720644586449904,
+              "mean": 0.05304454519112933,
+              "median": 0.061093941218943425,
+              "max": 0.08316822128579313
+            },
+            "outside_contribution_pct_stats": {
+              "min": 2.1393625504832086e-07,
+              "mean": 0.026995680827624945,
+              "median": 0.021032671796647612,
+              "max": 0.09447110434226799
+            },
+            "out_risk_share_pct_stats": {
+              "min": 0.0002572325119225109,
+              "mean": 31.47927379788985,
+              "median": 24.64593985218272,
+              "max": 92.91245132298691
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 8.13609551223633e-06,
+              "mean": 1.3121090585098518,
+              "median": 0.9152987643400443,
+              "max": 3.382839116612928
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 6.766663325698241e-07,
+              "mean": 0.11386350596989103,
+              "median": 0.07290256927428115,
+              "max": 0.3439587941208264
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.009935241420729744,
+              "mean": 0.0858148077800463,
+              "median": 0.08458982055061265,
+              "max": 0.16711806690867884
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 16,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 0.026990818802739763,
+              "mean": 0.09746576121155148,
+              "median": 0.09061666841260366,
+              "max": 0.18880067575448592
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 16.565383272193717,
+              "mean": 33.27142833425363,
+              "median": 30.175847016084717,
+              "max": 68.87098767088102
+            }
+          },
+          "raw": {
+            "risk_pct_stats": {
+              "min": 0.018048771325378323,
+              "mean": 0.024696878240125755,
+              "median": 0.022499292218551792,
+              "max": 0.032425718250850735
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.0002662815004759493,
+              "mean": 0.014211071561588726,
+              "median": 0.016305253147855237,
+              "max": 0.022468980560907688
+            },
+            "outside_contribution_pct_stats": {
+              "min": 2.3930468809690622e-09,
+              "mean": 0.010485806678537029,
+              "median": 0.005878911971298457,
+              "max": 0.03215943675037479
+            },
+            "out_risk_share_pct_stats": {
+              "min": 1.1241856017285116e-05,
+              "mean": 37.567767307192526,
+              "median": 25.254176248418943,
+              "max": 99.1787953672577
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 3.179466605275029e-07,
+              "mean": 1.5325719521101995,
+              "median": 1.134105181382656,
+              "max": 4.288185322021032
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 7.127305441070606e-09,
+              "mean": 0.044373574132493016,
+              "median": 0.0252814620056628,
+              "max": 0.13325283827523196
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.0003671117556208308,
+              "mean": 0.022841048178991442,
+              "median": 0.022068200044257108,
+              "max": 0.049624015762063066
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 16,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 1.4230342584937592,
+              "mean": 3.5286390843520437,
+              "median": 3.2537470187930886,
+              "max": 5.906736769575261
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 16.52517280473853,
+              "mean": 33.23259486062409,
+              "median": 30.123907687924813,
+              "max": 68.84935142429356
+            }
+          },
+          "sensitivity": {
+            "risk_pct_stats": {
+              "min": 0.03197343690649952,
+              "mean": 0.043759813864644205,
+              "median": 0.04186295138875702,
+              "max": 0.058804761371557136
+            },
+            "inside_contribution_pct_stats": {
+              "min": 0.0012435204285500233,
+              "mean": 0.02594483189384457,
+              "median": 0.027479895508091157,
+              "max": 0.04188215014121211
+            },
+            "outside_contribution_pct_stats": {
+              "min": 1.6855475627529905e-08,
+              "mean": 0.017814981970799636,
+              "median": 0.013188036758350896,
+              "max": 0.05756124094300712
+            },
+            "out_risk_share_pct_stats": {
+              "min": 4.2223867778999244e-05,
+              "mean": 35.81656692010657,
+              "median": 31.476570504163597,
+              "max": 97.88534057524213
+            },
+            "out_share_to_out_measure_ratio_stats": {
+              "min": 1.3355132233419374e-06,
+              "mean": 1.4751021543686633,
+              "median": 1.1795730821667643,
+              "max": 3.85224294236981
+            },
+            "outside_conditional_mean_risk_pct_stats": {
+              "min": 5.331276306591698e-08,
+              "mean": 0.07576636332732159,
+              "median": 0.04614274011322132,
+              "max": 0.20957408258005084
+            },
+            "inside_conditional_mean_risk_pct_stats": {
+              "min": 0.00171439235117499,
+              "mean": 0.041611385297988066,
+              "median": 0.03774644563344838,
+              "max": 0.08776577180033808
+            },
+            "inside_alone_exceeds_target": 0,
+            "passing_total": 16,
+            "passing_exterior_additive_avg_error_headroom_pp_stats": {
+              "min": 1.4011658180957347,
+              "mean": 3.4560175417353127,
+              "median": 3.199435604696281,
+              "max": 5.797468280056002
+            },
+            "arbitrary_exterior_worstcase_risk_pct_stats": {
+              "min": 16.538994182315708,
+              "mean": 33.244328620956345,
+              "median": 30.139550019363128,
+              "max": 68.85325389895048
+            }
+          }
+        }
+      }
+    },
+    "classes": {
+      "A": {
+        "eligible_support": 16,
+        "speed_guard": 0,
+        "eligible_speed_guard": 0,
+        "joint_by_both_seeds": {
+          "stress": 0,
+          "raw": 0,
+          "sensitivity": 0
+        },
+        "best_delay_ps_on_stress_both_seed_support": 7.460305350113656
+      },
+      "B": {
+        "eligible_support": 12,
+        "speed_guard": 0,
+        "eligible_speed_guard": 0,
+        "joint_by_both_seeds": {
+          "stress": 0,
+          "raw": 0,
+          "sensitivity": 0
+        },
+        "best_delay_ps_on_stress_both_seed_support": 7.575893359650979
+      }
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "scope": "fixed risk-first sixteen, supplied helper model-only MC; no physical/scorer validation, old conditional guard unchanged",
+  "models": {
+    "B_RBF": {
+      "reference_p99_delay_ps": {
+        "min": 7.748473800713628,
+        "mean": 7.831763771800205,
+        "median": 7.837228089572063,
+        "max": 7.904125107343061
+      },
+      "reference_p99_leak_nA": {
+        "min": 2.5745420189627466,
+        "mean": 2.825131536416693,
+        "median": 2.7917189184069593,
+        "max": 3.1425462898901073
+      },
+      "p99_leak_nA": {
+        "min": 0.7157444438880597,
+        "mean": 0.9413460873964192,
+        "median": 0.9562640588406645,
+        "max": 1.1169721443451874
+      },
+      "p99_delay_ps": {
+        "min": 7.412873252285298,
+        "mean": 7.747195941269961,
+        "median": 7.7924275630615565,
+        "max": 8.072079850326261
+      },
+      "raw_empirical_pass_by_seed": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "stress_empirical_pass_by_seed": [
+        8,
+        0,
+        16,
+        16
+      ],
+      "scen_empirical_pass_by_seed": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "raw_all_seeds": 16,
+      "stress_all_seeds": 0,
+      "scenario_all_seeds": 16,
+      "relative_delay_reduction_pct": {
+        "min": -2.674652541285183,
+        "mean": 1.07733543211417,
+        "median": 0.6007700026386786,
+        "max": 6.2151325843942224
+      },
+      "all_seeds_faster_than_paired_ref": 9,
+      "mean_stress_empirical_fraction": 0.0009609375,
+      "mean_raw_empirical_fraction": 0.000125,
+      "classes": {
+        "A": {
+          "support_count": 16,
+          "raw_and_speed_by_seed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_and_speed_all_seeds": 0,
+          "stress_empirical_and_speed_all_seeds": 0,
+          "minimax_delay_ps": 7.5526804094504465,
+          "best_worst_seed_relative_delay_reduction_pct": 4.009895526959594
+        },
+        "B": {
+          "support_count": 12,
+          "raw_and_speed_by_seed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_and_speed_all_seeds": 0,
+          "stress_empirical_and_speed_all_seeds": 0,
+          "minimax_delay_ps": 7.568424355965421,
+          "best_worst_seed_relative_delay_reduction_pct": 4.009895526959594
+        }
+      }
+    },
+    "offset_RBF": {
+      "reference_p99_delay_ps": {
+        "min": 7.7524389437415575,
+        "mean": 7.835975034333044,
+        "median": 7.841204050261725,
+        "max": 7.909053093067169
+      },
+      "reference_p99_leak_nA": {
+        "min": 2.5788925337637307,
+        "mean": 2.829995081471192,
+        "median": 2.7966796353037076,
+        "max": 3.1477285215136215
+      },
+      "p99_leak_nA": {
+        "min": 0.7160501709262118,
+        "mean": 0.9432315243521976,
+        "median": 0.9580791180095232,
+        "max": 1.1211608786451175
+      },
+      "p99_delay_ps": {
+        "min": 7.4342578939849195,
+        "mean": 7.757902473754314,
+        "median": 7.798815751780648,
+        "max": 8.080662267757374
+      },
+      "raw_empirical_pass_by_seed": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "stress_empirical_pass_by_seed": [
+        9,
+        0,
+        16,
+        16
+      ],
+      "scen_empirical_pass_by_seed": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "raw_all_seeds": 16,
+      "stress_all_seeds": 0,
+      "scenario_all_seeds": 16,
+      "relative_delay_reduction_pct": {
+        "min": -2.6753717421745815,
+        "mean": 0.9938818761711798,
+        "median": 0.5647769600185037,
+        "max": 5.912061901653221
+      },
+      "all_seeds_faster_than_paired_ref": 9,
+      "mean_stress_empirical_fraction": 0.0009765625,
+      "mean_raw_empirical_fraction": 0.000125,
+      "classes": {
+        "A": {
+          "support_count": 16,
+          "raw_and_speed_by_seed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_and_speed_all_seeds": 0,
+          "stress_empirical_and_speed_all_seeds": 0,
+          "minimax_delay_ps": 7.5687858762782465,
+          "best_worst_seed_relative_delay_reduction_pct": 4.03804938208554
+        },
+        "B": {
+          "support_count": 12,
+          "raw_and_speed_by_seed": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_and_speed_all_seeds": 0,
+          "stress_empirical_and_speed_all_seeds": 0,
+          "minimax_delay_ps": 7.5687858762782465,
+          "best_worst_seed_relative_delay_reduction_pct": 4.03804938208554
+        }
+      }
+    }
+  },
+  "joint": {
+    "A": {
+      "both_models_all_seeds_raw_support": 16,
+      "both_models_all_seeds_empirical_stress_support": 0,
+      "both_models_all_seeds_raw_and_speed": 0,
+      "both_models_all_seeds_empirical_stress_and_speed": 0,
+      "best_worst_case_relative_improvement_pct": 4.009895526959594,
+      "best_worst_case_p99_delay_ps": 7.5687858762782465,
+      "both_model_all_seeds_faster_than_reference_count": 9
+    },
+    "B": {
+      "both_models_all_seeds_raw_support": 12,
+      "both_models_all_seeds_empirical_stress_support": 0,
+      "both_models_all_seeds_raw_and_speed": 0,
+      "both_models_all_seeds_empirical_stress_and_speed": 0,
+      "best_worst_case_relative_improvement_pct": 4.009895526959594,
+      "best_worst_case_p99_delay_ps": 7.5687858762782465,
+      "both_model_all_seeds_faster_than_reference_count": 6
+    }
+  },
+  "candidate_calls": 128,
+  "candidate_draw_memberships": 256000,
+  "reference_calls": 8,
+  "seed_count": 4,
+  "nmc": 2000,
+  "seeds": [
+    271230,
+    271231,
+    271232,
+    271233
+  ],
+  "reference_parity_max_abs": 0.0,
+  "tapes_exact_across_models_cells": true,
+  "distinct_seed_hash_count": 4,
+  "source_sha256": "762aa3bf056b9ee2c14f56dc3f56783ebc5ec9c87e897db19e18fdb4058992ce",
+  "lock_sha256": "b4a88e81e20330b0e6081f01c19b5b4048fff43c02635dde971c185e33fb5943"
+}

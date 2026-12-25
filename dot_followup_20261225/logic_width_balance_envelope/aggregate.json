@@ -1,0 +1,262 @@
+{
+  "scope": "Frozen load and linear perimeter-current algebra under nominal model, hypothetical constant FD spread; not changed geometry, actual MC, risk, physical bound, score or design choice",
+  "source_sha256": "f8f8c6077493aae62bd72bdef1d5f8b20f60949267094a15bc500910a830df80",
+  "lock_sha256": "9af6226478e1c54c548e9b37317366f9584872fe9c660a4f8b3c4414c019e13b",
+  "baseline16": 16,
+  "models": {
+    "offset_RBF": {
+      "all16": {
+        "nominal_delay_ps": {
+          "min": 5.6935848450865185,
+          "mean": 5.959745654809003,
+          "median": 5.956724529755761,
+          "max": 6.246713482845365
+        },
+        "ideal_nominal_delay_ps": {
+          "min": 5.667871597634662,
+          "mean": 5.935322992501845,
+          "median": 5.94157974605509,
+          "max": 6.187096417351403
+        },
+        "ideal_gain_pct": {
+          "min": 0.007800388790224488,
+          "mean": 0.4098542585245647,
+          "median": 0.44855062407863633,
+          "max": 1.2301139957185625
+        },
+        "original_drive_ratio_n_over_p": {
+          "min": 1.0579432489020615,
+          "mean": 1.2726838008716923,
+          "median": 1.308528043768134,
+          "max": 1.4312740511503412
+        },
+        "optimal_width_at_boundary_count": 2
+      },
+      "classes": {
+        "A": {
+          "eligible_original_support": 16,
+          "original_guard_pass": 0,
+          "ideal_hypothetical_guard_pass": 0,
+          "original_proxy_ps": {
+            "min": 7.460305350113656,
+            "mean": 7.7988942794493035,
+            "median": 7.841903364443551,
+            "max": 8.126607695703635
+          },
+          "idealized_same_spread_proxy_ps": {
+            "min": 7.426613276885059,
+            "mean": 7.767008606782472,
+            "median": 7.8041220299322935,
+            "max": 8.049049391714027
+          },
+          "required_reduction_pct": {
+            "min": 11.531771284677372,
+            "mean": 15.322820394660678,
+            "median": 15.836195179874041,
+            "max": 18.785300741300958
+          },
+          "ideal_gain_pct": {
+            "min": 0.007800388790224488,
+            "mean": 0.4098542585245647,
+            "median": 0.44855062407863633,
+            "max": 1.2301139957185625
+          },
+          "fraction_of_required_gain": {
+            "min": 0.0004561367965098067,
+            "mean": 0.02775886527443978,
+            "median": 0.02923838261332376,
+            "max": 0.09549416808319029
+          }
+        },
+        "B": {
+          "eligible_original_support": 12,
+          "original_guard_pass": 0,
+          "ideal_hypothetical_guard_pass": 0,
+          "original_proxy_ps": {
+            "min": 7.575893359650979,
+            "mean": 7.854171540071898,
+            "median": 7.864433123716289,
+            "max": 8.126607695703635
+          },
+          "idealized_same_spread_proxy_ps": {
+            "min": 7.482701235133199,
+            "mean": 7.818242724066565,
+            "median": 7.82396570095737,
+            "max": 8.049049391714027
+          },
+          "required_reduction_pct": {
+            "min": 9.581620611465702,
+            "mean": 12.745801917866729,
+            "median": 12.898991684402471,
+            "max": 15.708986375441148
+          },
+          "ideal_gain_pct": {
+            "min": 0.007800388790224488,
+            "mean": 0.4592828917011535,
+            "median": 0.45257357342777804,
+            "max": 1.2301139957185625
+          },
+          "fraction_of_required_gain": {
+            "min": 0.0005587322277163851,
+            "mean": 0.038317019841655364,
+            "median": 0.03651411255130972,
+            "max": 0.1283826656887839
+          }
+        }
+      }
+    },
+    "B_RBF": {
+      "all16": {
+        "nominal_delay_ps": {
+          "min": 5.691082091371797,
+          "mean": 5.959448712591723,
+          "median": 5.95623137573406,
+          "max": 6.244569339842449
+        },
+        "ideal_nominal_delay_ps": {
+          "min": 5.665394579209212,
+          "mean": 5.935059156079115,
+          "median": 5.940519363000064,
+          "max": 6.185077105354565
+        },
+        "ideal_gain_pct": {
+          "min": 0.007575076042232176,
+          "mean": 0.4093239790102954,
+          "median": 0.44947321862269796,
+          "max": 1.2313292109045748
+        },
+        "original_drive_ratio_n_over_p": {
+          "min": 1.0584345125134207,
+          "mean": 1.272439574707418,
+          "median": 1.308892398219993,
+          "max": 1.4315946859220812
+        },
+        "optimal_width_at_boundary_count": 2
+      },
+      "classes": {
+        "A": {
+          "eligible_original_support": 16,
+          "original_guard_pass": 0,
+          "ideal_hypothetical_guard_pass": 0,
+          "original_proxy_ps": {
+            "min": 7.444655849493897,
+            "mean": 7.793148849022016,
+            "median": 7.840593580976892,
+            "max": 8.120124738440676
+          },
+          "idealized_same_spread_proxy_ps": {
+            "min": 7.411053331622987,
+            "mean": 7.761327177296252,
+            "median": 7.800641185500253,
+            "max": 8.04777887919761
+          },
+          "required_reduction_pct": {
+            "min": 11.345801156830081,
+            "mean": 15.25922814796304,
+            "median": 15.822267454078816,
+            "max": 18.720460428943962
+          },
+          "ideal_gain_pct": {
+            "min": 0.007575076042232176,
+            "mean": 0.4093239790102954,
+            "median": 0.44947321862269796,
+            "max": 1.2313292109045748
+          },
+          "fraction_of_required_gain": {
+            "min": 0.0004460579694978116,
+            "mean": 0.02785152842852591,
+            "median": 0.02926159478091206,
+            "max": 0.09560843958658363
+          }
+        },
+        "B": {
+          "eligible_original_support": 12,
+          "original_guard_pass": 0,
+          "ideal_hypothetical_guard_pass": 0,
+          "original_proxy_ps": {
+            "min": 7.5756598118950125,
+            "mean": 7.849316143374403,
+            "median": 7.859361924752848,
+            "max": 8.120124738440676
+          },
+          "idealized_same_spread_proxy_ps": {
+            "min": 7.48237849971239,
+            "mean": 7.813442312725833,
+            "median": 7.8189873157127865,
+            "max": 8.04777887919761
+          },
+          "required_reduction_pct": {
+            "min": 9.578833130225961,
+            "mean": 12.691596340192616,
+            "median": 12.842795935193724,
+            "max": 15.641689990646391
+          },
+          "ideal_gain_pct": {
+            "min": 0.007575076042232176,
+            "mean": 0.458846427823568,
+            "median": 0.4520353710216307,
+            "max": 1.2313292109045748
+          },
+          "fraction_of_required_gain": {
+            "min": 0.0005474247553695916,
+            "mean": 0.038438581313474,
+            "median": 0.036553749413901396,
+            "max": 0.12854689022811364
+          }
+        }
+      }
+    }
+  },
+  "joint": {
+    "A": {
+      "original_support_memberships": 16,
+      "old_best_worst_model_delay_ps": 7.460305350113656,
+      "hypothetical_best_optimistic_separate_model_delay_ps": 7.426613276885059,
+      "original_guard_pass": 0,
+      "hypothetical_optimistic_joint_guard_pass": 0,
+      "paired_optimistic_relative_gain_pct": {
+        "min": 0.007800388790224488,
+        "mean": 0.4099534118121404,
+        "median": 0.44926986293902793,
+        "max": 1.2301139957185625
+      },
+      "required_reduction_pct": {
+        "min": 11.531771284677372,
+        "mean": 15.32428842568525,
+        "median": 15.842803674841054,
+        "max": 18.785300741300958
+      },
+      "fraction_of_required_gain": {
+        "min": 0.0004561367965098067,
+        "mean": 0.027763573107742107,
+        "median": 0.029272242070995404,
+        "max": 0.09549416808319029
+      }
+    },
+    "B": {
+      "original_support_memberships": 12,
+      "old_best_worst_model_delay_ps": 7.575893359650979,
+      "hypothetical_best_optimistic_separate_model_delay_ps": 7.482701235133199,
+      "original_guard_pass": 0,
+      "hypothetical_optimistic_joint_guard_pass": 0,
+      "paired_optimistic_relative_gain_pct": {
+        "min": 0.007800388790224488,
+        "mean": 0.4594150960845876,
+        "median": 0.45329281228816964,
+        "max": 1.2301139957185625
+      },
+      "required_reduction_pct": {
+        "min": 9.581620611465702,
+        "mean": 12.747833435547195,
+        "median": 12.898991684402471,
+        "max": 15.708986375441148
+      },
+      "fraction_of_required_gain": {
+        "min": 0.0005587322277163852,
+        "mean": 0.038324087283128555,
+        "median": 0.036552015264964516,
+        "max": 0.1283826656887839
+      }
+    }
+  }
+}

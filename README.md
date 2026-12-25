@@ -5,6 +5,7 @@
 물리적 지식을 구조적으로 반영한 소자 예측 모델과 AI 기반 설계 탐색을 비교하고, 공정 변동에 따른 극단 누설 위험 및 쓰기 마진을 검증한다.
 
 - [연구 목표 및 원칙](GOAL.md)
+- [실험 → 가설 → 검증 누적 연구 지도](HYPOTHESIS_LEDGER.md)
 - [누적 핵심 발견](KEY_FINDINGS.md)
 - [연구 로그](RESEARCH_LOG.md)
 - [R15 위험–속도 검증](research/ROUND15.md)
@@ -64,3 +65,5 @@
 - [SRAM 쓰기 노드 상호작용·관측 전류 교차점 검증](research/DOT_SRAM_WRITE_NODE_CURVATURE_2026_12_26.md)
 
 - [Task3 제공 관측 산포의 재현성과 실제 개선 여력](research/DOT_TASK3_VARIANCE_DECISION_2026_12_26.md)
+
+- [Task2·Task4 관측 방향성 및 고정 후보 비선형 FO3 검증](research/DOT_TASK2_TASK4_OBSERVED_AND_NONLINEAR_2026_12_26.md)

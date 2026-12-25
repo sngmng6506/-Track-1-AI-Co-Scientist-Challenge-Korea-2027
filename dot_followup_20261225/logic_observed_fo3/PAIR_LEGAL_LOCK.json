@@ -1,0 +1,11 @@
+{
+  "pairing_sha256": "ee417970a4f3a3674f8ca9cc1c5a6522ddff43657f7e856fd9a74c8464debc20",
+  "frozen_both_legal_counts": [
+    233,
+    233,
+    232,
+    233,
+    235
+  ],
+  "legal_mask_sha256": "a87a4dd474c602357bc81a2be354b9574a56789562a21bbe356135601df6f27c"
+}
