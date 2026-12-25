@@ -58,3 +58,5 @@
 - [지원 기반 위험 우선 INV 및 SRAM 기전 검증](research/DOT_RISK_FIRST_SRAM_MECHANISMS_2026_12_26.md)
 
 - [지원 기반 SRAM 및 고정 FD 후보 비선형 검증](research/DOT_SRAM_NONLINEAR_VALIDATION_2026_12_26.md)
+
+- [동일 면적 SRAM 폭 변경과 비선형 쓰기노드 분해](research/DOT_SRAM_WIDTH_NONLINEAR_2026_12_26.md)

@@ -56,3 +56,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [지원 기반 SRAM 및 고정 FD 후보 비선형 검증](research/DOT_SRAM_NONLINEAR_VALIDATION_2026_12_26.md): 신규 입력 지원도 64×3/총 282 합법 셀, 결합 기전 57/63·24/27 paired improvement 네 AVT 모두 재현, robust strict0. full residual FD 통과 고정5개를 3 AVT×4 seed×2000 제공 nonlinear helper model MC(120000 modeled draws) 후 strict0/20 each; raw 4-seed 통과0/5 each. WM6 선형 근사 대비 −13.62mV 중 −10.83mV가 추가 SD penalty, 원인 모델 수치 분석일 뿐 실제 SRAM safety 아님. 새로운 후속은 비선형 margin 안정성을 고려한 사전 고정 검증, 실제 oracle/원본 자료 우선. 기존 후보 미변경.
+
+
+[동일 면적 SRAM 폭 변경과 비선형 쓰기노드 분해](research/DOT_SRAM_WIDTH_NONLINEAR_2026_12_26.md): 기존 282개 FD 셀의 +1/+2nm PU 동일 면적 대안 564개는 네 AVT 모두 raw/strict0; 고정5개 240000 모델 MC 멤버십 역시 0/120 통과. full residual 평균 WM6 −36.85/−86.21mV. PU 폭 이탈 75.20→1.28%지만 전체 이탈99.00→96.05%. 이전 60회 동일 난수 재현의 추가 WM variance 97.76%는 write-node vw 기여; 기존 후보/guard 미변경, 이 폭 변경 방향 폐기. 소자 모델 개선·독립 평가·원본 복구 우선, 실제 SRAM 안전·공식 점수 미입증.

@@ -1,0 +1,645 @@
+{
+  "scope": "Fixed five prior nonlinear MC cells, same four independent-seeded tapes (reused across cells/widths/modes). No new circuit/CP calls. Nominal box exit, no physical failure or safety claim. AVT independent of geometry draws.",
+  "source_sha256": "ead67b9dae12410a861eee61fc1c6b80d1c46ba3f7a2e7ca5572290f441c692d",
+  "lock_sha256": "dfc4cc9aa00a3375bbff40b9bf5bb6bb354b8934c75f2dca92abff28f92ccbbd",
+  "baseline_box_counts_reproduced": true,
+  "nmc": 2000,
+  "seeds": [
+    271260,
+    271261,
+    271262,
+    271263
+  ],
+  "arms": {
+    "15": {
+      "nominal_legal": 5,
+      "nominal_illegal": 0,
+      "nominal_nn_both_supported": 5,
+      "area_preserved": true,
+      "cell_seed_draw_memberships": 40000,
+      "pooled_empirical_pct": {
+        "any": 99.0025,
+        "geo": 96.0175,
+        "width": 75.2,
+        "PU_width": 75.1875,
+        "n_width": 0.025,
+        "only_geo": 23.8025,
+        "only_width": 2.9850000000000003,
+        "both_geo_width": 72.21499999999999,
+        "only_PU_width": 75.175,
+        "only_n_width": 0.0125
+      },
+      "any_box_seed_cell_pct_stats": {
+        "min": 97.89999999999999,
+        "mean": 99.00250000000003,
+        "max": 99.65
+      },
+      "baseline_repaired_pct": 0.0,
+      "baseline_new_exit_pct": 0.0,
+      "given_geo_inside_width_escape_pct": 74.95291902071564,
+      "any_role_axis_pct": {
+        "Lg": 82.6475,
+        "Tsh": 22.2275,
+        "W": 75.2,
+        "Tis": 30.2425
+      },
+      "role_axis_pct": {
+        "pg": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.4375,
+            "any": 35.4375
+          },
+          "Tsh": {
+            "below": 2.5375,
+            "above": 2.9375,
+            "any": 5.475
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0125,
+            "any": 0.0125
+          },
+          "Tis": {
+            "below": 3.0124999999999997,
+            "above": 8.7975,
+            "any": 11.81
+          }
+        },
+        "pd": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.9125,
+            "any": 35.9125
+          },
+          "Tsh": {
+            "below": 2.5250000000000004,
+            "above": 2.935,
+            "any": 5.46
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0125,
+            "any": 0.0125
+          },
+          "Tis": {
+            "below": 3.0875,
+            "above": 8.952499999999999,
+            "any": 12.04
+          }
+        },
+        "pu": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.7575,
+            "any": 35.7575
+          },
+          "Tsh": {
+            "below": 2.6275,
+            "above": 3.005,
+            "any": 5.6325
+          },
+          "W": {
+            "below": 50.4,
+            "above": 0.0,
+            "any": 50.4
+          },
+          "Tis": {
+            "below": 3.015,
+            "above": 8.6975,
+            "any": 11.7125
+          }
+        },
+        "pd2": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.6375,
+            "any": 35.6375
+          },
+          "Tsh": {
+            "below": 2.7125,
+            "above": 2.9825,
+            "any": 5.695
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.055,
+            "above": 8.752500000000001,
+            "any": 11.8075
+          }
+        },
+        "pu2": {
+          "Lg": {
+            "below": 0.0,
+            "above": 34.7675,
+            "any": 34.7675
+          },
+          "Tsh": {
+            "below": 2.8325,
+            "above": 2.86,
+            "any": 5.692500000000001
+          },
+          "W": {
+            "below": 50.387499999999996,
+            "above": 0.0,
+            "any": 50.387499999999996
+          },
+          "Tis": {
+            "below": 2.9375,
+            "above": 8.780000000000001,
+            "any": 11.7175
+          }
+        }
+      },
+      "per_role_any_axis_pct": {
+        "pg": 48.36,
+        "pd": 48.875,
+        "pu": 74.555,
+        "pd2": 48.6725,
+        "pu2": 74.13250000000001
+      },
+      "analytic_pct_by_cell_stats": {
+        "any": {
+          "min": 98.20277619172244,
+          "mean": 98.99883225080876,
+          "max": 99.57744687450088
+        },
+        "geo": {
+          "min": 92.80942184047711,
+          "mean": 95.99439150639091,
+          "max": 98.30939181783702
+        },
+        "width": {
+          "min": 75.0058511512401,
+          "mean": 75.0058511512401,
+          "max": 75.0058511512401
+        },
+        "PU_width": {
+          "min": 75.0,
+          "mean": 75.0,
+          "max": 75.0
+        },
+        "n_width": {
+          "min": 0.023404604960386433,
+          "mean": 0.023404604960386433,
+          "max": 0.023404604960386433
+        },
+        "only_geo": {
+          "min": 23.19692504048233,
+          "mean": 23.992981099568674,
+          "max": 24.57159572326077
+        },
+        "only_width": {
+          "min": 1.2680550566638495,
+          "mean": 3.0044407444178645,
+          "max": 5.393354351245316
+        },
+        "both_geo_width": {
+          "min": 69.61249679999479,
+          "mean": 72.00141040682225,
+          "max": 73.73779609457625
+        },
+        "only_PU_width": {
+          "min": 74.98244654627972,
+          "mean": 74.98244654627972,
+          "max": 74.98244654627972
+        },
+        "only_n_width": {
+          "min": 0.005851151240096608,
+          "mean": 0.005851151240096608,
+          "max": 0.005851151240096608
+        }
+      },
+      "contact_process_rule_any_role_pct": 0.0,
+      "contact_process_analytic_pct_by_cell_stats": {
+        "min": 0.0,
+        "mean": 7.417289005218208e-10,
+        "max": 2.9459212846916216e-09
+      }
+    },
+    "16": {
+      "nominal_legal": 5,
+      "nominal_illegal": 0,
+      "nominal_nn_both_supported": 5,
+      "area_preserved": true,
+      "cell_seed_draw_memberships": 40000,
+      "pooled_empirical_pct": {
+        "any": 96.69250000000001,
+        "geo": 96.0175,
+        "width": 19.6375,
+        "PU_width": 19.6375,
+        "n_width": 0.0,
+        "only_geo": 77.05499999999999,
+        "only_width": 0.675,
+        "both_geo_width": 18.9625,
+        "only_PU_width": 19.6375,
+        "only_n_width": 0.0
+      },
+      "any_box_seed_cell_pct_stats": {
+        "min": 93.7,
+        "mean": 96.69250000000002,
+        "max": 98.75
+      },
+      "baseline_repaired_pct": 2.31,
+      "baseline_new_exit_pct": 0.0,
+      "given_geo_inside_width_escape_pct": 16.94915254237288,
+      "any_role_axis_pct": {
+        "Lg": 82.6475,
+        "Tsh": 22.2275,
+        "W": 19.6375,
+        "Tis": 30.2425
+      },
+      "role_axis_pct": {
+        "pg": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.4375,
+            "any": 35.4375
+          },
+          "Tsh": {
+            "below": 2.5375,
+            "above": 2.9375,
+            "any": 5.475
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.0124999999999997,
+            "above": 8.7975,
+            "any": 11.81
+          }
+        },
+        "pd": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.9125,
+            "any": 35.9125
+          },
+          "Tsh": {
+            "below": 2.5250000000000004,
+            "above": 2.935,
+            "any": 5.46
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.0875,
+            "above": 8.952499999999999,
+            "any": 12.04
+          }
+        },
+        "pu": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.7575,
+            "any": 35.7575
+          },
+          "Tsh": {
+            "below": 2.6275,
+            "above": 3.005,
+            "any": 5.6325
+          },
+          "W": {
+            "below": 10.725,
+            "above": 0.0,
+            "any": 10.725
+          },
+          "Tis": {
+            "below": 3.015,
+            "above": 8.6975,
+            "any": 11.7125
+          }
+        },
+        "pd2": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.6375,
+            "any": 35.6375
+          },
+          "Tsh": {
+            "below": 2.7125,
+            "above": 2.9825,
+            "any": 5.695
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.055,
+            "above": 8.752500000000001,
+            "any": 11.8075
+          }
+        },
+        "pu2": {
+          "Lg": {
+            "below": 0.0,
+            "above": 34.7675,
+            "any": 34.7675
+          },
+          "Tsh": {
+            "below": 2.8325,
+            "above": 2.86,
+            "any": 5.692500000000001
+          },
+          "W": {
+            "below": 10.037500000000001,
+            "above": 0.0,
+            "any": 10.037500000000001
+          },
+          "Tis": {
+            "below": 2.9375,
+            "above": 8.780000000000001,
+            "any": 11.7175
+          }
+        }
+      },
+      "per_role_any_axis_pct": {
+        "pg": 48.3525,
+        "pd": 48.870000000000005,
+        "pu": 53.962500000000006,
+        "pd2": 48.6725,
+        "pu2": 52.955
+      },
+      "analytic_pct_by_cell_stats": {
+        "any": {
+          "min": 94.24853162235995,
+          "mean": 96.79606700975938,
+          "max": 98.64774719320553
+        },
+        "geo": {
+          "min": 92.80942184047711,
+          "mean": 95.99439150639091,
+          "max": 98.30939181783702
+        },
+        "width": {
+          "min": 20.013825730785285,
+          "mean": 20.013825730785285,
+          "max": 20.013825730785285
+        },
+        "PU_width": {
+          "min": 20.013767265785297,
+          "mean": 20.013767265785297,
+          "max": 20.013767265785297
+        },
+        "n_width": {
+          "min": 7.30938287674121e-05,
+          "mean": 7.30938287674121e-05,
+          "max": 7.30938287674121e-05
+        },
+        "only_geo": {
+          "min": 74.23470589157465,
+          "mean": 76.78224127897408,
+          "max": 78.63392146242023
+        },
+        "only_width": {
+          "min": 0.33835537536849547,
+          "mean": 0.8016755033684568,
+          "max": 1.4391097818828185
+        },
+        "both_geo_width": {
+          "min": 18.574715948902465,
+          "mean": 19.212150227416828,
+          "max": 19.67547035541679
+        },
+        "only_PU_width": {
+          "min": 20.01375263695652,
+          "mean": 20.01375263695652,
+          "max": 20.01375263695652
+        },
+        "only_n_width": {
+          "min": 5.846499999225062e-05,
+          "mean": 5.846499999225063e-05,
+          "max": 5.846499999225062e-05
+        }
+      },
+      "contact_process_rule_any_role_pct": 0.0,
+      "contact_process_analytic_pct_by_cell_stats": {
+        "min": 0.0,
+        "mean": 7.417289005218208e-10,
+        "max": 2.9459212846916216e-09
+      }
+    },
+    "17": {
+      "nominal_legal": 5,
+      "nominal_illegal": 0,
+      "nominal_nn_both_supported": 5,
+      "area_preserved": true,
+      "cell_seed_draw_memberships": 40000,
+      "pooled_empirical_pct": {
+        "any": 96.0525,
+        "geo": 96.0175,
+        "width": 1.275,
+        "PU_width": 1.275,
+        "n_width": 0.0,
+        "only_geo": 94.7775,
+        "only_width": 0.034999999999999996,
+        "both_geo_width": 1.24,
+        "only_PU_width": 1.275,
+        "only_n_width": 0.0
+      },
+      "any_box_seed_cell_pct_stats": {
+        "min": 92.2,
+        "mean": 96.05249999999998,
+        "max": 98.5
+      },
+      "baseline_repaired_pct": 2.9499999999999997,
+      "baseline_new_exit_pct": 0.0,
+      "given_geo_inside_width_escape_pct": 0.8788449466415568,
+      "any_role_axis_pct": {
+        "Lg": 82.6475,
+        "Tsh": 22.2275,
+        "W": 1.275,
+        "Tis": 30.2425
+      },
+      "role_axis_pct": {
+        "pg": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.4375,
+            "any": 35.4375
+          },
+          "Tsh": {
+            "below": 2.5375,
+            "above": 2.9375,
+            "any": 5.475
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.0124999999999997,
+            "above": 8.7975,
+            "any": 11.81
+          }
+        },
+        "pd": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.9125,
+            "any": 35.9125
+          },
+          "Tsh": {
+            "below": 2.5250000000000004,
+            "above": 2.935,
+            "any": 5.46
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.0875,
+            "above": 8.952499999999999,
+            "any": 12.04
+          }
+        },
+        "pu": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.7575,
+            "any": 35.7575
+          },
+          "Tsh": {
+            "below": 2.6275,
+            "above": 3.005,
+            "any": 5.6325
+          },
+          "W": {
+            "below": 0.75,
+            "above": 0.0,
+            "any": 0.75
+          },
+          "Tis": {
+            "below": 3.015,
+            "above": 8.6975,
+            "any": 11.7125
+          }
+        },
+        "pd2": {
+          "Lg": {
+            "below": 0.0,
+            "above": 35.6375,
+            "any": 35.6375
+          },
+          "Tsh": {
+            "below": 2.7125,
+            "above": 2.9825,
+            "any": 5.695
+          },
+          "W": {
+            "below": 0.0,
+            "above": 0.0,
+            "any": 0.0
+          },
+          "Tis": {
+            "below": 3.055,
+            "above": 8.752500000000001,
+            "any": 11.8075
+          }
+        },
+        "pu2": {
+          "Lg": {
+            "below": 0.0,
+            "above": 34.7675,
+            "any": 34.7675
+          },
+          "Tsh": {
+            "below": 2.8325,
+            "above": 2.86,
+            "any": 5.692500000000001
+          },
+          "W": {
+            "below": 0.5499999999999999,
+            "above": 0.0,
+            "any": 0.5499999999999999
+          },
+          "Tis": {
+            "below": 2.9375,
+            "above": 8.780000000000001,
+            "any": 11.7175
+          }
+        }
+      },
+      "per_role_any_axis_pct": {
+        "pg": 48.3525,
+        "pd": 48.870000000000005,
+        "pu": 48.917500000000004,
+        "pd2": 48.6725,
+        "pu2": 47.9775
+      },
+      "analytic_pct_by_cell_stats": {
+        "any": {
+          "min": 92.89844674884472,
+          "mean": 96.04398403166341,
+          "max": 98.33032285219387
+        },
+        "geo": {
+          "min": 92.80942184047711,
+          "mean": 95.99439150639091,
+          "max": 98.30939181783702
+        },
+        "width": {
+          "min": 1.2380771948038993,
+          "mean": 1.2380771948038993,
+          "max": 1.2380771948038993
+        },
+        "PU_width": {
+          "min": 1.238077070809418,
+          "mean": 1.238077070809418,
+          "max": 1.238077070809418
+        },
+        "n_width": {
+          "min": 1.2554887129923031e-07,
+          "mean": 1.2554887129923031e-07,
+          "max": 1.2554887129923031e-07
+        },
+        "only_geo": {
+          "min": 91.66036955404083,
+          "mean": 94.80590683685952,
+          "max": 97.09224565738998
+        },
+        "only_width": {
+          "min": 0.020931034356848597,
+          "mean": 0.049592525272502144,
+          "max": 0.08902490836760281
+        },
+        "both_geo_width": {
+          "min": 1.1490522864362964,
+          "mean": 1.188484669531397,
+          "max": 1.2171461604470508
+        },
+        "only_PU_width": {
+          "min": 1.238077069255026,
+          "mean": 1.238077069255026,
+          "max": 1.238077069255026
+        },
+        "only_n_width": {
+          "min": 1.239944795110145e-07,
+          "mean": 1.239944795110145e-07,
+          "max": 1.239944795110145e-07
+        }
+      },
+      "contact_process_rule_any_role_pct": 0.0,
+      "contact_process_analytic_pct_by_cell_stats": {
+        "min": 0.0,
+        "mean": 7.417289005218208e-10,
+        "max": 2.9459212846916216e-09
+      }
+    }
+  }
+}
