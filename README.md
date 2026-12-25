@@ -54,3 +54,5 @@
 - [일함수 기준 문턱전압 잔차 모델 및 전체 검증](research/DOT_THRESHOLD_OFFSET_2026_12_26.md)
 
 - [공식 기준 회로 위험 추정·제약 민감도 검증](research/DOT_REFERENCE_RISK_DIAGNOSTIC_2026_12_26.md)
+
+- [지원 기반 위험 우선 INV 및 SRAM 기전 검증](research/DOT_RISK_FIRST_SRAM_MECHANISMS_2026_12_26.md)

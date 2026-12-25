@@ -1,0 +1,197 @@
+{
+  "scope": "heuristic sampling sensitivity conditional on frozen model and observed Vtsat group samples; not actual circuit safety, candidate validation or calibrated joint CI",
+  "source_sha256": "b7c40ae1d26f527caef7dfa5b837d62f0f747619ef45a7f61596493bb03a8eda",
+  "lock_sha256": "9de7f4b5f4aeb9fa30044cf8755643a2b32a61eebde724e3f697b0e2f95c8ef8",
+  "polarity": {
+    "n": {
+      "groups": 80,
+      "draws_per_group": 40,
+      "seed": 271250,
+      "r19_reported_mV_um": 1.0159850000000001,
+      "full_fit_kit_area_parity_abs_V_um": 0.0,
+      "mean_geometry_fraction_of_observed_sample_variance": 0.31362533225316647,
+      "groups_observed_variance_below_geometry_count": 0,
+      "bootstrap": {
+        "groups_residual": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            0.986258,
+            1.0164,
+            1.046597
+          ],
+          "bootstrap_mean_mV_um": 1.0162138336208648,
+          "bootstrap_sd_mV_um": 0.018493715454672707,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 0.51,
+          "fraction_ge_kit": 0.0,
+          "fraction_ge_full_point": 0.509
+        },
+        "groups_naive": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.190664,
+            1.218233,
+            1.245434
+          ],
+          "bootstrap_mean_mV_um": 1.2183607496961983,
+          "bootstrap_sd_mV_um": 0.016822941030154182,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 1.0,
+          "fraction_ge_kit": 0.5065,
+          "fraction_ge_full_point": 0.5065
+        },
+        "nested_residual": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            0.953398,
+            0.996479,
+            1.040964
+          ],
+          "bootstrap_mean_mV_um": 0.9965757834257163,
+          "bootstrap_sd_mV_um": 0.02692914498580113,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 0.2355,
+          "fraction_ge_kit": 0.0,
+          "fraction_ge_full_point": 0.2345
+        },
+        "nested_naive": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.165116,
+            1.20162,
+            1.241548
+          ],
+          "bootstrap_mean_mV_um": 1.202085613502281,
+          "bootstrap_sd_mV_um": 0.023063743068391044,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 1.0,
+          "fraction_ge_kit": 0.248,
+          "fraction_ge_full_point": 0.248
+        },
+        "nested_bc_residual": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            0.971503,
+            1.014975,
+            1.059777
+          ],
+          "bootstrap_mean_mV_um": 1.0149966527838707,
+          "bootstrap_sd_mV_um": 0.027118949104472326,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 0.4805,
+          "fraction_ge_kit": 0.0,
+          "fraction_ge_full_point": 0.48
+        },
+        "nested_bc_naive": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.179958,
+            1.216928,
+            1.257365
+          ],
+          "bootstrap_mean_mV_um": 1.2173994233986813,
+          "bootstrap_sd_mV_um": 0.023357560557662648,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 1.0,
+          "fraction_ge_kit": 0.4815,
+          "fraction_ge_full_point": 0.4815
+        }
+      }
+    },
+    "p": {
+      "groups": 80,
+      "draws_per_group": 40,
+      "seed": 271251,
+      "r19_reported_mV_um": 1.125255,
+      "full_fit_kit_area_parity_abs_V_um": 0.0,
+      "mean_geometry_fraction_of_observed_sample_variance": 0.28044181712870253,
+      "groups_observed_variance_below_geometry_count": 0,
+      "bootstrap": {
+        "groups_residual": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.092487,
+            1.124357,
+            1.161377
+          ],
+          "bootstrap_mean_mV_um": 1.1252210000628098,
+          "bootstrap_sd_mV_um": 0.02081137381400195,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 0.479,
+          "fraction_ge_kit": 0.0,
+          "fraction_ge_full_point": 0.4805
+        },
+        "groups_naive": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.288314,
+            1.316995,
+            1.349125
+          ],
+          "bootstrap_mean_mV_um": 1.3174494147001705,
+          "bootstrap_sd_mV_um": 0.018325750387642937,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 1.0,
+          "fraction_ge_kit": 0.489,
+          "fraction_ge_full_point": 0.489
+        },
+        "nested_residual": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.057653,
+            1.104542,
+            1.155028
+          ],
+          "bootstrap_mean_mV_um": 1.105601590995599,
+          "bootstrap_sd_mV_um": 0.02868564340482259,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 0.2375,
+          "fraction_ge_kit": 0.0,
+          "fraction_ge_full_point": 0.2375
+        },
+        "nested_naive": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.260462,
+            1.300009,
+            1.342473
+          ],
+          "bootstrap_mean_mV_um": 1.300777787646313,
+          "bootstrap_sd_mV_um": 0.024661990757655076,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 1.0,
+          "fraction_ge_kit": 0.24,
+          "fraction_ge_full_point": 0.24
+        },
+        "nested_bc_residual": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.076857,
+            1.123971,
+            1.174936
+          ],
+          "bootstrap_mean_mV_um": 1.1250525051256204,
+          "bootstrap_sd_mV_um": 0.028903285443754142,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 0.477,
+          "fraction_ge_kit": 0.0,
+          "fraction_ge_full_point": 0.477
+        },
+        "nested_bc_naive": {
+          "replicates": 2000,
+          "p05_p50_p95_mV_um": [
+            1.27652,
+            1.31657,
+            1.359576
+          ],
+          "bootstrap_mean_mV_um": 1.3173488733774188,
+          "bootstrap_sd_mV_um": 0.024976168910930838,
+          "fraction_zero": 0.0,
+          "fraction_ge_r19": 1.0,
+          "fraction_ge_kit": 0.4905,
+          "fraction_ge_full_point": 0.4905
+        }
+      }
+    }
+  }
+}

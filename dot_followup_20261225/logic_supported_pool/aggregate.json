@@ -1,0 +1,43 @@
+{
+  "scope": "No labels read; not model/p99/actual safety",
+  "counts": {
+    "train_rows_n": 1200,
+    "train_rows_p": 1200,
+    "unique_seed_pool": 9600,
+    "legal_process_box": 9452,
+    "both_nn_q90": 8689,
+    "eligible_B_support_035": 4000,
+    "eligible_A_only_035_075": 4578,
+    "selected_total": 256,
+    "selected_B": 192,
+    "selected_A_only": 64
+  },
+  "keys": [
+    "Lg",
+    "Tsh",
+    "Tis",
+    "Tsp",
+    "ksp",
+    "logN",
+    "Wn",
+    "Wp"
+  ],
+  "loo_q90_standardized_7d": {
+    "n": 1.3344722650590846,
+    "p": 1.329431742050264
+  },
+  "selected_support_min_median_max": [
+    0.039936706153716695,
+    0.30219903860320646,
+    0.7474162007004154
+  ],
+  "selected_max_NN_ratio_n_p": [
+    0.9913519044233494,
+    0.9977626194595526
+  ],
+  "selected_pairwise_nearest_dist_min_median": [
+    1.9785142337461878,
+    2.135604235642733
+  ],
+  "pool_sha256_numeric_bytes": "4e7308d1d68a381c14f3341a91c71d072112fe936a905a3331723315825d4b96"
+}

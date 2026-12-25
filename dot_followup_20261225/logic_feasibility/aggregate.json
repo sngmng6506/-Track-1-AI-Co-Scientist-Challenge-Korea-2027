@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE",
+  "scope": "fixed .5 V fresh legal shapes; model-conditional only",
+  "legal_shapes": 504,
+  "selected_for_fine": 18,
+  "classes": {
+    "A": {
+      "support_count": 475,
+      "q1024_stress_pass": 175,
+      "q1024_raw_pass": 290,
+      "q1024_stress_and_speed_pass": 0,
+      "best_stress_delay_ps": 7.649321887541879,
+      "best_raw_delay_ps": 6.887999693312209,
+      "minimum_stress_risk": 9.374507051675719e-24,
+      "independent_stress_pass": 18,
+      "independent_strict_joint": 0,
+      "independent_best_stress_delay_ps": 7.673468563371068,
+      "independent_raw_pass": 18,
+      "scenario_pass": 18
+    },
+    "B": {
+      "support_count": 155,
+      "q1024_stress_pass": 53,
+      "q1024_raw_pass": 103,
+      "q1024_stress_and_speed_pass": 0,
+      "best_stress_delay_ps": 7.815824021187634,
+      "best_raw_delay_ps": 6.887999693312209,
+      "minimum_stress_risk": 2.9967453745870443e-16,
+      "independent_stress_pass": 8,
+      "independent_strict_joint": 0,
+      "independent_best_stress_delay_ps": 7.815824021187634,
+      "independent_raw_pass": 8,
+      "scenario_pass": 8
+    }
+  },
+  "elapsed_s": 39.41773732499996
+}

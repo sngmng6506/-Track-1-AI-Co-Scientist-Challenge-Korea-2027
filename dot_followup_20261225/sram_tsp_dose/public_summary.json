@@ -1,0 +1,408 @@
+{
+  "kit_area": {
+    "scope": "post-result exploratory Tsp-only fixed uniform96 dose response; model FD not actual MC/score or adoption",
+    "mode": "kit_area",
+    "base_summary_parity": 0.0,
+    "stencil_scenarios": 16800,
+    "source_sha256": "93d700727a2a47bee6b5a6c323a5c94a657b7f849b519839324013a7e765504e",
+    "lock_sha256": "ac4176ff416f6672dd478ac9ccb1fdc3c36fe04e16ae0666efa5298df3a28ec0",
+    "control_summary": {
+      "strict_pass": 0,
+      "raw_point_proxy_pass": 0,
+      "rm6_mV": {
+        "mean": -45.58705625892762,
+        "median": -48.26057142161039,
+        "min": -117.52274337020624,
+        "max": 20.70014531469952
+      },
+      "wm6_mV": {
+        "mean": -61.06566452998978,
+        "median": -62.46499729995088,
+        "min": -101.95722473140611,
+        "max": -14.694383423573514
+      },
+      "balanced_mV": {
+        "mean": -65.46349849518585,
+        "median": -65.10625550733178,
+        "min": -117.52274337020624,
+        "max": -14.694383423573514
+      },
+      "iread_uA": {
+        "mean": 70.64476743224195,
+        "median": 72.62016154444974,
+        "min": 37.48180141107107,
+        "max": 98.68041698731416
+      }
+    },
+    "steps": {
+      "-0.25": {
+        "legal": 90,
+        "illegal": 6,
+        "status": "EVALUATED",
+        "balanced_gain_ge3": 0,
+        "balanced_gain_ge3_rm6_read_nonworse": 0,
+        "strict_paired": 0,
+        "new_raw_point_proxy": 0,
+        "raw_point_proxy_lost": 0,
+        "rm6_nonworse": 90,
+        "iread_nonworse": 90,
+        "wm6_nonworse": 90,
+        "delta_balanced_mV": {
+          "mean": 0.9244238511154736,
+          "median": 0.8796874241837893,
+          "min": 0.3553890133728421,
+          "max": 1.631113064090195
+        },
+        "small_step_after_summary_parity": 0.0,
+        "before": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -65.97334939340597,
+            "median": -65.64503691279558,
+            "min": -117.52274337020624,
+            "max": -14.694383423573514
+          }
+        },
+        "after": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -65.04892554229049,
+            "median": -64.55301116421539,
+            "min": -116.71519197534933,
+            "max": -13.92555425255365
+          }
+        },
+        "mean_delta_rm6_wm6_iread": {
+          "rm6": 0.8181239638269011,
+          "wm6": 0.8363247360203179,
+          "iread": 0.6764292005301564
+        }
+      },
+      "-0.75": {
+        "legal": 78,
+        "illegal": 18,
+        "status": "EVALUATED",
+        "balanced_gain_ge3": 25,
+        "balanced_gain_ge3_rm6_read_nonworse": 25,
+        "strict_paired": 0,
+        "new_raw_point_proxy": 0,
+        "raw_point_proxy_lost": 0,
+        "rm6_nonworse": 78,
+        "iread_nonworse": 78,
+        "wm6_nonworse": 78,
+        "delta_balanced_mV": {
+          "mean": 2.7677305939205357,
+          "median": 2.6114340198079704,
+          "min": 1.2190528728304173,
+          "max": 4.638563455710814
+        },
+        "matched_small_step_balanced_gain_mV": {
+          "mean": 1.7911024406241574,
+          "median": 1.6838524248268398,
+          "min": 0.7783089186853276,
+          "max": 3.00745039162062
+        },
+        "before": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -65.59409911079425,
+            "median": -65.10625550733178,
+            "min": -117.52274337020624,
+            "max": -15.542248865658193
+          }
+        },
+        "after": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -62.8263685168737,
+            "median": -61.88579802653045,
+            "min": -115.25727788724221,
+            "max": -12.917434111165555
+          }
+        },
+        "matched_small_step": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -64.61747095749787,
+            "median": -63.975466220483355,
+            "min": -116.71519197534933,
+            "max": -14.610112162270289
+          }
+        },
+        "mean_delta_rm6_wm6_iread": {
+          "rm6": 2.456659328624388,
+          "wm6": 2.5354352466363648,
+          "iread": 2.0205543148774145
+        }
+      },
+      "-1.0": {
+        "legal": 72,
+        "illegal": 24,
+        "status": "EVALUATED",
+        "balanced_gain_ge3": 50,
+        "balanced_gain_ge3_rm6_read_nonworse": 50,
+        "strict_paired": 0,
+        "new_raw_point_proxy": 0,
+        "raw_point_proxy_lost": 0,
+        "rm6_nonworse": 72,
+        "iread_nonworse": 72,
+        "wm6_nonworse": 72,
+        "delta_balanced_mV": {
+          "mean": 3.6627590087401054,
+          "median": 3.4892415478489784,
+          "min": 1.6130083481632473,
+          "max": 6.016810818797097
+        },
+        "matched_small_step_balanced_gain_mV": {
+          "mean": 2.665638529964917,
+          "median": 2.535526472741953,
+          "min": 1.1632296212275295,
+          "max": 4.385697754706902
+        },
+        "before": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -66.47416332381785,
+            "median": -65.10625550733178,
+            "min": -117.52274337020624,
+            "max": -21.65823185390528
+          }
+        },
+        "after": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -62.81140431507774,
+            "median": -60.9217495429014,
+            "min": -114.60659692303976,
+            "max": -17.19921117257034
+          }
+        },
+        "matched_small_step": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -65.47704284504266,
+            "median": -63.975466220483355,
+            "min": -116.71519197534933,
+            "max": -20.4251996520777
+          }
+        },
+        "mean_delta_rm6_wm6_iread": {
+          "rm6": 3.264380488419451,
+          "wm6": 3.3527911930823837,
+          "iread": 2.6880219412684827
+        }
+      }
+    }
+  },
+  "r19_reported": {
+    "scope": "post-result exploratory Tsp-only fixed uniform96 dose response; model FD not actual MC/score or adoption",
+    "mode": "r19_reported",
+    "base_summary_parity": 0.0,
+    "stencil_scenarios": 16800,
+    "source_sha256": "93d700727a2a47bee6b5a6c323a5c94a657b7f849b519839324013a7e765504e",
+    "lock_sha256": "ac4176ff416f6672dd478ac9ccb1fdc3c36fe04e16ae0666efa5298df3a28ec0",
+    "control_summary": {
+      "strict_pass": 0,
+      "raw_point_proxy_pass": 2,
+      "rm6_mV": {
+        "mean": -28.66356429606795,
+        "median": -31.187713903643107,
+        "min": -102.28412075390528,
+        "max": 38.625936170055944
+      },
+      "wm6_mV": {
+        "mean": -45.109972565008036,
+        "median": -46.229232360073645,
+        "min": -88.31244916868327,
+        "max": 4.1196748791669515
+      },
+      "balanced_mV": {
+        "mean": -48.87069805299259,
+        "median": -48.56664092048041,
+        "min": -102.28412075390528,
+        "max": 4.1196748791669515
+      },
+      "iread_uA": {
+        "mean": 70.64476743224195,
+        "median": 72.62016154444974,
+        "min": 37.48180141107107,
+        "max": 98.68041698731416
+      }
+    },
+    "steps": {
+      "-0.25": {
+        "legal": 90,
+        "illegal": 6,
+        "status": "EVALUATED",
+        "balanced_gain_ge3": 0,
+        "balanced_gain_ge3_rm6_read_nonworse": 0,
+        "strict_paired": 0,
+        "new_raw_point_proxy": 0,
+        "raw_point_proxy_lost": 0,
+        "rm6_nonworse": 90,
+        "iread_nonworse": 90,
+        "wm6_nonworse": 90,
+        "delta_balanced_mV": {
+          "mean": 0.9618048733399097,
+          "median": 0.9422741454384459,
+          "min": 0.3648123963755634,
+          "max": 1.6746674918908522
+        },
+        "small_step_after_summary_parity": 0.0,
+        "before": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 2,
+          "balanced_mV": {
+            "mean": -49.35449045101453,
+            "median": -49.03556240884021,
+            "min": -102.28412075390528,
+            "max": 4.1196748791669515
+          }
+        },
+        "after": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 2,
+          "balanced_mV": {
+            "mean": -48.39268557767462,
+            "median": -48.03149547981683,
+            "min": -101.4570299048809,
+            "max": 4.90958493727836
+          }
+        },
+        "mean_delta_rm6_wm6_iread": {
+          "rm6": 0.8277636616808779,
+          "wm6": 0.8886837743704423,
+          "iread": 0.6764292005301564
+        }
+      },
+      "-0.75": {
+        "legal": 78,
+        "illegal": 18,
+        "status": "EVALUATED",
+        "balanced_gain_ge3": 31,
+        "balanced_gain_ge3_rm6_read_nonworse": 31,
+        "strict_paired": 0,
+        "new_raw_point_proxy": 1,
+        "raw_point_proxy_lost": 0,
+        "rm6_nonworse": 78,
+        "iread_nonworse": 78,
+        "wm6_nonworse": 78,
+        "delta_balanced_mV": {
+          "mean": 2.890834440472067,
+          "median": 2.7559949608769587,
+          "min": 1.3399135299952958,
+          "max": 4.758541845860692
+        },
+        "matched_small_step_balanced_gain_mV": {
+          "mean": 1.8693715811812592,
+          "median": 1.7844186640246646,
+          "min": 0.8544611556747794,
+          "max": 3.0919589496437028
+        },
+        "before": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 1,
+          "balanced_mV": {
+            "mean": -49.10252615614707,
+            "median": -48.50910948156288,
+            "min": -102.28412075390528,
+            "max": 2.7138015726644316
+          }
+        },
+        "after": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 2,
+          "balanced_mV": {
+            "mean": -46.211691715675016,
+            "median": -45.50891426250749,
+            "min": -99.97152805186671,
+            "max": 5.375772655145106
+          }
+        },
+        "matched_small_step": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 1,
+          "balanced_mV": {
+            "mean": -48.081063296856264,
+            "median": -47.44638611389723,
+            "min": -101.4570299048809,
+            "max": 3.6608879187725876
+          }
+        },
+        "mean_delta_rm6_wm6_iread": {
+          "rm6": 2.485243203482059,
+          "wm6": 2.692915718745818,
+          "iread": 2.0205543148774145
+        }
+      },
+      "-1.0": {
+        "legal": 72,
+        "illegal": 24,
+        "status": "EVALUATED",
+        "balanced_gain_ge3": 52,
+        "balanced_gain_ge3_rm6_read_nonworse": 52,
+        "strict_paired": 0,
+        "new_raw_point_proxy": 1,
+        "raw_point_proxy_lost": 0,
+        "rm6_nonworse": 72,
+        "iread_nonworse": 72,
+        "wm6_nonworse": 72,
+        "delta_balanced_mV": {
+          "mean": 3.8274925942159217,
+          "median": 3.6069399773304003,
+          "min": 1.7247333751480576,
+          "max": 6.188060217256458
+        },
+        "matched_small_step_balanced_gain_mV": {
+          "mean": 2.7836593436224795,
+          "median": 2.6222906320654547,
+          "min": 1.2425957200232762,
+          "max": 4.536052141870778
+        },
+        "before": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -50.0256003656849,
+            "median": -48.50910948156288,
+            "min": -102.28412075390528,
+            "max": -3.1479771891856076
+          }
+        },
+        "after": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 1,
+          "balanced_mV": {
+            "mean": -46.19810777146899,
+            "median": -44.59096695775028,
+            "min": -99.3060929206799,
+            "max": 1.4485548255054048
+          }
+        },
+        "matched_small_step": {
+          "strict_pass": 0,
+          "raw_point_proxy_pass": 0,
+          "balanced_mV": {
+            "mean": -48.981767115091465,
+            "median": -47.44638611389723,
+            "min": -101.4570299048809,
+            "max": -1.8796198038916745
+          }
+        },
+        "mean_delta_rm6_wm6_iread": {
+          "rm6": 3.302602330542839,
+          "wm6": 3.5625970728857843,
+          "iread": 2.6880219412684827
+        }
+      }
+    }
+  }
+}

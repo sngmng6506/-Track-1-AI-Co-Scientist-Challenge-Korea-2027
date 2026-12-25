@@ -1,0 +1,23 @@
+{
+  "all_numerical_aggregate_fields_identical_excluding_wall_time": true,
+  "first_run_speedups": {
+    "1024": {
+      "cached_solver_speedup": 1.3886065038247772,
+      "end_to_end_multi_cap_speedup": 5.826964940695977
+    },
+    "4096": {
+      "cached_solver_speedup": 1.9858553167871058,
+      "end_to_end_multi_cap_speedup": 6.591904294290646
+    }
+  },
+  "second_run_speedups": {
+    "1024": {
+      "cached_solver_speedup": 2.088878480695647,
+      "end_to_end_multi_cap_speedup": 7.679794798485634
+    },
+    "4096": {
+      "cached_solver_speedup": 2.1314298802448985,
+      "end_to_end_multi_cap_speedup": 5.528559482803844
+    }
+  }
+}

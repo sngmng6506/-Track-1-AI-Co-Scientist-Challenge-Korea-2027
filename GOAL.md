@@ -50,3 +50,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [공식 기준 회로 위험 추정·제약 민감도 검증](research/DOT_REFERENCE_RISK_DIAGNOSTIC_2026_12_26.md): 공식 3nA는 숨은 채점 표본 p99; 공개 모델-only 적분 기준 p99 약 2.64–2.70nA, 8 seed×2000 helper MC 평균2.81nA. 실제 모집단 편향/transfer calibration 아님. hypothetical 1.134× leakage scenario에서 고정 다섯 raw pass 5→1, 기존 stressed0 유지. nominal upper screening false 선택 92.8% 감소하나 누락5.76×/regret4.39×로 미채택. 실제 독립 평가/정확 R11/R4 archive 확보 최우선, 기존 모델·guard 보존.
+
+
+[지원 기반 위험 우선 INV 및 SRAM 기전 검증](research/DOT_RISK_FIRST_SRAM_MECHANISMS_2026_12_26.md): 새로운 입력 지원 256개 pool, 16/16 두 모델·시드 stress 통과, 속도 guard0. 동일 reference proxy 대비 최선6.32% 낮음(실제 score 아님); private 보수 후보 보존. SRAM Lg/Tsh 유효면적+Tsp 결합 균형 마진 평균 최대22mV·읽기전류+1.4µA, R19/geometry-residual strict1/18, naive kit 및 합성 adverse AVT 0; 독립 Task3 잔차 AVT SD MARE9.30 vs naive+geometry16.60%. 실제 회로 안전 미확정; guard 및 과거 후보 유지.

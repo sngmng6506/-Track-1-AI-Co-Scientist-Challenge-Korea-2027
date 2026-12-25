@@ -1,0 +1,73 @@
+{
+  "scope": "already frozen shortlist independent offset-only model arithmetic, not score, safety or adoption",
+  "prior_search_aggregate_sha256": "34b5eb3538fc0b6bdb691e1a2c31f456944fa03200b316d384643c4ffa5d248e",
+  "source_sha256": "39810f53204ff5c8808cf9d55def299aaf00251ec486d2dd9849f3ed58ffc22e",
+  "lock_sha256": "9feb29d00bfbe6ee5fd95263f5efbf1e76a5fd669b318788f1aa7e9450f04286",
+  "count": 16,
+  "seeds": [
+    271208,
+    271220
+  ],
+  "by_seed": {
+    "271208": {
+      "max_abs_probability_difference": 2.710505431213761e-19,
+      "decision_flips": 0,
+      "solver_counts": {
+        "both_nodes": 196466,
+        "fallback_nodes": 0
+      },
+      "original_repeated_wall_s": 5.800585339999998,
+      "cached_fast_wall_s": 1.845326557000135,
+      "speedup": 3.143392326954721
+    },
+    "271220": {
+      "max_abs_probability_difference": 2.168404344971009e-19,
+      "decision_flips": 0,
+      "solver_counts": {
+        "both_nodes": 196474,
+        "fallback_nodes": 0
+      },
+      "original_repeated_wall_s": 5.448173195999971,
+      "cached_fast_wall_s": 1.9441281080003137,
+      "speedup": 2.8023735542838475
+    }
+  },
+  "verification": {
+    "valid": 16,
+    "stress_both_seed_pass": 16,
+    "raw_both_seed_pass": 16,
+    "sensitivity_both_seed_pass": 16,
+    "stress_minimax_risk": 0.0006124580398581896,
+    "stress_mean_of_seed_means": 0.000705235114108989,
+    "raw_minimax_risk": 0.00020274265392480228,
+    "raw_mean_of_seed_means": 0.00021478053182192707,
+    "sensitivity_minimax_risk": 0.00031973436906499527,
+    "sensitivity_mean_of_seed_means": 0.00037713356511633126
+  },
+  "prior_offset_fingerprint_exact_tolerance": true,
+  "same_offset_model_reference_13node_delay_proxy_ps": 7.963860851513275,
+  "classes": {
+    "A": {
+      "support_stress_both_seed_pass": 16,
+      "old_speed_guard_and_stress_pass": 0,
+      "stress_feasible_lower_than_offset_reference_delay_proxy": 13,
+      "min_delay_ps_stress_supported": 7.460305350113656,
+      "proxy_relative_delay_reduction_percent": {
+        "min": -2.0435671494616114,
+        "mean": 2.0714396589767743,
+        "max": 6.323007279866455
+      }
+    },
+    "B": {
+      "support_stress_both_seed_pass": 12,
+      "old_speed_guard_and_stress_pass": 0,
+      "stress_feasible_lower_than_offset_reference_delay_proxy": 9,
+      "min_delay_ps_stress_supported": 7.575893359650979,
+      "proxy_relative_delay_reduction_percent": {
+        "min": -2.0435671494616114,
+        "mean": 1.3773383725122923,
+        "max": 4.8716005853941535
+      }
+    }
+  }
+}

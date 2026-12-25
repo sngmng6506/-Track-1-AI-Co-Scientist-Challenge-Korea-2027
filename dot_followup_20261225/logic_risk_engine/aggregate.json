@@ -1,0 +1,67 @@
+{
+  "scope": "model-only repeated cap computational parity; old six and official reference only, no candidate search",
+  "caps_nA": [
+    1.0,
+    1.5000000000000002,
+    2.2222222222222223,
+    2.5,
+    2.6450000000000005,
+    3.0000000000000004,
+    3.5000000000000004,
+    4.0
+  ],
+  "results": {
+    "1024": {
+      "count_fixed_shapes": 7,
+      "count_caps": 8,
+      "max_abs_cache_legacy_vs_original": 0.0,
+      "max_abs_fast_vs_original": 1.3877787807814457e-17,
+      "decision_flips": {
+        "0.01": 0,
+        "0.001090908": 0,
+        "0.0007": 0,
+        "0.0008": 0
+      },
+      "monotonic_by_cap": true,
+      "old_six_fingerprint": true,
+      "root_inversion_diagnostics": {
+        "both_nodes": 56883,
+        "fallback_nodes": 0
+      },
+      "timing": {
+        "cache_seconds": 0.18987734099982845,
+        "cached_legacy_seconds": 0.09315393900033087,
+        "cached_fast_seconds": 0.044595193000077415,
+        "original_repeated_full_seconds": 1.800700947000223
+      },
+      "cached_solver_speedup": 2.088878480695647,
+      "end_to_end_multi_cap_speedup": 7.679794798485634
+    },
+    "4096": {
+      "count_fixed_shapes": 7,
+      "count_caps": 8,
+      "max_abs_cache_legacy_vs_original": 0.0,
+      "max_abs_fast_vs_original": 2.7755575615628914e-17,
+      "decision_flips": {
+        "0.01": 0,
+        "0.001090908": 0,
+        "0.0007": 0,
+        "0.0008": 0
+      },
+      "monotonic_by_cap": true,
+      "old_six_fingerprint": true,
+      "root_inversion_diagnostics": {
+        "both_nodes": 227488,
+        "fallback_nodes": 0
+      },
+      "timing": {
+        "cache_seconds": 1.1845516160001353,
+        "cached_legacy_seconds": 0.560275258999809,
+        "cached_fast_seconds": 0.26286356599985083,
+        "original_repeated_full_seconds": 8.002120930000274
+      },
+      "cached_solver_speedup": 2.1314298802448985,
+      "end_to_end_multi_cap_speedup": 5.528559482803844
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kit_area": {
+    "exact_excluding_timing": true,
+    "aggregate_sha256": "1b04a825d432ca8950cf110eed7cfd9487e6dc848c0e4ecb9ff6f271a540844f"
+  },
+  "r19_reported": {
+    "exact_excluding_timing": true,
+    "aggregate_sha256": "debbbb9f294accfad5bfe09cc0a0a98ee8451ad3c3a43f0570128655f378b03d"
+  }
+}

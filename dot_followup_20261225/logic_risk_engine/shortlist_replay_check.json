@@ -1,0 +1,11 @@
+{
+  "all_numerical_aggregate_fields_identical_excluding_wall_time": true,
+  "first_run_speedups": {
+    "271208": 2.893412785891427,
+    "271220": 3.0805960396175585
+  },
+  "second_run_speedups": {
+    "271208": 3.143392326954721,
+    "271220": 2.8023735542838475
+  }
+}
