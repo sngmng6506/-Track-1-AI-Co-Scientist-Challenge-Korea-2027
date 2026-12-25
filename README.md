@@ -19,6 +19,7 @@
 - [R24 목적함수·gradient 일관성 및 저표본 진단](research/ROUND24.md)
 - [R25 데이터·도메인 기반 K 발견](research/ROUND25.md)
 - [R26 K 정확도와 I–V 성능의 불일치](research/ROUND26.md)
+- [2026-12-25 후속: 전체 표본·설계 frontier·회로 개선 실험](research/DOT_PRACTICAL_PROGRESS_2026_12_25.md)
 - [범용 위험 계산 및 소자 합산 수학 코드](src/tail_models.py)
 
 **개발 상태:** R26까지 검증. 기존 R11 후보 유지. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다.
