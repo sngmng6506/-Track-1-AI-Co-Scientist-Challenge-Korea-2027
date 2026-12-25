@@ -1,4 +1,4 @@
-# Research log — through R23 (2026-12-25)
+# Research log — through R24 (2026-12-25)
 - R1–R4: public baseline, six task inputs/outputs, model-feasible alternatives; define stricter development risk screens. No official evaluation.
 - R5–R8: recover compact physical components, compare accuracy, parameter variation and extrapolation. Physical correction improves held boundary; preserve negative results.
 - R9–R10: circuit proxy sensitivity, write-root mean/variance, smaller variance alone can lose nominal margin.
@@ -15,5 +15,6 @@
 - R21: joint Vtsat/logIon covariance on fixed 160-group dev folds. Rank-one physical baseline outperforms simple empirical covariance; extra output residual fails both polarity gates. Independent exact reproduction and identifiability limitation documented; no MC or candidate change.
 - R22: direct primary-literature review and critical novelty triage; benchmark-specific observable-coordinate sample-efficiency question selected for matched R23 ablation; no new runs in R22.
 - R23: matched observable-coordinate reduced-label ablation 0/20 primary comparisons pass; 36 numerical physical guard failures. Independent raw block audit; two final aggregate exports incomplete. Synthetic FD detects installed sklearn multioutput objective/gradient inconsistency as confound, no rerun or model promotion.
+- R24: corrected mean-loss gradient validates synthetic and converges 31/36; held score <5% gain in each cell, representation gate fails. Sparse physical anchor leverage identified as observed bottleneck. No candidate change.
  
 [KEY_FINDINGS.md](KEY_FINDINGS.md) tracks model implications, limitations and next experiments. Detailed local archive paths in source notes refer to separately stored artifacts, not files served from this public repo.

@@ -1,5 +1,5 @@
 # ASK2027 Track 1 — 핵심 발견 및 모델 최적화 기록
-Updated 2026-12-25 KST, through R23. 이 문서는 실험 보고서의 복제본이 아니라 다음 모델 설계와 실험의 의사결정 입력이다. 원자료·코드·실험 조건은 각 링크에 보존한다. 
+Updated 2026-12-25 KST, through R24. 이 문서는 실험 보고서의 복제본이 아니라 다음 모델 설계와 실험의 의사결정 입력이다. 원자료·코드·실험 조건은 각 링크에 보존한다. 
 **현재 선택:** Task1 R11 물리+잔차 MLP, Task2/3/6 R4, Task4/5 R7 계열 5개 포트폴리오. 통합 파일 ASK2027_R11_OPTION_ONLY.zip (SHA256 74b106b8579951d96c03cde50ebd69f0296b5cfa3a2e44029f6c68c5d86f768b). 블라인드 정답·실제 실리콘 검증·공식 점수는 없다. R19 별도 부분 정합 대안은 Task2/3만 R11 기반으로 교체, 원본 6개 모두 보존.
 **증거 등급:** D = 공개 소자 데이터 held-out 개발 검증 (재사용 가능, 독립 확인 아님); P = 결정론적 모델 대리지표; M = 제공 회로 계산기+학습 모델 MC; A = 보존 데이터 사후 분석/수학적 계산; H = 후속 가설, 미검증. M은 실측·공식 점수와 다르다.
 
@@ -65,6 +65,9 @@ Updated 2026-12-25 KST, through R23. 이 문서는 실험 보고서의 복제본
 
 | F39 | [D] R23 matched 25%-label ablation four primary cells×5 controls: 0/20 gains ≥10%; 64/64 relative CP/tail guards pass, 36 repeated model-row n<1 violations (R7n). Full-budget agg7 best 3/4 descriptively; low-budget anchor errors dominate. | 7-coordinate sample efficiency not established. No data efficiency claim; stronger physics regression under scarce data, validate without clipping. | R23 FAIL/HOLD due two final exports incomplete but 16 blocks verified; round23_audit |
 | F40 | [A] R23 installed sklearn1.8.0 multioutput mean-loss vs sum-data-gradient mismatch independently FD checked on synthetic 1/7/11 outputs (alpha1 relative gradient errors ~2e−10/3.807/5.400). All36 low-budget MLP fits abnormal termination. | Optimizer implementation confound, not proven cause. A future valid 7vs11 comparison requires exact objective/gradient alignment and matched loss weighting; do not tune or rerun R23. | round23_shared/optimizer_fd.json, INTERPRETATION_LIMITS.md |
+
+| F41 | [D,A] R24 gradient-consistent solver synthetic FD <=1.5e−9, exact init; 31/36 corrected status0, 5 maxiter, no ABNORMAL vs old36. Held agg7 gains .0077–.4652%, all 4 fail5%, B 0/20 fail, 36 invalid persist. | Repair validity necessary; not prediction or sample efficiency gain, no candidate change. Mean objective effective shrinkage differs old gradient. | ROUND24_REPORT.md / round24_audit |
+| F42 | [A,D] Read-only R23 low-sample anchor: R7 150/155 rows vs164 cubic features, rank149/154, held joint median regularized leverage~550/514 (full~3.08/2.61); errors 97.6×/44.3× full; 6 common anchor n<1 cases. | Low-label sparse polynomial extrapolation likely bottleneck; not causal proof. R25 data/domain first: analyze actual observed CP physical residual trends, not another optimizer. | round24_shared/ANCHOR_DIAGNOSIS.md |
 
 ## 4. 다음 실험에 사용할 명시적 가설 (아직 검증 안 됨)
 - **H01 (R16: signed point error 유리, integrated gate 실패):** signed Lg/Tsh와 joint tail을 파라미터화하면 Pany/1차 p99보다 stored model exceedance를 잘 예측한다. 과거 MC는 개발용 평가만; seed order inferred인 경우 표시. 단순 signed threshold/low-order regression 대조 먼저.
