@@ -60,3 +60,5 @@
 - [지원 기반 SRAM 및 고정 FD 후보 비선형 검증](research/DOT_SRAM_NONLINEAR_VALIDATION_2026_12_26.md)
 
 - [동일 면적 SRAM 폭 변경과 비선형 쓰기노드 분해](research/DOT_SRAM_WIDTH_NONLINEAR_2026_12_26.md)
+
+- [SRAM 쓰기 노드 상호작용·관측 전류 교차점 검증](research/DOT_SRAM_WRITE_NODE_CURVATURE_2026_12_26.md)

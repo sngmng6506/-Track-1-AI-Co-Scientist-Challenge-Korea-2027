@@ -1,0 +1,292 @@
+{
+  "scope": "Fixed five previous model-only candidates, exact independent Gaussian nominal box probabilities; no new device/circuit data, no optimizer of performance; geometry envelope is conditional feasibility not actual achievable margin. Widths unchanged, area fixed, all role nominal Pelgrom denominators nondecreasing.",
+  "lock_sha256": "0857944a387d6b3773aa2bdbb9b8e44068d695b0b4508f82d325ab49ca2e1209",
+  "source_sha256": "602199a569d76f2bbd483dc3a5ffc79244d0df9eea2415ad14323cfc05ef281d",
+  "exact_width_exit_floor_pct_stats": {
+    "min": 75.0058511512401,
+    "mean": 75.0058511512401,
+    "max": 75.0058511512401
+  },
+  "arms": {
+    "unchanged": {
+      "legal": 5,
+      "geometry_bounds_pass": 5,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 5,
+      "geometry_exit_pct_paired_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.99439150639091,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.99439150639091,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": -0.0,
+        "mean": 0.0,
+        "max": -0.0
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.99883225080877,
+        "max": 99.57744687450088
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.99883225080877,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": -0.0,
+        "mean": 0.0,
+        "max": -0.0
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 1.0,
+      "all_five_geometry_support_improved": false
+    },
+    "Tis_midpoint": {
+      "legal": 5,
+      "geometry_bounds_pass": 5,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 4,
+      "geometry_exit_pct_paired_stats": {
+        "min": 68.89898519672414,
+        "mean": 88.31626986421904,
+        "max": 96.91039541603391
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.99439150639091,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": 1.513448394385719e-09,
+        "mean": 7.678121642171879,
+        "max": 29.410406621112887
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 92.22656606659439,
+        "mean": 97.07975109877549,
+        "max": 99.2277796314454
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.99883225080877,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": 3.7827354444193345e-10,
+        "mean": 1.9190811520332876,
+        "max": 7.350880807906493
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 1.0,
+      "all_five_geometry_support_improved": true
+    },
+    "Lg_minus_0.25_Tsh_gate_area_equal": {
+      "legal": 4,
+      "geometry_bounds_pass": 4,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 3,
+      "geometry_exit_pct_paired_stats": {
+        "min": 78.9264694850002,
+        "mean": 84.58294134118798,
+        "max": 95.68730304524729
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.76342069477519,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": 2.6220887725897364,
+        "mean": 11.18047935358722,
+        "max": 16.208854577733064
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 94.73285041539211,
+        "mean": 96.1466374107159,
+        "max": 98.92207810373317
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.94110306235635,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": 0.6553687707677003,
+        "mean": 2.794465651640459,
+        "max": 4.051265239837636
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 0.9989265429871862,
+      "all_five_geometry_support_improved": false
+    },
+    "Lg_minus_0.25_Tsh_gate_area_equal_Tis_midpoint": {
+      "legal": 4,
+      "geometry_bounds_pass": 4,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 3,
+      "geometry_exit_pct_paired_stats": {
+        "min": 20.662130204408978,
+        "mean": 59.71341864805433,
+        "max": 83.3149406921893
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.76342069477519,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": 13.484604365864062,
+        "mean": 36.050002046720856,
+        "max": 77.64726161342804
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 80.17017472985466,
+        "mean": 89.93071189081795,
+        "max": 95.82971144110192
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.94110306235635,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": 3.3703620868704403,
+        "mean": 9.010391171538402,
+        "max": 19.407272144646214
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 0.9989265429871862,
+      "all_five_geometry_support_improved": false
+    },
+    "Lg_minus_0.5_Tsh_gate_area_equal": {
+      "legal": 4,
+      "geometry_bounds_pass": 4,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 1,
+      "geometry_exit_pct_paired_stats": {
+        "min": 59.50917101436235,
+        "mean": 71.4913377734679,
+        "max": 94.95281770026298
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.76342069477519,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": 3.356574117574043,
+        "mean": 24.272082921307277,
+        "max": 37.290374043691024
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 89.8796619332329,
+        "mean": 92.87450252831039,
+        "max": 98.73849974333547
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.94110306235635,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": 0.8389471311654055,
+        "mean": 6.066600534045972,
+        "max": 9.320411594739461
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 0.9978616859476286,
+      "all_five_geometry_support_improved": false
+    },
+    "Lg_minus_0.5_Tsh_gate_area_equal_Tis_midpoint": {
+      "legal": 4,
+      "geometry_bounds_pass": 4,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 2,
+      "geometry_exit_pct_paired_stats": {
+        "min": 7.150282912909289,
+        "mean": 40.37137949520645,
+        "max": 60.89714803156446
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.76342069477519,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": 34.2381760311688,
+        "mean": 55.392041199568745,
+        "max": 91.15910890492773
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 76.79300350560008,
+        "mean": 85.09633383456973,
+        "max": 90.22657497489898
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.94110306235635,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": 8.557540680330765,
+        "mean": 13.844769227786623,
+        "max": 22.78444336890078
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 0.9978616859476286,
+      "all_five_geometry_support_improved": false
+    },
+    "continuous_feasible_envelope_including_Tis_midpoint": {
+      "legal": 5,
+      "geometry_bounds_pass": 5,
+      "contact_pass": 5,
+      "allrole_Pelgrom_area_pass": 5,
+      "both_polarity_nn_supported": 2,
+      "geometry_exit_pct_paired_stats": {
+        "min": 6.7118814903118,
+        "mean": 51.17964791236472,
+        "max": 96.91039541603391
+      },
+      "geometry_exit_original_matched_pct_stats": {
+        "min": 92.8094218404771,
+        "mean": 95.99439150639091,
+        "max": 98.30939181783702
+      },
+      "geometry_exit_reduction_pp_stats": {
+        "min": 0.007879336819886437,
+        "mean": 44.81474359402618,
+        "max": 91.59751032752523
+      },
+      "all_exit_pct_paired_stats": {
+        "min": 76.68342880148099,
+        "mean": 87.79776853072778,
+        "max": 99.2277796314454
+      },
+      "all_exit_original_matched_pct_stats": {
+        "min": 98.20277619172244,
+        "mean": 98.99883225080877,
+        "max": 99.57744687450088
+      },
+      "all_exit_reduction_pp_stats": {
+        "min": 0.0019693731730575613,
+        "mean": 11.201063720080999,
+        "max": 22.89401807301988
+      },
+      "any_role_Pelgrom_sigma_ratio_max": 1.0,
+      "mean_sigma_ratio": 0.9982537134448627,
+      "all_five_geometry_support_improved": true
+    }
+  }
+}

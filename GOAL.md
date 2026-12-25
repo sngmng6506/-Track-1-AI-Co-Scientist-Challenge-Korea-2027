@@ -59,3 +59,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [동일 면적 SRAM 폭 변경과 비선형 쓰기노드 분해](research/DOT_SRAM_WIDTH_NONLINEAR_2026_12_26.md): 기존 282개 FD 셀의 +1/+2nm PU 동일 면적 대안 564개는 네 AVT 모두 raw/strict0; 고정5개 240000 모델 MC 멤버십 역시 0/120 통과. full residual 평균 WM6 −36.85/−86.21mV. PU 폭 이탈 75.20→1.28%지만 전체 이탈99.00→96.05%. 이전 60회 동일 난수 재현의 추가 WM variance 97.76%는 write-node vw 기여; 기존 후보/guard 미변경, 이 폭 변경 방향 폐기. 소자 모델 개선·독립 평가·원본 복구 우선, 실제 SRAM 안전·공식 점수 미입증.
+
+
+[SRAM 쓰기 노드 상호작용·관측 전류 교차점 검증](research/DOT_SRAM_WRITE_NODE_CURVATURE_2026_12_26.md): 동일 40000 model draw에서 vw 비선형 분산의 geometry×Vt signed contribution 56.83%, PG×PU62.31%. PG r=1 교차3.97%에서 선형 근사 잔차 제곱72.14% (연관 진단, 물리 인과 아님). 고정 shared logN+.2/+.4 216/150 합법 paired FD 새 strict0, current+1.65/3.36µA·WM6 −1.69/−3.57mV. 기하 지원 단독 개선은 NN 손실, candidate 미채택. 제공 held 곡선 1200 인공 n/p쌍의 교차점 PWL proxy .11743→.09358mV, 10/10 수치 gate; 모든 모델 coarse bracket1197/1200, PWL/PCHIP 차1.111mV로 실용 우위 미입증. SRAM 동일 proxy 탐색 STOP, 독립 평가와 원본 이전 최우선. 기존 guard 유지.

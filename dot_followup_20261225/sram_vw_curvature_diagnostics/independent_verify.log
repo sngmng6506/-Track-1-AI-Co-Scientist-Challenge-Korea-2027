@@ -1,0 +1,4 @@
+PASS: expected four independent seed hashes agree with all 120 prior width-trial records (same-law replay; not a new simulation)
+variation_group extra variance 90.346619 signed shares (%) [15.943008, 27.225394, 56.831598] mean shares mV [1.085005, 1.263334, 0.151909] largest [0, 0, 20]
+role_group extra variance 90.346619 signed shares (%) [28.274219, 9.417768, 62.308013] mean shares mV [1.757482, 0.616288, 0.126479] largest [0, 0, 20]
+PASS independent aggregate additive identities, prior variance replay, crossing residual-square accounting, aggregate schema

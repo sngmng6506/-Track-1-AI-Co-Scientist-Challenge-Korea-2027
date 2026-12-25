@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "replay_exact_all_prior_fields_except_source_hash_and_new_paired_summaries": true,
+  "fold_aggregate_counts_and_means_match": true
+}
