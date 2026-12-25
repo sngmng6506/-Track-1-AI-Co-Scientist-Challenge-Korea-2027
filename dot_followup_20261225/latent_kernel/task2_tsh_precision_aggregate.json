@@ -1,0 +1,64 @@
+{
+  "B": {
+    "24": {
+      "root_overrun_V": 5.688078839949373e-05,
+      "root_leak_residual_pct": -2.065014825802791e-12,
+      "endpoint_leak_excess_pct": 0.18302776543963617,
+      "root_delay_vs_endpoint_abs_pp": 0.022982084721978602,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.0032831549602826576,
+      "nominal_range_gate": "HOLD"
+    },
+    "48": {
+      "root_overrun_V": 5.68807505548774e-05,
+      "root_leak_residual_pct": -7.105427357601002e-13,
+      "endpoint_leak_excess_pct": 0.1830261932468158,
+      "root_delay_vs_endpoint_abs_pp": 0.022985289231858275,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.003283612747408325,
+      "nominal_range_gate": "HOLD"
+    },
+    "64": {
+      "root_overrun_V": 5.6880750555099446e-05,
+      "root_leak_residual_pct": -5.773159728050814e-13,
+      "endpoint_leak_excess_pct": 0.18302619324694902,
+      "root_delay_vs_endpoint_abs_pp": 0.022985289231769457,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.0032836127473956367,
+      "nominal_range_gate": "HOLD"
+    },
+    "root_precision_shift_V": {
+      "48": 3.784461632960756e-11,
+      "64": 3.7844394285002636e-11
+    },
+    "kit_outer_bisection_final_width_V": 4.656612873077392e-10
+  },
+  "B_RBF": {
+    "24": {
+      "root_overrun_V": 0.00010370629974532086,
+      "root_leak_residual_pct": 2.7977620220553945e-12,
+      "endpoint_leak_excess_pct": 0.33228396018554207,
+      "root_delay_vs_endpoint_abs_pp": 0.04168688741730264,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.005955269631043235,
+      "nominal_range_gate": "HOLD"
+    },
+    "48": {
+      "root_overrun_V": 0.00010370521456781745,
+      "root_leak_residual_pct": 4.884981308350689e-13,
+      "endpoint_leak_excess_pct": 0.3322838203523526,
+      "root_delay_vs_endpoint_abs_pp": 0.04168531767214656,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.005955045381735223,
+      "nominal_range_gate": "HOLD"
+    },
+    "64": {
+      "root_overrun_V": 0.000103705214565597,
+      "root_leak_residual_pct": 1.0724754417879012e-11,
+      "endpoint_leak_excess_pct": 0.3322838203524192,
+      "root_delay_vs_endpoint_abs_pp": 0.04168531767063666,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.0059550453815195225,
+      "nominal_range_gate": "HOLD"
+    },
+    "root_precision_shift_V": {
+      "48": 1.0851775034126376e-09,
+      "64": 1.0851797238586869e-09
+    },
+    "kit_outer_bisection_final_width_V": 4.656612873077392e-10
+  }
+}

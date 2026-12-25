@@ -1,0 +1,82 @@
+{
+  "scope": "fixed six bases, model-conditional numerical integration only",
+  "seeds": [
+    271220,
+    271221,
+    271222,
+    271223,
+    271224,
+    271225,
+    271226,
+    271227
+  ],
+  "source_sha256": "3e28c07e27fe8394dbd23a038e024a603908401ced4dcd3a8b0b9aa85322b045",
+  "lock_sha256": "64869cbc0a0b7c4c1e8956ce339c9f9ea1f69af12e37c510c3af5f71fa3a052c",
+  "metrics": {
+    "raw": {
+      "threshold": 0.01,
+      "legacy_pass": 1,
+      "per_seed_q1024_pass_count": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "per_seed_q4096_pass_count": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "maximum_per_point_q1024_range": 0.0026979673881065425,
+      "maximum_per_point_q4096_range": 0.001288429789118332,
+      "maximum_nested_resolution_abs_error": 0.0013270543682320783,
+      "maximum_q4096_abs_difference_vs_legacy": 0.0013333532285599134,
+      "points_with_q4096_threshold_disagreement": 0,
+      "points_with_q1024_threshold_disagreement": 0,
+      "minimum_abs_threshold_margin_q4096": 0.00027961480902473357,
+      "minimum_abs_threshold_margin_legacy": 0.0013305993364818667
+    },
+    "stressed": {
+      "threshold": 0.001090908,
+      "legacy_pass": 0,
+      "per_seed_q1024_pass_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_seed_q4096_pass_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maximum_per_point_q1024_range": 0.004459992839597381,
+      "maximum_per_point_q4096_range": 0.0013850928884137654,
+      "maximum_nested_resolution_abs_error": 0.002633630554689754,
+      "maximum_q4096_abs_difference_vs_legacy": 0.0010282773737413289,
+      "points_with_q4096_threshold_disagreement": 0,
+      "points_with_q1024_threshold_disagreement": 0,
+      "minimum_abs_threshold_margin_q4096": 0.00952628762506469,
+      "minimum_abs_threshold_margin_legacy": 0.01055456499880602
+    }
+  },
+  "wall_s": 35.47144724999998
+}

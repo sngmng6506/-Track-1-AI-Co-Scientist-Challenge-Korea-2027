@@ -1,0 +1,186 @@
+{
+  "scope": "engineering only; no hidden labels, candidate adoption or submission",
+  "fit_seconds": 2.9997260100000176,
+  "digests": {
+    "base_file_sha256": "3954db113282bc3d8a9efe9180c5f41ba5be08be8714d85e113a1c88b5fe453c",
+    "base_array_sha256": "5dd690fe5c17ea0bf669c97bb86e2c0305442e5a5e5438aa9fdfec368b27a221",
+    "base_bytes": 38303,
+    "kernel_file_sha256": "b3f48001c2077880ed62af3f2b4fbad5d4926f774e2995c99f5447059318bf7b",
+    "kernel_array_sha256": "a6caec814c3c67d776ff33c488e0e59dd24d5daf7c4781613f1fd79d8991efbc",
+    "kernel_bytes": 168399
+  },
+  "metadata": {
+    "alpha": 0.1,
+    "artifact_version": 1,
+    "base_checkpoint_sha256": "3954db113282bc3d8a9efe9180c5f41ba5be08be8714d85e113a1c88b5fe453c",
+    "cross_chunk": 2048,
+    "kernel_formula": "exp(-distance_squared/(2*ell**2))",
+    "lambda": 0.001,
+    "lengthscale": "median positive standardized train pair distance",
+    "purpose": "engineering only alternate B_RBF; not selected or submitted",
+    "source_sha256": {
+      "frozen_b_task1.py": "ceabac250a65ff62ccc9a3bd158b1077f80cb0507f5a13ce2f2265b0df9db995",
+      "hybrid_checkpoint_export.py": "606f12764816aa47f21d338405105bf28b17c741ac6a6c238c4d295add6875e0",
+      "hybrid_circuit_model.py": "08059b5446df9015ac78b9f5d60c21875cc97375efece8f1efac3c63c652ce61",
+      "latent_kernel.py": "8bf1a13783e5fe943a8a9c7abf4b6ff5a263925f4da6c405a71947057a7ed4ff",
+      "latent_kernel_lock.md": "07e84b2b266bfa76cb332cb793275aba0595de1a05bb2ebaa7f34cd8011970f5"
+    },
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "python": "3.12.16",
+      "scipy": "1.17.0",
+      "sklearn": "1.8.0"
+    }
+  },
+  "train_parity": {
+    "n": {
+      "rows": 1200,
+      "original_reload": {
+        "CP_bitwise_equal": true,
+        "curves_bitwise_equal": true,
+        "max_cp_relative": 0.0,
+        "max_log_abs": 0.0,
+        "max_positive_relative": 0.0
+      },
+      "reverse_batch": {
+        "CP_bitwise_equal": true,
+        "curves_bitwise_equal": true,
+        "max_cp_relative": 0.0,
+        "max_log_abs": 0.0,
+        "max_positive_relative": 0.0
+      },
+      "single_rows": {
+        "CP_bitwise_equal": false,
+        "curves_bitwise_equal": false,
+        "max_cp_relative": 9.277725896919561e-16,
+        "max_log_abs": 1.7763568394002505e-15,
+        "max_positive_relative": 5.075340071431591e-16
+      },
+      "strict_rejections": {
+        "lower": true,
+        "upper": true,
+        "nan": true,
+        "empty": true
+      },
+      "interior_log_closure": 0.0,
+      "post_inversion_shift_correct": true,
+      "physical_compatibility": {
+        "invalid": 0,
+        "negative_increment_rows": {
+          "IdVg_lowVd_decrease": 0,
+          "IdVg_highVd_decrease": 0,
+          "IdVd_halfVg_decrease": 0,
+          "IdVd_fullVg_decrease": 0,
+          "CggVg_decrease": 0,
+          "IdVg_crossVd_inverted": 0,
+          "IdVd_crossVg_inverted": 0
+        },
+        "same_bias_endpoint_gt_1e_8_rows": 0,
+        "same_bias_endpoint_max_abs_decades": 0.0
+      },
+      "kernel_arrays_exact": true
+    },
+    "p": {
+      "rows": 1200,
+      "original_reload": {
+        "CP_bitwise_equal": true,
+        "curves_bitwise_equal": true,
+        "max_cp_relative": 0.0,
+        "max_log_abs": 0.0,
+        "max_positive_relative": 0.0
+      },
+      "reverse_batch": {
+        "CP_bitwise_equal": true,
+        "curves_bitwise_equal": true,
+        "max_cp_relative": 0.0,
+        "max_log_abs": 0.0,
+        "max_positive_relative": 0.0
+      },
+      "single_rows": {
+        "CP_bitwise_equal": false,
+        "curves_bitwise_equal": false,
+        "max_cp_relative": 4.685813209879965e-16,
+        "max_log_abs": 8.881784197001252e-16,
+        "max_positive_relative": 4.586042031380788e-16
+      },
+      "strict_rejections": {
+        "lower": true,
+        "upper": true,
+        "nan": true,
+        "empty": true
+      },
+      "interior_log_closure": 0.0,
+      "post_inversion_shift_correct": true,
+      "physical_compatibility": {
+        "invalid": 0,
+        "negative_increment_rows": {
+          "IdVg_lowVd_decrease": 0,
+          "IdVg_highVd_decrease": 0,
+          "IdVd_halfVg_decrease": 0,
+          "IdVd_fullVg_decrease": 0,
+          "CggVg_decrease": 0,
+          "IdVg_crossVd_inverted": 0,
+          "IdVd_crossVg_inverted": 0
+        },
+        "same_bias_endpoint_gt_1e_8_rows": 0,
+        "same_bias_endpoint_max_abs_decades": 0.0
+      },
+      "kernel_arrays_exact": true
+    }
+  },
+  "task1": {
+    "shape": [
+      600,
+      70
+    ],
+    "sha256": "88f0450d7e9fbc45073c1b7b17fede97fc454201049b2e2252deccd561f078b6",
+    "bytes": 852937,
+    "roundtrip_exact": true,
+    "polarity": {
+      "n": {
+        "rows": 300,
+        "numeric_fields": 68,
+        "all_finite": true,
+        "zero_drain_exact": true,
+        "positive_cp": true,
+        "original_reload": {
+          "CP_bitwise_equal": true,
+          "curves_bitwise_equal": true,
+          "max_cp_relative": 0.0,
+          "max_log_abs": 0.0,
+          "max_positive_relative": 0.0
+        }
+      },
+      "p": {
+        "rows": 300,
+        "numeric_fields": 68,
+        "all_finite": true,
+        "zero_drain_exact": true,
+        "positive_cp": true,
+        "original_reload": {
+          "CP_bitwise_equal": true,
+          "curves_bitwise_equal": true,
+          "max_cp_relative": 0.0,
+          "max_log_abs": 0.0,
+          "max_positive_relative": 0.0
+        }
+      }
+    },
+    "physical_compatibility": {
+      "invalid": 0,
+      "negative_increment_rows": {
+        "IdVg_lowVd_decrease": 0,
+        "IdVg_highVd_decrease": 0,
+        "IdVd_halfVg_decrease": 0,
+        "IdVd_fullVg_decrease": 0,
+        "CggVg_decrease": 0,
+        "IdVg_crossVd_inverted": 0,
+        "IdVd_crossVg_inverted": 0
+      },
+      "same_bias_endpoint_gt_1e_8_rows": 0,
+      "same_bias_endpoint_max_abs_decades": 0.0
+    }
+  },
+  "elapsed_seconds": 6.38372679500003
+}

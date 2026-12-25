@@ -1,0 +1,99 @@
+{
+  "rows": 6,
+  "support_pass": 6,
+  "timing": {
+    "exact": {
+      "delay": 0.07555047699997886,
+      "stressed1024": 1.1418536449999692,
+      "stressed4096": 4.60300608600005,
+      "raw1024": 1.149858704000053,
+      "raw4096": 4.812689393999904,
+      "all": 11.783056600000009
+    },
+    "fast": {
+      "delay": 0.01685169900008532,
+      "stressed1024": 0.28078305700000783,
+      "stressed4096": 1.2185900599999968,
+      "raw1024": 0.3068089199999804,
+      "raw4096": 1.1809880849999672,
+      "all": 3.004129654000053
+    }
+  },
+  "speedup": {
+    "delay": 4.483255783265316,
+    "stressed1024": 4.066675736064578,
+    "stressed4096": 3.777321214978614,
+    "raw1024": 3.7478007614645836,
+    "raw4096": 4.075137975672327,
+    "all": 3.9222863048905547
+  },
+  "inversion": {
+    "exact": {
+      "inverse_calls": 10,
+      "inverse_rows": 123036,
+      "max_log_closure": 5.5067062021407764e-14
+    },
+    "fast": {
+      "inverse_calls": 10,
+      "inverse_rows": 123036,
+      "max_log_closure": 1.2942960481154842e-08
+    }
+  },
+  "delay": {
+    "max_abs_ps": 3.259850878123416e-07,
+    "max_rel": 4.947909682459998e-08,
+    "pass_exact": 5,
+    "pass_fast": 5,
+    "mismatch": 0,
+    "closest_exact_margin_ps": 0.0006820420086244283,
+    "closest_fast_margin_ps": 0.0006818049947971971
+  },
+  "risk": {
+    "stressed": {
+      "max_abs": 1.1426097325240026e-09,
+      "max_rel": 5.5079161306892194e-08,
+      "max_abs_by_resolution": [
+        1.1426097325240026e-09,
+        4.4778387248145535e-10
+      ],
+      "closest_exact_margin": 0.009331229854595962,
+      "closest_fast_margin": 0.00933122928055335,
+      "mismatch": 0,
+      "pass_exact": [
+        0,
+        0
+      ],
+      "pass_fast": [
+        0,
+        0
+      ],
+      "both_exact_pass": 0,
+      "both_fast_pass": 0,
+      "both_exact_pass_and_speed": 0,
+      "both_fast_pass_and_speed": 0
+    },
+    "raw": {
+      "max_abs": 7.615773602032139e-10,
+      "max_rel": 7.21299531116551e-08,
+      "max_abs_by_resolution": [
+        7.615773602032139e-10,
+        3.4741478097122247e-10
+      ],
+      "closest_exact_margin": 0.0005584064227008977,
+      "closest_fast_margin": 0.0005584056611235375,
+      "mismatch": 0,
+      "pass_exact": [
+        1,
+        1
+      ],
+      "pass_fast": [
+        1,
+        1
+      ],
+      "both_exact_pass": 1,
+      "both_fast_pass": 1,
+      "both_exact_pass_and_speed": 1,
+      "both_fast_pass_and_speed": 1
+    }
+  }
+}
