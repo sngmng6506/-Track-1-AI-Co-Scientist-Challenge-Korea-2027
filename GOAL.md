@@ -28,3 +28,5 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 [추가 Vth0 경계 및 산출물 검증](research/DOT_VTH_EDGE_AND_DELIVERY_2026_12_25.md): 새로운 4개 보류 개발뷰 32/32 곡선 게이트 통과, strict decision gate 미통과 유지. Task1 600개 동결 모델·CSV 재현, Task2 수치 7/7·명목 범위 6/7, Task3 40개 대안 형식 검증. 공식 점수 미확인, 기존 R11/R19 유지. 유의미한 기여는 알려진 soft-clipping의 소자 목적 맞춤 적용과 의사결정 검증이며 새 함수/수학 최초성은 주장하지 않는다.
 
 [최신 실용 의사결정 검증](research/DOT_PRACTICAL_DECISIONS_2026_12_25.md): B의 후보 Top-5 재현율 93.87→97.76%, 부적합 슬롯 11/361→5/359, 관측 secant 두 지표 오차 약 81% 감소(13/16 지원 셀). 기존 cubic fallback은 누락보다 거짓 적합 증가가 10.58배라 미채택. Task3 분포 우월성 실패; SRAM 고정 480개 두 변동설정 0개 통과, WAC 실제 regret 미식별. 기존 R11/R19/R4 유지, 실제 비교자 및 고충실도 대응 관측 우선. 예비 계획은 실용적 개선·한계 중심.
+
+[강한 비교군 및 혼합 모델](research/DOT_STRONG_BASELINES_AND_LATENT_HYBRID_2026_12_25.md): 공식 CompactNet 대비 곡선오차 96–98% 감소, 직접 cubic/RBF 대비 물리·전체곡선 일관성 우위. 직접 RBF 명목 선택 경쟁력 인정. B latent-only KRR 혼합 탐색에서 composite 25.46%, p95 누설 23.00% 추가 감소, 0 물리오류, 그러나 4/110 세부 gate 실패로 미채택. B 3회 대 cubic 5회 가상 조회비용 39.29% 감소하나 누락 tradeoff, 실제 비용 미입증. 기존 R11/R19와 frozen B 유지, 동등 회로·변동 검증 및 자료 복구가 우선.

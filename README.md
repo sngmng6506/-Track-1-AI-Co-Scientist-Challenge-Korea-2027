@@ -38,3 +38,5 @@
 - [2026-12-25 후속: Vth0 경계 검증·동결 모델·Task1/2/3 산출물](research/DOT_VTH_EDGE_AND_DELIVERY_2026_12_25.md)
 
 - [2026-12-25 후속: Top-5 설계 후보·관측 방향 검증·변동 및 SRAM 한계](research/DOT_PRACTICAL_DECISIONS_2026_12_25.md)
+
+- [2026-12-25 후속: 강한 비교군·질의 예산·누설 좌표 혼합 모델](research/DOT_STRONG_BASELINES_AND_LATENT_HYBRID_2026_12_25.md)
