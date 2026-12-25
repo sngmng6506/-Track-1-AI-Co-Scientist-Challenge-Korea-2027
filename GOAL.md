@@ -83,3 +83,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [H4d 고정 우선 후보의 신규 난수·독립 QMC·지원도 검증](research/DOT_PRIORITY_CANDIDATE_HOLDOUT_2026_12_26.md): 이전 raw+speed 유일 1개 고정, 신규 8seed×2모델×2000 공급 helper32k model memberships raw+speed all8 양쪽, worst 옛 reference 대비16.299%; stress empirical0·기존 조건부 strict 실패. 신규 q32768×2 시드×2모델 raw .315%, stress .79%, integrated p99 2.048–2.051nA. 가상 leakage+20% old QMC raw 최대.599%, stress fail. 명목 box exit71.6%, both NN near44%, 정확한 주변 관측 n0/p2, 실제 평가 불가. Private 고정 입력·평가계약 보존, 제출/채택/guard완화 없음. 동일 모델 tape 반복 STOP, actual independent evaluator 및 원본 archive 우선.
+
+
+[독립 평가 접근·산출물 재현·예선 준비 점검](research/DOT_EVALUATOR_AND_REPRO_READINESS_2026_12_26.md): 공식 반도체 정답 시뮬레이터 비공개 확인, 현재 독립 scorer 경로 없음. 9개 비공개 ZIP CRC 통과, 3개 Task1 600×70과 B Task3 40×4 재실행 byte-identical. R11/R19/R4 원본 미발견. 실제 5쪽 비공개 검토용 PDF 작성(공식 HWPX 아님), 공식 양식·자격·실제 자원 확인 필요. 신규 모델/후보 변경 없음. 동일 surrogate 반복 중단 유지.

@@ -47,3 +47,7 @@
 
 ## 7. H4d 독립 모델 난수 재검증 (02:20 KST)
 [H4d 고정 우선 후보의 신규 난수·독립 QMC·지원도 검증](research/DOT_PRIORITY_CANDIDATE_HOLDOUT_2026_12_26.md): 이전 모델 결과로 선택된 유일 1개를 고정하고 새 8개 시드에서 재검증. 같은 후보 raw 3nA+기존 speed guard 2모델·8seed 모두 통과, worst paired model-reference 지연 감소16.299%; 실제 독립 회로 기준 아님. 고정 모델 raw 비율.2375%, simultaneous upper .3393%, stress .756/.763%로 내부 .1091% 미달. 독립 QMC .315% raw, .79% stress, 통합 p99~2.05nA. 가상 +20% 누설에서도 raw 수치 통과. 그러나 box exit71.6%, both-role near44%, 실제 근접 관측 n0/p2, 같은 입력 관측 없음. **강한 모델 raw/속도 결과 보존, 강화 기준과 실제 안전/공식 점수 미입증.** 따라서 모델 재표집 자체는 종료, 동결 비공개 입력·후속 평가계약으로 독립 실제 참값을 확보해야 함. 사용자 승인 없이 후보 채택/guard 완화 없음.
+
+
+## 8. 독립 평가 접근 및 산출물 재현 (02:35 KST)
+[공식 접근·실용 handoff 검증](research/DOT_EVALUATOR_AND_REPRO_READINESS_2026_12_26.md): 반도체 정답 생성기 비공개(재료 분과 scorer와 구분), 현재 정당한 독립 scorer 경로 미발견. 9개 ZIP CRC 확인, 3개 Task1 600×70 및 B Task3 40×4 모두 fresh byte parity. 기존 정확 R11/R19/R4 원본은 범위 내 미발견. 독립 실제 데이터가 오면 이미 고정한 후보/참조 각 n/p 3 exact-bias current 총 12점 및 같은 draw bank의 unrounded delay/leak 및 지원 flag로 오차 진단; 실제 결과 없음. 5쪽 비공개 검토용 예선 초안 렌더링, 공식 HWPX·자격·자원 필드 추가 필요. 선행연구에서 잔차·uncertainty screening 기전 이미 존재, 일반 최초성 주장하지 않음. 신규 proxy 실험이나 후보 변경 없음; 실용성과 재현성의 준비 단계 완료, guard 유지.

@@ -1,0 +1,51 @@
+# Independent evaluator availability, reproducibility and preliminary readiness (26 Dec 2026 KST)
+
+## Decision and new evidence
+No new surrogate search was justified after the fixed H4d candidate. This round independently checked public official evaluation availability, replayed archived predictions, checked closest primary literature, specified optional efficient independent measurements, and made a five-page **private non-official-format** preliminary review PDF. No candidate, existing model or guard changed; no external contact or submission. Official starter-kit design-level 2,000-draw limit is not a license for repeated official evaluation; previous multiple seeds/QMC were local model diagnostics. Final evaluation and preliminary application are different tasks.
+
+# ASK Track 1 authorized external-evaluator access check (26 Dec 2026 KST)
+
+**Result: no newly accessible official pre-final scorer or answer simulator found.** Do not treat the provided compact helpers or our fitted model as an organizer oracle; do not seek nonpublic endpoints, hidden files, or bypass login/registration. No contact, registration, submission or leaderboard action was performed for this check.
+
+Public first-party evidence checked:
+
+- [Official data tab](https://aifactory.space/ko/competitions/9332/data), semiconductor notice, lines 81–101 in retrieved text. The organizer expressly states that the answer-generating simulator is not released. It identifies the semiconductor starter kit as train designs (n/p 1,200 each), evaluation inputs without labels, MC variation/WAC data, compact/circuit functions, baseline code and six output templates. Data download follows participation application. The same page **separately** describes a score_submission.py and labeled validation set for the materials discipline; these are not a semiconductor scorer. There is only one semiconductor archive listed.
+- [Organizer notice of Dec 21](https://aifactory.space/ko/competitions/9332/posts/notice/273) and [operator's Dec 21 semiconductor starter-kit reply](https://aifactory.space/ko/competitions/9332/posts/qna/3373) direct participants to that same data tab; no new evaluator or answer simulator route described.
+- [Official contest introduction and evaluation procedure](https://aifactory.space/ko/competitions/9332) distinguishes preselection (research plan and applicant evidence) from final outputs. Final reports and discipline-specific leaderboard submission are for teams that passed the preliminary review, with additional final evaluation details to be announced. The official schedule currently gives Jan 7 18:00 KST preliminary deadline, Jan 21 18:00 preliminary result, Feb 1–22 final period. None establishes that the withheld answer generator or open candidate-query oracle will be distributed in the final.
+- [Current leaderboard](https://aifactory.space/ko/competitions/9332/leaderboard) exposes submitted/not-submitted application status, not a score-query interface; its description states evaluation results appear after review/publication. No inference from the number of entries or other participants' submissions. 
+- [Rules tab](https://aifactory.space/ko/competitions/9332/rules) has no further discipline-specific registered rules and prohibits improper information acquisition. [Official Q&A/FAQ index](https://aifactory.space/ko/competitions/9332/posts?top=faq), targeted public search of semiconductor posts, and [problem/briefing notice](https://aifactory.space/ko/competitions/9332/posts/notice/271) revealed no extra access path. The official problem PDF/briefing video links are present, but the web fetch for the Drive viewer did not provide its text and the video URL was not accessible through the web search tool; do not imply newly inspected video or full live FAQ pagination. Existing starter-kit docs supplied by the user remain the relevant local source.
+
+Decision for research: preserve old candidates, strict model-development tests, and strongest prediction artifacts; stop claiming that numerical precision reduces unobserved evaluator/model error. Independent final-oracle access is not presently actionable from what was checked. Monitor official data/notice/FAQ updates and final-round instructions when available/authorized; ask user approval before any outward communication. If a legitimate clarification is needed, ask about public scoring convention (Task3 SD target sample count/DDof; Task4/5 MC sample count, quantile convention, and evaluation access; Task6 exact context definition), not hidden labels or generator internals. Current preselection can instead emphasize reproducibility, achieved held-data prediction evidence, and plans for independent validation with an explicitly unobserved scoring reference. No official scores or actual silicon safety claimed.
+
+
+## Archived artifact integrity and replay
+Precommitted audit: preserve all old inputs and files; check ZIP CRC, internal manifests, exact recorded incumbent hashes and schema, then re-export three archived Task1 alternatives from fixed checkpoints into isolated private staging; rerun the archived B Task3 fixed training-only export. Hash compare archived, local and fresh bytes. No model selection, hidden labels or final scoring.
+
+|Check|Outcome|
+|---|---|
+|Nine local ZIPs|9/9 CRC valid; five have manifests, four complete, all listed hashes valid. Older B's supplementary README was not bound by its manifest; four historic code-only archives did not have manifests.|
+|Exact original R11 recorded option/model hashes|0 matches across 42 eligible local archive/model files (one large file skipped); no identified exact R19/R4 archive. Scoped Library title search also did not identify them, not proof other backups do not exist.|
+|B/B_RBF/offset Task1|All 3 fresh exports byte-identical to archived and local CSV, 600×70 each, exact template/order/IDs, all finite, positive nonzero I/C, both zero-drain endpoints exact, no curve monotonicity violation memberships. Offset zero vs B/B_RBF one nonpositive auxiliary Vtsat each; finite signed Vtsat alone is not established invalid.|
+|B Task3|Fresh export byte-identical 40×4, exact template/order, positive finite sigma. No B_RBF/offset-specific frozen Task3 export yet.|
+|Task2|Retained summary not a complete 7×7 template; existing nominal diagnostic HOLD at Tsh, no final CSV.|
+|Task4/5/6|Fixed one-row priority validation input is not final 5-row Task4 template; original 5+5 and R4 15 rows not recovered.|
+
+All detailed archive paths, input IDs, hashes of predictions, model artifacts, raw data and validation input remain private. These are file/reproducibility checks, not hidden-score comparisons.
+
+## Independent evaluator, incremental measurement contract
+If an authorized evaluator is provided, first compare the already fixed priority INV and its unchanged reference under the same stated process law, official quantile definition and permitted total budget. Keep all outcomes; request unrounded delay/leakage and actual counts above frozen caps when available. Optional nominal diagnostic: candidate and reference, each n/p, three exact bias currents: off (0,.65V), low-gate (.325,.65V) and high-gate (.65,.325V), total 12 magnitudes. Include effective load and direct FO3 if available; Cgg alone is not circuit load. If full curves are cheap, collect the supplied 58-point curve plus precise high-gate half-drain current. On the same authorized draw bank, optional predeclared inside/outside nominal box × both-role NN-near/far, and threshold-shift flags with all observations preserved. Paired error diagnostics require actual matched draws and fixed model predictions made before actual outcomes; no deletion/reweighting or per-stratum rare-tail certification. This is a protocol, not new observed data. Do not disclose frozen input, query hidden endpoints or ask for proprietary labels.
+
+## Six-task handoff
+|Task|Current practical decision|Next prerequisite|
+|---|---|---|
+|1|Strongest tested nominal alternative offset; no promotion|Exact R11 comparison and independent evaluation when available|
+|2|HOLD nominal Tsh root diagnostic|Original CSV, same-leak FO3 evaluator and official convention|
+|3|Geometry-residual result retained; no new model|Frozen corresponding export and exact scoring target/independent group samples|
+|4|Freeze single promising model-raw+speed validation candidate; old submissions untouched|Independent candidate/reference under common law; stressed guard unchanged|
+|5|HOLD|Original five candidates and actual role/circuit variation and margins|
+|6|Retain R4|Recover prior 15 choices; paired actual depth-specific FO3 (at most 30 unique comparisons), true optimum required for regret|
+
+Preliminary plan PDF and qualification ZIP precede final six CSVs and <=4-page interpretation report. The five-page private review PDF is rendered and page-count checked, but it is **not** the official HWPX template, not an eligibility completed application, and not a submission. Need actual official template, team/identity, eligibility and actual resource details; do not invent them. The independent hidden scorer's absence is not by itself a reason to delay the preliminary research plan. The final archive and independent evaluation are separate blockers.
+
+## Primary-art scope
+Sheelvardhan et al. (TED 2024, [DOI](https://doi.org/10.1109/TED.2023.3251296)) already use physics-response difference as target and prior. He et al. (Micromachines 2026, [publisher](https://www.mdpi.com/2072-666X/17/9/1070)) already combine input support, model disagreement, validation residual and direct source-model re-evaluation; this contest lacks the source evaluator. Xu et al. (TED 2022, [publisher](https://ieeexplore.ieee.org/document/9780572/)) studied channel geometry and S/D doping joint optimization. BSIM-CMG, GCM and variability extraction are established. No world-first claims; the practical contest-specific evidence is scalar Vt0−Vth0 reparameterization on fixed 2,400 provided held predictions and explicit negative circuit-transfer results, not a new physical principle or risk guarantee. Earlier model choice reused development observations. See [primary-source review](DOT_THRESHOLD_PRIMARY_ART_2026_12_26.md).
