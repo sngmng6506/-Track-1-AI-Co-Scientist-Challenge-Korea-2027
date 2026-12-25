@@ -1,0 +1,15 @@
+kit/
+data/
+**/candidate_ONLY/
+**/OPTION_FULL_SIX/
+**/staging_ONLY/
+**/draws*.npz
+**/weights*.npz
+**/fulltrain*.npz
+**/locked*
+**/*.csv.gz
+*.zip
+*.npz
+*.csv
+__pycache__/
+.env*

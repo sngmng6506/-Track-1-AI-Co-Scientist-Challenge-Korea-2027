@@ -1,2 +1,16 @@
-# -Track-1-AI-Co-Scientist-Challenge-Korea-2027
-https://aifactory.space/ko/competitions/9332
+# Track 1 · AI Co-Scientist Challenge Korea 2027
+[공식 대회 안내](https://aifactory.space/ko/competitions/9332)
+
+## 반도체 분과 연구 기록
+물리적 지식을 구조적으로 반영한 소자 예측 모델과 AI 기반 설계 탐색을 비교하고, 공정 변동에 따른 극단 누설 위험 및 쓰기 마진을 검증한다.
+
+- [연구 목표 및 원칙](GOAL.md)
+- [누적 핵심 발견](KEY_FINDINGS.md)
+- [연구 로그](RESEARCH_LOG.md)
+- [R15 위험–속도 검증](research/ROUND15.md)
+- [R16 누설 꼬리 예측](research/ROUND16.md)
+- [범용 위험 계산 및 소자 합산 수학 코드](src/tail_models.py)
+
+**개발 상태:** R16까지 검증. 기존 R11 후보 유지. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다.
+
+**공개 범위:** 코드·수학 및 연구 기록 일부만 이 저장소에 포함한다. 스타터키트 원본, 학습/평가 원자료, 실제 후보 좌표 및 CSV, 모델 아티팩트, 원시 MC 배열 등은 포함하지 않는다. 논의한 세부 실험의 원본은 별도로 보존되어 있다. 독립적으로 실행 가능한 예제는 `python -m unittest discover -s tests`로 검증할 수 있다 (Python, NumPy, SciPy).

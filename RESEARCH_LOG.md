@@ -1,0 +1,12 @@
+# Research log — through R16 (2026-12-25)
+- R1–R4: public baseline, six task inputs/outputs, model-feasible alternatives; define stricter development risk screens. No official evaluation.
+- R5–R8: recover compact physical components, compare accuracy, parameter variation and extrapolation. Physical correction improves held boundary; preserve negative results.
+- R9–R10: circuit proxy sensitivity, write-root mean/variance, smaller variance alone can lose nominal margin.
+- R11: physics + residual neural model improves joint boundary error versus physical model. Adopt device curve candidate, not a claimed circuit score.
+- R12: constraint screening via ML, compare direct methods. No new design promotion. Matched model-MC error caution.
+- R13: hold width bands out for pseudo-extrapolation. Four proposed alternatives did not beat frozen model; no off-domain ground truth.
+- R14: score-directed logic/SRAM search; no new qualifying geometry. Continuous full search runtime limits explicitly recorded.
+- R15: two fresh simulation-model candidates faster under fixed risk/score experiment, both fail stressed leakage confidence guard. No adoption.
+- R16: component-level quadratic surrogate matches stored event classification on inferred noise rows, but integrated probability comparison fails. Keep approximate response fidelity and finite-sample uncertainty separate.
+ 
+[KEY_FINDINGS.md](KEY_FINDINGS.md) tracks model implications, limitations and next experiments. Detailed local archive paths in source notes refer to separately stored artifacts, not files served from this public repo.
