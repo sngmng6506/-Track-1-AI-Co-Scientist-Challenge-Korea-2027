@@ -28,3 +28,20 @@ Same 4 folds each polarity, 20 held/60 calibration groups, 1,180 nominal rows pe
 
 ## Scope and prior art
 Constrained sigmoid/physics parameterization not itself new: [Chavez et al. 2023](https://doi.org/10.1016/j.sse.2023.108766), [HardNet 2026](https://arxiv.org/abs/2410.10807), and previously cited FoM extraction/DTCO papers. The concrete contribution is the engineering tradeoff between two observable parameterizations, nominal accuracy and physical-model reachability under precisely frozen perturbation inputs. Doesn't prove physical validity beyond assumed compact model, silicon feasibility, or actual contest objective advantage.
+
+## Frozen Task4 conditional solver completed — practical gate FAIL
+Identical shape/grid, stress, p threshold, 256 selection nodes and independent 1024 validation nodes. 140.354s solver, 142.252s wall, 29 risk calls, all 125 process-legal shapes risk/delay monotone, 49 bracketed roots (all 49 coarse pass), **0/49 independent 1024-node pass**. Max absolute coarse/fine discrepancy .001280586 probability (0.12806 percentage points). No stable supported/speed-pass candidate in either class A/B. The direct unbounded model had aborted at first batch, so B repairs its domain failure and completes solver. It does not repair the previous integration power/precision limitation or establish circuit speed gains. Prior cubic also 49 coarse/0 fine. No QMC guard relaxation, MC or geometry change. Task5 B replay not completed (exact old standalone source transfer unresolved; prior unbounded 0/480); no SRAM improvement claims.
+
+## Additional input-defined geometry held views (separate lock, not blind)
+[New two-view lock](../dot_followup_20261225/bounded/ADDITIONAL_VIEWS_LOCK.md) before scoring and [reproduction](../dot_followup_20261225/bounded/additional_views.py). Two opposite input geometry views per polarity: high width q80+, opposing joint Lg q70+ & Tsh q30−. Total 696 overlapping held row-view memberships (240+109 n; 240+107 p). Same cubic model/α=.1/B τ=.1; all four curve gates pass (B/direct ratios .99438–.99874 on IV/CV/p95) and zero invalid. Separate analytic q inverse and root kit bisection agree to <1e−8 on aggregate IV.
+| View | Cubic IV | B IV | Reduction |
+|---|---:|---:|---:|
+| n highW | .073828 | .013547 | 81.65% |
+| n opposite joint | .299851 | .034598 | 88.46% |
+| p highW | .075783 | .013680 | 81.95% |
+| p opposite joint | .347174 | .038654 | 88.87% |
+
+Grid 33 optimal+3 suboptimal→36 optimal. Mean continuous threshold false 5.38947→.911705%, safe optimal 85.33970→97.65174%, missed 0→0, conditional regret .175522→.021284%. Per-view false and missed do not increase; all decision guards pass in these four *additional* views. Effective fallback never selects an alternate candidate. Original six-view strict decision gate remains failed, these views do not replace or override it. Same supplied data used earlier, not independent confirmation, no new official metrics. This nevertheless supports robust nominal curve behavior in more geometry directions.
+
+## Decision
+B is the leading locally validated **nominal device** model candidate among this Dot's variants, with constraint-preserving extrapolation reachability on the frozen perturbations. R11/R19 still frozen. No candidate nomination from Task4, no new MC, no claim of hidden accuracy or circuit score advantage. Practical priority shifts from model reconstruction/physical inversion to valid tail-risk estimation under finite budget and direct comparison with exact R11 histories; do not keep redoing the same conditional QMC search.
