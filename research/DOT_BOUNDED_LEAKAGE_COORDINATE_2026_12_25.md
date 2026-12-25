@@ -45,3 +45,5 @@ Grid 33 optimal+3 suboptimal→36 optimal. Mean continuous threshold false 5.389
 
 ## Decision
 B is the leading locally validated **nominal device** model candidate among this Dot's variants, with constraint-preserving extrapolation reachability on the frozen perturbations. R11/R19 still frozen. No candidate nomination from Task4, no new MC, no claim of hidden accuracy or circuit score advantage. Practical priority shifts from model reconstruction/physical inversion to valid tail-risk estimation under finite budget and direct comparison with exact R11 histories; do not keep redoing the same conditional QMC search.
+
+[Bracket-only reproduction](../dot_followup_20261225/practical/smooth_bracket_diagnostic.py): separate parent rerun reproduced all 1,092,250 rows and exact endpoint gap statistics. [Conditional replay wrapper](../dot_followup_20261225/practical/smooth_conditional_replay.py): original locked solver unchanged, 240s external cap; adapter and solver SHA recorded on run. No raw outputs in public files.
