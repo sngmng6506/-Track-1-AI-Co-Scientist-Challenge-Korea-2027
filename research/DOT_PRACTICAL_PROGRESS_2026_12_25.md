@@ -37,3 +37,7 @@ Since the conservative component Gaussian head yielded zero nominees, evaluated 
 
 ## Practical next-step priority
 Avoid additional one-model searches on the same reused inputs. Obtain exact R11 runner, previously submitted/retained five-candidate CSVs, and archive exclusion/MC lineage. Compare candidates on the actual objective and fixed robustness contract. Where archived comparable model-MC scenarios exist, examine best-of-five portfolio diversification using those existing validated results without repeating simulations. No exact official score or improvement yet established for the circuit tasks.
+
+## 6. Fixed candidate variance assumption sensitivity
+All 160 supplied MC group nominal geometries overlap the all-data current nominal fit (resubstitution diagnostic, NOT independent calibration). Local FD sample-SD MARE kit-area AVT n/p 17.50/16.06% vs fixed R19-reported AVT values 10.02/9.11%; geometry contributes median 30.87/26.59% of observed Vtsat sample variance. Suggests possible double counting in pure area AVT plus separate geometry perturbation; no new head selected. Logic global MC does not use Pelgrom AVT.
+Recomputed EXACT same locked SRAM 480 cells and 24,000 first-order stencil cases with the R19-reported constants as a separate sensitivity, not R11 equivalence. Maximum modeled WM6 by area 2.5/3.5/5%: +5.596/−4.142/−21.103mV (kit-area −13.491/−23.726/−41.582mV). **0/480 satisfy unchanged 8mV guard.** No new geometry, no MC, no promotion. Do not adopt constants or candidates based on this resubstitution.
