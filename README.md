@@ -32,3 +32,5 @@
 - [2026-12-25 추가 후속: 물리적 누설 범위 및 고정 공정변동 검증](research/DOT_BOUNDED_LEAKAGE_COORDINATE_2026_12_25.md)
 
 - [2026-12-25 후속: 속도우선 희귀 누설위험·적분 효율 검증](research/DOT_RARE_LEAKAGE_RISK_2026_12_25.md)
+
+- [2026-12-25 후속: 속도 유지 누설 감소 메커니즘·회로 조건 이전](research/DOT_LOCAL_ISOSPEED_MECHANISMS_2026_12_25.md)
