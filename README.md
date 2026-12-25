@@ -62,3 +62,5 @@
 - [동일 면적 SRAM 폭 변경과 비선형 쓰기노드 분해](research/DOT_SRAM_WIDTH_NONLINEAR_2026_12_26.md)
 
 - [SRAM 쓰기 노드 상호작용·관측 전류 교차점 검증](research/DOT_SRAM_WRITE_NODE_CURVATURE_2026_12_26.md)
+
+- [Task3 제공 관측 산포의 재현성과 실제 개선 여력](research/DOT_TASK3_VARIANCE_DECISION_2026_12_26.md)

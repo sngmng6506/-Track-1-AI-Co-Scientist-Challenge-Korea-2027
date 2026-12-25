@@ -62,3 +62,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [SRAM 쓰기 노드 상호작용·관측 전류 교차점 검증](research/DOT_SRAM_WRITE_NODE_CURVATURE_2026_12_26.md): 동일 40000 model draw에서 vw 비선형 분산의 geometry×Vt signed contribution 56.83%, PG×PU62.31%. PG r=1 교차3.97%에서 선형 근사 잔차 제곱72.14% (연관 진단, 물리 인과 아님). 고정 shared logN+.2/+.4 216/150 합법 paired FD 새 strict0, current+1.65/3.36µA·WM6 −1.69/−3.57mV. 기하 지원 단독 개선은 NN 손실, candidate 미채택. 제공 held 곡선 1200 인공 n/p쌍의 교차점 PWL proxy .11743→.09358mV, 10/10 수치 gate; 모든 모델 coarse bracket1197/1200, PWL/PCHIP 차1.111mV로 실용 우위 미입증. SRAM 동일 proxy 탐색 STOP, 독립 평가와 원본 이전 최우선. 기존 guard 유지.
+
+
+[Task3 제공 관측 산포의 재현성과 실제 개선 여력](research/DOT_TASK3_VARIANCE_DECISION_2026_12_26.md): 동일 160그룹×40 제공 MC 관측. 기존 B_RBF MARE9.286%, 직접 SD 9.985–10.355%, bounded shared AVT9.471%, offset nonlinear QMC9.296% (1310720 모델 기하 멤버십). n40 가정 보정9.132%는 1.79% 상대 개선뿐이며 RMSE·proper score 악화; 숨은 sigma 대상 불명, 미채택. 256 half split 순위 일치55.54%, observed joint covariance 기존 −.821992 vs label−.821860, 추가 auxiliary fit gate 실패. n 공식 test input NN15/20, p19/20. Task3 반복 head 확대 STOP, 기존 잔차+기하 유지 및 실제 독립 평가 우선. 정확한 모집단 산포·공식 점수 미확인.
