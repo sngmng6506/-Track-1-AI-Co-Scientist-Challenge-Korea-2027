@@ -34,3 +34,5 @@
 - [2026-12-25 후속: 속도우선 희귀 누설위험·적분 효율 검증](research/DOT_RARE_LEAKAGE_RISK_2026_12_25.md)
 
 - [2026-12-25 후속: 속도 유지 누설 감소 메커니즘·회로 조건 이전](research/DOT_LOCAL_ISOSPEED_MECHANISMS_2026_12_25.md)
+
+- [2026-12-25 후속: Vth0 경계 검증·동결 모델·Task1/2/3 산출물](research/DOT_VTH_EDGE_AND_DELIVERY_2026_12_25.md)
