@@ -1,5 +1,5 @@
 # ASK2027 Track 1 — 핵심 발견 및 모델 최적화 기록
-Updated 2026-12-25 KST, through R19. 이 문서는 실험 보고서의 복제본이 아니라 다음 모델 설계와 실험의 의사결정 입력이다. 원자료·코드·실험 조건은 각 링크에 보존한다. 
+Updated 2026-12-25 KST, through R21. 이 문서는 실험 보고서의 복제본이 아니라 다음 모델 설계와 실험의 의사결정 입력이다. 원자료·코드·실험 조건은 각 링크에 보존한다. 
 **현재 선택:** Task1 R11 물리+잔차 MLP, Task2/3/6 R4, Task4/5 R7 계열 5개 포트폴리오. 통합 파일 ASK2027_R11_OPTION_ONLY.zip (SHA256 74b106b8579951d96c03cde50ebd69f0296b5cfa3a2e44029f6c68c5d86f768b). 블라인드 정답·실제 실리콘 검증·공식 점수는 없다. R19 별도 부분 정합 대안은 Task2/3만 R11 기반으로 교체, 원본 6개 모두 보존.
 **증거 등급:** D = 공개 소자 데이터 held-out 개발 검증 (재사용 가능, 독립 확인 아님); P = 결정론적 모델 대리지표; M = 제공 회로 계산기+학습 모델 MC; A = 보존 데이터 사후 분석/수학적 계산; H = 후속 가설, 미검증. M은 실측·공식 점수와 다르다.
 
@@ -56,6 +56,9 @@ Updated 2026-12-25 KST, through R19. 이 문서는 실험 보고서의 복제본
 | F32 | [D] R19 8 clean folds 160 group-SD labels, nominal held exclusion. Pooled MARE9.284528→9.283597%, RMSE3.030123→3.030125mV; 모든 n/p ratio<=1.01 alignment gate. Full 40×4 CSV, same R11 nominal + positive area variance. | 명목 모델 통합 가능; 새로운 성능 이득 입증 아님. noisy finite-draw labels 및 auxiliary 한계 명시. | 별도 Task3 대안 통과; round19_task3 |
 | F33 | [P,A] R19 same-geometry 10/10 circuit R11 deterministic replay diff<=2.06e−12; old screen logic2/5 SRAM5/5. Prior MC16 records, 12 raw recomputed, 4 summary; no R11 MC. | geometry와 older risk evidence 보존, proxy를 MC라고 해석하지 않음. | round19_circuits; original unchanged |
 | F34 | [D/P] R19 WAC R11 anchor symmetric delay MARE1.172108% vs R8 1.172107%, combined1.207969%; 15/15 same-depth R8. Prior >=10% gain gate fails, guards pass. | R11+depth residual mathematically coherent but improvement unproven; independent paired-depth physical truth unavailable. | R4 유지. R19 partial option Task2/3 only, 6/6 schema pass; round19_task6 / round19_option |
+
+| F35 | [D,A] R21 160 design groups×40 existing paired Vtsat/logIon, all negative correlation (median n−.894/p−.899). R19 rank-one physics held logIon SD MARE9.733/9.195 vs area18.393/17.940%; extra β proposed worsens covariance score .000244/.001580 nats (bootstrap CI crosses zero), 6/10 gates overall fail. | Keep simple physical threshold variance; coupled endpoint response supports mechanism not latent source or downstream yield. No added β. | round21_covariance / round21_audit; R21 prior art overlaps BPV, no novelty claim |
+| F36 | [A] R21 paired covariance finite n40 SD relative SE ~11.3%, offdiag ~24% (normal benchmark); local vs global law distinct. Observed two-output covariance does not identify downstream g-variance outside rowspace J. | No joint-noise transfer into circuit without independent evidence. Use proper covariance metric as development diagnostic only. | round21_data_audit / round21_shared/IDENTIFIABILITY_NOTE.md / round21_physical_review |
 
 ## 4. 다음 실험에 사용할 명시적 가설 (아직 검증 안 됨)
 - **H01 (R16: signed point error 유리, integrated gate 실패):** signed Lg/Tsh와 joint tail을 파라미터화하면 Pany/1차 p99보다 stored model exceedance를 잘 예측한다. 과거 MC는 개발용 평가만; seed order inferred인 경우 표시. 단순 signed threshold/low-order regression 대조 먼저.

@@ -1,4 +1,4 @@
-# Research log — through R20 (2026-12-25)
+# Research log — through R21 (2026-12-25)
 - R1–R4: public baseline, six task inputs/outputs, model-feasible alternatives; define stricter development risk screens. No official evaluation.
 - R5–R8: recover compact physical components, compare accuracy, parameter variation and extrapolation. Physical correction improves held boundary; preserve negative results.
 - R9–R10: circuit proxy sensitivity, write-root mean/variance, smaller variance alone can lose nominal margin.
@@ -12,5 +12,6 @@
 - R18: six-task archive-only score leverage triage and official staged model reuse consistency audit. Preserve frozen mixed option; prioritize coherent model lineage before further optimization.
 - R19: canonical R11 model implementation replay; Task2/3 engineering alignment passes, Task6 improvement gate fails, Task4/5 exact ten-coordinate deterministic replay and MC lineage audit. Partial alternate 6/6 schema pass, original unchanged.
 - R20: official preliminary plan form and rules confirmed; draft translated existing development evidence into 19 fields with independent critique. No new model run or candidate change. Private application material excluded.
+- R21: joint Vtsat/logIon covariance on fixed 160-group dev folds. Rank-one physical baseline outperforms simple empirical covariance; extra output residual fails both polarity gates. Independent exact reproduction and identifiability limitation documented; no MC or candidate change.
  
 [KEY_FINDINGS.md](KEY_FINDINGS.md) tracks model implications, limitations and next experiments. Detailed local archive paths in source notes refer to separately stored artifacts, not files served from this public repo.
