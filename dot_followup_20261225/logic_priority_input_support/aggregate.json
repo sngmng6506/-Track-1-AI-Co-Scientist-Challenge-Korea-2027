@@ -1,0 +1,454 @@
+{
+  "scope": "Input-only single frozen candidate vs public official reference and prior frozen conservative16. Existing q4096 tapes, nominal geometry + shared global geometric shifts; no model labels, fit, current or risk prediction. Single-point support statistics rounded, no candidate coordinates, nearest rows or per-node arrays. Box and empirical NN diagnostics cannot certify physical risk or official outcomes.",
+  "source_sha256": "fe4e7985b7f94a79cdc575d9881a627be8762655243f9c46a426b3044d85c9e5",
+  "lock_sha256": "e87a3ef50fcc2a4a6ebac4c95a414e827d7fc8bd220f481edacb0168337cc359",
+  "prior_conservative_reference_parity": true,
+  "result": {
+    "priority_candidate": {
+      "count": 1,
+      "nominal_box_legal": 1,
+      "nominal_process_pass": 1,
+      "analytic_box_exit_pct": 71.6,
+      "analytic_axis_exit_pct": {
+        "Lg": 41.0,
+        "Tsh": 0.0,
+        "W": 21.0,
+        "Tis": 38.0
+      },
+      "analytic_exclusive_axis_exit_pct": {
+        "Lg": 20.0,
+        "Tsh": 0.0,
+        "W": 8.0,
+        "Tis": 18.0
+      },
+      "analytic_contact_rule_exit_pct_separate": 0.0,
+      "nominal_nn": {
+        "role": {
+          "n": {
+            "within_q90_7D": 0,
+            "within_q90_8D": 0,
+            "nearest_ratio_7D": 1.06,
+            "nearest_ratio_8D": 1.03,
+            "within_q90_8D_neighbor_counts": 0.0
+          },
+          "p": {
+            "within_q90_7D": 1,
+            "within_q90_8D": 1,
+            "nearest_ratio_7D": 0.91,
+            "nearest_ratio_8D": 0.8,
+            "within_q90_8D_neighbor_counts": 4.0
+          }
+        },
+        "both_within_q90_7D": 0,
+        "both_within_q90_8D": 0
+      },
+      "dominant_axis": "Lg",
+      "seed": {
+        "271208": {
+          "box_exit_pct": 71.5,
+          "both_role_near_pct": 44.0,
+          "both_near_and_box_inside_pct": 23.0,
+          "both_near_and_box_outside_pct": 21.0,
+          "role_near_pct": {
+            "n": 46.7,
+            "p": 74.6
+          },
+          "role_median_ratio": {
+            "n": 1.01,
+            "p": 0.88
+          },
+          "axis_exit_pct": {
+            "Lg": 41.0,
+            "Tsh": 0.0,
+            "W": 21.0,
+            "Tis": 38.0
+          }
+        },
+        "271220": {
+          "box_exit_pct": 71.6,
+          "both_role_near_pct": 44.0,
+          "both_near_and_box_inside_pct": 22.9,
+          "both_near_and_box_outside_pct": 21.1,
+          "role_near_pct": {
+            "n": 46.5,
+            "p": 74.7
+          },
+          "role_median_ratio": {
+            "n": 1.01,
+            "p": 0.89
+          },
+          "axis_exit_pct": {
+            "Lg": 41.0,
+            "Tsh": 0.0,
+            "W": 21.0,
+            "Tis": 38.0
+          }
+        }
+      }
+    },
+    "official_reference": {
+      "count": 1,
+      "nominal_box_legal": 1,
+      "nominal_process_pass": 1,
+      "analytic_box_exit_pct": 1.7,
+      "analytic_axis_exit_pct": {
+        "Lg": 1.0,
+        "Tsh": 0.0,
+        "W": 0.0,
+        "Tis": 0.0
+      },
+      "analytic_exclusive_axis_exit_pct": {
+        "Lg": 1.0,
+        "Tsh": 0.0,
+        "W": 0.0,
+        "Tis": 0.0
+      },
+      "analytic_contact_rule_exit_pct_separate": 0.0,
+      "nominal_nn": {
+        "role": {
+          "n": {
+            "within_q90_7D": 1,
+            "within_q90_8D": 1,
+            "nearest_ratio_7D": 0.71,
+            "nearest_ratio_8D": 0.79,
+            "within_q90_8D_neighbor_counts": 7.0
+          },
+          "p": {
+            "within_q90_7D": 1,
+            "within_q90_8D": 1,
+            "nearest_ratio_7D": 0.58,
+            "nearest_ratio_8D": 0.49,
+            "within_q90_8D_neighbor_counts": 4.0
+          }
+        },
+        "both_within_q90_7D": 1,
+        "both_within_q90_8D": 1
+      },
+      "dominant_axis": "Lg",
+      "seed": {
+        "271208": {
+          "box_exit_pct": 1.7,
+          "both_role_near_pct": 97.3,
+          "both_near_and_box_inside_pct": 96.8,
+          "both_near_and_box_outside_pct": 0.5,
+          "role_near_pct": {
+            "n": 98.9,
+            "p": 98.3
+          },
+          "role_median_ratio": {
+            "n": 0.74,
+            "p": 0.69
+          },
+          "axis_exit_pct": {
+            "Lg": 1.0,
+            "Tsh": 0.0,
+            "W": 0.0,
+            "Tis": 0.0
+          }
+        },
+        "271220": {
+          "box_exit_pct": 1.6,
+          "both_role_near_pct": 97.2,
+          "both_near_and_box_inside_pct": 96.6,
+          "both_near_and_box_outside_pct": 0.6,
+          "role_near_pct": {
+            "n": 98.9,
+            "p": 98.1
+          },
+          "role_median_ratio": {
+            "n": 0.75,
+            "p": 0.69
+          },
+          "axis_exit_pct": {
+            "Lg": 1.0,
+            "Tsh": 0.0,
+            "W": 0.0,
+            "Tis": 0.0
+          }
+        }
+      }
+    },
+    "conservative16": {
+      "count": 16,
+      "nominal_box_legal": 16,
+      "nominal_process_pass": 16,
+      "analytic_box_exit_pct": {
+        "min": 16.49854757604747,
+        "mean": 33.19720748492673,
+        "median": 30.060449229849972,
+        "max": 68.76359511220554
+      },
+      "analytic_axis_exit_pct": {
+        "Lg": {
+          "min": 1.462019719749097,
+          "mean": 21.684879558245164,
+          "median": 23.77867183581992,
+          "max": 43.594890430642295
+        },
+        "Tsh": {
+          "min": 0.5964410029325462,
+          "mean": 8.380414503557263,
+          "median": 3.165677023874547,
+          "max": 35.06481088086522
+        },
+        "W": {
+          "min": 0.003090859376464472,
+          "mean": 5.572017338082887,
+          "median": 1.8150912926235052,
+          "max": 42.61724858543601
+        },
+        "Tis": {
+          "min": 0.0001725458506962596,
+          "mean": 2.115527056642793,
+          "median": 1.5616348631575627,
+          "max": 10.82711051044678
+        }
+      },
+      "analytic_exclusive_axis_exit_pct": {
+        "Lg": {
+          "min": 1.2086047092004668,
+          "mean": 17.713813466099673,
+          "median": 19.618770409050065,
+          "max": 31.781299756691343
+        },
+        "Tsh": {
+          "min": 0.4257734970038627,
+          "mean": 5.854966255770253,
+          "median": 2.4956577311394206,
+          "max": 19.579632604851593
+        },
+        "W": {
+          "min": 0.0020837763965508393,
+          "mean": 3.7876434553698166,
+          "median": 1.2978434681196647,
+          "max": 23.198776621934478
+        },
+        "Tis": {
+          "min": 0.00011632249626604539,
+          "mean": 1.4632649724959603,
+          "median": 0.9807106636928167,
+          "max": 6.778761244979839
+        }
+      },
+      "analytic_contact_rule_exit_pct_separate": {
+        "min": 2.562005541603521e-17,
+        "mean": 3.2370394683537604,
+        "median": 1.5024700757439642e-07,
+        "max": 41.5020104023707
+      },
+      "nominal_nn": {
+        "role": {
+          "n": {
+            "within_q90_7D": 16,
+            "within_q90_8D": 15,
+            "nearest_ratio_7D": {
+              "min": 0.0,
+              "mean": 0.47042912664806985,
+              "median": 0.5151934211336094,
+              "max": 0.9582129112251354
+            },
+            "nearest_ratio_8D": {
+              "min": 0.2586660724018359,
+              "mean": 0.7310246588475808,
+              "median": 0.781708242060284,
+              "max": 1.1501304368748864
+            },
+            "within_q90_8D_neighbor_counts": {
+              "min": 0.0,
+              "mean": 3.0625,
+              "median": 3.0,
+              "max": 7.0
+            }
+          },
+          "p": {
+            "within_q90_7D": 16,
+            "within_q90_8D": 15,
+            "nearest_ratio_7D": {
+              "min": 0.0,
+              "mean": 0.41979251878671464,
+              "median": 0.5645106001492457,
+              "max": 0.9306820765041893
+            },
+            "nearest_ratio_8D": {
+              "min": 0.6263469065117993,
+              "mean": 0.831123142434244,
+              "median": 0.8092461534836102,
+              "max": 1.284168138403775
+            },
+            "within_q90_8D_neighbor_counts": {
+              "min": 0.0,
+              "mean": 2.6875,
+              "median": 3.0,
+              "max": 6.0
+            }
+          }
+        },
+        "both_within_q90_7D": 16,
+        "both_within_q90_8D": 14
+      },
+      "dominant_axis": "Lg",
+      "seed": {
+        "271208": {
+          "box_exit_pct": {
+            "min": 16.455078125,
+            "mean": 33.17413330078125,
+            "median": 30.04150390625,
+            "max": 68.8232421875
+          },
+          "both_role_near_pct": {
+            "min": 11.962890625,
+            "mean": 65.484619140625,
+            "median": 69.5556640625,
+            "max": 96.5087890625
+          },
+          "both_near_and_box_inside_pct": {
+            "min": 10.986328125,
+            "mean": 51.64337158203125,
+            "median": 57.62939453125,
+            "max": 83.10546875
+          },
+          "both_near_and_box_outside_pct": {
+            "min": 0.1220703125,
+            "mean": 13.84124755859375,
+            "median": 10.38818359375,
+            "max": 39.4775390625
+          },
+          "role_near_pct": {
+            "n": {
+              "min": 18.1884765625,
+              "mean": 81.39190673828125,
+              "median": 86.24267578125,
+              "max": 97.55859375
+            },
+            "p": {
+              "min": 13.9404296875,
+              "mean": 74.359130859375,
+              "median": 78.7841796875,
+              "max": 98.7060546875
+            }
+          },
+          "role_median_ratio": {
+            "n": {
+              "min": 0.6256186242003476,
+              "mean": 0.8385699080854383,
+              "median": 0.8381497014066785,
+              "max": 1.1553266940342288
+            },
+            "p": {
+              "min": 0.7515098107268443,
+              "mean": 0.8844351363859722,
+              "median": 0.8631321026990346,
+              "max": 1.2456596406588365
+            }
+          },
+          "axis_exit_pct": {
+            "Lg": {
+              "min": 1.46484375,
+              "mean": 21.6827392578125,
+              "median": 23.76708984375,
+              "max": 43.603515625
+            },
+            "Tsh": {
+              "min": 0.5859375,
+              "mean": 8.3709716796875,
+              "median": 3.1494140625,
+              "max": 35.05859375
+            },
+            "W": {
+              "min": 0.0,
+              "mean": 5.572509765625,
+              "median": 1.81884765625,
+              "max": 42.626953125
+            },
+            "Tis": {
+              "min": 0.0,
+              "mean": 2.11029052734375,
+              "median": 1.55029296875,
+              "max": 10.8154296875
+            }
+          }
+        },
+        "271220": {
+          "box_exit_pct": {
+            "min": 16.50390625,
+            "mean": 33.2183837890625,
+            "median": 30.1025390625,
+            "max": 68.84765625
+          },
+          "both_role_near_pct": {
+            "min": 11.81640625,
+            "mean": 65.41595458984375,
+            "median": 69.34814453125,
+            "max": 96.7041015625
+          },
+          "both_near_and_box_inside_pct": {
+            "min": 10.888671875,
+            "mean": 51.60675048828125,
+            "median": 57.75146484375,
+            "max": 83.203125
+          },
+          "both_near_and_box_outside_pct": {
+            "min": 0.09765625,
+            "mean": 13.8092041015625,
+            "median": 10.16845703125,
+            "max": 39.35546875
+          },
+          "role_near_pct": {
+            "n": {
+              "min": 18.1396484375,
+              "mean": 81.3934326171875,
+              "median": 86.0107421875,
+              "max": 97.509765625
+            },
+            "p": {
+              "min": 13.76953125,
+              "mean": 74.35455322265625,
+              "median": 78.72314453125,
+              "max": 98.6083984375
+            }
+          },
+          "role_median_ratio": {
+            "n": {
+              "min": 0.6264720314003249,
+              "mean": 0.8387669841092698,
+              "median": 0.839208562991586,
+              "max": 1.156207418211331
+            },
+            "p": {
+              "min": 0.7540262989855078,
+              "mean": 0.8852663971938537,
+              "median": 0.8640166188121094,
+              "max": 1.2458492818658202
+            }
+          },
+          "axis_exit_pct": {
+            "Lg": {
+              "min": 1.46484375,
+              "mean": 21.69189453125,
+              "median": 23.79150390625,
+              "max": 43.5791015625
+            },
+            "Tsh": {
+              "min": 0.5859375,
+              "mean": 8.380126953125,
+              "median": 3.16162109375,
+              "max": 35.05859375
+            },
+            "W": {
+              "min": 0.0,
+              "mean": 5.56793212890625,
+              "median": 1.806640625,
+              "max": 42.626953125
+            },
+            "Tis": {
+              "min": 0.0,
+              "mean": 2.117919921875,
+              "median": 1.5625,
+              "max": 10.83984375
+            }
+          }
+        }
+      }
+    }
+  }
+}

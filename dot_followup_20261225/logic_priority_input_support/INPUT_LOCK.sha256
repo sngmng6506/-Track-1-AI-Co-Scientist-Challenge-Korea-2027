@@ -1,0 +1,4 @@
+8a78dc706eb39070a3d5ca6e059277337218d67d1f2ee6721aee6a5060da714e  ../logic_priority_candidate/private_frozen_candidate.npz
+23622f8fc3d8550d8c1d74f93cfb799e55b08de358501fb19125f15c022186b3  ../logic_supported_search/private_shortlist.npz
+f1a29a8faca400070c88cb88b2c8eecf80708047b50940d5541146076c19afc1  ../logic_tsh_minus_support/tsh_support.py
+0401940c647caa65d1052b750491e34a5c4809e48af771365d1b7b2ff37d7884  ../reference_support/aggregate.json

@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "scope": "Independent stored per-call aggregate arithmetic, previously frozen selected single candidate; model conditional IID only, no actual quantile reconstruction, no speed exceedance count UCB or physical score",
+  "number_numeric_fields_reconciled": 79,
+  "max_abs_arithmetic_diff": 0,
+  "fresh_distinct_tapes_none_equal_old": true,
+  "reference_and_candidate_paired_in_each_mode_seed": true,
+  "candidate_calls": 16,
+  "draw_memberships": 32000,
+  "references": 16,
+  "joint_raw_speed_all_8_both": true,
+  "joint_empirical_stress_speed_count": 0,
+  "worst_fresh_reference_relative_reduction_pct": 16.299314478351324,
+  "both_model_fresh_relative_gain_range_pct": {
+    "min": 16.299314478351324,
+    "mean": 16.649378188470166,
+    "median": 16.588023514441236,
+    "max": 17.283666722877232
+  },
+  "pointwise_paired_model_p99_delay_difference_ps": {
+    "min": 0.004481625026631519,
+    "mean": 0.006947273632159523,
+    "median": 0.0064747736833057346,
+    "max": 0.010844111103795129
+  },
+  "pointwise_paired_model_p99_raw_leak_difference_nA": {
+    "min": 0.0006863884606214121,
+    "mean": 0.0033580929226912914,
+    "median": 0.003116582576914939,
+    "max": 0.006478820718429867
+  },
+  "old_vs_fresh": {
+    "B_RBF": {
+      "old_model_draws": 8000,
+      "fresh_model_draws": 16000,
+      "old_stress_raw_scenario_rates_pct": [
+        0.8875,
+        0.3625,
+        0.55
+      ],
+      "fresh_stress_raw_scenario_rates_pct": [
+        0.75625,
+        0.2375,
+        0.4
+      ],
+      "old_worst_ref_relative_gain_pct": 16.3640865044847,
+      "fresh_worst_ref_relative_gain_pct": 16.344904160264196,
+      "old_max_delay_p99_ps": 6.569298534365879,
+      "fresh_max_delay_p99_ps": 6.557656808560951,
+      "old_max_raw_leak_p99_nA": 2.3159955014507583,
+      "fresh_max_raw_leak_p99_nA": 2.1754927695135478
+    },
+    "offset_RBF": {
+      "old_model_draws": 8000,
+      "fresh_model_draws": 16000,
+      "old_stress_raw_scenario_rates_pct": [
+        0.9,
+        0.3625,
+        0.55
+      ],
+      "fresh_stress_raw_scenario_rates_pct": [
+        0.7625,
+        0.2375,
+        0.4
+      ],
+      "old_worst_ref_relative_gain_pct": 16.266148512070632,
+      "fresh_worst_ref_relative_gain_pct": 16.299314478351324,
+      "old_max_delay_p99_ps": 6.57897819291424,
+      "fresh_max_delay_p99_ps": 6.563976480684397,
+      "old_max_raw_leak_p99_nA": 2.319908536143367,
+      "fresh_max_raw_leak_p99_nA": 2.17925692419622
+    }
+  },
+  "binomial_limits": {
+    "B_RBF": {
+      "raw": {
+        "counts": 38,
+        "draws": 16000,
+        "estimate_pct": 0.2375,
+        "target_pct": 1.0,
+        "marginal_upper95_pct": 0.311187986461447,
+        "simultaneous_one_sided_upper95_four_endpoints_pct": 0.33930423010912325,
+        "simultaneous_two_sided_interval95_four_endpoints_pct": [
+          0.15226465356832045,
+          0.3518712589361208
+        ]
+      },
+      "stress": {
+        "counts": 121,
+        "draws": 16000,
+        "estimate_pct": 0.75625,
+        "target_pct": 0.1090908,
+        "marginal_upper95_pct": 0.8789479693979242,
+        "simultaneous_one_sided_upper95_four_endpoints_pct": 0.9247552107311988,
+        "simultaneous_two_sided_interval95_four_endpoints_pct": [
+          0.5959279103997804,
+          0.9449028974066142
+        ]
+      }
+    },
+    "offset_RBF": {
+      "raw": {
+        "counts": 38,
+        "draws": 16000,
+        "estimate_pct": 0.2375,
+        "target_pct": 1.0,
+        "marginal_upper95_pct": 0.311187986461447,
+        "simultaneous_one_sided_upper95_four_endpoints_pct": 0.33930423010912325,
+        "simultaneous_two_sided_interval95_four_endpoints_pct": [
+          0.15226465356832045,
+          0.3518712589361208
+        ]
+      },
+      "stress": {
+        "counts": 122,
+        "draws": 16000,
+        "estimate_pct": 0.7625,
+        "target_pct": 0.1090908,
+        "marginal_upper95_pct": 0.8856566388577496,
+        "simultaneous_one_sided_upper95_four_endpoints_pct": 0.9316295926209708,
+        "simultaneous_two_sided_interval95_four_endpoints_pct": [
+          0.60147618751403,
+          0.9518483309360785
+        ]
+      }
+    }
+  },
+  "no_speed_cp_bound_without_exceedance_count": true
+}

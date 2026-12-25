@@ -1,0 +1,255 @@
+{
+  "scope": "One frozen fixed candidate; hypothetical positive multiplicative leakage scenarios under learned conditional law only, original tape and cap guard unchanged. No calibration, actual score or true risk assurance.",
+  "factors": [
+    1.0,
+    1.05,
+    1.1,
+    1.1342,
+    1.2
+  ],
+  "seed_nodes": 4096,
+  "seeds": [
+    271208,
+    271220
+  ],
+  "original_caps_nA": {
+    "raw": 3.0,
+    "stress": 2.2222222222222223
+  },
+  "original_probability_limits": {
+    "raw": 0.01,
+    "stress": 0.001090908
+  },
+  "source_sha256": "d9549172f59043287d3ee260c2daf87d959b81526d3943db4c2f840047a4d2d8",
+  "lock_sha256": "78a4867f8f38e0ecddf95044af80b1df8ed7201389bc644d255180542dcbb16f",
+  "frozen_input_sha256": "8a78dc706eb39070a3d5ca6e059277337218d67d1f2ee6721aee6a5060da714e",
+  "max_legacy_fast_abs_diff": 1.734723475976807e-18,
+  "models": {
+    "offset_RBF": {
+      "271208": {
+        "raw": {
+          "risk": [
+            0.0033991015994696548,
+            0.0039801383739668204,
+            0.004597007768161438,
+            0.005053034597020405,
+            0.00598821092233701
+          ],
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "legacy_fast_max_abs_diff": 4.336808689942018e-19
+        },
+        "stress": {
+          "risk": [
+            0.008222526706454698,
+            0.0093565338037035,
+            0.010632256425730693,
+            0.011586560579629682,
+            0.013602431164936004
+          ],
+          "passes": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "legacy_fast_max_abs_diff": 1.734723475976807e-18
+        }
+      },
+      "271220": {
+        "raw": {
+          "risk": [
+            0.0030680620714707337,
+            0.0035492294656669938,
+            0.0040910195445667125,
+            0.004490193258727867,
+            0.0053242709240447945
+          ],
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "legacy_fast_max_abs_diff": 4.336808689942018e-19
+        },
+        "stress": {
+          "risk": [
+            0.0077475628512869085,
+            0.009123290677206266,
+            0.010606009669420397,
+            0.01166716018577315,
+            0.013812670472243105
+          ],
+          "passes": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "legacy_fast_max_abs_diff": 0.0
+        }
+      }
+    },
+    "B_RBF": {
+      "271208": {
+        "raw": {
+          "risk": [
+            0.003390040467177208,
+            0.003971107871805394,
+            0.004585103547702581,
+            0.00503830052074272,
+            0.005969602567374881
+          ],
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "legacy_fast_max_abs_diff": 8.673617379884035e-19
+        },
+        "stress": {
+          "risk": [
+            0.008198243277878263,
+            0.009323228239539655,
+            0.010588008883559062,
+            0.01153425269553377,
+            0.013533119639378508
+          ],
+          "passes": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "legacy_fast_max_abs_diff": 1.734723475976807e-18
+        }
+      },
+      "271220": {
+        "raw": {
+          "risk": [
+            0.003063221579554455,
+            0.0035412998186280654,
+            0.004079812505939809,
+            0.004476603927356203,
+            0.005304553076954188
+          ],
+          "passes": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "legacy_fast_max_abs_diff": 8.673617379884035e-19
+        },
+        "stress": {
+          "risk": [
+            0.007701717800688136,
+            0.009067987083758928,
+            0.010547657261716845,
+            0.011604065499578058,
+            0.013741587574555486
+          ],
+          "passes": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "legacy_fast_max_abs_diff": 0.0
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "raw": {
+      "mean_probability": [
+        0.0032301064294180124,
+        0.0037604438825168188,
+        0.004338235841592635,
+        0.004764533075961799,
+        0.005646659372677719
+      ],
+      "min_probability": [
+        0.003063221579554455,
+        0.0035412998186280654,
+        0.004079812505939809,
+        0.004476603927356203,
+        0.005304553076954188
+      ],
+      "max_probability": [
+        0.0033991015994696548,
+        0.0039801383739668204,
+        0.004597007768161438,
+        0.005053034597020405,
+        0.00598821092233701
+      ],
+      "passing_model_seed_count": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "all_model_seed_pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "largest_tested_factor_all_pass": 1.2
+    },
+    "stress": {
+      "mean_probability": [
+        0.007967512659077,
+        0.009217759951052087,
+        0.01059348306010675,
+        0.011598009740128664,
+        0.013672452212778276
+      ],
+      "min_probability": [
+        0.007701717800688136,
+        0.009067987083758928,
+        0.010547657261716845,
+        0.01153425269553377,
+        0.013533119639378508
+      ],
+      "max_probability": [
+        0.008222526706454698,
+        0.0093565338037035,
+        0.010632256425730693,
+        0.01166716018577315,
+        0.013812670472243105
+      ],
+      "passing_model_seed_count": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_model_seed_pass": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "largest_tested_factor_all_pass": null
+    }
+  }
+}

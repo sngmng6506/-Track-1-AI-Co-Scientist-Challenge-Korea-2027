@@ -1,0 +1,132 @@
+{
+  "scope": "previously selected one old model raw+speed pass on new eight model RNG tapes; independent of prior selection tapes only, no physical actual score, original stress/other guard unchanged",
+  "fixed_candidate_count": 1,
+  "fresh_seeds": [
+    271280,
+    271281,
+    271282,
+    271283,
+    271284,
+    271285,
+    271286,
+    271287
+  ],
+  "candidate_calls": 16,
+  "candidate_draw_memberships": 32000,
+  "reference_calls": 16,
+  "seed_hash_distinct_count": 8,
+  "raw_speed_both_seed_count": 8,
+  "raw_speed_both_all8": true,
+  "empirical_stress_speed_both_seed_count": 0,
+  "both_model_scenario_speed_count": 8,
+  "worst_relative_delay_improvement_pct": 16.299314478351324,
+  "by_model": {
+    "B_RBF": {
+      "raw_p99_pass_count": 8,
+      "speed_pass_count": 8,
+      "raw_speed_pass_count": 8,
+      "scenario_2p645_p99_speed_pass": 8,
+      "empirical_stress_speed_pass": 0,
+      "candidate_leak_p99_nA": {
+        "min": 1.848220241567632,
+        "mean": 1.9821365014875003,
+        "median": 1.9775958642967717,
+        "max": 2.1754927695135478
+      },
+      "candidate_delay_p99_ps": {
+        "min": 6.417194462564386,
+        "mean": 6.486679334722445,
+        "median": 6.4803307045792256,
+        "max": 6.557656808560951
+      },
+      "reference_delay_p99_ps": {
+        "min": 7.702976184783971,
+        "mean": 7.784614973826805,
+        "median": 7.76797758604641,
+        "max": 7.927886245381518
+      },
+      "relative_delay_reduction_pct": {
+        "min": 16.344904160264196,
+        "mean": 16.671486552096823,
+        "median": 16.613398448729257,
+        "max": 17.283666722877232
+      },
+      "counts_raw": {
+        "min": 2.0,
+        "mean": 4.75,
+        "median": 5.0,
+        "max": 8.0
+      },
+      "counts_stress": {
+        "min": 13.0,
+        "mean": 15.125,
+        "median": 15.0,
+        "max": 18.0
+      },
+      "counts_scenario": {
+        "min": 6.0,
+        "mean": 8.0,
+        "median": 8.0,
+        "max": 10.0
+      },
+      "pooled_model_raw_probability_estimate_pct": 0.2375,
+      "mode_conditional_iid_raw_CP_upper95_pct": 0.311187986461447,
+      "mode_conditional_iid_stress_CP_upper95_pct": 0.8789479693979242
+    },
+    "offset_RBF": {
+      "raw_p99_pass_count": 8,
+      "speed_pass_count": 8,
+      "raw_speed_pass_count": 8,
+      "scenario_2p645_p99_speed_pass": 8,
+      "empirical_stress_speed_pass": 0,
+      "candidate_leak_p99_nA": {
+        "min": 1.8489066300282535,
+        "mean": 1.9854945944101918,
+        "median": 1.983770146520825,
+        "max": 2.17925692419622
+      },
+      "candidate_delay_p99_ps": {
+        "min": 6.423914111299043,
+        "mean": 6.493626608354605,
+        "median": 6.487180315776628,
+        "max": 6.563976480684397
+      },
+      "reference_delay_p99_ps": {
+        "min": 7.706347635122625,
+        "mean": 7.788824047201922,
+        "median": 7.7736068456485174,
+        "max": 7.932066299187787
+      },
+      "relative_delay_reduction_pct": {
+        "min": 16.299314478351324,
+        "mean": 16.627269824843516,
+        "median": 16.557040843908716,
+        "max": 17.24801829804996
+      },
+      "counts_raw": {
+        "min": 2.0,
+        "mean": 4.75,
+        "median": 5.0,
+        "max": 8.0
+      },
+      "counts_stress": {
+        "min": 13.0,
+        "mean": 15.25,
+        "median": 15.0,
+        "max": 18.0
+      },
+      "counts_scenario": {
+        "min": 6.0,
+        "mean": 8.0,
+        "median": 8.0,
+        "max": 10.0
+      },
+      "pooled_model_raw_probability_estimate_pct": 0.2375,
+      "mode_conditional_iid_raw_CP_upper95_pct": 0.311187986461447,
+      "mode_conditional_iid_stress_CP_upper95_pct": 0.8856566388577496
+    }
+  },
+  "original_conditional_stress_gate_pass": false,
+  "source_sha256": "0abd9f6578f65c02ff8bbfd9b10a46c09ed4b978bb77002f4f12fbb2019b1706",
+  "lock_sha256": "432c96a76c6420702dc5bbf59a47ffb1f121c0c9a6c2673f85de09317cc0e6c0"
+}

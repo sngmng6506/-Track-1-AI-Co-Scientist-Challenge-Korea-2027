@@ -1,0 +1,140 @@
+{
+  "scope": "Prior selected cell descriptive plug-in rates, no coordinate/identity or simulation; model-only conditional; not independent population/silicon validation",
+  "private_metric_source_sha256": "2130aab7ccba6054727e82a141b04f6d5e2d91f19404d2ad436be35c738aa7c5",
+  "selected_count": 1,
+  "models": {
+    "B_RBF": {
+      "draws": 8000,
+      "counts_pooled_stress_raw_scenario": [
+        71,
+        29,
+        44
+      ],
+      "rates_pooled_stress_raw_scenario": [
+        0.008875,
+        0.003625,
+        0.0055
+      ],
+      "counts_range_stress_raw_scenario": [
+        [
+          13,
+          5,
+          7
+        ],
+        [
+          21,
+          10,
+          14
+        ]
+      ],
+      "p99_raw_leak_nA_range": [
+        2.015820438886245,
+        2.3159955014507583
+      ],
+      "p99_delay_ps_range": [
+        6.4805068451875165,
+        6.569298534365879
+      ],
+      "paired_ref_relative_gain_pct_range": [
+        16.3640865044847,
+        16.887720713543697
+      ],
+      "minimum_class_delay_slack_ps": 0.03070146563412024,
+      "descriptive_plugin_raw_seed_pass_lower_upper": [
+        0.9999317664334911,
+        0.9999771011209986
+      ],
+      "descriptive_plugin_raw_all_4_seed_pass_lower_upper": [
+        0.9997270936676114,
+        0.9999084076300983
+      ],
+      "descriptive_plugin_stress_seed_pass": 3.237314109178214e-06,
+      "descriptive_plugin_stress_all_4_seed_pass": 1.0983464740657523e-22
+    },
+    "offset_RBF": {
+      "draws": 8000,
+      "counts_pooled_stress_raw_scenario": [
+        72,
+        29,
+        44
+      ],
+      "rates_pooled_stress_raw_scenario": [
+        0.009,
+        0.003625,
+        0.0055
+      ],
+      "counts_range_stress_raw_scenario": [
+        [
+          13,
+          5,
+          7
+        ],
+        [
+          22,
+          10,
+          14
+        ]
+      ],
+      "p99_raw_leak_nA_range": [
+        2.016816540421962,
+        2.319908536143367
+      ],
+      "p99_delay_ps_range": [
+        6.491415711844956,
+        6.57897819291424
+      ],
+      "paired_ref_relative_gain_pct_range": [
+        16.266148512070632,
+        16.817119375754743
+      ],
+      "minimum_class_delay_slack_ps": 0.021021807085759292,
+      "descriptive_plugin_raw_seed_pass_lower_upper": [
+        0.9999317664334911,
+        0.9999771011209986
+      ],
+      "descriptive_plugin_raw_all_4_seed_pass_lower_upper": [
+        0.9997270936676114,
+        0.9999084076300983
+      ],
+      "descriptive_plugin_stress_seed_pass": 2.583531322632301e-06,
+      "descriptive_plugin_stress_all_4_seed_pass": 4.4550740302432914e-23
+    }
+  },
+  "prospective_family_alpha": 0.05,
+  "prospective_tests": 6,
+  "per_test_alpha": 0.008333333333333333,
+  "prospective_fixed_bank_count_cutoffs": {
+    "8000": {
+      "raw_or_speed": {
+        "target": 0.01,
+        "maximum_exceedance_count": 58,
+        "Pr_at_target_count_le_k": 0.005903867705848362,
+        "next_count_Pr_at_target_le_k1": 0.008337494411008927,
+        "upper_1_minus_alpha_at_k": 0.009856086266181244
+      },
+      "stress": {
+        "target": 0.001090908,
+        "maximum_exceedance_count": 2,
+        "Pr_at_target_count_le_k": 0.007727593118432621,
+        "next_count_Pr_at_target_le_k1": 0.025653074674388987,
+        "upper_1_minus_alpha_at_k": 0.0010790632068725864
+      }
+    },
+    "16000": {
+      "raw_or_speed": {
+        "target": 0.01,
+        "maximum_exceedance_count": 130,
+        "Pr_at_target_count_le_k": 0.008021860009230141,
+        "next_count_Pr_at_target_le_k1": 0.01008676132412579,
+        "upper_1_minus_alpha_at_k": 0.009988681318326535
+      },
+      "stress": {
+        "target": 0.001090908,
+        "maximum_exceedance_count": 7,
+        "Pr_at_target_count_le_k": 0.004075076806731876,
+        "next_count_Pr_at_target_le_k1": 0.009675663463943596,
+        "upper_1_minus_alpha_at_k": 0.0010186084472794906
+      }
+    }
+  }
+}

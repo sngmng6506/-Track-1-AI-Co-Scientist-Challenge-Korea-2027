@@ -1,0 +1,406 @@
+{
+  "scope": "one pre-existing parent-frozen candidate only, new model-conditional independently scrambled fixed tapes; finite Sobol estimates, not actual p99, no selection, physical safety or official score",
+  "one_frozen_input_sha256": "8a78dc706eb39070a3d5ca6e059277337218d67d1f2ee6721aee6a5060da714e",
+  "input_manifest_sha256": "6e8e69fcce53d749bb2a49894564dd5943e4a9925abf30b01015c19b74eaa08f",
+  "source_sha256": "2a6a843c3def038454d3cde5e67075ffa23ed8ea36f1249ff6473f44e1019e6c",
+  "lock_sha256": "0c71ad747097c1ff0d6b228572564d79ff86b80f40fda4bbd2e303dcb007fc22",
+  "seeds": [
+    271298,
+    271299
+  ],
+  "powers": [
+    12,
+    14,
+    15
+  ],
+  "model_tape_memberships": 131072,
+  "caps_nA_targets": {
+    "stress": [
+      2.2222222222222223,
+      0.001090908
+    ],
+    "raw": [
+      3.0,
+      0.01
+    ],
+    "scenario": [
+      2.645,
+      0.01
+    ]
+  },
+  "models": {
+    "offset_RBF": {
+      "13node_delay_proxy_ps": 6.592802166247778,
+      "box_exit_support_probability": 0.7156544166127811,
+      "per_seed": {
+        "271298": {
+          "prefixes": {
+            "12": {
+              "stress": {
+                "probability": 0.008484436663858156,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0032767193491031804,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.005035574689595856,
+                "passes": true
+              }
+            },
+            "14": {
+              "stress": {
+                "probability": 0.008045937715701336,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0031416464486039974,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.0047540522088041,
+                "passes": true
+              }
+            },
+            "15": {
+              "stress": {
+                "probability": 0.007964781263978822,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0030862813182835265,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004681786195508621,
+                "passes": true
+              }
+            }
+          },
+          "p99_integrated_bracket": {
+            "status": "BRACKET",
+            "p99_lower_nA": 2.056880441069603,
+            "p99_upper_nA": 2.0568822291493416,
+            "p99_mid_nA": 2.056881335109473,
+            "width_nA": 1.7880797385807127e-06,
+            "prob_at_lower": 0.01000000143613561,
+            "prob_at_upper": 0.009999976093180688
+          },
+          "legacy_full_cap_max_abs": 8.673617379884035e-19,
+          "solver_full_caps": {
+            "both_nodes": 98190,
+            "fallback_nodes": 0
+          }
+        },
+        "271299": {
+          "prefixes": {
+            "12": {
+              "stress": {
+                "probability": 0.007724248733282868,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.003072067018743922,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.0044617066340669085,
+                "passes": true
+              }
+            },
+            "14": {
+              "stress": {
+                "probability": 0.007888441862365037,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0033061055975942043,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004830748028160016,
+                "passes": true
+              }
+            },
+            "15": {
+              "stress": {
+                "probability": 0.007865476200753303,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0032137765824673736,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004718766599346376,
+                "passes": true
+              }
+            }
+          },
+          "p99_integrated_bracket": {
+            "status": "BRACKET",
+            "p99_lower_nA": 2.045232889652252,
+            "p99_upper_nA": 2.0452346777319903,
+            "p99_mid_nA": 2.0452337836921215,
+            "width_nA": 1.7880797385807127e-06,
+            "prob_at_lower": 0.010000012230433623,
+            "prob_at_upper": 0.009999986554364588
+          },
+          "legacy_full_cap_max_abs": 4.336808689942018e-19,
+          "solver_full_caps": {
+            "both_nodes": 98168,
+            "fallback_nodes": 0
+          }
+        }
+      },
+      "across_seed": {
+        "stress": {
+          "full_mean": 0.007915128732366062,
+          "full_min": 0.007865476200753303,
+          "full_max": 0.007964781263978822,
+          "full_seed_spread": 9.930506322551949e-05,
+          "max_14vs15_abs_delta": 8.115645172251419e-05,
+          "max_12vs15_abs_delta": 0.0005196553998793336,
+          "both_full_seeds_pass": false,
+          "all_seed_prefixes_pass": false
+        },
+        "raw": {
+          "full_mean": 0.0031500289503754502,
+          "full_min": 0.0030862813182835265,
+          "full_max": 0.0032137765824673736,
+          "full_seed_spread": 0.00012749526418384715,
+          "max_14vs15_abs_delta": 9.232901512683071e-05,
+          "max_12vs15_abs_delta": 0.00019043803081965393,
+          "both_full_seeds_pass": true,
+          "all_seed_prefixes_pass": true
+        },
+        "scenario": {
+          "full_mean": 0.004700276397427499,
+          "full_min": 0.004681786195508621,
+          "full_max": 0.004718766599346376,
+          "full_seed_spread": 3.698040383775473e-05,
+          "max_14vs15_abs_delta": 0.00011198142881364056,
+          "max_12vs15_abs_delta": 0.0003537884940872354,
+          "both_full_seeds_pass": true,
+          "all_seed_prefixes_pass": true
+        }
+      },
+      "pooled_p99_integrated_bracket": {
+        "status": "BRACKET",
+        "p99_lower_nA": 2.051081698477268,
+        "p99_upper_nA": 2.0510834865570065,
+        "p99_mid_nA": 2.0510825925171376,
+        "width_nA": 1.7880797385807127e-06,
+        "prob_at_lower": 0.010000020386229786,
+        "prob_at_upper": 0.009999994849630055
+      }
+    },
+    "B_RBF": {
+      "13node_delay_proxy_ps": 6.588029168828198,
+      "box_exit_support_probability": 0.7156544166127811,
+      "per_seed": {
+        "271298": {
+          "prefixes": {
+            "12": {
+              "stress": {
+                "probability": 0.008444727067512547,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0032712158643263675,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.00502111060407707,
+                "passes": true
+              }
+            },
+            "14": {
+              "stress": {
+                "probability": 0.008012633657513396,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0031374061807706724,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004739832160388854,
+                "passes": true
+              }
+            },
+            "15": {
+              "stress": {
+                "probability": 0.007932056096692557,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0030828383649555593,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004669467222567801,
+                "passes": true
+              }
+            }
+          },
+          "p99_integrated_bracket": {
+            "status": "BRACKET",
+            "p99_lower_nA": 2.053563553154469,
+            "p99_upper_nA": 2.0535653412342074,
+            "p99_mid_nA": 2.053564447194338,
+            "width_nA": 1.7880797385807127e-06,
+            "prob_at_lower": 0.010000014677753934,
+            "prob_at_upper": 0.009999989462252471
+          },
+          "legacy_full_cap_max_abs": 0.0,
+          "solver_full_caps": {
+            "both_nodes": 98192,
+            "fallback_nodes": 0
+          }
+        },
+        "271299": {
+          "prefixes": {
+            "12": {
+              "stress": {
+                "probability": 0.007695052399413609,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0030650969073396012,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.0044509401173565,
+                "passes": true
+              }
+            },
+            "14": {
+              "stress": {
+                "probability": 0.007860919995086106,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.003299981606153647,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004818264746297023,
+                "passes": true
+              }
+            },
+            "15": {
+              "stress": {
+                "probability": 0.007835398442243933,
+                "passes": false
+              },
+              "raw": {
+                "probability": 0.0032098587970444247,
+                "passes": true
+              },
+              "scenario": {
+                "probability": 0.004706967564574896,
+                "passes": true
+              }
+            }
+          },
+          "p99_integrated_bracket": {
+            "status": "BRACKET",
+            "p99_lower_nA": 2.042032226920128,
+            "p99_upper_nA": 2.0420340149998664,
+            "p99_mid_nA": 2.0420331209599976,
+            "width_nA": 1.7880797385807127e-06,
+            "prob_at_lower": 0.010000015149695868,
+            "prob_at_upper": 0.009999989556300794
+          },
+          "legacy_full_cap_max_abs": 0.0,
+          "solver_full_caps": {
+            "both_nodes": 98168,
+            "fallback_nodes": 0
+          }
+        }
+      },
+      "across_seed": {
+        "stress": {
+          "full_mean": 0.007883727269468245,
+          "full_min": 0.007835398442243933,
+          "full_max": 0.007932056096692557,
+          "full_seed_spread": 9.665765444862376e-05,
+          "max_14vs15_abs_delta": 8.05775608208395e-05,
+          "max_12vs15_abs_delta": 0.0005126709708199902,
+          "both_full_seeds_pass": false,
+          "all_seed_prefixes_pass": false
+        },
+        "raw": {
+          "full_mean": 0.0031463485809999922,
+          "full_min": 0.0030828383649555593,
+          "full_max": 0.0032098587970444247,
+          "full_seed_spread": 0.00012702043208886538,
+          "max_14vs15_abs_delta": 9.01228091092221e-05,
+          "max_12vs15_abs_delta": 0.00018837749937080815,
+          "both_full_seeds_pass": true,
+          "all_seed_prefixes_pass": true
+        },
+        "scenario": {
+          "full_mean": 0.004688217393571349,
+          "full_min": 0.004669467222567801,
+          "full_max": 0.004706967564574896,
+          "full_seed_spread": 3.7500342007094727e-05,
+          "max_14vs15_abs_delta": 0.00011129718172212758,
+          "max_12vs15_abs_delta": 0.00035164338150926906,
+          "both_full_seeds_pass": true,
+          "all_seed_prefixes_pass": true
+        }
+      },
+      "pooled_p99_integrated_bracket": {
+        "status": "BRACKET",
+        "p99_lower_nA": 2.0478238171935077,
+        "p99_upper_nA": 2.0478256052732466,
+        "p99_mid_nA": 2.0478247112333774,
+        "width_nA": 1.788079738994303e-06,
+        "prob_at_lower": 0.010000005461071354,
+        "prob_at_upper": 0.00999998014469726
+      }
+    }
+  },
+  "full_legacy_cap_probability_parity_max_abs": 8.673617379884035e-19,
+  "old_gates": {
+    "A": {
+      "old_support_pass": true,
+      "old_two_model_speed_pass": true,
+      "two_model_two_seed_full_cap_pass": {
+        "stress": false,
+        "raw": true,
+        "scenario": true
+      },
+      "old_strict_joint": false,
+      "diagnostic_raw_speed_support": true,
+      "diagnostic_scenario_speed_support": true
+    },
+    "B": {
+      "old_support_pass": false,
+      "old_two_model_speed_pass": true,
+      "two_model_two_seed_full_cap_pass": {
+        "stress": false,
+        "raw": true,
+        "scenario": true
+      },
+      "old_strict_joint": false,
+      "diagnostic_raw_speed_support": false,
+      "diagnostic_scenario_speed_support": false
+    }
+  },
+  "assigned_original_class_gate": {
+    "old_support_pass": true,
+    "old_two_model_speed_pass": true,
+    "two_model_two_seed_full_cap_pass": {
+      "stress": false,
+      "raw": true,
+      "scenario": true
+    },
+    "old_strict_joint": false,
+    "diagnostic_raw_speed_support": true,
+    "diagnostic_scenario_speed_support": true
+  }
+}

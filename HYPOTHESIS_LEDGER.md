@@ -43,3 +43,7 @@
 [H4c 전류 보완 결합과 고정 speed-first 후보 비선형 검증](research/DOT_H4C_TRANSPORT_COMPENSATION_AND_PORTFOLIO_2026_12_26.md): **H4c**(Tsh 감소의 electrostatics 이득을 logN 증가로 transport 보완)는 4-arm 동결 비교에서 일부 상쇄 확인(저항 감소 및 interaction 약+0.121×100ln Ieff), 그러나 joint 평균 Ieff−.189% 및 p99 proxy+.790%로 속도 목표 미달. 직접 관측 근접 조합 n19/p9 표본, 지원 부족 및 n Pareto0. Virtual transport 회복도 speed0. **시험한 조합 기각**, 동일 knob 대리탐색 중단.
 
 **H4d (포트폴리오 검증)**: 기존 속도 우선 5개를 새 설계 생성 없이 정확한 nonlinear helper로 평가한 결과 같은 고정 1개가 raw 누설과 기존 speed guard 모두 2모델·4seed 전체에서 수치 통과하며 최소 model-reference 지연 감소16.266%. 그러나 이전 조건부 stress와 empirical stress all-seed0, 실제 독립 안전·공식 점수 미검증. 기존 16 보수 후보는 raw all16·speed0, 최대 보수 개선4.01%. 실용적 이득 후보와 불확실성을 함께 남겼고, 다음은 실제 evaluator 또는 원본 자료의 동일 조건에서 그 고정 안을 검증하는 것. 사용자 승인 없이 strict guard 완화/후보 승격 금지. 이미 기록된 음성 결과의 반복 대신 연구계획 및 재현 검증 준비를 선행한다.
+
+
+## 7. H4d 독립 모델 난수 재검증 (02:20 KST)
+[H4d 고정 우선 후보의 신규 난수·독립 QMC·지원도 검증](research/DOT_PRIORITY_CANDIDATE_HOLDOUT_2026_12_26.md): 이전 모델 결과로 선택된 유일 1개를 고정하고 새 8개 시드에서 재검증. 같은 후보 raw 3nA+기존 speed guard 2모델·8seed 모두 통과, worst paired model-reference 지연 감소16.299%; 실제 독립 회로 기준 아님. 고정 모델 raw 비율.2375%, simultaneous upper .3393%, stress .756/.763%로 내부 .1091% 미달. 독립 QMC .315% raw, .79% stress, 통합 p99~2.05nA. 가상 +20% 누설에서도 raw 수치 통과. 그러나 box exit71.6%, both-role near44%, 실제 근접 관측 n0/p2, 같은 입력 관측 없음. **강한 모델 raw/속도 결과 보존, 강화 기준과 실제 안전/공식 점수 미입증.** 따라서 모델 재표집 자체는 종료, 동결 비공개 입력·후속 평가계약으로 독립 실제 참값을 확보해야 함. 사용자 승인 없이 후보 채택/guard 완화 없음.

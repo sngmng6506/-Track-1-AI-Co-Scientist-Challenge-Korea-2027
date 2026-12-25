@@ -1,0 +1,52 @@
+{
+  "scope": "frozen candidate retrospective geometry-neighborhood support and held nominal residuals (where qualified); not candidate itself, actual circuit or safety",
+  "minimum_neighbors": 10,
+  "minimum_occupied_folds": 3,
+  "neighbor_lock": {
+    "candidate_file_sha256": "8a78dc706eb39070a3d5ca6e059277337218d67d1f2ee6721aee6a5060da714e",
+    "per_polarity": {
+      "n": {
+        "legal_inputs": 1184,
+        "q90_radius_rounded": 1.573009,
+        "nearest_distance_ratio_q90_rounded": 1.025385,
+        "within_q90_all_rows": 0,
+        "within_q90_legal_rows": 0,
+        "within_radius_vth_legal_local": 0,
+        "occupied_folds": 0,
+        "per_fold_neighbor_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact_eight_coordinate_matches": 0,
+        "qualified": false,
+        "neighborhood_mask_sha256": "655a3ef0465a9f30fddf25f4dde0c19a05c6f9069b83961800c1944165955273"
+      },
+      "p": {
+        "legal_inputs": 1179,
+        "q90_radius_rounded": 1.593846,
+        "nearest_distance_ratio_q90_rounded": 0.803431,
+        "within_q90_all_rows": 4,
+        "within_q90_legal_rows": 4,
+        "within_radius_vth_legal_local": 2,
+        "occupied_folds": 2,
+        "per_fold_neighbor_counts": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "exact_eight_coordinate_matches": 0,
+        "qualified": false,
+        "neighborhood_mask_sha256": "02225189a0d559710f5729ec58c22e4b4224498a47060c3bc9912e193d90aa45"
+      }
+    }
+  },
+  "results": {},
+  "status": "STOP_SPARSE",
+  "source_sha256": "b8bfec83a38c6052c5b8bd53071a779e70ffa628b67a4cd6055db8bd4102fd0d",
+  "lock_sha256": "3177d5ccf7cf9981d1c756b9093b2f8822361a8b160ed1b067b6b0fdb336cb44"
+}

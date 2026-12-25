@@ -80,3 +80,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [H4c 전류 보완 결합과 고정 speed-first 후보 비선형 검증](research/DOT_H4C_TRANSPORT_COMPENSATION_AND_PORTFOLIO_2026_12_26.md): 고정 Tsh−.5/logN+.2 factorial matched A7에서 도핑 high drive+.93%/Rs 감소, joint low +6.49%·Ieff−.189%·CL−.807%이나 p99 proxy+.790%; all combo A10/B6 max joint Ieff+.799%, speed0. 직접 관측 joint n19/p9(sparse) n의 Pareto0; 8D support6→10이나 anchor-local matched0. 가상 equal-Ioff K/Rs 최대 시험도 speed0. 별도 기존 speed-first5의 2모델×4seed×2000 nonlinear helper 80000: 같은 고정1개 raw3nA+기존 speed all-seed 통과, own-reference worst-seed/model16.266% 지연 감소. strict stressed0 유지, 후보 채택 아님. H4c 단일 조합에 대한 근거 보존 및 동일 proxy 탐색 STOP; 독립 참 평가와 원본 archive 우선.
+
+
+[H4d 고정 우선 후보의 신규 난수·독립 QMC·지원도 검증](research/DOT_PRIORITY_CANDIDATE_HOLDOUT_2026_12_26.md): 이전 raw+speed 유일 1개 고정, 신규 8seed×2모델×2000 공급 helper32k model memberships raw+speed all8 양쪽, worst 옛 reference 대비16.299%; stress empirical0·기존 조건부 strict 실패. 신규 q32768×2 시드×2모델 raw .315%, stress .79%, integrated p99 2.048–2.051nA. 가상 leakage+20% old QMC raw 최대.599%, stress fail. 명목 box exit71.6%, both NN near44%, 정확한 주변 관측 n0/p2, 실제 평가 불가. Private 고정 입력·평가계약 보존, 제출/채택/guard완화 없음. 동일 모델 tape 반복 STOP, actual independent evaluator 및 원본 archive 우선.
