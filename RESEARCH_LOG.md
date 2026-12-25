@@ -16,5 +16,6 @@
 - R22: direct primary-literature review and critical novelty triage; benchmark-specific observable-coordinate sample-efficiency question selected for matched R23 ablation; no new runs in R22.
 - R23: matched observable-coordinate reduced-label ablation 0/20 primary comparisons pass; 36 numerical physical guard failures. Independent raw block audit; two final aggregate exports incomplete. Synthetic FD detects installed sklearn multioutput objective/gradient inconsistency as confound, no rerun or model promotion.
 - R24: corrected mean-loss gradient validates synthetic and converges 31/36; held score <5% gain in each cell, representation gate fails. Sparse physical anchor leverage identified as observed bottleneck. No candidate change.
+- R25: K only passes 4/4 exploratory gates (55.36–67.84% logMAE reduction vs H1, near-tie vs H3); independent 86,164 predictions verified. Other CP hypotheses fail; no model/circuit gain or candidate change.
  
 [KEY_FINDINGS.md](KEY_FINDINGS.md) tracks model implications, limitations and next experiments. Detailed local archive paths in source notes refer to separately stored artifacts, not files served from this public repo.
