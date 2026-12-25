@@ -74,3 +74,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [H4a 저게이트 구동전류 개선과 관측 증거 한계](research/DOT_H4A_LOW_GATE_DRIVE_2026_12_26.md): 동일 관측 206방향 Pareto 1/206 공식방향, 0 reverse, bilateral0. 새로운 근사 등누설 504/512 input edges 중 7/7 matched, .01dec 각3; anchor 주변 모든 합법 방향 관측 비교0, Vth0 방향 n2/p3 지원 부족. 132 model iso-leak local stencils, 18 가상 방향 drive≥10% 및 CL 비증가0; speed guard0. CP 가상 분해 low-gate deficit electrostatics 85.5/91.1%, 단순 Vt0/SS·DIBL 복원시 누설도 증가. 가설 H4b: 같은 누설에서 낮은 n/SS를 실현하면서 K/Rs 손실이 충분히 작아야 함; 실제 matched I–V 필요. 다음 실험은 관측 SS 응답 확인/독립 paired evaluation 또는 동결 실용 검증 준비. 기존 후보/guard 유지.
+
+
+[H4b 동일 누설 SS·전류·전체지연 상충 검증](research/DOT_H4B_MATCHED_LEAK_ELECTROSTATICS_2026_12_26.md): 제공 2400 OOF 관련 half-gate MARE offset n/p −75.48/77.08%, 고Vth·얇은 Tsh 61/63 보류 −74.71/84.57%; 24/24 gate. 동일 Ioff 직접 n−1 20% 가상 개선 nominal+spread 지연3.53% A, strict0; ideal n=1은 비실현 가상. 합법 Tsh−.5nm 12/16 공통 nominal Ioff root, A 저게이트 +9.57%이나 high−1.51%, K−4.7%, Ieff−.91%, CL−.805%, delay+1.08%, strict0; 실제 평가 없음. H4b 조건부 가설 성립·허용 Tsh 실제 설계 개선 기각, 직접 관측 부족. 추가 동일 knob 재탐색 중단; independent matched evaluation protocol 및 실용 계획 유지.

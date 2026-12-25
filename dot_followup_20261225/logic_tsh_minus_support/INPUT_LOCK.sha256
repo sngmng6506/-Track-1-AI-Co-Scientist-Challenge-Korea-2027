@@ -1,0 +1,5 @@
+23622f8fc3d8550d8c1d74f93cfb799e55b08de358501fb19125f15c022186b3  ../logic_supported_search/private_shortlist.npz
+34b5eb3538fc0b6bdb691e1a2c31f456944fa03200b316d384643c4ffa5d248e  ../logic_supported_search/aggregate.json
+fe262236f20e3a546222f7edba0263ab7dd3be9604502672351171d06204ce50  ../logic_supported_pool/supported_pool.py
+1c2d5772a71cbd42fe1663a5881994e7ed4b2100ed46fdb6e122362a3d71cf2e  ../logic_anchor_direction_support/aggregate.json
+6b950e3338fe114756440094d9d37b98964ea7868b1ca8604198faa49b3dd58e  ../sram_supported_pool/pool.py
