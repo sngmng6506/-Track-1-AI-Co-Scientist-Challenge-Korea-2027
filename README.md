@@ -28,3 +28,5 @@
 **공개 범위:** 코드·수학 및 연구 기록 일부만 이 저장소에 포함한다. 스타터키트 원본, 학습/평가 원자료, 실제 후보 좌표 및 CSV, 모델 아티팩트, 원시 MC 배열 등은 포함하지 않는다. 논의한 세부 실험의 원본은 별도로 보존되어 있다. 독립적으로 실행 가능한 예제는 `python -m unittest discover -s tests`로 검증할 수 있다 (Python, NumPy, SciPy).
 
 - [2026-12-25 추가 후속: 직접 누설 좌표·물리 역산·선택 오류 분리](research/DOT_PRACTICAL_LEAKAGE_COORDINATE_2026_12_25.md)
+
+- [2026-12-25 추가 후속: 물리적 누설 범위 및 고정 공정변동 검증](research/DOT_BOUNDED_LEAKAGE_COORDINATE_2026_12_25.md)
