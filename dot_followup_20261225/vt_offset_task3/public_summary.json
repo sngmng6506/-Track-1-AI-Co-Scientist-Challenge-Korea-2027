@@ -1,0 +1,588 @@
+{
+  "scope": "Task3 offset RBF exploratory reused TRAIN eight folds; no hidden test, new MC or adoption",
+  "fingerprint": {
+    "B": {
+      "pooled": 0.0,
+      "per_polarity": 0.0,
+      "variance_SD": 0.0,
+      "AVT": 0.0
+    },
+    "B_RBF": {
+      "pooled": 0.0,
+      "per_polarity": 0.0,
+      "variance_SD": 0.0,
+      "AVT": 0.0
+    }
+  },
+  "source_sha256": "494c3474eb6477c306d1d22fbd9d178a18535d8cf26b59604c76146c4f172b1e",
+  "lock_sha256": "6562e2551a6a3af6e6c1097e0676a3a4535acf99af7073ea36eb48c59a3125d9",
+  "per_polarity": [
+    {
+      "pol": "n",
+      "method": "B",
+      "Vtsat_pinball": 0.0027046346573544383,
+      "Vtsat_pinball_low": 0.00271660428869257,
+      "Vtsat_pinball_high": 0.0026926650260163066,
+      "Vtsat_coverage": 0.89875,
+      "Vtsat_miss_low": 0.04875,
+      "Vtsat_miss_high": 0.052500000000000005,
+      "Vtsat_mean_abs_err": 0.003192225082628137,
+      "Vtsat_width": 0.086232257478213,
+      "log10_Ion_pinball": 0.0034345449708031496,
+      "log10_Ion_pinball_low": 0.0035862528845425137,
+      "log10_Ion_pinball_high": 0.0032828370570637854,
+      "log10_Ion_coverage": 0.900625,
+      "log10_Ion_miss_low": 0.058437499999999996,
+      "log10_Ion_miss_high": 0.0409375,
+      "log10_Ion_mean_abs_err": 0.004371201118016121,
+      "log10_Ion_width": 0.10933041159175338,
+      "rectangle_coverage": 0.859375,
+      "rectangle_expected": 0.8619674113392165,
+      "rectangle_gap_signed": -0.002592411339216519,
+      "ellipse_coverage": 0.9021874999999999,
+      "rho": -0.8864450528753938
+    },
+    {
+      "pol": "n",
+      "method": "B_RBF",
+      "Vtsat_pinball": 0.0027053967755213855,
+      "Vtsat_pinball_low": 0.0027179636202870902,
+      "Vtsat_pinball_high": 0.0026928299307556807,
+      "Vtsat_coverage": 0.898125,
+      "Vtsat_miss_low": 0.0490625,
+      "Vtsat_miss_high": 0.0528125,
+      "Vtsat_mean_abs_err": 0.0031983736269009175,
+      "Vtsat_width": 0.08622759638594776,
+      "log10_Ion_pinball": 0.0034348954666743323,
+      "log10_Ion_pinball_low": 0.0035865174817533542,
+      "log10_Ion_pinball_high": 0.0032832734515953095,
+      "log10_Ion_coverage": 0.8996875,
+      "log10_Ion_miss_low": 0.059375,
+      "log10_Ion_miss_high": 0.0409375,
+      "log10_Ion_mean_abs_err": 0.004369148518685745,
+      "log10_Ion_width": 0.1093451562631423,
+      "rectangle_coverage": 0.8584375,
+      "rectangle_expected": 0.8619702968388653,
+      "rectangle_gap_signed": -0.003532796838865368,
+      "ellipse_coverage": 0.9021874999999999,
+      "rho": -0.8864397512465239
+    },
+    {
+      "pol": "n",
+      "method": "offset_RBF",
+      "Vtsat_pinball": 0.0027055506008439724,
+      "Vtsat_pinball_low": 0.0027174876759222238,
+      "Vtsat_pinball_high": 0.002693613525765721,
+      "Vtsat_coverage": 0.8990625,
+      "Vtsat_miss_low": 0.048125,
+      "Vtsat_miss_high": 0.0528125,
+      "Vtsat_mean_abs_err": 0.0031748720932154063,
+      "Vtsat_width": 0.08624099372548556,
+      "log10_Ion_pinball": 0.0034350228154035045,
+      "log10_Ion_pinball_low": 0.003587134764406459,
+      "log10_Ion_pinball_high": 0.00328291086640055,
+      "log10_Ion_coverage": 0.899375,
+      "log10_Ion_miss_low": 0.0590625,
+      "log10_Ion_miss_high": 0.0415625,
+      "log10_Ion_mean_abs_err": 0.004382746237265245,
+      "log10_Ion_width": 0.10936541038352207,
+      "rectangle_coverage": 0.8590625,
+      "rectangle_expected": 0.8619784249023024,
+      "rectangle_gap_signed": -0.0029159249023023234,
+      "ellipse_coverage": 0.9025000000000001,
+      "rho": -0.8864783279513956
+    },
+    {
+      "pol": "p",
+      "method": "B",
+      "Vtsat_pinball": 0.0029373951166615907,
+      "Vtsat_pinball_low": 0.002990136202809601,
+      "Vtsat_pinball_high": 0.00288465403051358,
+      "Vtsat_coverage": 0.900625,
+      "Vtsat_miss_low": 0.053437500000000006,
+      "Vtsat_miss_high": 0.045937500000000006,
+      "Vtsat_mean_abs_err": 0.003308330319453735,
+      "Vtsat_width": 0.09214406681734323,
+      "log10_Ion_pinball": 0.003615116312764563,
+      "log10_Ion_pinball_low": 0.003772056688528405,
+      "log10_Ion_pinball_high": 0.0034581759370007218,
+      "log10_Ion_coverage": 0.896875,
+      "log10_Ion_miss_low": 0.061250000000000006,
+      "log10_Ion_miss_high": 0.041875,
+      "log10_Ion_mean_abs_err": 0.00380274219296039,
+      "log10_Ion_width": 0.1128912537549106,
+      "rectangle_coverage": 0.8637499999999999,
+      "rectangle_expected": 0.8634361698711434,
+      "rectangle_gap_signed": 0.00031383012885660146,
+      "ellipse_coverage": 0.8925000000000001,
+      "rho": -0.8959886715998089
+    },
+    {
+      "pol": "p",
+      "method": "B_RBF",
+      "Vtsat_pinball": 0.0029371244245900863,
+      "Vtsat_pinball_low": 0.002989664030725087,
+      "Vtsat_pinball_high": 0.0028845848184550858,
+      "Vtsat_coverage": 0.9009375000000001,
+      "Vtsat_miss_low": 0.0528125,
+      "Vtsat_miss_high": 0.04625,
+      "Vtsat_mean_abs_err": 0.003283850521180193,
+      "Vtsat_width": 0.09213002635989365,
+      "log10_Ion_pinball": 0.0036145587828565243,
+      "log10_Ion_pinball_low": 0.003771049358943719,
+      "log10_Ion_pinball_high": 0.00345806820676933,
+      "log10_Ion_coverage": 0.89625,
+      "log10_Ion_miss_low": 0.0615625,
+      "log10_Ion_miss_high": 0.0421875,
+      "log10_Ion_mean_abs_err": 0.003774416833033972,
+      "log10_Ion_width": 0.11287342971286425,
+      "rectangle_coverage": 0.8637499999999999,
+      "rectangle_expected": 0.8634191455445004,
+      "rectangle_gap_signed": 0.00033085445549959903,
+      "ellipse_coverage": 0.8925000000000001,
+      "rho": -0.8958822899573174
+    },
+    {
+      "pol": "p",
+      "method": "offset_RBF",
+      "Vtsat_pinball": 0.0029364696517028754,
+      "Vtsat_pinball_low": 0.0029883114297873208,
+      "Vtsat_pinball_high": 0.0028846278736184305,
+      "Vtsat_coverage": 0.9018750000000001,
+      "Vtsat_miss_low": 0.0521875,
+      "Vtsat_miss_high": 0.045937500000000006,
+      "Vtsat_mean_abs_err": 0.0032677299444274334,
+      "Vtsat_width": 0.09214853496184935,
+      "log10_Ion_pinball": 0.003613907312839998,
+      "log10_Ion_pinball_low": 0.0037704583220343154,
+      "log10_Ion_pinball_high": 0.003457356303645681,
+      "log10_Ion_coverage": 0.8965624999999999,
+      "log10_Ion_miss_low": 0.061250000000000006,
+      "log10_Ion_miss_high": 0.0421875,
+      "log10_Ion_mean_abs_err": 0.0037739656791751066,
+      "log10_Ion_width": 0.11288126380629393,
+      "rectangle_coverage": 0.8643750000000001,
+      "rectangle_expected": 0.863414175596849,
+      "rectangle_gap_signed": 0.000960824403151056,
+      "ellipse_coverage": 0.8934374999999999,
+      "rho": -0.8958487887546163
+    }
+  ],
+  "pooled": {
+    "B": {
+      "Vtsat_pinball": 0.0028210148870080145,
+      "Vtsat_pinball_low": 0.0028533702457510858,
+      "Vtsat_pinball_high": 0.0027886595282649433,
+      "Vtsat_coverage": 0.8996875,
+      "Vtsat_miss_low": 0.05109375000000001,
+      "Vtsat_miss_high": 0.04921875,
+      "Vtsat_mean_abs_err": 0.0032502777010409364,
+      "Vtsat_width": 0.08918816214777811,
+      "log10_Ion_pinball": 0.003524830641783856,
+      "log10_Ion_pinball_low": 0.0036791547865354596,
+      "log10_Ion_pinball_high": 0.003370506497032253,
+      "log10_Ion_coverage": 0.89875,
+      "log10_Ion_miss_low": 0.059843749999999994,
+      "log10_Ion_miss_high": 0.04140625,
+      "log10_Ion_mean_abs_err": 0.004086971655488256,
+      "log10_Ion_width": 0.111110832673332,
+      "rectangle_coverage": 0.8615625,
+      "rectangle_expected": 0.8627017906051799,
+      "rectangle_gap_signed": -0.0011392906051799587,
+      "ellipse_coverage": 0.8973437499999999,
+      "rho": -0.8912168622376013
+    },
+    "B_RBF": {
+      "Vtsat_pinball": 0.002821260600055736,
+      "Vtsat_pinball_low": 0.0028538138255060886,
+      "Vtsat_pinball_high": 0.0027887073746053832,
+      "Vtsat_coverage": 0.8995312500000001,
+      "Vtsat_miss_low": 0.050937500000000004,
+      "Vtsat_miss_high": 0.04953125,
+      "Vtsat_mean_abs_err": 0.003241112074040555,
+      "Vtsat_width": 0.0891788113729207,
+      "log10_Ion_pinball": 0.003524727124765428,
+      "log10_Ion_pinball_low": 0.0036787834203485365,
+      "log10_Ion_pinball_high": 0.00337067082918232,
+      "log10_Ion_coverage": 0.8979687500000001,
+      "log10_Ion_miss_low": 0.06046875,
+      "log10_Ion_miss_high": 0.0415625,
+      "log10_Ion_mean_abs_err": 0.004071782675859859,
+      "log10_Ion_width": 0.11110929298800327,
+      "rectangle_coverage": 0.86109375,
+      "rectangle_expected": 0.8626947211916829,
+      "rectangle_gap_signed": -0.0016009711916828845,
+      "ellipse_coverage": 0.8973437499999999,
+      "rho": -0.8911610206019207
+    },
+    "offset_RBF": {
+      "Vtsat_pinball": 0.002821010126273424,
+      "Vtsat_pinball_low": 0.0028528995528547723,
+      "Vtsat_pinball_high": 0.002789120699692076,
+      "Vtsat_coverage": 0.9004687499999999,
+      "Vtsat_miss_low": 0.05015625,
+      "Vtsat_miss_high": 0.049375,
+      "Vtsat_mean_abs_err": 0.0032213010188214194,
+      "Vtsat_width": 0.08919476434366747,
+      "log10_Ion_pinball": 0.0035244650641217514,
+      "log10_Ion_pinball_low": 0.0036787965432203877,
+      "log10_Ion_pinball_high": 0.0033701335850231154,
+      "log10_Ion_coverage": 0.8979687500000001,
+      "log10_Ion_miss_low": 0.06015625,
+      "log10_Ion_miss_high": 0.041875,
+      "log10_Ion_mean_abs_err": 0.004078355958220176,
+      "log10_Ion_width": 0.111123337094908,
+      "rectangle_coverage": 0.86171875,
+      "rectangle_expected": 0.8626963002495757,
+      "rectangle_gap_signed": -0.0009775502495756338,
+      "ellipse_coverage": 0.8979687500000001,
+      "rho": -0.8911635583530059
+    }
+  },
+  "variance_SD_pooled": {
+    "B": {
+      "MARE": 0.09293860188769872,
+      "RMSE_mV": 3.049799599267131
+    },
+    "B_RBF": {
+      "MARE": 0.09285974296434762,
+      "RMSE_mV": 3.0449174126363796
+    },
+    "offset_RBF": {
+      "MARE": 0.09298186904787947,
+      "RMSE_mV": 3.0453385042031225
+    }
+  },
+  "variance_logIon_SD_pooled": {
+    "B": {
+      "MARE": 0.09494918747937753,
+      "RMSE_decade": 0.0038981959112601556
+    },
+    "B_RBF": {
+      "MARE": 0.09508297379144216,
+      "RMSE_decade": 0.003902737716049942
+    },
+    "offset_RBF": {
+      "MARE": 0.09502353452352731,
+      "RMSE_decade": 0.0039037677514255358
+    }
+  },
+  "variance_SD_per_polarity": [
+    {
+      "pol": "n",
+      "method": "B",
+      "MARE": 0.09451722185892514,
+      "RMSE_mV": 2.9112062204763203,
+      "logIon_MARE": 0.09822762317810763,
+      "logIon_RMSE_decade": 0.003894197595507521
+    },
+    {
+      "pol": "n",
+      "method": "B_RBF",
+      "MARE": 0.09459109455640098,
+      "RMSE_mV": 2.9074802641116895,
+      "logIon_MARE": 0.09844662531521241,
+      "logIon_RMSE_decade": 0.0039024587335974507
+    },
+    {
+      "pol": "n",
+      "method": "offset_RBF",
+      "MARE": 0.09497278343474998,
+      "RMSE_mV": 2.911564107183971,
+      "logIon_MARE": 0.09831845866452396,
+      "logIon_RMSE_decade": 0.0039039944846403834
+    },
+    {
+      "pol": "p",
+      "method": "B",
+      "MARE": 0.09135998191647228,
+      "RMSE_mV": 3.1823628852222186,
+      "logIon_MARE": 0.09167075178064744,
+      "logIon_RMSE_decade": 0.00390219013020563
+    },
+    {
+      "pol": "p",
+      "method": "B_RBF",
+      "MARE": 0.09112839137229425,
+      "RMSE_mV": 3.176413482743307,
+      "logIon_MARE": 0.09171932226767192,
+      "logIon_RMSE_decade": 0.003903016678561138
+    },
+    {
+      "pol": "p",
+      "method": "offset_RBF",
+      "MARE": 0.09099095466100897,
+      "RMSE_mV": 3.1734787946545713,
+      "logIon_MARE": 0.09172861038253066,
+      "logIon_RMSE_decade": 0.0039035410050411203
+    }
+  ],
+  "bootstrap_pooled_paired": {
+    "B": {
+      "Vtsat_pinball": {
+        "delta_mean": -4.760734590312436e-09,
+        "lo": -1.273147318182867e-06,
+        "hi": 1.2429235163780553e-06
+      },
+      "Vtsat_pinball_low": {
+        "delta_mean": -4.706928963132132e-07,
+        "lo": -2.6079952063258447e-06,
+        "hi": 1.534790642585233e-06
+      },
+      "Vtsat_pinball_high": {
+        "delta_mean": 4.6117142713263036e-07,
+        "lo": -8.546645677205045e-07,
+        "hi": 1.8438444575797206e-06
+      },
+      "Vtsat_coverage": {
+        "delta_mean": 0.0007812499999999993,
+        "lo": -0.0003125000000000003,
+        "hi": 0.002031249999999999
+      },
+      "Vtsat_miss_low": {
+        "delta_mean": -0.0009375000000000002,
+        "lo": -0.00203125,
+        "hi": -0.00015625
+      },
+      "Vtsat_miss_high": {
+        "delta_mean": 0.00015625000000000006,
+        "lo": -0.00031250000000000006,
+        "hi": 0.0006250000000000002
+      },
+      "Vtsat_mean_abs_err": {
+        "delta_mean": -2.8976682219516385e-05,
+        "lo": -7.757168160117588e-05,
+        "hi": 1.6592531141694245e-05
+      },
+      "Vtsat_width": {
+        "delta_mean": 6.602195889350657e-06,
+        "lo": -5.080038291985793e-05,
+        "hi": 6.01650852179078e-05
+      },
+      "log10_Ion_pinball": {
+        "delta_mean": -3.6557766210516524e-07,
+        "lo": -1.5448732186406759e-06,
+        "hi": 8.31858233464573e-07
+      },
+      "log10_Ion_pinball_low": {
+        "delta_mean": -3.582433150723711e-07,
+        "lo": -2.168017975459058e-06,
+        "hi": 1.560978632688424e-06
+      },
+      "log10_Ion_pinball_high": {
+        "delta_mean": -3.729120091380353e-07,
+        "lo": -1.7925188484048614e-06,
+        "hi": 1.031012655235639e-06
+      },
+      "log10_Ion_coverage": {
+        "delta_mean": -0.00078125,
+        "lo": -0.0017187500000000002,
+        "hi": 0.00015624999999999737
+      },
+      "log10_Ion_miss_low": {
+        "delta_mean": 0.0003125,
+        "lo": -0.00031249999999999984,
+        "hi": 0.0009375
+      },
+      "log10_Ion_miss_high": {
+        "delta_mean": 0.0004687499999999999,
+        "lo": -0.00015625000000000006,
+        "hi": 0.0012499999999999998
+      },
+      "log10_Ion_mean_abs_err": {
+        "delta_mean": -8.615697268080091e-06,
+        "lo": -5.367432843967297e-05,
+        "hi": 3.465455382734209e-05
+      },
+      "log10_Ion_width": {
+        "delta_mean": 1.2504421576015404e-05,
+        "lo": -4.154999195081095e-05,
+        "hi": 7.162706650748882e-05
+      },
+      "rectangle_coverage": {
+        "delta_mean": 0.00015625000000000014,
+        "lo": -0.0007812500000000007,
+        "hi": 0.001093750000000001
+      },
+      "rectangle_expected": {
+        "delta_mean": -5.4903556043248146e-06,
+        "lo": -3.091997864545547e-05,
+        "hi": 1.83488291036611e-05
+      },
+      "rectangle_gap_signed": {
+        "delta_mean": 0.00016174035560432496,
+        "lo": -0.0007659413870544885,
+        "hi": 0.001095913892378756
+      },
+      "ellipse_coverage": {
+        "delta_mean": 0.0006250000000000012,
+        "lo": -0.00015624999999999876,
+        "hi": 0.001562500000000002
+      },
+      "rho": {
+        "delta_mean": 5.3303884595412573e-05,
+        "lo": -9.94055134245447e-05,
+        "hi": 0.00021914939945425884
+      }
+    },
+    "B_RBF": {
+      "Vtsat_pinball": {
+        "delta_mean": -2.504737823118291e-07,
+        "lo": -1.3248646482678931e-06,
+        "hi": 7.557148541755965e-07
+      },
+      "Vtsat_pinball_low": {
+        "delta_mean": -9.142726513162552e-07,
+        "lo": -2.758956213704494e-06,
+        "hi": 7.930081160218171e-07
+      },
+      "Vtsat_pinball_high": {
+        "delta_mean": 4.133250866926024e-07,
+        "lo": -4.301264819157066e-07,
+        "hi": 1.3075528138988883e-06
+      },
+      "Vtsat_coverage": {
+        "delta_mean": 0.0009375000000000002,
+        "lo": 0.00015625000000000014,
+        "hi": 0.0018750000000000017
+      },
+      "Vtsat_miss_low": {
+        "delta_mean": -0.0007812500000000002,
+        "lo": -0.0017187500000000002,
+        "hi": -0.00015625
+      },
+      "Vtsat_miss_high": {
+        "delta_mean": -0.00015625,
+        "lo": -0.0004687500000000001,
+        "hi": 0.0
+      },
+      "Vtsat_mean_abs_err": {
+        "delta_mean": -1.9811055219135475e-05,
+        "lo": -5.615037836448943e-05,
+        "hi": 1.3519058543064789e-05
+      },
+      "Vtsat_width": {
+        "delta_mean": 1.5952970746755704e-05,
+        "lo": -2.0774271857221913e-05,
+        "hi": 5.541339787131976e-05
+      },
+      "log10_Ion_pinball": {
+        "delta_mean": -2.620606436769832e-07,
+        "lo": -1.0337440942931734e-06,
+        "hi": 5.05173531111868e-07
+      },
+      "log10_Ion_pinball_low": {
+        "delta_mean": 1.3122871850634941e-08,
+        "lo": -9.898466564140863e-07,
+        "hi": 1.0028046998488157e-06
+      },
+      "log10_Ion_pinball_high": {
+        "delta_mean": -5.372441592046311e-07,
+        "lo": -1.641450094751023e-06,
+        "hi": 5.030520473989071e-07
+      },
+      "log10_Ion_coverage": {
+        "delta_mean": 0.0,
+        "lo": -0.0006250000000000006,
+        "hi": 0.0006250000000000006
+      },
+      "log10_Ion_miss_low": {
+        "delta_mean": -0.0003125,
+        "lo": -0.00078125,
+        "hi": 0.0
+      },
+      "log10_Ion_miss_high": {
+        "delta_mean": 0.00031249999999999995,
+        "lo": 0.0,
+        "hi": 0.00078125
+      },
+      "log10_Ion_mean_abs_err": {
+        "delta_mean": 6.573282360317068e-06,
+        "lo": -1.900532043772128e-05,
+        "hi": 3.2986739279947425e-05
+      },
+      "log10_Ion_width": {
+        "delta_mean": 1.4044106904734146e-05,
+        "lo": -1.4628754935467731e-05,
+        "hi": 4.386611533895216e-05
+      },
+      "rectangle_coverage": {
+        "delta_mean": 0.0006250000000000006,
+        "lo": -0.00015625000000000014,
+        "hi": 0.0015625000000000014
+      },
+      "rectangle_expected": {
+        "delta_mean": 1.5790578927497855e-06,
+        "lo": -1.359887352268392e-05,
+        "hi": 1.7105569792343133e-05
+      },
+      "rectangle_gap_signed": {
+        "delta_mean": 0.0006234209421072508,
+        "lo": -0.00015023341235471748,
+        "hi": 0.0015578132702395394
+      },
+      "ellipse_coverage": {
+        "delta_mean": 0.0006250000000000006,
+        "lo": -0.00015625000000000014,
+        "hi": 0.0015625000000000014
+      },
+      "rho": {
+        "delta_mean": -2.537751085242984e-06,
+        "lo": -0.00010200022546781571,
+        "hi": 9.847427644202439e-05
+      }
+    }
+  },
+  "gates": {
+    "B": {
+      "checks": {
+        "pooled_Vtsat_pinball": false,
+        "n_Vtsat_pinball": true,
+        "n_Vtsat_coverage": true,
+        "p_Vtsat_pinball": true,
+        "p_Vtsat_coverage": true,
+        "pooled_log10_Ion_pinball": false,
+        "n_log10_Ion_pinball": true,
+        "n_log10_Ion_coverage": true,
+        "p_log10_Ion_pinball": true,
+        "p_log10_Ion_coverage": true,
+        "n_rectangle": true,
+        "n_SD_MARE": true,
+        "n_SD_RMSE": true,
+        "p_rectangle": true,
+        "p_SD_MARE": true,
+        "p_SD_RMSE": true,
+        "pooled_SD_MARE": false,
+        "pooled_SD_RMSE": true
+      },
+      "pass_count": 15,
+      "total": 18,
+      "superiority": false
+    },
+    "B_RBF": {
+      "checks": {
+        "pooled_Vtsat_pinball": false,
+        "n_Vtsat_pinball": true,
+        "n_Vtsat_coverage": true,
+        "p_Vtsat_pinball": true,
+        "p_Vtsat_coverage": true,
+        "pooled_log10_Ion_pinball": false,
+        "n_log10_Ion_pinball": true,
+        "n_log10_Ion_coverage": true,
+        "p_log10_Ion_pinball": true,
+        "p_log10_Ion_coverage": true,
+        "n_rectangle": true,
+        "n_SD_MARE": true,
+        "n_SD_RMSE": true,
+        "p_rectangle": true,
+        "p_SD_MARE": true,
+        "p_SD_RMSE": true,
+        "pooled_SD_MARE": false,
+        "pooled_SD_RMSE": false
+      },
+      "pass_count": 14,
+      "total": 18,
+      "superiority": false
+    }
+  }
+}

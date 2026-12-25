@@ -1,0 +1,107 @@
+{
+  "scope": "Fixed Task2, each arm iso-matched to own predicted reference; participant surrogate only; no actual circuit oracle/hidden score/adoption/new MC.",
+  "models": {
+    "B": {
+      "numerical_pass": 7,
+      "nominal_range_pass": 6,
+      "max_abs_self_leak_pct": 9.725553695716371e-12,
+      "max_abs_bisection_delta_pp": 1.8924724308508468e-07,
+      "outside_nominal": [
+        {
+          "knob": "Tsh",
+          "out_of_nominal_V": 5.688078839938271e-05,
+          "endpoint_leak_pct": 0.18302776543963617
+        }
+      ],
+      "engineering_gate": "PASS",
+      "nominal_range_gate": "HOLD",
+      "max_grid_log_leak_diff": -0.14795155540949878,
+      "Tsh_upper_edge": {
+        "root_minus_upper_V": 5.688078839938271e-05,
+        "endpoint_leak_pct": 0.18302776543963617,
+        "within_nominal": false
+      }
+    },
+    "B_RBF": {
+      "numerical_pass": 7,
+      "nominal_range_pass": 6,
+      "max_abs_self_leak_pct": 1.5498713423767185e-11,
+      "max_abs_bisection_delta_pp": 1.9520786796865966e-07,
+      "outside_nominal": [
+        {
+          "knob": "Tsh",
+          "out_of_nominal_V": 0.00010370629974076895,
+          "endpoint_leak_pct": 0.33228396018554207
+        }
+      ],
+      "engineering_gate": "PASS",
+      "nominal_range_gate": "HOLD",
+      "max_grid_log_leak_diff": -0.1490720185843344,
+      "Tsh_upper_edge": {
+        "root_minus_upper_V": 0.00010370629974076895,
+        "endpoint_leak_pct": 0.33228396018554207,
+        "within_nominal": false
+      }
+    },
+    "offset_RBF": {
+      "numerical_pass": 7,
+      "nominal_range_pass": 6,
+      "max_abs_self_leak_pct": 7.993605777301127e-13,
+      "max_abs_bisection_delta_pp": 1.464584523074714e-07,
+      "outside_nominal": [
+        {
+          "knob": "Tsh",
+          "out_of_nominal_V": 5.65399099000663e-05,
+          "endpoint_leak_pct": 0.1821118862737281
+        }
+      ],
+      "engineering_gate": "PASS",
+      "nominal_range_gate": "HOLD",
+      "max_grid_log_leak_diff": -0.13203129580843154,
+      "Tsh_upper_edge": {
+        "root_minus_upper_V": 5.65399099000663e-05,
+        "endpoint_leak_pct": 0.1821118862737281,
+        "within_nominal": false
+      }
+    }
+  },
+  "comparison_offset_vs_baselines": {
+    "B": {
+      "mean_abs_delay_pp": 0.0021715818608198617,
+      "max_abs_delay_pp": 0.004273703421941999,
+      "rank_matches": 7,
+      "sign_matches": 7,
+      "raw_n_Ioff_sign_matches": 7,
+      "mean_abs_root_shift_V": 2.419815231025873e-05,
+      "max_abs_root_shift_V": 6.743971526301795e-05
+    },
+    "B_RBF": {
+      "mean_abs_delay_pp": 0.0014065812393318897,
+      "max_abs_delay_pp": 0.0028851383245376283,
+      "rank_matches": 7,
+      "sign_matches": 7,
+      "raw_n_Ioff_sign_matches": 6,
+      "mean_abs_root_shift_V": 2.7030477977307843e-05,
+      "max_abs_root_shift_V": 4.716638984070265e-05
+    }
+  },
+  "previous_baseline_fingerprint_max_abs": {
+    "B": 5.995204332975845e-13,
+    "B_RBF": 0.0
+  },
+  "previous_B_RBF_vs_B_replay": {
+    "mean_abs_delay_pp": 0.0022286575315063777,
+    "max_abs_delay_pp": 0.005204462619734507,
+    "rank_matches": 7,
+    "sign_matches": 7,
+    "raw_n_Ioff_sign_matches": 6
+  },
+  "source_sha256": {
+    "task2_vt_offset/task2_offset_replay.py": "292f6ca1937346cd3f44e9b863ac10eceeb89bf781d15b1b1f546a930f2d567e",
+    "task2_vt_offset/LOCK.md": "a80a964662758b87f96f18fdaa4943c0cb6c3d9df1609f3d4f4956192b25e95c",
+    "task2_vt_offset/baseline_fingerprint.json": "c1efed53cf9b5ec2e2f196a98505e406974ae4f22ad58ec6307da27bdea77d14",
+    "delivery/task2_iso_replay.py": "ee3843a8cfb0d590ba2ac9814bd45cbe03ed743fbd4780bfde45396441b7bad9",
+    "latent_kernel/task2_hybrid_replay.py": "f69eb3231cb92179cfe64c608a4f48bfadfbfd1e99e7d50af44b4879b3eb2da8",
+    "task1_vt_offset/offset_circuit_model.py": "478c30fb28ede2dcfcc93d97f6eb853c45fe67b2a82641240f9ab85be3ee20d0"
+  }
+}

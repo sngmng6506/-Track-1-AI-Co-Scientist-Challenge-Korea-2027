@@ -1,0 +1,20 @@
+{
+  "n": {
+    "rows": 1200,
+    "exact_equal_count": 0,
+    "extracted_Vt0_sd_V": 0.07863188167650405,
+    "offset_sd_V": 0.027206052709534242,
+    "descriptive_linear_slope": 1.008156147034396,
+    "mean_offset_V": -0.12324243563194445,
+    "centered_unit_slope_variance_explained": 0.8802890897207166
+  },
+  "p": {
+    "rows": 1200,
+    "exact_equal_count": 0,
+    "extracted_Vt0_sd_V": 0.07753054532317794,
+    "offset_sd_V": 0.0270507994156477,
+    "descriptive_linear_slope": 1.0032538331595482,
+    "mean_offset_V": -0.12311570168055555,
+    "centered_unit_slope_variance_explained": 0.8782652604759812
+  }
+}

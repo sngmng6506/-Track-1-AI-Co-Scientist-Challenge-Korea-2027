@@ -44,3 +44,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [WAC 의사결정 검증·구성량 및 모델 합의 분석](research/DOT_WAC_DECISION_VALIDATION_2026_12_26.md): 합산 CP·단순 기전/분리형 depth 모델 gate 미통과, Ieff가 noisy-CP 지연 proxy 오차 지배. 53쌍에서 Ion-only 33/53, full 51/53, restricted 50/53; 대체 reference에서 full 51/restricted 48. 두 모델 합의 조건부 49/50, material proxy loss 0, 3 보류(실제 안전·최적성 보증 아님). 실제 목표 개선은 미확인, R4 유지 및 동일 proxy 탐색 종료. 정확 R4/R11·독립 paired FO3 관측·과거 MC 확보가 다음 실질 관문.
+
+
+[일함수 기준 문턱전압 잔차 모델 및 전체 검증](research/DOT_THRESHOLD_OFFSET_2026_12_26.md): 입력 Vth0를 기준으로 추출 Vt0 잔차(전압)를 학습. 2400 OOF offset_RBF I–V 64–76%, C–V 60%, Ioff p95 81% 기존 B_RBF 대비 개선, 80/80; 26 개발뷰 254/260, spacer 80/80. 실제 제공 곡선에서 가장 강한 명목 후보, 공식 점수/회로 safety 미입증. 고정 회로 raw/stress 판단 유지, exact 대비 6.5–7.5배 가속; Task2/3/5 실질 개선 없음, WAC Ioff 추가 개선이나 FO3 미확인. R11/R19/R4 유지, 별도 동결 대안 비공개 보존.

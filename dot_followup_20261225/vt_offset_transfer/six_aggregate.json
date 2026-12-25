@@ -1,0 +1,79 @@
+{
+  "scope": "fixed six prior geometry, model-conditional risk only; no new candidates or actual MC",
+  "status": "COMPLETE",
+  "summary": {
+    "B_RBF": {
+      "speed_pass": 5,
+      "support_pass": 6,
+      "risk": {
+        "raw": {
+          "pass_by_resolution": [
+            1,
+            1
+          ],
+          "both_pass": 1,
+          "both_pass_speed_support": 1,
+          "minimum_q4096": 0.005080197800688864,
+          "maximum_q4096": 0.015898995295784733
+        },
+        "stressed": {
+          "pass_by_resolution": [
+            0,
+            0
+          ],
+          "both_pass": 0,
+          "both_pass_speed_support": 0,
+          "minimum_q4096": 0.01164547299880602,
+          "maximum_q4096": 0.030021739934709246
+        }
+      }
+    },
+    "offset": {
+      "speed_pass": 5,
+      "support_pass": 6,
+      "risk": {
+        "raw": {
+          "pass_by_resolution": [
+            1,
+            1
+          ],
+          "both_pass": 1,
+          "both_pass_speed_support": 1,
+          "minimum_q4096": 0.0050910341787313955,
+          "maximum_q4096": 0.01569737333317459
+        },
+        "stressed": {
+          "pass_by_resolution": [
+            0,
+            0
+          ],
+          "both_pass": 0,
+          "both_pass_speed_support": 0,
+          "minimum_q4096": 0.011692143194237236,
+          "maximum_q4096": 0.029755215891887177
+        }
+      }
+    }
+  },
+  "paired_delay": {
+    "lower_count": 3,
+    "mean_delta_ps": 0.001097300445156139,
+    "max_abs_delta_ps": 0.004642649264484433
+  },
+  "paired_risk": {
+    "raw": {
+      "lower_q4096": 2,
+      "mean_q4096_delta": -4.233035779237689e-07,
+      "max_q4096_abs_delta": 0.00020162196261014342
+    },
+    "stressed": {
+      "lower_q4096": 1,
+      "mean_q4096_delta": 3.345697537691089e-05,
+      "max_q4096_abs_delta": 0.00026652404282206943
+    }
+  },
+  "wall_seconds_excluding_fit": {
+    "B_RBF": 13.486760992999962,
+    "offset": 2.056965898000044
+  }
+}

@@ -1,0 +1,13 @@
+# Work-function anchored Vt0 residual replay (2026-12-26)
+Independent exact replay and frozen extension, no new hyperparameter tuning/promotion.
+
+Input/target distinction is explicit: supplied kit README identifies Vth0 as the design work-function knob in .25–.50 V. compact.py DEV_KEYS includes Vth0; Vt0 is a distinct extracted compact threshold at Vds=0, CP_KEYS includes Vt0, and extract computes Vtlin/Vtsat. Recover Vt0 from TRAIN observed curve/extraction labels, form residual Vt0−Vth0 in volts, fit ridge and fixed KRR; predict held Vt0 from design Vth0 plus residual. The independent replay passes ONLY the eight GEO columns in the held prediction frame, separate from held outcomes used after prediction. Thus held extracted parameter, Ioff, curves, etc are inaccessible to fit and forward. Every original10 baseline and new-arm metric/gate has exact maximum absolute difference 0 versus archived root outputs. All 26 cells complete, group additions 0, disjoint exact geometry/IDs, 4,930 held memberships (overlapping prior TRAIN views, not independent samples), unchanged CP six coordinates, zero observed physical curve violations.
+
+| Panel | B_RBF→offset_RBF composite | p95 log Ioff | continuum false-selection mass | continuum missed feasible mass | unchanged gate count vs B_RBF |
+|---|---:|---:|---:|---:|---:|
+| original10 | .01332426→.00230865 | .01595126→.00129737 | .004770247→.000844739 | .000020936→.000021716 | 95/100 |
+| Lg×Tis 8 | .00835582→.00281775 | .00827579→.00143967 | .004972507→.000797540 | 0→.000044080 | 79/80 |
+| ksp/Tsp 8 | .00942910→.00452195 | .00653258→.00135387 | .006513778→.000839576 | 0→0 | 80/80 |
+Each metric above equal-view aggregate (continuum regret conditioned as in baseline). Offset_RBF safe-optimal .82794→.83097 original10, .96945→.97029 corner8, .98264→.99729 spacer8. All pass counts also identical against B. 254/260 gates, 22/26 full cells; failure n_joint missed mass, n/p lowVth p95 optimism and false-selection mass, n_lowLg_lowTis missed mass. Evidence of strong novel parameterization within this kit, still no all-gate pass or independent hidden test / circuit merit. Do not promote automatically. No performance guarantee or physical universality.
+
+A descriptive full-TRAIN check (not holdout validation): fixed unit-slope design-work-function anchor accounts for 88.03%/87.83% of centered reconstructed threshold variance (n/p); extracted threshold SD .07863/.07753 V drops to .02721/.02705 V for the additive offset. Descriptive linear slopes 1.00816/1.00325. Vt0 equals design Vth0 for zero rows in either polarity. This explains the usefulness of the parameterization within the supplied simulator table; these labels are not used to predict a held row. See anchor_descriptive.py and aggregate.

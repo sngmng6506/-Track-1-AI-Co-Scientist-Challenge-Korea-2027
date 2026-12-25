@@ -50,3 +50,5 @@
 - [WAC 깊이 경계·물리 기전 분리 검증](research/DOT_WAC_MECHANISM_TRANSFER_2026_12_26.md)
 
 - [WAC 의사결정 검증·구성량 및 모델 합의 분석](research/DOT_WAC_DECISION_VALIDATION_2026_12_26.md)
+
+- [일함수 기준 문턱전압 잔차 모델 및 전체 검증](research/DOT_THRESHOLD_OFFSET_2026_12_26.md)

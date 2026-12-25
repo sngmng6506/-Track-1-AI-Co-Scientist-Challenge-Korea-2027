@@ -1,0 +1,128 @@
+{
+  "scope": "Engineering-only private alternative artifact; no hidden labels, no official score or adoption.",
+  "source_sha256": "bcf6dbde69c5af70b82f2192c6c7b354d327ad516ce9cb13c4a2880663ada55b",
+  "train_parity": {
+    "n": {
+      "rows": 1200,
+      "checkpoint_arrays_exact": true,
+      "original_reload": {
+        "CP_bitwise_equal": true,
+        "curves_bitwise_equal": true,
+        "max_cp_relative": 0.0,
+        "max_log_abs": 0.0,
+        "max_positive_relative": 0.0
+      },
+      "physical_compatibility": {
+        "invalid": 0,
+        "negative_increment_rows": {
+          "IdVg_lowVd_decrease": 0,
+          "IdVg_highVd_decrease": 0,
+          "IdVd_halfVg_decrease": 0,
+          "IdVd_fullVg_decrease": 0,
+          "CggVg_decrease": 0,
+          "IdVg_crossVd_inverted": 0,
+          "IdVd_crossVg_inverted": 0
+        },
+        "same_bias_endpoint_gt_1e_8_rows": 0,
+        "same_bias_endpoint_max_abs_decades": 0.0
+      },
+      "post_nominal_variation_exact": true
+    },
+    "p": {
+      "rows": 1200,
+      "checkpoint_arrays_exact": true,
+      "original_reload": {
+        "CP_bitwise_equal": true,
+        "curves_bitwise_equal": true,
+        "max_cp_relative": 0.0,
+        "max_log_abs": 0.0,
+        "max_positive_relative": 0.0
+      },
+      "physical_compatibility": {
+        "invalid": 0,
+        "negative_increment_rows": {
+          "IdVg_lowVd_decrease": 0,
+          "IdVg_highVd_decrease": 0,
+          "IdVd_halfVg_decrease": 0,
+          "IdVd_fullVg_decrease": 0,
+          "CggVg_decrease": 0,
+          "IdVg_crossVd_inverted": 0,
+          "IdVd_crossVg_inverted": 0
+        },
+        "same_bias_endpoint_gt_1e_8_rows": 0,
+        "same_bias_endpoint_max_abs_decades": 0.0
+      },
+      "post_nominal_variation_exact": true
+    }
+  },
+  "task1": {
+    "shape": [
+      600,
+      70
+    ],
+    "sha256": "9556f80d3a2756e1de5455fcc82309a9c80f60e499c7588740d5351b3e8cdb8b",
+    "bytes": 852910,
+    "roundtrip_exact": true,
+    "polarity": {
+      "n": {
+        "rows": 300,
+        "numeric_fields": 68,
+        "all_finite": true,
+        "zero_drain_exact": true,
+        "positive_cp": true,
+        "original_reload": {
+          "CP_bitwise_equal": true,
+          "curves_bitwise_equal": true,
+          "max_cp_relative": 0.0,
+          "max_log_abs": 0.0,
+          "max_positive_relative": 0.0
+        }
+      },
+      "p": {
+        "rows": 300,
+        "numeric_fields": 68,
+        "all_finite": true,
+        "zero_drain_exact": true,
+        "positive_cp": true,
+        "original_reload": {
+          "CP_bitwise_equal": true,
+          "curves_bitwise_equal": true,
+          "max_cp_relative": 0.0,
+          "max_log_abs": 0.0,
+          "max_positive_relative": 0.0
+        }
+      }
+    },
+    "physical_compatibility": {
+      "invalid": 0,
+      "negative_increment_rows": {
+        "IdVg_lowVd_decrease": 0,
+        "IdVg_highVd_decrease": 0,
+        "IdVd_halfVg_decrease": 0,
+        "IdVd_fullVg_decrease": 0,
+        "CggVg_decrease": 0,
+        "IdVg_crossVd_inverted": 0,
+        "IdVd_crossVg_inverted": 0
+      },
+      "same_bias_endpoint_gt_1e_8_rows": 0,
+      "same_bias_endpoint_max_abs_decades": 0.0
+    }
+  },
+  "digests": {
+    "base_file_sha256": "3954db113282bc3d8a9efe9180c5f41ba5be08be8714d85e113a1c88b5fe453c",
+    "base_array_sha256": "5dd690fe5c17ea0bf669c97bb86e2c0305442e5a5e5438aa9fdfec368b27a221",
+    "base_bytes": 38303,
+    "offset_file_sha256": "f246730b46a61f44a0861ced3d8a84a933389e2bbd4b1f695570f152fda9a6c9",
+    "offset_array_sha256": "248e591efac4166e3f7bc8e2264effca985afe20296a2bb3ed56a27f6154dc66",
+    "offset_bytes": 173097
+  },
+  "fresh_export_seconds": 0.30994438499988064,
+  "extracted_package_export_seconds": 0.342476225999917,
+  "fresh_checkpoint_export_byte_exact": true,
+  "extracted_package_export_byte_exact": true,
+  "private_bundle_bytes": 637233,
+  "private_bundle_sha256": "b2d1799ec07eabd5073e0f1a0e5a36e3b669834dd4298df75d465de46a2b04e5",
+  "bundle_entries": 24,
+  "private_arrays_not_for_publication": true,
+  "export_only_no_train_or_mc_csv_reads": true
+}

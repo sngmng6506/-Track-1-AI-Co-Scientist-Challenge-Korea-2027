@@ -1,0 +1,95 @@
+{
+  "scope": "descriptive same supplied TRAIN data; post-hypothesis mechanism diagnostic, not prediction validation or true law",
+  "polarity": {
+    "n": {
+      "input_Vth0_volts": {
+        "mean": 0.37634813333333333,
+        "sd": 0.07318089870729398,
+        "q05_q95": [
+          0.26225025,
+          0.48892535
+        ]
+      },
+      "curve_recovered_Vt0_volts": {
+        "mean": 0.25310569770138885,
+        "sd": 0.07863188167650405,
+        "q05_q95": [
+          0.12992622666666667,
+          0.37772283749999996
+        ]
+      },
+      "provided_CP_Vt0_volts": {
+        "mean": 0.2530760265,
+        "sd": 0.07872766418337139,
+        "q05_q95": [
+          0.1289727,
+          0.37852185
+        ]
+      },
+      "curve_recovered_minus_input_volts": {
+        "mean": -0.12324243563194445,
+        "sd": 0.027206052709534242,
+        "q05_q95": [
+          -0.16956147500000002,
+          -0.07915189583333339
+        ]
+      },
+      "provided_CP_minus_input_volts": {
+        "mean": -0.12327210683333334,
+        "sd": 0.027356191654461945,
+        "q05_q95": [
+          -0.1699841,
+          -0.07848645000000004
+        ]
+      },
+      "correlation_input_recovered": 0.9382679303133782,
+      "geometry_adjusted_linear_slope": 0.9988553358357307,
+      "sd_offset_over_sd_recovered": 0.3459926448340822
+    },
+    "p": {
+      "input_Vth0_volts": {
+        "mean": 0.37586018666666665,
+        "sd": 0.07242310617079899,
+        "q05_q95": [
+          0.2607029,
+          0.48742409999999997
+        ]
+      },
+      "curve_recovered_Vt0_volts": {
+        "mean": 0.25274448498611113,
+        "sd": 0.07753054532317794,
+        "q05_q95": [
+          0.12859427875,
+          0.3733444083333333
+        ]
+      },
+      "provided_CP_Vt0_volts": {
+        "mean": 0.25277626416666665,
+        "sd": 0.07765074625822374,
+        "q05_q95": [
+          0.12840464999999998,
+          0.37421134999999994
+        ]
+      },
+      "curve_recovered_minus_input_volts": {
+        "mean": -0.12311570168055555,
+        "sd": 0.0270507994156477,
+        "q05_q95": [
+          -0.17060830625,
+          -0.08066331250000003
+        ]
+      },
+      "provided_CP_minus_input_volts": {
+        "mean": -0.1230839225,
+        "sd": 0.027188083362734376,
+        "q05_q95": [
+          -0.16979075,
+          -0.0804727
+        ]
+      },
+      "correlation_input_recovered": 0.9371630055264621,
+      "geometry_adjusted_linear_slope": 1.0007445407687354,
+      "sd_offset_over_sd_recovered": 0.34890505803731015
+    }
+  }
+}

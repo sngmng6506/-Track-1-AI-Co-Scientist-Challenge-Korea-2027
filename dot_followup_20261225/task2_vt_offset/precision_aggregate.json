@@ -1,0 +1,39 @@
+{
+  "scope": "Independent precision diagnostic of same predicted own-reference leakage; no root clipping, actual circuit truth or selection.",
+  "offset_RBF": {
+    "24": {
+      "root_overrun_V": 5.653990990017732e-05,
+      "root_leak_residual_pct": 5.10702591327572e-13,
+      "endpoint_leak_excess_pct": 0.1821118862737281,
+      "root_delay_vs_endpoint_abs_pp": 0.02287204147719546,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.0032674344967422086,
+      "nominal_range_gate": "HOLD"
+    },
+    "48": {
+      "root_overrun_V": 5.653985850595511e-05,
+      "root_leak_residual_pct": 6.661338147750939e-14,
+      "endpoint_leak_excess_pct": 0.18211027602048624,
+      "root_delay_vs_endpoint_abs_pp": 0.02286933418604864,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.0032670477408640913,
+      "nominal_range_gate": "HOLD"
+    },
+    "64": {
+      "root_overrun_V": 5.653985850584409e-05,
+      "root_leak_residual_pct": 2.886579864025407e-13,
+      "endpoint_leak_excess_pct": 0.1821102760203086,
+      "root_delay_vs_endpoint_abs_pp": 0.02286933418600423,
+      "seven_knob_mean_abs_error_change_upper_pp": 0.0032670477408577475,
+      "nominal_range_gate": "HOLD"
+    },
+    "root_precision_shift_V": {
+      "48": 5.139422221134282e-11,
+      "64": 5.1394333233645284e-11
+    },
+    "kit_outer_bisection_final_width_V": 4.656612873077392e-10
+  },
+  "source_sha256": {
+    "task2_vt_offset/tsh_precision_offset.py": "88e7fcdd6cc3eb692dd544cb658d9b2c18ac687f7d04645970b817b450c48f57",
+    "latent_kernel/task2_tsh_precision.py": "8fd23e916904e61a8cdd08755bcbba7cd024b97daec4f9e65fb754e208756d8b",
+    "task1_vt_offset/offset_circuit_model.py": "478c30fb28ede2dcfcc93d97f6eb853c45fe67b2a82641240f9ab85be3ee20d0"
+  }
+}

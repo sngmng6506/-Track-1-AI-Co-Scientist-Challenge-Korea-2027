@@ -1,0 +1,269 @@
+{
+  "scope": "engineering full-data resubstitution and 600 input-only nominal geometries, no hidden labels or score, no adoption",
+  "source_sha256": "478c30fb28ede2dcfcc93d97f6eb853c45fe67b2a82641240f9ab85be3ee20d0",
+  "check_sha256": "33d063a776571bb28aa1cdcec4b43c9b62cced04fe569ddcf700abe14537f13c",
+  "lock_sha256": "6d2739b80162384889347e358260863c7c36526ff8c96f1b5dc8fa0537857f51",
+  "parent_reference_sha256": "6905ba70f76a97703cc0863c3486bb7adf5c31bf75cf747ebbeb5cb03801ff49",
+  "fit_seconds": 2.9664243770000667,
+  "cross_kernel_block_bytes": 19660800,
+  "fit_diagnostics": {
+    "n": {
+      "rows": 1200,
+      "features": 8,
+      "alpha": 0.1,
+      "lambda": 0.001,
+      "train_scalar_residual_rms_standardized": 0.001219650911554094,
+      "normal_equation_max_abs_residual": 2.531308496145357e-14,
+      "kernel_support_bytes": 86400,
+      "cross_chunk": 2048
+    },
+    "p": {
+      "rows": 1200,
+      "features": 8,
+      "alpha": 0.1,
+      "lambda": 0.001,
+      "train_scalar_residual_rms_standardized": 0.001154317278575362,
+      "normal_equation_max_abs_residual": 2.1760371282653068e-14,
+      "kernel_support_bytes": 86400,
+      "cross_chunk": 2048
+    }
+  },
+  "polarity": {
+    "n": {
+      "train": {
+        "rows": 1200,
+        "frozen_other_CP_bitwise": true,
+        "reference_CP": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "reference_curves": {
+          "log_max_abs_decades": 0.0,
+          "positive_max_relative": 0.0,
+          "bitwise": true
+        },
+        "compatibility": {
+          "invalid": 0,
+          "negative_increment_rows": {
+            "IdVg_lowVd_decrease": 0,
+            "IdVg_highVd_decrease": 0,
+            "IdVd_halfVg_decrease": 0,
+            "IdVd_fullVg_decrease": 0,
+            "CggVg_decrease": 0,
+            "IdVg_crossVd_inverted": 0,
+            "IdVd_crossVg_inverted": 0
+          },
+          "same_bias_endpoint_gt_1e_8_rows": 0,
+          "same_bias_endpoint_max_abs_decades": 0.0
+        },
+        "strict_nominal_threshold_all": true,
+        "process_legal": 1184,
+        "reverse_batch": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "scalar_rows": {
+          "max_relative": 7.239976431466851e-16,
+          "bitwise_all": false
+        },
+        "resubstitution_only": {
+          "IV": 0.0015486041570625668,
+          "CV": 4.7942191404933274e-05,
+          "composite": 0.0011922100760581556,
+          "p95_Ioff": 0.00048007599005184243
+        }
+      },
+      "provided_inputs": {
+        "rows": 300,
+        "frozen_other_CP_bitwise": true,
+        "reference_CP": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "reference_curves": {
+          "log_max_abs_decades": 0.0,
+          "positive_max_relative": 0.0,
+          "bitwise": true
+        },
+        "compatibility": {
+          "invalid": 0,
+          "negative_increment_rows": {
+            "IdVg_lowVd_decrease": 0,
+            "IdVg_highVd_decrease": 0,
+            "IdVd_halfVg_decrease": 0,
+            "IdVd_fullVg_decrease": 0,
+            "CggVg_decrease": 0,
+            "IdVg_crossVd_inverted": 0,
+            "IdVd_crossVg_inverted": 0
+          },
+          "same_bias_endpoint_gt_1e_8_rows": 0,
+          "same_bias_endpoint_max_abs_decades": 0.0
+        },
+        "strict_nominal_threshold_all": true,
+        "process_legal": 298,
+        "reverse_batch": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "scalar_rows": {
+          "max_relative": 6.656974711888189e-16,
+          "bitwise_all": false
+        }
+      },
+      "chunk_boundary": {
+        "rows": 2051,
+        "direct_max_abs": 0.0,
+        "bitwise": true
+      },
+      "broadcast_batch": {
+        "shape": [
+          2,
+          1025
+        ],
+        "CP_parity": {
+          "max_relative": 6.622733307660922e-16,
+          "bitwise_all": false
+        }
+      },
+      "variation_contract": {
+        "shape": [
+          9,
+          2
+        ],
+        "explicit_geometry_bitwise": true,
+        "other_CP_bitwise_B": true,
+        "post_nominal_kit_AVT_exact": true,
+        "post_nominal_R19_AVT_arithmetic_exact": true
+      },
+      "negative_tests": {
+        "invalid_typ": true,
+        "unknown_var": true,
+        "nonfinite_offset": true,
+        "nonpositive_log_input": true,
+        "nonfinite_geometry": true,
+        "empty": true,
+        "forced_below_strict_domain": true,
+        "forced_above_strict_domain": true
+      }
+    },
+    "p": {
+      "train": {
+        "rows": 1200,
+        "frozen_other_CP_bitwise": true,
+        "reference_CP": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "reference_curves": {
+          "log_max_abs_decades": 0.0,
+          "positive_max_relative": 0.0,
+          "bitwise": true
+        },
+        "compatibility": {
+          "invalid": 0,
+          "negative_increment_rows": {
+            "IdVg_lowVd_decrease": 0,
+            "IdVg_highVd_decrease": 0,
+            "IdVd_halfVg_decrease": 0,
+            "IdVd_fullVg_decrease": 0,
+            "CggVg_decrease": 0,
+            "IdVg_crossVd_inverted": 0,
+            "IdVd_crossVg_inverted": 0
+          },
+          "same_bias_endpoint_gt_1e_8_rows": 0,
+          "same_bias_endpoint_max_abs_decades": 0.0
+        },
+        "strict_nominal_threshold_all": true,
+        "process_legal": 1179,
+        "reverse_batch": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "scalar_rows": {
+          "max_relative": 6.110731416966449e-16,
+          "bitwise_all": false
+        },
+        "resubstitution_only": {
+          "IV": 0.0016467412710723934,
+          "CV": 5.231348420110781e-05,
+          "composite": 0.001272205794718622,
+          "p95_Ioff": 0.00044990672591995715
+        }
+      },
+      "provided_inputs": {
+        "rows": 300,
+        "frozen_other_CP_bitwise": true,
+        "reference_CP": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "reference_curves": {
+          "log_max_abs_decades": 0.0,
+          "positive_max_relative": 0.0,
+          "bitwise": true
+        },
+        "compatibility": {
+          "invalid": 0,
+          "negative_increment_rows": {
+            "IdVg_lowVd_decrease": 0,
+            "IdVg_highVd_decrease": 0,
+            "IdVd_halfVg_decrease": 0,
+            "IdVd_fullVg_decrease": 0,
+            "CggVg_decrease": 0,
+            "IdVg_crossVd_inverted": 0,
+            "IdVd_crossVg_inverted": 0
+          },
+          "same_bias_endpoint_gt_1e_8_rows": 0,
+          "same_bias_endpoint_max_abs_decades": 0.0
+        },
+        "strict_nominal_threshold_all": true,
+        "process_legal": 295,
+        "reverse_batch": {
+          "max_relative": 0.0,
+          "bitwise_all": true
+        },
+        "scalar_rows": {
+          "max_relative": 3.827100534615597e-16,
+          "bitwise_all": false
+        }
+      },
+      "chunk_boundary": {
+        "rows": 2051,
+        "direct_max_abs": 0.0,
+        "bitwise": true
+      },
+      "broadcast_batch": {
+        "shape": [
+          2,
+          1025
+        ],
+        "CP_parity": {
+          "max_relative": 4.077260583746739e-16,
+          "bitwise_all": false
+        }
+      },
+      "variation_contract": {
+        "shape": [
+          9,
+          2
+        ],
+        "explicit_geometry_bitwise": true,
+        "other_CP_bitwise_B": true,
+        "post_nominal_kit_AVT_exact": true,
+        "post_nominal_R19_AVT_arithmetic_exact": true
+      },
+      "negative_tests": {
+        "invalid_typ": true,
+        "unknown_var": true,
+        "nonfinite_offset": true,
+        "nonpositive_log_input": true,
+        "nonfinite_geometry": true,
+        "empty": true,
+        "forced_below_strict_domain": true,
+        "forced_above_strict_domain": true
+      }
+    }
+  },
+  "peak_process_maxrss_kib": 225432,
+  "elapsed_seconds": 7.928133563000074
+}
