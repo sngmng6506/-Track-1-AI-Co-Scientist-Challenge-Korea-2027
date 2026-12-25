@@ -13,3 +13,6 @@ data/
 *.csv
 __pycache__/
 .env*
+
+# Participant-provided starterkit; never publish
+track1_in/
