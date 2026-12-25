@@ -94,3 +94,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [제공 관측 설계요인·저게이트 상호작용·기생 R/C 분해](research/DOT_OBSERVED_DESIGN_FACTORS_AND_RC_2026_12_26.md): 2400명목행, broad Vth0 off/on/Vtsat·W Cgg 8/8 bootstrap top. 실제 7 knob은 Vth0 보상 제외, W 포함. 지원 상대 reference 16/16 top3 동일, .65 radius 표본부족. 고Vth0에서 Lg 저게이트 연관 2.28–2.49×; 40개 고정 2×2에서 Lg×Vth0/Tsh×Vth0 저게이트 양극성 4 material, 나머지36 미충족. 관측 noisy CP 기생 분해 Tsp Rs+31%/Cside−26~29%, W Rs−26%/Cside+30%, 38개 material legal sign 모두 유지. 공식 문제 p4–5 단계형 동일모델·기생 R/C 해석 확인. 설명·기전 확인이지 동일누설 FO3·실제 설계 개선 아님; 독립 평가 이전 모델/후보/guard 유지. 신규 source simulator 없음.
+
+
+[동일 checkpoint 단계 재사용 및 보정된 R/C 검증](research/DOT_CANONICAL_STAGE_REUSE_AND_ADJUSTED_RC_2026_12_26.md): Task2 3개 exact checkpoint load·no-fit·live state 고정·이전 CSV byte parity, 7/7 numeric/6/7 nominal HOLD. 동일누설 21개 산술 분해 load 5/7·drive 2/7 지배(고정분할 CP 한계). Stage guard 20/20. Task4 기존 동일 형상 배열106/106·nominal56/56 exact, CP108/120 strict HOLD는 F/C layout difference 재현·기존 MC 미재검증. Task5 같은5개 nominal old parity exact; Task6 WAC 동일 nominal load+별도 기존 depth residual 112/112 metric·56/56 gate exact, 원 R4 미발견. 실제 제공 noisy CP 8입력 조정한 R/C 72/72 material 방향 일치, 16/16 top3 stable, Tsp Rc 증가/Cgc 감소·W tradeoff 등 유지. 단일 offset Task1–3 연구용 비공개 ZIP 생성; 기존 4–6 미완료/guard·채택 유지.

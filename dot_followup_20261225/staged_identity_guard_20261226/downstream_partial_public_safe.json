@@ -1,0 +1,58 @@
+{
+  "status": "DOWNSTREAM_PARTIAL_DIAGNOSTICS_ONLY_FINAL_OUTPUTS_ABSENT",
+  "source_and_lock_sha_verified_for": 3,
+  "task4": {
+    "status": "HOLD_STRICT_FULL_CP_BITWISE",
+    "nominal_arrays_equal_over_refit": [
+      106,
+      106
+    ],
+    "CP_fields_equal": [
+      108,
+      120
+    ],
+    "nominal_current_load_circuit_metrics_equal": [
+      56,
+      56
+    ],
+    "max_CP_relative_roundoff": 9.074122831637285e-16,
+    "earlier_historical_path_refit": true,
+    "historical_MC_revalidated": false,
+    "actual_evaluator_available": false,
+    "final_five_candidate_output": false
+  },
+  "task5": {
+    "status": "HOLD_OLD_STOCHASTIC_REJECTION_INTACT",
+    "fixed_existing_cells": 5,
+    "checkpoint_validation": {
+      "loaders_validated_source_and_arrays": true,
+      "train_provenance_match": true,
+      "no_input_CSV_reads": true,
+      "kit_area_coefficients_unchanged": true
+    },
+    "offset_same_nominal_stats_and_Iread_exact_under_prior_two_scenarios": true,
+    "FD_MC_replay_performed": false,
+    "actual_evaluator_available": false,
+    "final_five_candidate_output": false
+  },
+  "task6": {
+    "status": "REPRODUCIBLE_HELD_WAC_AUDIT_R4_AND_FINAL_CONTEXT_OUTPUT_ABSENT",
+    "nominal_anchor_checkpoint_only": true,
+    "separate_fixed_train_WAC_residual": true,
+    "WAC_CSV_reads_only": 2,
+    "nominal_MC_test_CSV_reads": 0,
+    "previous_metrics_equal": [
+      112,
+      112
+    ],
+    "prior_gates_identical_pass": [
+      56,
+      56
+    ],
+    "official_depth_regret_observed": false,
+    "final_15_context_output": false
+  },
+  "submission_ready": false,
+  "official_score_verified": false,
+  "adopted": false
+}

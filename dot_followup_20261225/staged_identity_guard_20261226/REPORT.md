@@ -1,0 +1,43 @@
+# Canonical staged identity and independent Task2 in-memory replay
+
+## Decision and scope
+
+The official 2026-12-17 designated problem PDF [printed pp.4–5](https://drive.google.com/file/d/1Xo0UtSoG9P6p_emc2-b4cDJDExCu4ByN/view?usp=sharing) ([organizer notice](https://aifactory.space/ko/competitions/9332/posts/notice/271)) explicitly describes staged reuse of earlier predictors. The provided starterkit separately supplies MC calibration and WAC data/inputs. Thus for our alternatives we use a frozen nominal carrier throughout each family and distinguish an attached variance calibration or WAC residual head from nominal refit. The exact final organizer parser/single-artifact exclusivity is not established, especially given example WAC baseline separately fit on WAC labels. No score, candidate/model adoption, final output, or hidden evaluation.
+
+B, B_RBF, offset_RBF are three **separate families**, not a mix-and-match portfolio. New per-family private manifests link Tasks1–3 to the same base/head checkpoint file bytes, canonical numeric arrays, source and kit metadata SHA digests, input training provenance, exact feature names/order and units, and actual prediction/guard artifacts. Identical architecture or deterministic re-fit source alone would not be evidence of the same fitted model. Whole compressed NPZ byte digest, canonical numeric-array digest (metadata excluded), source metadata and runtime pre/post fingerprint are distinct; the guard checks these separately. The audit verifies SHA through actual approved local files, without training or parsing nominal labels in runtime. Manifest hash alone does not prove historical truth; use an independently recorded lock digest for tamper resistance. 
+
+## Fresh independent runtime replay of Task2 only
+
+Loaded each existing Task1 checkpoint using its strict official local loader; before/after the seven unchanged Task2 same-leak diagnostic calculations and auxiliary reference endpoint checks, reconstruct exact saved-array canonical fields directly from in-memory fitted scaler/ridge/polynomial/recovery share/kernel/head parameters and hash. Before and after digests equal each other and equal the loaded checkpoint's semantic numeric digests for **all three families**; an additional state digest includes unchanged AVT mode/values and feature/units contract. Explicitly block nominal statistical fit, nominal refit constructors, pandas reads, unauthorized `np.load` and any kit data file except spec. Loading the polynomial basis calls a deterministic zero dummy shape 1×8 combinatoric fit (twice per family), not statistical fitting; no data-learned parameter recomputed. Independent dry run used existing frozen checkpoint-only replay code; no candidate creation, MC, or changes to original exports. Each reserialized fresh 7×7 diagnostic CSV exactly matches already archived checkpoint-only CSV bytes. All unchanged 7/7 numeric PASS, 6/7 nominal HOLD with sole Tsh violation; no clamp, no rank selection. This **closes the Task2 deterministic re-fit ambiguity for the new checkpoint-only file**, not its previous official-target uncertainty or nominal guard failure.
+
+| Same family | Task1–3 artifact identity claims and verified local bytes | Task2 independently guarded live digest replay | Final 4–6 files |
+|---|---:|---|---|
+| B | 3/3 | exact live arrays pre/post; CSV byte-identical; HOLD | missing |
+| B_RBF | 3/3 | exact live arrays pre/post; CSV byte-identical; HOLD | missing |
+| offset_RBF | 3/3 | exact live arrays pre/post; CSV byte-identical; HOLD | missing |
+
+Task1 and Task3 previously verified receipts/source and output bytes are cross-bound, but this current slot has not re-executed their live memory before/after trace. For Task3 source report, separate geometry-residual AVT calibration uses only training MC groups; its artifact/source and nominal-carrier checkpoint identity are bound, not a newly measured physical variation law. The new guard's count is deliberately just 1/3 stages with this round's strict live guarded runtime evidence, 3/3 stage-artifact identity records. The runtime JSON is hash-bound evidence of a documented independent run, not cryptographic authentication or formal proof nothing else occurred. No hidden scores.
+
+## Downstream partial evidence, separate from the Task1–3 manifests
+
+Independently checked all three peer reports' source/lock SHA against actual local source and lock. The source/lock/aggregate links establish report integrity; they are not a complete final portfolio.
+
+- **Task4:** historical fixed priority MC path deterministically refitted, not checkpoint-loaded. Fixed priority and reference nominal match on 106/106 fitted arrays and 56/56 current/load/circuit metrics. Compact parameter binary match 108/120, relative discrepancy ≤9.08e−16 due reproducibly explained memory-layout arithmetic, not changed values; strict all-CP bitwise gate stays HOLD. No historical MC revalidation or new independent p99. Old guarded candidate still not approved.
+- **Task5:** fixed 5 original FD-pass designs retained. New same-checkpoint nominal replay loaded two alternatives without input CSV reads, verified source/arrays/training provenance and unchanged kit nominal coefficients. Offset exact previously archived nominal Iread and nominal rm/wm summaries under two prior scenarios. No FD, MC or independent actual margins/read-current safety; original nonlinear stochastic rejection remains. 
+- **Task6:** B and offset reused loading Task1 nominal carrier, and per-fold defined WAC restricted train-only depth residual (two WAC CSV reads; no nominal train/test/MC read). 112/112 previously archived held metrics and 56/56 gates identical; this is nominal-anchor transfer, not a final standalone WAC checkpoint or selected 15 contexts. Exact R4 and hidden FO3/optimal depth unavailable.
+
+No final Task4 five / Task5 five / Task6 fifteen context files populated. Do not relabel these partial replays as final staged outputs. Guard supports downstream future partial evidence with separate variation/calibration or WAC-specific head identity, verified source and nominal anchor, but is intentionally fail-closed if a missing stage claims an output/runtime artifact. 
+
+## Generic public-safe verifier and tests
+
+`staged_guard.py`: read-only local artifact/provenance/trace consistency guard. All output statuses aggregate only, never private digests or paths/IDs. Verifies complete stage enumeration and missing explicit markers, exact file and canonical array digests, head/base binding and training/source metadata, feature/units, output and sidecar digest claims, Task2 HOLD guard, referenced evidence byte identity, separate calibration/anchoring requirements, and guard/runtime claim consistency. It does **not** parse geometry or establish CSV row correctness from the claimed shape; separate existing validator handles structural CSV checks. Runtime traces are reported evidence to authenticate/review/replay separately. The strictest runtime tier requires explicit constructor, fit, training-read guard, zero forbidden-call records, pre/post nominal digest equal, and (if claimed) live-array fingerprints equal file canonical digests. A stage with no full trace is only artifact identity evidence. All final scoring/adoption flags remain false.
+
+```
+python test_staged_guard.py
+python staged_guard.py --root /authorized/original/workspace --manifest /path/to/private/family_manifest.json
+# optional --expected-manifest-sha256 with independently known lock SHA
+```
+
+20/20 synthetic regression tests pass, including rehashed-but-corrupt arrays, wrong head↔base binding, source change, wrong feature units, mixed carrier/refit, missing-stage spoof, HOLD changed to PASS, forbidden fit/MC read, live state or array mismatch, wrong variance anchor, missing WAC attachment, path traversal and false adoption. Synthetic fixture contains invented numbers only, no provided data. Generic source/tests are safe for public repository; `task2_live_identity_replay.py` and `make_private_manifests.py` are specific to private workspace paths/metadata and need not be published. Private manifests/runtime logs contain actual digests/relative paths and must remain private. Public-safe aggregate and downstream summary contain aggregate statuses only, no raw results or model identity digests.
+
+Any private delivery package referencing original manifests is verifiable only together with the authorized original checkpoint/kit/source artifacts in their expected workspace relative paths, not from a stripped copy without those bytes. No new simulator labels, user action, candidate choice, model selection, or submission.
