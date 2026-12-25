@@ -73,3 +73,7 @@
 
 ## 13. H4h: 설명 구성비가 WAC 관측 전이에 미치는 영향 (04:09 KST)
 [WAC 잠금 전이 검증](research/DOT_WAC_COMPOSITION_ANCHOR_TRANSFER_2026_12_26.md): 같은 frozen nominal 총량, 새 geometry share head만 변화+같은 WAC 8fold residual refit. 3200/3200 anchor sums exact, zero-depth rel4.11e−15, no overlap. 실제 제공 held Ion MARE depth4 −40.42%(0.183873→0.109549%), hash4 −79.26%(0.247543→0.051329%), all8 개선. Ioff 5/8 미세 악화·꼬리8/24 fail→G1 fail, G2 56/56+40/40 pass, strong direct controls G3 9/12+42/48 fail. 독립 288 fields max3.8e−16, controls 388+144 exact; 선택 미채택. 1280 same held computational attribution: Rs share term +2.532%, refit−2.390%, net+.142; Cside +1.916−1.825→+.092; 반대항944/790. 개선 설명과 실제 FO3/최적 깊이 미식별 구분. H4h 관측 Ion 전이는 지지, 공식 실용 gate 기각. 반복 동일 share-to-WAC 탐색 종료, 독립 evaluator/기존 R4/R11/R19 필요. 새 설계/후보 없음.
+
+
+## 14. H4i: 고정 보류 예측의 정량·정성 관측 해석 fidelity (04:15 KST)
+[보류 예측 해석 검증](research/DOT_HELD_PREDICTION_EXPLANATION_FIDELITY_2026_12_26.md): 기존 네 arm Task1 고정 OOF 2400행 정확 재현 308/308 floats·1154/1154 nonfloat, private endpoint 정렬 및 이전 22/22 leak/count 검증 일치(이전 raw 예측은 미보존). 실제 global/adjusted/strata/2×2와 paired prediction 비교. Global rho −46.9%, adjusted −76.1% error, 두 arm qualitative top/sign/material 그대로. 144 slope −83.6%·contrast −81.3%, 일부 n-Cgg 미세 악화로 all-group 5/7 fail. 40 interactions −74.78%, material4 −88.85%, 둘 다 모든 4 material 및36 negatives 동일, 9/40 worsened. 기존 본문 해석의 수치 정확도만 개선, new decision/causal same-leak/real FO3 미입증. H4i 부분 지지·strict screen 미달, 동일 관측 연관성 반복 금지. 기존 모델/후보/guard 유지, private rows no publish.

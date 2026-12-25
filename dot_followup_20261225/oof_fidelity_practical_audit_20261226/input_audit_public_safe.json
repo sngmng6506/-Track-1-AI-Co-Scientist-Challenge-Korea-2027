@@ -1,0 +1,103 @@
+{
+  "n": {
+    "rows": 1200,
+    "unique_IDs": 1200,
+    "unique_geometries": 1200,
+    "all_rows_held_exactly_once": true,
+    "full_contact_legal": 1184,
+    "cells": [
+      {
+        "fold": 0,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 238
+      },
+      {
+        "fold": 1,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 237
+      },
+      {
+        "fold": 2,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 235
+      },
+      {
+        "fold": 3,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 236
+      },
+      {
+        "fold": 4,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 238
+      }
+    ]
+  },
+  "p": {
+    "rows": 1200,
+    "unique_IDs": 1200,
+    "unique_geometries": 1200,
+    "all_rows_held_exactly_once": true,
+    "full_contact_legal": 1179,
+    "cells": [
+      {
+        "fold": 0,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 235
+      },
+      {
+        "fold": 1,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 235
+      },
+      {
+        "fold": 2,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 237
+      },
+      {
+        "fold": 3,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 235
+      },
+      {
+        "fold": 4,
+        "train": 960,
+        "held": 240,
+        "ID_overlap": 0,
+        "geometry_overlap": 0,
+        "held_contact_legal": 237
+      }
+    ]
+  },
+  "scope": "input-only independent audit of the established deterministic hash-fold assignment; no held outcome read or fit",
+  "cross_polarity_geometry_overlap": 0,
+  "total_distinct_polarity_design_memberships": 2400
+}

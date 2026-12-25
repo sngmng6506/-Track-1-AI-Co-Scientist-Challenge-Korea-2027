@@ -103,3 +103,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [구성비 head WAC 관측 전이 검증](research/DOT_WAC_COMPOSITION_ANCHOR_TRANSFER_2026_12_26.md): 동결 nominal 총량/기타 CP 그대로, 동일 WAC depth residual 조건. depth4 Ion MARE .183873→.109549%(40.42% 감소), hash4 .247543→.051329%(79.26%), all8 개선. Ioff mean5/8 악화, G1 11/16 means·16/24 tails fail, G2 56/56+40/40 pass, G3 9/12+42/48 fail(직접 RBF Ion 우세). Noisy Rs/Cside 및 proxy 개선이나 실제 FO3 아님. 독립 A/B+direct controls exact parity. 동일1280 held membership에서 component multiplier 비균일, 재적합 보상 Rs/Cside 순 변화 mean abs .953/.940%, 기하 파티션 효과 크게 상쇄. **공식 선택/기존 R4/guard 유지, 반복 WAC 혼합 탐색 STOP**, 긍정·부정 결과 보존.
+
+
+[동결 OOF 예측의 관측 해석 충실도](research/DOT_HELD_PREDICTION_EXPLANATION_FIDELITY_2026_12_26.md): 기존 네 arm 2400행 exact replay 숫자308/308·기타1154/1154, 비공개 endpoint 보존. Global rho 설명오차 −46.9%, adjusted step −76.1%; 두 모델 rank/sign 모두 이미 다수 exact. 층별144 slope −83.6%, contrast −81.3%이나 n-Cgg 미세 악화로 전체 screen 5/7 fail. Median 40 interaction 오차 −74.8%, material 4개 −88.9%; 기존 중요 sign/gates 둘 다 동일, 새 정성 순위 이득 없음. 사용자 요청과 실용성 원칙에 따라 기존 offset 명목 우위/회로 검증 조건 및 R11/R19/R4 변경 금지. No new carrier/candidate/score. 같은 해석 metric 미세차 반복 중단.

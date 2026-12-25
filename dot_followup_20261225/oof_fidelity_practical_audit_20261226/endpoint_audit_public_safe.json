@@ -1,0 +1,166 @@
+{
+  "scope": "independent endpoint-only parity; no archive row-level comparator existed, full 58-curve fingerprint requires primary pre-export replay, no model fit or score",
+  "rows": 2400,
+  "held_order_exact": true,
+  "all_finite": true,
+  "primary_receipt_csv_source_input_hashes_match": true,
+  "input_id_geometry_disjointness_separate_input_only": true,
+  "observed_label_alignment": {
+    "logIoff": {
+      "bitwise_equal_rows": 2400,
+      "max_abs": 0.0,
+      "max_relative": 0.0
+    },
+    "logIon": {
+      "bitwise_equal_rows": 2400,
+      "max_abs": 0.0,
+      "max_relative": 0.0
+    },
+    "Ion_A": {
+      "bitwise_equal_rows": 2400,
+      "max_abs": 0.0,
+      "max_relative": 0.0
+    },
+    "Id_lowgate_A": {
+      "bitwise_equal_rows": 2400,
+      "max_abs": 0.0,
+      "max_relative": 0.0
+    },
+    "Cgg_F": {
+      "bitwise_equal_rows": 2400,
+      "max_abs": 0.0,
+      "max_relative": 0.0
+    },
+    "Vtsat_V": {
+      "bitwise_equal_rows": 2400,
+      "max_abs": 0.0,
+      "max_relative": 0.0
+    }
+  },
+  "archived_leakage_parity": {
+    "B_RBF": {
+      "n_0": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_1": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_2": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_3": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_4": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_0": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_1": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_2": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_3": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_4": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "pooled": {
+        "rows": 2400,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      }
+    },
+    "offset_RBF": {
+      "n_0": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_1": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_2": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_3": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "n_4": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_0": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_1": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_2": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_3": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "p_4": {
+        "rows": 240,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      },
+      "pooled": {
+        "rows": 2400,
+        "max_abs_archived_leakage_quantile_diff": 0.0,
+        "threshold_counts_exact": true
+      }
+    }
+  },
+  "curve_bias_consistency": {
+    "B_RBF": {
+      "log_Raw_same_bias_endpoint_max_abs_decade": 0.0,
+      "rows_gt_previous_1e_8_tolerance": 0
+    },
+    "offset_RBF": {
+      "log_Raw_same_bias_endpoint_max_abs_decade": 0.0,
+      "rows_gt_previous_1e_8_tolerance": 0
+    }
+  }
+}
