@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*_results_*/
+*aggregate.json
+grid_aggregate.csv
+frontier_results.json
+agreement_results.json
