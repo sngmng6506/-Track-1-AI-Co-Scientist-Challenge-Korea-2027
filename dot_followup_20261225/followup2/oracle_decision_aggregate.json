@@ -1,0 +1,230 @@
+{
+  "cubic_recovered": {
+    "frozen": {
+      "grid": {
+        "safe_optimal": 0.8333333333333335,
+        "safe_suboptimal": 0.07407407407407407,
+        "false_selected": 0.037037037037037035,
+        "missed_feasible": 0,
+        "correct_abstain": 0.05555555555555555,
+        "safe_mass": 0.9074074074074074,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0.0015838898045889976,
+        "FN_candidate_fraction": 0.002016603587870445,
+        "FP_candidate_fraction": 0.001280333296108167,
+        "conditional_regret": 0.001745511213220528
+      },
+      "continuum": {
+        "safe_optimal": 0.8721790121566105,
+        "safe_suboptimal": 0.05190011032187092,
+        "false_selected": 0.022416113735021448,
+        "missed_feasible": 0,
+        "correct_abstain": 0.05350476378649682,
+        "safe_mass": 0.9240791224784816,
+        "oracle_mass": 0.9452797933294437,
+        "regret_mass": 0.0010730740370316373,
+        "FN_candidate_fraction": 0.001664433571502647,
+        "FP_candidate_fraction": 0.0015321182446659052,
+        "conditional_regret": 0.0011612361008151932
+      }
+    },
+    "oracle_leakage": {
+      "grid": {
+        "safe_optimal": 0.9074074074074074,
+        "safe_suboptimal": 0.018518518518518517,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.07407407407407407,
+        "safe_mass": 0.925925925925926,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0.00004674461205964517,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0.000050484181024416783
+      },
+      "continuum": {
+        "safe_optimal": 0.9326686567022234,
+        "safe_suboptimal": 0.01261113662722034,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.054720206670556014,
+        "safe_mass": 0.9452797933294438,
+        "oracle_mass": 0.9452797933294438,
+        "regret_mass": 0.00002351297217883819,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0.00002487408738107192
+      }
+    },
+    "oracle_current": {
+      "grid": {
+        "safe_optimal": 0.851851851851852,
+        "safe_suboptimal": 0.05555555555555555,
+        "false_selected": 0.037037037037037035,
+        "missed_feasible": 0,
+        "correct_abstain": 0.05555555555555555,
+        "safe_mass": 0.9074074074074074,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0.0015371451925293527,
+        "FN_candidate_fraction": 0.002016603587870445,
+        "FP_candidate_fraction": 0.001280333296108167,
+        "conditional_regret": 0.0016939967427874497
+      },
+      "continuum": {
+        "safe_optimal": 0.8814236226936213,
+        "safe_suboptimal": 0.041974739714210396,
+        "false_selected": 0.02309687380567131,
+        "missed_feasible": 0,
+        "correct_abstain": 0.05350476378649682,
+        "safe_mass": 0.9233983624078318,
+        "oracle_mass": 0.9452797933294437,
+        "regret_mass": 0.0010539629115432548,
+        "FN_candidate_fraction": 0.001664433571502647,
+        "FP_candidate_fraction": 0.0015321182446659052,
+        "conditional_regret": 0.0011413956905825195
+      }
+    },
+    "oracle_both": {
+      "grid": {
+        "safe_optimal": 0.925925925925926,
+        "safe_suboptimal": 0,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.07407407407407407,
+        "safe_mass": 0.925925925925926,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0
+      },
+      "continuum": {
+        "safe_optimal": 0.9452797933294438,
+        "safe_suboptimal": 0,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.054720206670556014,
+        "safe_mass": 0.9452797933294438,
+        "oracle_mass": 0.9452797933294438,
+        "regret_mass": 0,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0
+      }
+    }
+  },
+  "strong_full": {
+    "frozen": {
+      "grid": {
+        "safe_optimal": 0.851851851851852,
+        "safe_suboptimal": 0.07407407407407407,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.07407407407407407,
+        "safe_mass": 0.925925925925926,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0.001358875954401752,
+        "FN_candidate_fraction": 0.001781778520596291,
+        "FP_candidate_fraction": 0.000626090941116329,
+        "conditional_regret": 0.001467586030753892
+      },
+      "continuum": {
+        "safe_optimal": 0.8825347613951425,
+        "safe_suboptimal": 0.05457425764443078,
+        "false_selected": 0.00818110975734461,
+        "missed_feasible": 0,
+        "correct_abstain": 0.05470987120308185,
+        "safe_mass": 0.9371090190395733,
+        "oracle_mass": 0.945279793329444,
+        "regret_mass": 0.000807429002473567,
+        "FN_candidate_fraction": 0.001171282318427752,
+        "FP_candidate_fraction": 0.0005937550383061758,
+        "conditional_regret": 0.000861616936843791
+      }
+    },
+    "oracle_leakage": {
+      "grid": {
+        "safe_optimal": 0.888888888888889,
+        "safe_suboptimal": 0.037037037037037035,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.07407407407407407,
+        "safe_mass": 0.925925925925926,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0.00006998073756705218,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0.00007557919657241635
+      },
+      "continuum": {
+        "safe_optimal": 0.9174370388756689,
+        "safe_suboptimal": 0.027842754453775164,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.054720206670556014,
+        "safe_mass": 0.9452797933294438,
+        "oracle_mass": 0.9452797933294438,
+        "regret_mass": 0.00004140633233377668,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0.00004380325552917639
+      }
+    },
+    "oracle_current": {
+      "grid": {
+        "safe_optimal": 0.888888888888889,
+        "safe_suboptimal": 0.037037037037037035,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.07407407407407407,
+        "safe_mass": 0.925925925925926,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0.0012888952168346997,
+        "FN_candidate_fraction": 0.001781778520596291,
+        "FP_candidate_fraction": 0.000626090941116329,
+        "conditional_regret": 0.0013920068341814755
+      },
+      "continuum": {
+        "safe_optimal": 0.9081335115433612,
+        "safe_suboptimal": 0.02838339235459676,
+        "false_selected": 0.008773224898960033,
+        "missed_feasible": 0,
+        "correct_abstain": 0.05470987120308185,
+        "safe_mass": 0.9365169038979579,
+        "oracle_mass": 0.945279793329444,
+        "regret_mass": 0.0007682738891918737,
+        "FN_candidate_fraction": 0.001171282318427752,
+        "FP_candidate_fraction": 0.0005937550383061758,
+        "conditional_regret": 0.0008203523994005603
+      }
+    },
+    "oracle_both": {
+      "grid": {
+        "safe_optimal": 0.925925925925926,
+        "safe_suboptimal": 0,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.07407407407407407,
+        "safe_mass": 0.925925925925926,
+        "oracle_mass": 0.925925925925926,
+        "regret_mass": 0,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0
+      },
+      "continuum": {
+        "safe_optimal": 0.9452797933294438,
+        "safe_suboptimal": 0,
+        "false_selected": 0,
+        "missed_feasible": 0,
+        "correct_abstain": 0.054720206670556014,
+        "safe_mass": 0.9452797933294438,
+        "oracle_mass": 0.9452797933294438,
+        "regret_mass": 0,
+        "FN_candidate_fraction": 0,
+        "FP_candidate_fraction": 0,
+        "conditional_regret": 0
+      }
+    }
+  }
+}
