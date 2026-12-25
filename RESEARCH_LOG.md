@@ -17,5 +17,6 @@
 - R23: matched observable-coordinate reduced-label ablation 0/20 primary comparisons pass; 36 numerical physical guard failures. Independent raw block audit; two final aggregate exports incomplete. Synthetic FD detects installed sklearn multioutput objective/gradient inconsistency as confound, no rerun or model promotion.
 - R24: corrected mean-loss gradient validates synthetic and converges 31/36; held score <5% gain in each cell, representation gate fails. Sparse physical anchor leverage identified as observed bottleneck. No candidate change.
 - R25: K only passes 4/4 exploratory gates (55.36–67.84% logMAE reduction vs H1, near-tie vs H3); independent 86,164 predictions verified. Other CP hypotheses fail; no model/circuit gain or candidate change.
+- R26: fixed matched K-only ablation 16/16 blocks, 57,204 audited held predictions. Large K improvements on joint low-data views do not translate to current; I–V gates fail 4/4, 42 inherited invalid appearances. No candidate change.
  
 [KEY_FINDINGS.md](KEY_FINDINGS.md) tracks model implications, limitations and next experiments. Detailed local archive paths in source notes refer to separately stored artifacts, not files served from this public repo.
