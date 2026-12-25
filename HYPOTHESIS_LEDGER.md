@@ -77,3 +77,7 @@
 
 ## 14. H4i: 고정 보류 예측의 정량·정성 관측 해석 fidelity (04:15 KST)
 [보류 예측 해석 검증](research/DOT_HELD_PREDICTION_EXPLANATION_FIDELITY_2026_12_26.md): 기존 네 arm Task1 고정 OOF 2400행 정확 재현 308/308 floats·1154/1154 nonfloat, private endpoint 정렬 및 이전 22/22 leak/count 검증 일치(이전 raw 예측은 미보존). 실제 global/adjusted/strata/2×2와 paired prediction 비교. Global rho −46.9%, adjusted −76.1% error, 두 arm qualitative top/sign/material 그대로. 144 slope −83.6%·contrast −81.3%, 일부 n-Cgg 미세 악화로 all-group 5/7 fail. 40 interactions −74.78%, material4 −88.85%, 둘 다 모든 4 material 및36 negatives 동일, 9/40 worsened. 기존 본문 해석의 수치 정확도만 개선, new decision/causal same-leak/real FO3 미입증. H4i 부분 지지·strict screen 미달, 동일 관측 연관성 반복 금지. 기존 모델/후보/guard 유지, private rows no publish.
+
+
+## 15. 예선 근거 통합 및 실험 재개 조건 (04:30 KST)
+[검토 기록](research/DOT_PRELIM_EVIDENCE_CONSOLIDATION_2026_12_26.md): 신규 실험이 아니라 검증된 H4g/h/i의 실용성·정성 결과 및 실패를 공식 양식에 통합. 독립 검토에서 현 자료만으로 기존 결정을 바꿀 새 실험 미발견. 기존 STOP·HOLD 유지, R11/R19/R4 또는 허용된 독립 평가 자료 확보 후 실험 재개. 공식 5쪽 native 확인 및 팀/자원 확정 필요. 비공개 초안·원자료 미공개.

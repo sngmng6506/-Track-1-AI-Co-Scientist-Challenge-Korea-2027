@@ -106,3 +106,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [동결 OOF 예측의 관측 해석 충실도](research/DOT_HELD_PREDICTION_EXPLANATION_FIDELITY_2026_12_26.md): 기존 네 arm 2400행 exact replay 숫자308/308·기타1154/1154, 비공개 endpoint 보존. Global rho 설명오차 −46.9%, adjusted step −76.1%; 두 모델 rank/sign 모두 이미 다수 exact. 층별144 slope −83.6%, contrast −81.3%이나 n-Cgg 미세 악화로 전체 screen 5/7 fail. Median 40 interaction 오차 −74.8%, material 4개 −88.9%; 기존 중요 sign/gates 둘 다 동일, 새 정성 순위 이득 없음. 사용자 요청과 실용성 원칙에 따라 기존 offset 명목 우위/회로 검증 조건 및 R11/R19/R4 변경 금지. No new carrier/candidate/score. 같은 해석 metric 미세차 반복 중단.
+
+
+[예선 계획서 최신 과학적 근거 통합](research/DOT_PRELIM_EVIDENCE_CONSOLIDATION_2026_12_26.md): H4g 설명 전용 구성비 정량 개선, H4h WAC 전이 기준 실패 및 H4i 정성 동일을 4개 공식 양식 필드에 반영. 19필드·8표 구조 검증, 실제 한컴 페이지 수/사람·자원 항목 미확정. 신규 실험·후보 채택 없음. 기존 실험 반복 중단 유지, 다음 유의미한 실험은 독립 평가/원본 확보 시 실행.
