@@ -1,0 +1,285 @@
+{
+  "B": {
+    "structural_audit": {
+      "audit_contract": "supplied kit version; exact templates, canonical field names, finite entries and nominal legality; not official scorer",
+      "status": "INCOMPLETE_OR_STRUCTURAL_FAILURE",
+      "official_score_verified": false,
+      "submission_ready": false,
+      "adopted": false,
+      "tasks": {
+        "1": {
+          "official_filename": "task1_curves.csv",
+          "expected_shape": [
+            600,
+            70
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {
+            "nonpositive_unscored_Vtsat_rows": 1
+          },
+          "observed_shape": [
+            600,
+            70
+          ]
+        },
+        "2": {
+          "official_filename": "task2_knob.csv",
+          "expected_shape": [
+            7,
+            7
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {
+            "iso_leak_hidden_evaluator_missing": 1,
+            "compensated_Vth0_not_in_template_review_diagnostic_separately": 1
+          },
+          "observed_shape": [
+            7,
+            7
+          ]
+        },
+        "3": {
+          "official_filename": "task3_sigma.csv",
+          "expected_shape": [
+            40,
+            4
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {},
+          "observed_shape": [
+            40,
+            4
+          ]
+        },
+        "4": {
+          "official_filename": "task4_stdcell.csv",
+          "expected_shape": [
+            5,
+            12
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        },
+        "5": {
+          "official_filename": "task5_sram.csv",
+          "expected_shape": [
+            5,
+            14
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        },
+        "6": {
+          "official_filename": "task6_wac.csv",
+          "expected_shape": [
+            15,
+            4
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        }
+      }
+    },
+    "task2_sidecar_checksum_and_rank_knob_delay_parity": true,
+    "task2_numerical_pass_rows": 7,
+    "task2_nominal_pass_rows": 6,
+    "task2_nominal_gate": "HOLD",
+    "task2_failure_count": 1,
+    "task2_checkpoint_equivalence_not_asserted": true,
+    "task3_report_digest_matches_actual": true
+  },
+  "B_RBF": {
+    "structural_audit": {
+      "audit_contract": "supplied kit version; exact templates, canonical field names, finite entries and nominal legality; not official scorer",
+      "status": "INCOMPLETE_OR_STRUCTURAL_FAILURE",
+      "official_score_verified": false,
+      "submission_ready": false,
+      "adopted": false,
+      "tasks": {
+        "1": {
+          "official_filename": "task1_curves.csv",
+          "expected_shape": [
+            600,
+            70
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {
+            "nonpositive_unscored_Vtsat_rows": 1
+          },
+          "observed_shape": [
+            600,
+            70
+          ]
+        },
+        "2": {
+          "official_filename": "task2_knob.csv",
+          "expected_shape": [
+            7,
+            7
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {
+            "iso_leak_hidden_evaluator_missing": 1,
+            "compensated_Vth0_not_in_template_review_diagnostic_separately": 1
+          },
+          "observed_shape": [
+            7,
+            7
+          ]
+        },
+        "3": {
+          "official_filename": "task3_sigma.csv",
+          "expected_shape": [
+            40,
+            4
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {},
+          "observed_shape": [
+            40,
+            4
+          ]
+        },
+        "4": {
+          "official_filename": "task4_stdcell.csv",
+          "expected_shape": [
+            5,
+            12
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        },
+        "5": {
+          "official_filename": "task5_sram.csv",
+          "expected_shape": [
+            5,
+            14
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        },
+        "6": {
+          "official_filename": "task6_wac.csv",
+          "expected_shape": [
+            15,
+            4
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        }
+      }
+    },
+    "task2_sidecar_checksum_and_rank_knob_delay_parity": true,
+    "task2_numerical_pass_rows": 7,
+    "task2_nominal_pass_rows": 6,
+    "task2_nominal_gate": "HOLD",
+    "task2_failure_count": 1,
+    "task2_checkpoint_equivalence_not_asserted": true,
+    "task3_report_digest_matches_actual": true
+  },
+  "offset_RBF": {
+    "structural_audit": {
+      "audit_contract": "supplied kit version; exact templates, canonical field names, finite entries and nominal legality; not official scorer",
+      "status": "INCOMPLETE_OR_STRUCTURAL_FAILURE",
+      "official_score_verified": false,
+      "submission_ready": false,
+      "adopted": false,
+      "tasks": {
+        "1": {
+          "official_filename": "task1_curves.csv",
+          "expected_shape": [
+            600,
+            70
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {},
+          "observed_shape": [
+            600,
+            70
+          ]
+        },
+        "2": {
+          "official_filename": "task2_knob.csv",
+          "expected_shape": [
+            7,
+            7
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {
+            "iso_leak_hidden_evaluator_missing": 1,
+            "compensated_Vth0_not_in_template_review_diagnostic_separately": 1
+          },
+          "observed_shape": [
+            7,
+            7
+          ]
+        },
+        "3": {
+          "official_filename": "task3_sigma.csv",
+          "expected_shape": [
+            40,
+            4
+          ],
+          "status": "STRUCTURALLY_READABLE_NOT_ADOPTED",
+          "structural_errors": {},
+          "diagnostics": {},
+          "observed_shape": [
+            40,
+            4
+          ]
+        },
+        "4": {
+          "official_filename": "task4_stdcell.csv",
+          "expected_shape": [
+            5,
+            12
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        },
+        "5": {
+          "official_filename": "task5_sram.csv",
+          "expected_shape": [
+            5,
+            14
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        },
+        "6": {
+          "official_filename": "task6_wac.csv",
+          "expected_shape": [
+            15,
+            4
+          ],
+          "status": "MISSING",
+          "structural_errors": {},
+          "diagnostics": {}
+        }
+      }
+    },
+    "task2_sidecar_checksum_and_rank_knob_delay_parity": true,
+    "task2_numerical_pass_rows": 7,
+    "task2_nominal_pass_rows": 6,
+    "task2_nominal_gate": "HOLD",
+    "task2_failure_count": 1,
+    "task2_checkpoint_equivalence_not_asserted": true,
+    "task3_report_digest_matches_actual": true
+  }
+}

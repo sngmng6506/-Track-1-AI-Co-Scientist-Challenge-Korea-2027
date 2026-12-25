@@ -78,3 +78,5 @@
 
 - [공식 평가 접근·산출물 재현·예선 준비 점검](research/DOT_EVALUATOR_AND_REPRO_READINESS_2026_12_26.md)
 - [문턱전압 잔차 및 검증 관련 선행연구](research/DOT_THRESHOLD_PRIMARY_ART_2026_12_26.md)
+
+- [동결 Task1–3 산출물·검증기·공식 예선 양식 확보](research/DOT_TASK123_FROZEN_DELIVERY_AND_TEMPLATE_2026_12_26.md)

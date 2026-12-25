@@ -1,0 +1,121 @@
+{
+  "audit_contract": "supplied kit version; exact templates, canonical field names, finite entries and nominal legality; not official scorer",
+  "status": "INCOMPLETE_OR_STRUCTURAL_FAILURE",
+  "official_score_verified": false,
+  "submission_ready": false,
+  "adopted": false,
+  "tasks": {
+    "1": {
+      "official_filename": "task1_curves.csv",
+      "expected_shape": [
+        600,
+        70
+      ],
+      "status": "REJECT_LOCAL",
+      "structural_errors": {
+        "row_count_mismatch": 1,
+        "expected_id_type_missing": 600
+      },
+      "diagnostics": {},
+      "observed_shape": [
+        0,
+        70
+      ]
+    },
+    "2": {
+      "official_filename": "task2_knob.csv",
+      "expected_shape": [
+        7,
+        7
+      ],
+      "status": "REJECT_LOCAL",
+      "structural_errors": {
+        "row_count_mismatch": 1,
+        "expected_knob_missing": 7
+      },
+      "diagnostics": {
+        "iso_leak_hidden_evaluator_missing": 1,
+        "compensated_Vth0_not_in_template_review_diagnostic_separately": 1
+      },
+      "observed_shape": [
+        0,
+        7
+      ]
+    },
+    "3": {
+      "official_filename": "task3_sigma.csv",
+      "expected_shape": [
+        40,
+        4
+      ],
+      "status": "REJECT_LOCAL",
+      "structural_errors": {
+        "row_count_mismatch": 1,
+        "expected_id_type_missing": 40
+      },
+      "diagnostics": {},
+      "observed_shape": [
+        0,
+        4
+      ]
+    },
+    "4": {
+      "official_filename": "task4_stdcell.csv",
+      "expected_shape": [
+        5,
+        12
+      ],
+      "status": "REJECT_LOCAL",
+      "structural_errors": {
+        "row_count_mismatch": 1
+      },
+      "diagnostics": {
+        "actual_hidden_mc_unverified": 1,
+        "internal_strict_and_actual_reference_guard_not_checked": 1
+      },
+      "observed_shape": [
+        0,
+        12
+      ]
+    },
+    "5": {
+      "official_filename": "task5_sram.csv",
+      "expected_shape": [
+        5,
+        14
+      ],
+      "status": "REJECT_LOCAL",
+      "structural_errors": {
+        "row_count_mismatch": 1
+      },
+      "diagnostics": {
+        "actual_hidden_mc_unverified": 1,
+        "internal_strict_and_actual_reference_guard_not_checked": 1,
+        "read_current_missing_from_csv_and_not_certified": 1
+      },
+      "observed_shape": [
+        0,
+        14
+      ]
+    },
+    "6": {
+      "official_filename": "task6_wac.csv",
+      "expected_shape": [
+        15,
+        4
+      ],
+      "status": "REJECT_LOCAL",
+      "structural_errors": {
+        "row_count_mismatch": 1,
+        "expected_wac_context_missing": 15
+      },
+      "diagnostics": {
+        "actual_hidden_depth_regret_unverified": 1
+      },
+      "observed_shape": [
+        0,
+        4
+      ]
+    }
+  }
+}

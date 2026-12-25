@@ -51,3 +51,7 @@
 
 ## 8. 독립 평가 접근 및 산출물 재현 (02:35 KST)
 [공식 접근·실용 handoff 검증](research/DOT_EVALUATOR_AND_REPRO_READINESS_2026_12_26.md): 반도체 정답 생성기 비공개(재료 분과 scorer와 구분), 현재 정당한 독립 scorer 경로 미발견. 9개 ZIP CRC 확인, 3개 Task1 600×70 및 B Task3 40×4 모두 fresh byte parity. 기존 정확 R11/R19/R4 원본은 범위 내 미발견. 독립 실제 데이터가 오면 이미 고정한 후보/참조 각 n/p 3 exact-bias current 총 12점 및 같은 draw bank의 unrounded delay/leak 및 지원 flag로 오차 진단; 실제 결과 없음. 5쪽 비공개 검토용 예선 초안 렌더링, 공식 HWPX·자격·자원 필드 추가 필요. 선행연구에서 잔차·uncertainty screening 기전 이미 존재, 일반 최초성 주장하지 않음. 신규 proxy 실험이나 후보 변경 없음; 실용성과 재현성의 준비 단계 완료, guard 유지.
+
+
+## 9. 동결 산출물 복원 및 공식 양식 확보 (03:06 KST)
+[검증·재현 증거](research/DOT_TASK123_FROZEN_DELIVERY_AND_TEMPLATE_2026_12_26.md): 새로운 모델/MC 대신 Task2 3개 고정 진단 7×7(기존 exact, 독립 max4.73e−12pp, Tsh HOLD), Task3 고정 checkpoint + 훈련 MC 보정 40×4 두 대안(독립 max6.94e−18, B replay byte-identical). **새 실험적 진단**: 고정 80 training group leave-one coefficient 최대 sigma 변화 .575/.809% n/p, 모델 교체 차이 평균 .134/.222%; 실제 예측 오차/독립 공식 점수 아님. 기존 Task3 유지. 일반 구조검증기16/16, 세 가족 각각 1–3 형식 통과·4–6 미완성. 원본 공식 익명 19필드 HWPX 확보, 비공개 원본 보존 및 양식 맞춤 작업; 이름·소속·연락처 기재 금지, 팀 정보/자원 미확정. 검증용 비공개 가족별 산출물 및 별도 진단 기록 유지, 기존 guard/선택 그대로.
