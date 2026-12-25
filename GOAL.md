@@ -97,3 +97,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [동일 checkpoint 단계 재사용 및 보정된 R/C 검증](research/DOT_CANONICAL_STAGE_REUSE_AND_ADJUSTED_RC_2026_12_26.md): Task2 3개 exact checkpoint load·no-fit·live state 고정·이전 CSV byte parity, 7/7 numeric/6/7 nominal HOLD. 동일누설 21개 산술 분해 load 5/7·drive 2/7 지배(고정분할 CP 한계). Stage guard 20/20. Task4 기존 동일 형상 배열106/106·nominal56/56 exact, CP108/120 strict HOLD는 F/C layout difference 재현·기존 MC 미재검증. Task5 같은5개 nominal old parity exact; Task6 WAC 동일 nominal load+별도 기존 depth residual 112/112 metric·56/56 gate exact, 원 R4 미발견. 실제 제공 noisy CP 8입력 조정한 R/C 72/72 material 방향 일치, 16/16 top3 stable, Tsp Rc 증가/Cgc 감소·W tradeoff 등 유지. 단일 offset Task1–3 연구용 비공개 ZIP 생성; 기존 4–6 미완료/guard·채택 유지.
+
+
+[설명 전용 R/C 구성비 모델](research/DOT_EXPLANATION_COMPOSITION_HEAD_2026_12_26.md): 기존 fixed share vs geometry ALR (degree2 Ridge fixed) 2400 OOF fraction MAF 90.43–91.76% 감소, 4/4·20/20. 기존 16 경계뷰 2793 memberships 8/8 pooled 32/32 individual, 최악89.86%; C 선형 약간 우세라는 부정 결과 유지. true-held-total 조건부 component contrast MAF3.429→.065pp, 방향245/287→287/287, 지배부품84/136→136/136; 총량 재구성 1e−15 이내, 독립 parity. 이는 제공 noisy CP 설명 정확도만 개선, frozen carrier·후보 변경 없음. WAC component-depth multiplier가 불변성을 깨는 예외가 있으므로 별도 사전 잠금 held WAC 관측 transfer 검증 없이는 적용 금지.

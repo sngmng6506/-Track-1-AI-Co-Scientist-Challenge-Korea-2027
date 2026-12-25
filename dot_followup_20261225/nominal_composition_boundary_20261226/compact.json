@@ -1,0 +1,100 @@
+{
+  "scope": "explanation-only reported noisy CP fractions, existing nominal TRAIN boundary masks; no carrier refit, curve/circuit/physical/hidden score claim",
+  "memberships": 2793,
+  "pooled": {
+    "n": {
+      "Lg_Tis8": {
+        "R": {
+          "fixed_mean": 3.183909388156525,
+          "linear_ALR": 0.38487548064902766,
+          "quadratic_ALR": 0.2879907840224032,
+          "quad_reduction": 0.909548059032814
+        },
+        "C": {
+          "fixed_mean": 5.2926630600625,
+          "linear_ALR": 0.3804712796922189,
+          "quadratic_ALR": 0.3876475770069086,
+          "quad_reduction": 0.9267575561474849
+        }
+      },
+      "ksp_Tsp8": {
+        "R": {
+          "fixed_mean": 3.4992288328957923,
+          "linear_ALR": 0.5443707101137807,
+          "quadratic_ALR": 0.30411601507099206,
+          "quad_reduction": 0.9130905609224418
+        },
+        "C": {
+          "fixed_mean": 5.034561394740644,
+          "linear_ALR": 0.3720904274835053,
+          "quadratic_ALR": 0.3778048223337995,
+          "quad_reduction": 0.9249577485084454
+        }
+      }
+    },
+    "p": {
+      "Lg_Tis8": {
+        "R": {
+          "fixed_mean": 3.60912901528758,
+          "linear_ALR": 0.39205277176425274,
+          "quadratic_ALR": 0.2973487352942992,
+          "quad_reduction": 0.9176120515407493
+        },
+        "C": {
+          "fixed_mean": 4.891216296899644,
+          "linear_ALR": 0.3851129758311564,
+          "quadratic_ALR": 0.3911700540321211,
+          "quad_reduction": 0.9200260159666076
+        }
+      },
+      "ksp_Tsp8": {
+        "R": {
+          "fixed_mean": 3.9792716436041466,
+          "linear_ALR": 0.5586559133011627,
+          "quadratic_ALR": 0.32502214116052025,
+          "quad_reduction": 0.9183211978797864
+        },
+        "C": {
+          "fixed_mean": 4.915521210076722,
+          "linear_ALR": 0.3819106252501923,
+          "quadratic_ALR": 0.3914557176208143,
+          "quad_reduction": 0.9203633346514022
+        }
+      }
+    }
+  },
+  "view_gates_pass": 32,
+  "view_gate_count": 32,
+  "pooled_gate_pass": 8,
+  "pooled_gate_count": 8,
+  "worst_view": {
+    "polarity": "n",
+    "panel": "Lg_Tis8",
+    "view": "highLg_highTis",
+    "budget": "R",
+    "reduction": 0.8985656160084258
+  },
+  "strict_pass": true,
+  "support_ranges": {
+    "Lg_Tis8": {
+      "held_any_log_geometry_axis_outside_train_minmax_fraction": [
+        0.0,
+        0.0297029702970297
+      ],
+      "held_NN_above_train_q90_fraction": [
+        0.1875,
+        0.5892857142857143
+      ]
+    },
+    "ksp_Tsp8": {
+      "held_any_log_geometry_axis_outside_train_minmax_fraction": [
+        1.0,
+        1.0
+      ],
+      "held_NN_above_train_q90_fraction": [
+        0.25,
+        0.7083333333333334
+      ]
+    }
+  }
+}

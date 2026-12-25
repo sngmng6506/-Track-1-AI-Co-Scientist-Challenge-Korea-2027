@@ -1,0 +1,186 @@
+{
+  "scope": "independent aggregate/source/locked gate audit; no additional fit or model modification",
+  "primary_gate_cells": [
+    4,
+    4
+  ],
+  "primary_nondegradation_folds": [
+    20,
+    20
+  ],
+  "cells": {
+    "n_Rs": {
+      "fraction_MAF_before_after_pp": [
+        3.119765041773604,
+        0.2755652395719282
+      ],
+      "fraction_MAF_reduction_pct": 91.16711560383189,
+      "linear_MAF_pp": 0.3634414422624448,
+      "oracle_component_contrast_MAE_before_after_pp": [
+        2.8738714666712233,
+        0.06729724583603092
+      ],
+      "oracle_component_contrast_MAE_reduction_pct": 97.65830703925042,
+      "oracle_component_contrast_linear_MAE_pp": 0.09281406592951172,
+      "material_sign_before_after": [
+        56,
+        68,
+        68
+      ],
+      "dominant_component_before_after": [
+        22,
+        35,
+        35
+      ],
+      "max_individual_component_MAE_ratio_after_to_before": 0.167212683731695,
+      "interpretation_5pct_contrast_gate": true,
+      "material_sign_noninferior": true,
+      "dominant_component_noninferior": true
+    },
+    "n_Cside": {
+      "fraction_MAF_before_after_pp": [
+        4.222078873688849,
+        0.3776160619687429
+      ],
+      "fraction_MAF_reduction_pct": 91.05615803811789,
+      "linear_MAF_pp": 0.3746697894596581,
+      "oracle_component_contrast_MAE_before_after_pp": [
+        3.9513496446661858,
+        0.06798771379891602
+      ],
+      "oracle_component_contrast_MAE_reduction_pct": 98.27937996095358,
+      "oracle_component_contrast_linear_MAE_pp": 0.06816894968810915,
+      "material_sign_before_after": [
+        64,
+        71,
+        71
+      ],
+      "dominant_component_before_after": [
+        21,
+        34,
+        34
+      ],
+      "max_individual_component_MAE_ratio_after_to_before": 0.20519673835702296,
+      "interpretation_5pct_contrast_gate": true,
+      "material_sign_noninferior": true,
+      "dominant_component_noninferior": true
+    },
+    "p_Rs": {
+      "fraction_MAF_before_after_pp": [
+        3.4745756314706853,
+        0.2862726644323992
+      ],
+      "fraction_MAF_reduction_pct": 91.76093155551118,
+      "linear_MAF_pp": 0.3825733958812825,
+      "oracle_component_contrast_MAE_before_after_pp": [
+        3.1080229683333975,
+        0.054135061812203046
+      ],
+      "oracle_component_contrast_MAE_reduction_pct": 98.25821551630195,
+      "oracle_component_contrast_linear_MAE_pp": 0.08336297832112394,
+      "material_sign_before_after": [
+        58,
+        73,
+        73
+      ],
+      "dominant_component_before_after": [
+        20,
+        34,
+        34
+      ],
+      "max_individual_component_MAE_ratio_after_to_before": 0.16412687274178606,
+      "interpretation_5pct_contrast_gate": true,
+      "material_sign_noninferior": true,
+      "dominant_component_noninferior": true
+    },
+    "p_Cside": {
+      "fraction_MAF_before_after_pp": [
+        4.095254059267324,
+        0.3920691300555661
+      ],
+      "fraction_MAF_reduction_pct": 90.42625623755049,
+      "linear_MAF_pp": 0.38501214525253574,
+      "oracle_component_contrast_MAE_before_after_pp": [
+        3.783713536223177,
+        0.07049997067535249
+      ],
+      "oracle_component_contrast_MAE_reduction_pct": 98.13675189729813,
+      "oracle_component_contrast_linear_MAE_pp": 0.07253984369882223,
+      "material_sign_before_after": [
+        67,
+        75,
+        75
+      ],
+      "dominant_component_before_after": [
+        21,
+        33,
+        33
+      ],
+      "max_individual_component_MAE_ratio_after_to_before": 0.21598858198589324,
+      "interpretation_5pct_contrast_gate": true,
+      "material_sign_noninferior": true,
+      "dominant_component_noninferior": true
+    }
+  },
+  "all_primary_and_supplemental_interpretation_gates_pass": true,
+  "oracle_counts": {
+    "fixed_mean": {
+      "material_true_sign_count": 287,
+      "sign_correct_count": 245,
+      "top_material_unique_true_count": 136,
+      "top_component_correct_count": 84,
+      "strict_true_pair_order_count": 420,
+      "strict_rank_correct_count": 292
+    },
+    "linear_ALR": {
+      "material_true_sign_count": 287,
+      "sign_correct_count": 287,
+      "top_material_unique_true_count": 136,
+      "top_component_correct_count": 136,
+      "strict_true_pair_order_count": 420,
+      "strict_rank_correct_count": 413
+    },
+    "quadratic_ALR": {
+      "material_true_sign_count": 287,
+      "sign_correct_count": 287,
+      "top_material_unique_true_count": 136,
+      "top_component_correct_count": 136,
+      "strict_true_pair_order_count": 420,
+      "strict_rank_correct_count": 413
+    }
+  },
+  "fraction_counts": {
+    "fixed_mean": {
+      "material_true_sign_count": 267,
+      "sign_correct_count": 0,
+      "top_material_unique_true_count": 116,
+      "top_component_correct_count": 0,
+      "strict_true_pair_order_count": 420,
+      "strict_rank_correct_count": 0
+    },
+    "linear_ALR": {
+      "material_true_sign_count": 267,
+      "sign_correct_count": 267,
+      "top_material_unique_true_count": 116,
+      "top_component_correct_count": 115,
+      "strict_true_pair_order_count": 420,
+      "strict_rank_correct_count": 414
+    },
+    "quadratic_ALR": {
+      "material_true_sign_count": 267,
+      "sign_correct_count": 267,
+      "top_material_unique_true_count": 116,
+      "top_component_correct_count": 116,
+      "strict_true_pair_order_count": 420,
+      "strict_rank_correct_count": 419
+    }
+  },
+  "quad_oracle_sum_reconstruction": {
+    "rows": 4800,
+    "exact": 4798,
+    "max_abs_relative_sum_error": 1.1102230246251565e-16
+  },
+  "specific_knob_attribution_switch_qualified": false,
+  "nominal_model_or_candidate_change": false,
+  "actual_score_verified": false
+}

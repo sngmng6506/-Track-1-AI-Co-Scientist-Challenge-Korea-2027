@@ -65,3 +65,7 @@
 
 ## 11. 동일 동결 모델 단계 검증과 관측 R/C 교란 보정 (03:44 KST)
 [동일 checkpoint 및 조정 실험](research/DOT_CANONICAL_STAGE_REUSE_AND_ADJUSTED_RC_2026_12_26.md): 고정 Task2 3개 7×7 **checkpoint-only** exact live arrays pre/post·no-fit, 새 독립 건식 재현 old checkpoint CSV byte-identical; Tsh nominal HOLD 6/7 유지. 21 fixed same-leak 모델 산술에서 load term 5/7, reciprocal-drive 2/7, load/drive 반대 5–6/7; 개별 기생성분은 고정 share 구조 의존. 실제 관측 noisy CP의 8입력 선형 조정에서 전 quartile과 material72/72 방향 동일, 16/16 supported top3 stable, Tsp, W, Tis, ksp 기전 관측 지지; 비인과, exact-reference 미지원. **H4f 설명 개선 및 동일모델 계보 검증 지지, 실제 성능 미확인.** Task4 nominal arrays106/106 + metric56/56 exact, CP108/120 strict HOLD(배열 메모리 배치 재현); Task5 기존5 nominal parity, MC 재실행/변경 없음; Task6 WAC 112/112 metric +56/56 gate exact, 별도 고정 depth residual, R4 미복구. 20/20 단계 guard, private 동일 offset Task1–3 대안 패키지. 원 후보/모델 및 guard 미변경, 공식 점수·실제 수율 주장 없음, 동일 proxy STOP 유지.
+
+
+## 12. H4g: 총량을 보존하는 기생 구성비 설명 (04:03 KST)
+[설명용 head 검증](research/DOT_EXPLANATION_COMPOSITION_HEAD_2026_12_26.md): train-only ALR geometry+fixed Ridge, 기존 5fold actual supplied noisy nominal 2400 held; MAF90.43–91.76% 감소, all4/all20. 16 기존 경계뷰 2793 memberships all8 pooled/all32, 최고 성능 선택 없음, C에서 선형이 약간 우세. 조건부 true-held total contrast 3.429→.065pp, sign245/287→287/287, dominant84/136→136/136, independent parity max6.44e−15. **보조 설명 gate 통과**, IV/CV/Rs/Cside 총량/후보/guard 그대로. R5 per-point 동일 총량의 불변 및 4 비식별 방향; WAC componentwise depth 보정은 예외이므로 기존 WAC held 관측에서 별도 고정 이전 검증 가능. 방금 결과를 WAC 실제 gain/optimal regret으로 해석 금지. 단순한 ALR 최초성 주장 안함.

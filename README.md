@@ -84,3 +84,5 @@
 - [제공 관측 설계요인·저게이트 상호작용·기생 R/C](research/DOT_OBSERVED_DESIGN_FACTORS_AND_RC_2026_12_26.md)
 
 - [동일 동결모델 단계 재사용과 보정된 관측 R/C](research/DOT_CANONICAL_STAGE_REUSE_AND_ADJUSTED_RC_2026_12_26.md)
+
+- [동결 총량 유지 설명용 R/C 구성비 모델 검증](research/DOT_EXPLANATION_COMPOSITION_HEAD_2026_12_26.md)

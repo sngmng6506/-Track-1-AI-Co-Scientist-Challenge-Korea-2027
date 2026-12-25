@@ -1,0 +1,18 @@
+{
+  "scope": "Compare fixed independent metrics only; no labels or fit. Primary and independent locks share exact fraction estimator/split; no curve/circuit adaptation.",
+  "source_sha256": "bfff7ebfbb18ea4280913d9f0b427d2730a25686bc9c146990f53b1d184e87cb",
+  "primary_aggregate_sha256": "3f12b513f458a9d552595c29fe85f2b38f9f868ef30a406ee83188308673031f",
+  "independent_aggregate_sha256": "e87aeef33cc202b1b4bc281f3994bd260fb438df4887599c56e0aedea8f2fc30",
+  "numeric_memberships": 512,
+  "max_abs_numeric_discrepancy": 6.439293542825908e-15,
+  "gate_memberships": 24,
+  "all_gates_equal": true,
+  "pooled_gates": [
+    4,
+    4
+  ],
+  "fold_gates": [
+    20,
+    20
+  ]
+}
