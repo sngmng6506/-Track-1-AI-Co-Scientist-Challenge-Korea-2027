@@ -1,0 +1,146 @@
+{
+  "status": "COMPLETE",
+  "input_only": true,
+  "official_contexts": 15,
+  "grid_depth_nodes_per_context": 21,
+  "calibration": {
+    "n": {
+      "rows": 800,
+      "distinct_geometry_contexts": 800,
+      "repeated_geometry_contexts": 0,
+      "multi_depth_geometry_contexts": 0,
+      "loo_context_q50": 0.395544036081671,
+      "loo_context_q90": 0.4817868929354192,
+      "loo_joint_q50": 0.4595571526168739,
+      "loo_joint_q90": 0.5624534436464526,
+      "depth_extent_interior": true
+    },
+    "p": {
+      "rows": 800,
+      "distinct_geometry_contexts": 800,
+      "repeated_geometry_contexts": 0,
+      "multi_depth_geometry_contexts": 0,
+      "loo_context_q50": 0.39583167221122384,
+      "loo_context_q90": 0.48256212692283657,
+      "loo_joint_q50": 0.4586014108912695,
+      "loo_joint_q90": 0.544345079008509,
+      "depth_extent_interior": true
+    }
+  },
+  "aggregate": {
+    "n": {
+      "contexts": 15,
+      "exact_contexts": 0,
+      "outside_empirical_box": 15,
+      "nearest_beyond_loo_q90": 3,
+      "inside_loo_q90_joint_nodes": 256,
+      "joint_all_21_inside_contexts": 5,
+      "joint_endpoint_inside_count": 19,
+      "nearest_context_range": [
+        0.29469502027723066,
+        0.5529416681456317
+      ],
+      "tenth_context_range": [
+        0.5488286714636993,
+        0.7206246441443617
+      ],
+      "radii": {
+        ".25": {
+          "no_neighbors_contexts": 15,
+          "neighbor_count_range": [
+            0,
+            0
+          ],
+          "all_5_depth_bins_contexts": 0,
+          "all_bins_atleast2_contexts": 0,
+          "ess_median": 0.0,
+          "ess_max": 0.0
+        },
+        ".5": {
+          "no_neighbors_contexts": 3,
+          "neighbor_count_range": [
+            0,
+            8
+          ],
+          "all_5_depth_bins_contexts": 0,
+          "all_bins_atleast2_contexts": 0,
+          "ess_median": 1.7113454389981055,
+          "ess_max": 5.680663977468658
+        },
+        "loo_q90": {
+          "no_neighbors_contexts": 3,
+          "neighbor_count_range": [
+            0,
+            7
+          ],
+          "all_5_depth_bins_contexts": 0,
+          "all_bins_atleast2_contexts": 0,
+          "ess_median": 1.5229190753781132,
+          "ess_max": 4.7299844208999176
+        }
+      }
+    },
+    "p": {
+      "contexts": 15,
+      "exact_contexts": 0,
+      "outside_empirical_box": 15,
+      "nearest_beyond_loo_q90": 3,
+      "inside_loo_q90_joint_nodes": 263,
+      "joint_all_21_inside_contexts": 5,
+      "joint_endpoint_inside_count": 20,
+      "nearest_context_range": [
+        0.3211077417736639,
+        0.5078813398434573
+      ],
+      "tenth_context_range": [
+        0.544476540542163,
+        0.6782223341060974
+      ],
+      "radii": {
+        ".25": {
+          "no_neighbors_contexts": 15,
+          "neighbor_count_range": [
+            0,
+            0
+          ],
+          "all_5_depth_bins_contexts": 0,
+          "all_bins_atleast2_contexts": 0,
+          "ess_median": 0.0,
+          "ess_max": 0.0
+        },
+        ".5": {
+          "no_neighbors_contexts": 2,
+          "neighbor_count_range": [
+            0,
+            7
+          ],
+          "all_5_depth_bins_contexts": 0,
+          "all_bins_atleast2_contexts": 0,
+          "ess_median": 2.547543141004568,
+          "ess_max": 4.3351432144326445
+        },
+        "loo_q90": {
+          "no_neighbors_contexts": 3,
+          "neighbor_count_range": [
+            0,
+            5
+          ],
+          "all_5_depth_bins_contexts": 0,
+          "all_bins_atleast2_contexts": 0,
+          "ess_median": 2.036082741031635,
+          "ess_max": 3.5105965481068857
+        }
+      }
+    },
+    "both_pol_all_five": {
+      ".25": 0,
+      ".5": 0,
+      "loo_q90": 0
+    }
+  },
+  "baseline_mock_task6_score": 0,
+  "official_zero_score_mean_regret_fraction": 0.003,
+  "no_actual_regret_estimated": true,
+  "source_sha256": "9307fa6c733e687e9fd67b5dccc8a43023ada9d075c1d6463fb22eadaf288c3d",
+  "lock_sha256": "063a34feaf965c1213a711f54679c4638e30639d8634d9513298b9c414f61434"
+}

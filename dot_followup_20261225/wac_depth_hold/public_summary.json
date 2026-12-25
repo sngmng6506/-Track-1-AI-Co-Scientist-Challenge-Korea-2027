@@ -1,0 +1,91 @@
+{
+  "scope": "observed WAC depth blocks, 800 per polarity, no true circuit optimum or model adoption",
+  "lock_sha256": "5785819b19318c719b7ccb410114cb9f11b25e52c52fadcd89d90428fdff0a18",
+  "source_sha256": "1af35c4e728944dffa9a5f7abdf3542d3d55b969606f256504c10c0fd4f2d4ce",
+  "baseline_source_sha256": "8a29e55242f212ea3145feb675d8bb4e83015b94d23d719e15e7f5840e7c4817",
+  "equal_cell": {
+    "CompactNet": {
+      "Ion_log_MAE": 0.011905662485932677,
+      "Ion_p95_abs_log": 0.033702630836231706,
+      "Ion_MARE": 0.02768586004639454,
+      "Ion_mean_signed_log_error": 0.0029267236011031447,
+      "Ioff_log_MAE": 0.1401641689533388,
+      "Ioff_p95_abs_log": 0.36263816714874464,
+      "Ioff_MARE": 0.33896478428471044,
+      "Ioff_mean_signed_log_error": 0.005806194045743262,
+      "Ioff_p95_optimistic_log": 0.28679230342553175
+    },
+    "cubic": {
+      "Ion_log_MAE": 0.0003576505928079295,
+      "Ion_p95_abs_log": 0.0009796494707162199,
+      "Ion_MARE": 0.0008236113835014177,
+      "Ion_mean_signed_log_error": 1.850538542391075e-05,
+      "Ioff_log_MAE": 0.006538237479802488,
+      "Ioff_p95_abs_log": 0.01779205440602062,
+      "Ioff_MARE": 0.015040471790280755,
+      "Ioff_mean_signed_log_error": -0.0009011155856262956,
+      "Ioff_p95_optimistic_log": 0.01477842825619389
+    },
+    "cubic_RBF": {
+      "Ion_log_MAE": 0.0003269182415359388,
+      "Ion_p95_abs_log": 0.0009287513006068223,
+      "Ion_MARE": 0.0007528832126839222,
+      "Ion_mean_signed_log_error": 3.999641507274541e-05,
+      "Ioff_log_MAE": 0.0047899704547894285,
+      "Ioff_p95_abs_log": 0.012780163604646986,
+      "Ioff_MARE": 0.011042689443754382,
+      "Ioff_mean_signed_log_error": -0.0006051960912204099,
+      "Ioff_p95_optimistic_log": 0.010850064618295435
+    }
+  },
+  "head_improvement_gates": {
+    "CompactNet": {
+      "checks": {
+        "equal_Ion_log_MAE": true,
+        "n_lowDepth_Ion_log_MAE": true,
+        "n_lowDepth_Ion_p95_abs_log": true,
+        "n_highDepth_Ion_log_MAE": true,
+        "n_highDepth_Ion_p95_abs_log": true,
+        "p_lowDepth_Ion_log_MAE": true,
+        "p_lowDepth_Ion_p95_abs_log": true,
+        "p_highDepth_Ion_log_MAE": true,
+        "p_highDepth_Ion_p95_abs_log": true,
+        "equal_Ioff_log_MAE": true,
+        "n_lowDepth_Ioff_log_MAE": true,
+        "n_lowDepth_Ioff_p95_abs_log": true,
+        "n_highDepth_Ioff_log_MAE": true,
+        "n_highDepth_Ioff_p95_abs_log": true,
+        "p_lowDepth_Ioff_log_MAE": true,
+        "p_lowDepth_Ioff_p95_abs_log": true,
+        "p_highDepth_Ioff_log_MAE": true,
+        "p_highDepth_Ioff_p95_abs_log": true,
+        "all_valid_currents": true
+      },
+      "pass": true
+    },
+    "cubic": {
+      "checks": {
+        "equal_Ion_log_MAE": true,
+        "n_lowDepth_Ion_log_MAE": true,
+        "n_lowDepth_Ion_p95_abs_log": true,
+        "n_highDepth_Ion_log_MAE": true,
+        "n_highDepth_Ion_p95_abs_log": true,
+        "p_lowDepth_Ion_log_MAE": true,
+        "p_lowDepth_Ion_p95_abs_log": true,
+        "p_highDepth_Ion_log_MAE": true,
+        "p_highDepth_Ion_p95_abs_log": true,
+        "equal_Ioff_log_MAE": true,
+        "n_lowDepth_Ioff_log_MAE": true,
+        "n_lowDepth_Ioff_p95_abs_log": true,
+        "n_highDepth_Ioff_log_MAE": true,
+        "n_highDepth_Ioff_p95_abs_log": true,
+        "p_lowDepth_Ioff_log_MAE": true,
+        "p_lowDepth_Ioff_p95_abs_log": true,
+        "p_highDepth_Ioff_log_MAE": true,
+        "p_highDepth_Ioff_p95_abs_log": true,
+        "all_valid_currents": true
+      },
+      "pass": true
+    }
+  }
+}

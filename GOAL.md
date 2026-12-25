@@ -38,3 +38,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [관측 누설 오차·검증 예산 및 안전 판단 계약](research/DOT_OBSERVED_SAFETY_2026_12_26.md): 제공 CP 명목 3nA 잘못된 적합 15건, 관측곡선 복원 0건(동일 행, 예측 아님). 480개 별도 개발분할에서 B/B_RBF는 conformal 이전에도 3/6nA 잘못된 통과 0, 보정 실효성 불확인. Task3 40개/그룹은 희귀확률 보증 불충분. 5개 독립 후보 각 2000회 검증의 80% power에는 실제 위험 ≤.365% 필요. 검증 코드 8/8 테스트 통과; 실제 정답 회로 평가자 미제공, 후보 교체 보류.
+
+
+[WAC 깊이 경계·물리 기전 분리 검증](research/DOT_WAC_MECHANISM_TRANSFER_2026_12_26.md): 실제 제공 WAC 데이터에서 직접 RBF 깊이 경계 Ion/Ioff 오차 공식 baseline 대비 97.25/96.58% 감소. 동일 깊이 부재·53 근접 쌍의 Rs 하락/Cside 증가·Ioff 깊이모델 악화 관측. 기전 제한 residual은 모든 CP depth residual 대비 Ion 58.8%, Ioff 77.9% 감소, 후속 개발 gate 56/56; 기존 CP secondary guard와 실제 FO3 optimum 미확인으로 R4 유지. WAC 반복 proxy optimizer 중단, 실제 paired depth 평가 또는 정확 R4 자료 우선.

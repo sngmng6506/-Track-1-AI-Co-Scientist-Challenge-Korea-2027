@@ -46,3 +46,5 @@
 - [경계 검증·고정 후보 위험 안정성 및 안전 제약](research/DOT_BOUNDARY_AND_SAFETY_2026_12_26.md)
 
 - [관측 누설 오차·검증 예산 및 안전 판단 계약](research/DOT_OBSERVED_SAFETY_2026_12_26.md)
+
+- [WAC 깊이 경계·물리 기전 분리 검증](research/DOT_WAC_MECHANISM_TRANSFER_2026_12_26.md)
