@@ -1,4 +1,4 @@
-# Research log — through R18 (2026-12-25)
+# Research log — through R19 (2026-12-25)
 - R1–R4: public baseline, six task inputs/outputs, model-feasible alternatives; define stricter development risk screens. No official evaluation.
 - R5–R8: recover compact physical components, compare accuracy, parameter variation and extrapolation. Physical correction improves held boundary; preserve negative results.
 - R9–R10: circuit proxy sensitivity, write-root mean/variance, smaller variance alone can lose nominal margin.
@@ -10,5 +10,6 @@
 - R16: component-level quadratic surrogate matches stored event classification on inferred noise rows, but integrated probability comparison fails. Keep approximate response fidelity and finite-sample uncertainty separate.
 - R17: high-power tail screen, 1,536 newly charged deterministic trials; 0/192 G7 risk passes, no R8 nominee or MC. Independent numerical stability and pool audit. R11 retained.
 - R18: six-task archive-only score leverage triage and official staged model reuse consistency audit. Preserve frozen mixed option; prioritize coherent model lineage before further optimization.
+- R19: canonical R11 model implementation replay; Task2/3 engineering alignment passes, Task6 improvement gate fails, Task4/5 exact ten-coordinate deterministic replay and MC lineage audit. Partial alternate 6/6 schema pass, original unchanged.
  
 [KEY_FINDINGS.md](KEY_FINDINGS.md) tracks model implications, limitations and next experiments. Detailed local archive paths in source notes refer to separately stored artifacts, not files served from this public repo.
