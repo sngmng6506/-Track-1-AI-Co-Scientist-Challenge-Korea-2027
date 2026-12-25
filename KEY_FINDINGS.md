@@ -1,5 +1,5 @@
 # ASK2027 Track 1 — 핵심 발견 및 모델 최적화 기록
-Updated 2026-12-25 KST, through R16. 이 문서는 실험 보고서의 복제본이 아니라 다음 모델 설계와 실험의 의사결정 입력이다. 원자료·코드·실험 조건은 각 링크에 보존한다. 
+Updated 2026-12-25 KST, through R17. 이 문서는 실험 보고서의 복제본이 아니라 다음 모델 설계와 실험의 의사결정 입력이다. 원자료·코드·실험 조건은 각 링크에 보존한다. 
 **현재 선택:** Task1 R11 물리+잔차 MLP, Task2/3/6 R4, Task4/5 R7 계열 5개 포트폴리오. 통합 파일 ASK2027_R11_OPTION_ONLY.zip (SHA256 74b106b8579951d96c03cde50ebd69f0296b5cfa3a2e44029f6c68c5d86f768b). 블라인드 정답·실제 실리콘 검증·공식 점수는 없다.
 **증거 등급:** D = 공개 소자 데이터 held-out 개발 검증 (재사용 가능, 독립 확인 아님); P = 결정론적 모델 대리지표; M = 제공 회로 계산기+학습 모델 MC; A = 보존 데이터 사후 분석/수학적 계산; H = 후속 가설, 미검증. M은 실측·공식 점수와 다르다.
 
@@ -40,10 +40,15 @@ Updated 2026-12-25 KST, through R16. 이 문서는 실험 보고서의 복제본
 | F23 | [A,M] 같은 데이터의 integrated p B .77~.83%, observed1.5%, exact empirical 95% interval [.842%,2.462%]; paired fidelity와 population-risk estimation 차이. n=1000의 rate SE .264/.384pp, .25pp gate 보다 큼. | QMC mathematical head risk와 finite MC frequency를 분리하고 rare-event power·CI를 함께 보고. 특정 R15B 꼬리를 강제로 맞추는 학습 금지. | 모든 integrated gate 미통과; round16_statistical_audit |
 | F24 | [D/P,A] R16 3 older geometries only (2 positives, R6 common seed). Ridge/MLP residual 모두 same-z 정확 count; MLP row MAE .00328/.00234 vs no-fit component quadratic .00175/.00236. 복잡 signed degree2 train .0022→held .1486. | 3개 설계만으로 고차 geometry 위험 보정 학습 불충분; no-fit physics component head를 강한 baseline으로 유지. signed feature는 활용하되 학습의 독자적 이득 입증 요구. | ML superiority 미입증, R11 유지; round16_neural_tail / round16_signed_tail |
 
+
+| F25 | [P] R17 fixed 0.11% mathematical risk screen: 1,536 new charged deterministic proposals, 192 final G7 shortlist; 0 pass. Min A .3845% direct, B .2502% ET; independent recomputation exact counts. | near threshold risk optimization must not trade away confidence margin. Four-model/MC stage not reached; no change to R11. | R17 H03 screen failed; ROUND17_REPORT.md / round17_selection / round17_audit |
+| F26 | [P,A] R17 best 5/class 2^18 fixed and 8 scrambled QMC repeats: min A .37842%, B .24986% (fixed); zero pass across 160 repetitions. Nominal leakage increase, not increasing estimated dispersion, drives observed fast-vs-slower proxy differences. | increasing QMC node count alone does not resolve current speed/risk tradeoff; separate nominal leak and variation, verify new hypothesis before expensive MC. | round17_qmc_stability / round17_tradeoff; conditional model diagnostic, not silicon truth |
+| F27 | [P] R17 equal-budget DE/Ridge/ET best A all 1.9440nA; B 1.6631/1.6617/1.6468nA. Dedicated direct A1.9339/B1.6584 with 3x/class queries. | AI advantage must be risk-gate and cost comparable, not minor proxy improvement under differing budgets. Triage other task headroom before another logic search. | HOLD further near-cap search; round17_logic_ai / round17_logic_direct |
+
 ## 4. 다음 실험에 사용할 명시적 가설 (아직 검증 안 됨)
 - **H01 (R16: signed point error 유리, integrated gate 실패):** signed Lg/Tsh와 joint tail을 파라미터화하면 Pany/1차 p99보다 stored model exceedance를 잘 예측한다. 과거 MC는 개발용 평가만; seed order inferred인 경우 표시. 단순 signed threshold/low-order regression 대조 먼저.
 - **H02 (R16: same-z 유리, integrated gate 실패):** n/p 각각 log(Ioff)를 보정하고, 공통 형상 변동과 독립 Vt 변동을 반영한 합산 logsumexp 구조를 쓰면 단일 log-leak 1차/2차보다 tail probability 오차가 낮다. deterministic sparse quadrature/conditional integration 또는 ML residual은 비용 동등 비교. 새 평가 전 사전 지정 geometry split과 criterion; posthoc R15 결과만으로 선택 금지.
-- **H03:** tail-risk predictor가 실제 MC 계약의 통과 power를 향상할지 확인. 정확한 threshold P(stress*leak>3), predicted risk ~0.1–0.2%의 적절성 검토, 실제 MC acceptance는 변경 금지. R16의 비학습 component quadratic 및 targeted nonlinear head를 screening 후보로 테스트하되 true risk certificate로 취급하지 않음.
+- **H03 (R17: 0/192 high-power screen passes; no MC):** tail-risk predictor가 실제 MC 계약의 통과 power를 향상할지 확인. 정확한 threshold P(stress*leak>3), predicted risk ~0.1–0.2%의 적절성 검토, 실제 MC acceptance는 변경 금지. R16의 비학습 component quadratic 및 targeted nonlinear head를 screening 후보로 테스트하되 true risk certificate로 취급하지 않음.
 - **H04:** Task5 PU write-root mean/variance 구조와 constrained optimization을 실제 area 목표와 함께 쓸 경우 개선 가능한지 확인. 이미 실패한 단일 vw-min 또는 오차만 개선하는 소자 학습을 되풀이하지 않는다.
 
 ## 5. 진행 규칙 및 재현 포인트
