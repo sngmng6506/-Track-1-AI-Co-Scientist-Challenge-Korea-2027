@@ -1,0 +1,32 @@
+{
+  "scope": "same fixed source and common seed participant-model helper; numerical comparison only",
+  "numerical_aggregate_exact": true,
+  "first_timings": {
+    "B": {
+      "fit_seconds": 1.7017207359999702,
+      "eight_mc_seconds": 3.219013999000026
+    },
+    "B_RBF": {
+      "fit_seconds": 2.521566003000089,
+      "eight_mc_seconds": 3.4927719239999533
+    },
+    "offset_RBF": {
+      "fit_seconds": 2.43093581800008,
+      "eight_mc_seconds": 0.6576765309998791
+    }
+  },
+  "replay_timings": {
+    "B": {
+      "fit_seconds": 1.632160512999917,
+      "eight_mc_seconds": 3.2529374910000115
+    },
+    "B_RBF": {
+      "fit_seconds": 2.6095595880001383,
+      "eight_mc_seconds": 3.590250938000054
+    },
+    "offset_RBF": {
+      "fit_seconds": 2.5530231389998335,
+      "eight_mc_seconds": 0.7415126359999249
+    }
+  }
+}

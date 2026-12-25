@@ -1,0 +1,55 @@
+{
+  "scope": "reference fixed model-conditional integrated p99, not hidden empirical scoring quantile",
+  "seeds": [
+    271230,
+    271231,
+    271232,
+    271233,
+    271234,
+    271235,
+    271236,
+    271237
+  ],
+  "results": {
+    "B": {
+      "raw_exceedance_q1024_mean": 0.007635204702620433,
+      "raw_exceedance_q4096_mean": 0.00764828663236162,
+      "raw_exceedance_q4096_range": [
+        0.0071121252316317845,
+        0.008061918624718042
+      ],
+      "p99_nA_pooled_q4096": 2.7093091607093807,
+      "q99_bracket_width_nA": 1.788139343561292e-06,
+      "support_box_exit": 0.016671933267241368,
+      "13node_p99_delay_proxy_ps": 7.964004182018256,
+      "seconds": 9.038991428000145
+    },
+    "B_RBF": {
+      "raw_exceedance_q1024_mean": 0.007547279621662913,
+      "raw_exceedance_q4096_mean": 0.007560874749784294,
+      "raw_exceedance_q4096_range": [
+        0.007040250787352841,
+        0.007963874434168104
+      ],
+      "p99_nA_pooled_q4096": 2.6980707049369808,
+      "q99_bracket_width_nA": 1.788139343561292e-06,
+      "support_box_exit": 0.016671933267241368,
+      "13node_p99_delay_proxy_ps": 7.960749958002734,
+      "seconds": 9.699753150000106
+    },
+    "offset": {
+      "raw_exceedance_q1024_mean": 0.007580489276427302,
+      "raw_exceedance_q4096_mean": 0.007594699986892257,
+      "raw_exceedance_q4096_range": [
+        0.007068027220403056,
+        0.008002618311647431
+      ],
+      "p99_nA_pooled_q4096": 2.7023854851722717,
+      "q99_bracket_width_nA": 1.788139343561292e-06,
+      "support_box_exit": 0.016671933267241368,
+      "13node_p99_delay_proxy_ps": 7.963860851513275,
+      "seconds": 3.68178755200006
+    }
+  },
+  "official_known_hidden_empirical_reference_p99_nA": 3.0
+}

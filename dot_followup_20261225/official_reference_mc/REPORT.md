@@ -1,0 +1,15 @@
+# Independent reference-circuit helper MC sensitivity, 2026-12-26
+
+**One exact official reference geometry; no new optimization or ground-truth evaluator.** The supplied reference note states that the work function has been re-tuned to yield leakage p99 = 3 nA in the scoring Monte Carlo. The scoring sample seeds, hidden compact evaluator, and true population p99 are unavailable. Hence this is a useful anchor diagnostic, not a population-truth calibration target. Use the reference's specified Wn/Wp/Vth0 overriding the baseline reference_device entry; do not optimize those inputs.
+
+All three frozen full-training participant adapters were run through the original kit `logic_mc` with the same eight predetermined NumPy RNG seeds, 2,000 draws per invocation (the helper limit). Strict finite-positive CP and current/delay/load/energy checks, ideality >1. No clipping, dropped rows, or selected seeds. Original global variation: shared geometric offsets, independent n/p work-function offsets. Every model had 16,000 circuit draws and 32,000 transistor memberships valid; 27–39 of 2,000 draws per seed had perturbed geometry outside nominal box, intentionally retained; no process-rule violation. Common seed geometry counts matched exactly. These are modeled random draws, **not new committee simulator outcomes**.
+
+| Model | Mean (min–max) empirical p99 leak (nA) | Mean empirical p99 delay (ps) | Mean / range strict leak >3 nA count per 2,000 | Seeds p99 ≤3 nA |
+|---|---:|---:|---:|---:|
+| B | 2.818435 (2.586334–3.156679) | 7.817261 | 17.125 / 11–23 | 7/8 |
+| B_RBF | 2.806493 (2.574542–3.142546) | 7.822703 | 17.000 / 11–23 | 7/8 |
+| Offset_RBF | 2.810949 (2.578893–3.147729) | 7.827074 | 17.125 / 11–23 | 7/8 |
+
+The exact same seed exceeds 3 nA in all three models (23 of 2,000). The mean modeled exceedance fractions are .85625%, .85000% and .85625%. Offset minus B_RBF common-seed mean p99 leak difference +0.004456 nA and delay difference +0.004371 ps. Model-to-model differences at this point are tiny relative to within-model seed variation (~0.57 nA range across eight p99 leakage estimates); improving nominal device prediction did not materially change the model-only reference-risk result. All mean sample p99 values are roughly 6–6.45% below the stated scoring-sample 3 nA reference. This is a discrepancy worth noting, but it cannot establish population prediction bias because the published reference was tuned to a single unknown scoring sample; no calibration or change of risk thresholds is justified by this one anchor. No official score, safety, true reference FO3 or candidate promotion claimed.
+
+Implementation `reference_mc.py` uses unmodified kit helper, exact fixed model adapters and data. Aggregate contains per-seed summary counts and scalar metrics only; no geometries, individual random draws or model weights. In one execution, evaluation (fit excluded) elapsed time 3.219/3.493/.658 s for B/B_RBF/offset; platform-dependent ~5.31× acceleration for offset versus exact B_RBF, not intrinsic-fast comparator and no actual MC-cost claim.

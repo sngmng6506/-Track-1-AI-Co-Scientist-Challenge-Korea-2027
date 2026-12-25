@@ -52,3 +52,5 @@
 - [WAC 의사결정 검증·구성량 및 모델 합의 분석](research/DOT_WAC_DECISION_VALIDATION_2026_12_26.md)
 
 - [일함수 기준 문턱전압 잔차 모델 및 전체 검증](research/DOT_THRESHOLD_OFFSET_2026_12_26.md)
+
+- [공식 기준 회로 위험 추정·제약 민감도 검증](research/DOT_REFERENCE_RISK_DIAGNOSTIC_2026_12_26.md)

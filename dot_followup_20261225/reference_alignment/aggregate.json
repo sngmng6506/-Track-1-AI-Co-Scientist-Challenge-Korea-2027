@@ -1,0 +1,175 @@
+{
+  "scope": "fixed scenario only, NOT a calibration, actual bias estimate, score or safety guarantee",
+  "factor": 1.1342155009451795,
+  "caps_nA": {
+    "raw": 3.0,
+    "diagnostic": 2.645,
+    "stress": 2.2222222222222223
+  },
+  "raw_and_diagnostic_probability_cap": 0.01,
+  "unchanged_stress_probability_cap": 0.001090908,
+  "prior_unchanged_fingerprints": "all aggregate and reconstruction checks matched",
+  "six": {
+    "count": 6,
+    "speed_pass": 5,
+    "support_pass": 6,
+    "speed_support_joint": 5,
+    "by_resolution": {
+      "q1024": {
+        "raw": {
+          "mean": 0.010536278251245207,
+          "min": 0.003949482254254313,
+          "max": 0.015254472992091171,
+          "prob_pass": 1,
+          "joint_pass": 1
+        },
+        "diagnostic": {
+          "mean": 0.014922317490093337,
+          "min": 0.006422465597792756,
+          "max": 0.020637605786480648,
+          "prob_pass": 1,
+          "joint_pass": 1
+        },
+        "unchanged_stress": {
+          "mean": 0.023810057718239994,
+          "min": 0.010461764308410724,
+          "max": 0.03067134121825852,
+          "prob_pass": 0,
+          "joint_pass": 0
+        },
+        "raw_pass_lost": 0,
+        "raw_joint_pass_lost": 0,
+        "mean_risk_increase_percentage_points": 0.4386039238848129
+      },
+      "q4096": {
+        "raw": {
+          "mean": 0.011415358723558935,
+          "min": 0.0050910341787313955,
+          "max": 0.01569737333317459,
+          "prob_pass": 1,
+          "joint_pass": 1
+        },
+        "diagnostic": {
+          "mean": 0.0155749103487928,
+          "min": 0.007304922338046834,
+          "max": 0.02073802750946889,
+          "prob_pass": 1,
+          "joint_pass": 1
+        },
+        "unchanged_stress": {
+          "mean": 0.023471111965007743,
+          "min": 0.011692143194237236,
+          "max": 0.029755215891887177,
+          "prob_pass": 0,
+          "joint_pass": 0
+        },
+        "raw_pass_lost": 0,
+        "raw_joint_pass_lost": 0,
+        "mean_risk_increase_percentage_points": 0.4159551625233862
+      }
+    },
+    "both_resolutions": {
+      "raw": {
+        "prob_pass": 1,
+        "joint_pass": 1
+      },
+      "diagnostic": {
+        "prob_pass": 1,
+        "joint_pass": 1
+      },
+      "stress": {
+        "prob_pass": 0,
+        "joint_pass": 0
+      },
+      "raw_pass_lost": 0,
+      "raw_joint_pass_lost": 0
+    },
+    "wall_s": 2.709682095000062
+  },
+  "five": {
+    "count": 5,
+    "speed_pass": 5,
+    "support_pass": 5,
+    "speed_support_joint": 5,
+    "by_resolution": {
+      "q1024": {
+        "raw": {
+          "mean": 0.006446002328221123,
+          "min": 0.0024918664069553745,
+          "max": 0.00797248071482208,
+          "prob_pass": 5,
+          "joint_pass": 5
+        },
+        "diagnostic": {
+          "mean": 0.009547876685857423,
+          "min": 0.0039021663493109546,
+          "max": 0.011410960723934861,
+          "prob_pass": 1,
+          "joint_pass": 1
+        },
+        "unchanged_stress": {
+          "mean": 0.01589815404375521,
+          "min": 0.007221749471194921,
+          "max": 0.018735885170846713,
+          "prob_pass": 0,
+          "joint_pass": 0
+        },
+        "raw_pass_lost": 4,
+        "raw_joint_pass_lost": 4,
+        "mean_risk_increase_percentage_points": 0.3101874357636299
+      },
+      "q4096": {
+        "raw": {
+          "mean": 0.0074856167929088085,
+          "min": 0.0033991015994696543,
+          "max": 0.008893430577520504,
+          "prob_pass": 5,
+          "joint_pass": 5
+        },
+        "diagnostic": {
+          "mean": 0.010390245078260954,
+          "min": 0.0050532469035205595,
+          "max": 0.012112551429648517,
+          "prob_pass": 1,
+          "joint_pass": 1
+        },
+        "unchanged_stress": {
+          "mean": 0.016339008481564506,
+          "min": 0.008222526706454698,
+          "max": 0.018765599744975898,
+          "prob_pass": 0,
+          "joint_pass": 0
+        },
+        "raw_pass_lost": 4,
+        "raw_joint_pass_lost": 4,
+        "mean_risk_increase_percentage_points": 0.29046282853521443
+      }
+    },
+    "both_resolutions": {
+      "raw": {
+        "prob_pass": 5,
+        "joint_pass": 5
+      },
+      "diagnostic": {
+        "prob_pass": 1,
+        "joint_pass": 1
+      },
+      "stress": {
+        "prob_pass": 0,
+        "joint_pass": 0
+      },
+      "raw_pass_lost": 4,
+      "raw_joint_pass_lost": 4
+    },
+    "wall_s": 2.201010290999875
+  },
+  "status": "COMPLETE_NO_ADOPTION",
+  "wall_s": 18.6772618949999,
+  "sha256": {
+    "LOCK.md": "8501f6ce0a01f894bc101c14c45a4c9807210b95a9c0b2f01fd481826c3e4fe0",
+    "reference_alignment.py": "b45a2624bd27bb4405a2c53bb994a9ed373608598a6532e4e48eb6b1e77e6760",
+    "conditional_logic.py": "579d97ffb69cef0bfb26b225dc0235201dd781e00b55a7274517a027dc225286",
+    "offset_circuit_model.py": "478c30fb28ede2dcfcc93d97f6eb853c45fe67b2a82641240f9ab85be3ee20d0",
+    "replay_q4096.py": "ccb969c513ca45f75672617fb68137164a26b0c3997835200ff3428537f77db6"
+  }
+}

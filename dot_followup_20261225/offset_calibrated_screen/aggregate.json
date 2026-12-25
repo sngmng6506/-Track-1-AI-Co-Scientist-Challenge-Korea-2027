@@ -1,0 +1,1501 @@
+{
+  "scope": "exploratory TRAIN OOF empirical leakage margin, no curve/CP/candidate change or conditional guarantee",
+  "source_sha256": "1bbf8d41e03c2968ae2bea8a7cf07a02eeae7efc1cd75dfff7bbc98ae982f212",
+  "lock_sha256": "b65661399ec31f354899f4d3fd8eaee518ed6dc1de75bbd57576a57cf3edf6d9",
+  "offset_repro_source_sha256": "86782abd0109c69c71263d292331955253a90df681c46604c9097b63a55a7481",
+  "archive_sha256": "8fd629328f8908312b6941fc3872457992ef9c9b5801da46b3fe3a24e80d0754",
+  "cells": {
+    "n_lowW": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0011388087564938587,
+        "margin_decades": 0.0011388087564938587,
+        "factor": 1.0026256450505537,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9957097117774772,
+            "safe_suboptimal": 0.0014524203644721927,
+            "false_selected": 0.0028378678580506344,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9971621321419495,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 2.760025824550635e-05,
+            "conditional_regret": 2.767880704236105e-05,
+            "FN_candidate_fraction": 3.573419249613447e-05,
+            "FP_candidate_fraction": 8.447419920773492e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 97,
+            "legal_n": 236,
+            "legal_covered": 95
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0009416195856873823,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9917651306010941,
+            "safe_suboptimal": 0.00782657931360988,
+            "false_selected": 0.0004082900852958181,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9995917099147039,
+            "oracle_mass": 0.9999999999999997,
+            "regret_mass": 0.0001734651644265887,
+            "conditional_regret": 0.0001735360174619602,
+            "FN_candidate_fraction": 0.00024733570259949725,
+            "FP_candidate_fraction": 8.803254839506428e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 225,
+            "legal_n": 236,
+            "legal_covered": 221
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": true,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "n_joint": {
+      "train": 1092,
+      "held": 108,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 1092,
+        "rank": 1039,
+        "q95_signed_decades": 0.000954751810005483,
+        "margin_decades": 0.000954751810005483,
+        "factor": 1.0022008155323041,
+        "OOF_coverage": 0.9514652014652014,
+        "folds": [
+          {
+            "train": 728,
+            "held": 364,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 728,
+            "held": 364,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 728,
+            "held": 364,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 0.7777777777777779,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.2222222222222222,
+            "safe_mass": 0.7777777777777779,
+            "oracle_mass": 0.7777777777777779,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.8320061913885263,
+            "safe_suboptimal": 0.0016917011195108406,
+            "false_selected": 0.0001456985733148901,
+            "missed_feasible": 0.0002171632007519558,
+            "correct_abstain": 0.165939245717896,
+            "safe_mass": 0.8336978925080372,
+            "oracle_mass": 0.8340607542821041,
+            "regret_mass": 9.40375258541324e-05,
+            "conditional_regret": 0.00011279568618224117,
+            "FN_candidate_fraction": 9.888315921463465e-05,
+            "FP_candidate_fraction": 1.581621187761006e-05
+          },
+          "held_coverage": {
+            "total_n": 108,
+            "total_covered": 81,
+            "legal_n": 108,
+            "legal_covered": 81
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 0.7777777777777779,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.2222222222222222,
+            "safe_mass": 0.7777777777777779,
+            "oracle_mass": 0.7777777777777779,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.8286943733956916,
+            "safe_suboptimal": 0.004848949757371164,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0005174311290408909,
+            "correct_abstain": 0.165939245717896,
+            "safe_mass": 0.8335433231530628,
+            "oracle_mass": 0.8340607542821036,
+            "regret_mass": 0.0002747288204166718,
+            "conditional_regret": 0.00032959153146047525,
+            "FN_candidate_fraction": 0.00027806373678906265,
+            "FP_candidate_fraction": 3.1589463787354197e-06
+          },
+          "held_coverage": {
+            "total_n": 108,
+            "total_covered": 106,
+            "legal_n": 108,
+            "legal_covered": 106
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": false,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        }
+      }
+    },
+    "n_random": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0009432938245588218,
+        "margin_decades": 0.0009432938245588218,
+        "factor": 1.0021743748305263,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9760445750974602,
+            "safe_suboptimal": 0.023469800012387455,
+            "false_selected": 0.00048562489015220264,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9995143751098476,
+            "oracle_mass": 0.9999999999999998,
+            "regret_mass": 5.250429056220024e-05,
+            "conditional_regret": 5.2529800340720426e-05,
+            "FN_candidate_fraction": 3.745317212419371e-05,
+            "FP_candidate_fraction": 4.135152167810873e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 130,
+            "legal_n": 237,
+            "legal_covered": 130
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9728982354857799,
+            "safe_suboptimal": 0.027101764514220594,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000004,
+            "oracle_mass": 1.0000000000000007,
+            "regret_mass": 0.00019886414313622757,
+            "conditional_regret": 0.0001988641431362275,
+            "FN_candidate_fraction": 0.00022770843222945253,
+            "FP_candidate_fraction": 3.2654773453618925e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 231,
+            "legal_n": 237,
+            "legal_covered": 229
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": true,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "n_lowVth": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0011073974422828314,
+        "margin_decades": 0.0011073974422828314,
+        "factor": 1.002553130543501,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 0.3333333333333333,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.6666666666666667,
+            "safe_mass": 0.3333333333333333,
+            "oracle_mass": 0.3333333333333333,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.38049400091627456,
+            "safe_suboptimal": 7.776231315836466e-05,
+            "false_selected": 0.00115085289408576,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.6182773838764811,
+            "safe_mass": 0.3805717632294329,
+            "oracle_mass": 0.3816266519872184,
+            "regret_mass": 5.949129418579898e-06,
+            "conditional_regret": 1.5632083074417122e-05,
+            "FN_candidate_fraction": 1.1507894928256196e-05,
+            "FP_candidate_fraction": 1.904435805578398e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 115,
+            "legal_n": 238,
+            "legal_covered": 115
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 0.3333333333333333,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.6666666666666667,
+            "safe_mass": 0.3333333333333333,
+            "oracle_mass": 0.3333333333333333,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.37871768081510265,
+            "safe_suboptimal": 0.0025948679706603596,
+            "false_selected": 1.482645306462854e-05,
+            "missed_feasible": 0.00029927674839115093,
+            "correct_abstain": 0.6183733480127814,
+            "safe_mass": 0.38131254878576304,
+            "oracle_mass": 0.3816266519872188,
+            "regret_mass": 9.288098324944743e-05,
+            "conditional_regret": 0.0002435822884539574,
+            "FN_candidate_fraction": 7.398556714369596e-05,
+            "FP_candidate_fraction": 1.4890695240037972e-07
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 233,
+            "legal_n": 238,
+            "legal_covered": 231
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": false,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": false,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": false,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "n_highVth": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0010092445680349726,
+        "margin_decades": 0.0010092445680349726,
+        "factor": 1.0023265737797578,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.00047080979284369113
+          },
+          "continuum": {
+            "safe_optimal": 0.9986874527313574,
+            "safe_suboptimal": 0.0008958078323950904,
+            "false_selected": 0.0004167394362473262,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9995832605637525,
+            "oracle_mass": 0.9999999999999998,
+            "regret_mass": 8.236806762587764e-06,
+            "conditional_regret": 8.240240795891587e-06,
+            "FN_candidate_fraction": 4.713933292426331e-05,
+            "FP_candidate_fraction": 4.369078537919123e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 107,
+            "legal_n": 236,
+            "legal_covered": 106
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.00047080979284369113
+          },
+          "continuum": {
+            "safe_optimal": 0.9969873344137203,
+            "safe_suboptimal": 0.0030126655862796957,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0,
+            "oracle_mass": 1.0,
+            "regret_mass": 4.202445110093792e-05,
+            "conditional_regret": 4.202445110093792e-05,
+            "FN_candidate_fraction": 0.0001508984188328249,
+            "FP_candidate_fraction": 6.353659730768668e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 218,
+            "legal_n": 236,
+            "legal_covered": 214
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": true,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "p_lowW": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.000825799914837333,
+        "margin_decades": 0.000825799914837333,
+        "factor": 1.0019032835228527,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9979340295579899,
+            "safe_suboptimal": 0.00038906422886355273,
+            "false_selected": 0.0016769062131471969,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9983230937868535,
+            "oracle_mass": 1.0000000000000004,
+            "regret_mass": 1.3473280784271969e-05,
+            "conditional_regret": 1.3495912163230569e-05,
+            "FN_candidate_fraction": 5.0338055281527374e-05,
+            "FP_candidate_fraction": 4.83320898930204e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 111,
+            "legal_n": 237,
+            "legal_covered": 110
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9958356915445353,
+            "safe_suboptimal": 0.003978354809005321,
+            "false_selected": 0.00018595364645945385,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9998140463535407,
+            "oracle_mass": 1.0,
+            "regret_mass": 0.0001069213704826303,
+            "conditional_regret": 0.00010694125659925187,
+            "FN_candidate_fraction": 0.00021299936271292272,
+            "FP_candidate_fraction": 4.534481963589424e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 227,
+            "legal_n": 237,
+            "legal_covered": 224
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": true,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "p_joint": {
+      "train": 1091,
+      "held": 109,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 1091,
+        "rank": 1038,
+        "q95_signed_decades": 0.0008245475926944579,
+        "margin_decades": 0.0008245475926944579,
+        "factor": 1.0019003944604532,
+        "OOF_coverage": 0.9514207149404217,
+        "folds": [
+          {
+            "train": 727,
+            "held": 364,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 727,
+            "held": 364,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 728,
+            "held": 363,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 0.7777777777777779,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.2222222222222222,
+            "safe_mass": 0.7777777777777779,
+            "oracle_mass": 0.7777777777777779,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.835511638349919,
+            "safe_suboptimal": 0.0018809871352569148,
+            "false_selected": 0.00031698160956308656,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.1622903929052607,
+            "safe_mass": 0.8373926254851759,
+            "oracle_mass": 0.8376180056945597,
+            "regret_mass": 6.024853556696138e-05,
+            "conditional_regret": 7.19477742379855e-05,
+            "FN_candidate_fraction": 9.488746633515589e-05,
+            "FP_candidate_fraction": 2.1924030525256885e-05
+          },
+          "held_coverage": {
+            "total_n": 109,
+            "total_covered": 72,
+            "legal_n": 109,
+            "legal_covered": 72
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 0.7777777777777779,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.2222222222222222,
+            "safe_mass": 0.7777777777777779,
+            "oracle_mass": 0.7777777777777779,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.8320249320371397,
+            "safe_suboptimal": 0.005416070515484399,
+            "false_selected": 0.0,
+            "missed_feasible": 0.00017700314193578361,
+            "correct_abstain": 0.16238199430544004,
+            "safe_mass": 0.8374410025526241,
+            "oracle_mass": 0.8376180056945598,
+            "regret_mass": 0.0001865302534953467,
+            "conditional_regret": 0.00022273838148213347,
+            "FN_candidate_fraction": 0.00024501784193905075,
+            "FP_candidate_fraction": 2.0203381847368407e-06
+          },
+          "held_coverage": {
+            "total_n": 109,
+            "total_covered": 106,
+            "legal_n": 109,
+            "legal_covered": 106
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": false,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "p_random": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0009235414871673342,
+        "margin_decades": 0.0009235414871673342,
+        "factor": 1.0021287955357174,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9980806778471255,
+            "safe_suboptimal": 0.0009769586733009497,
+            "false_selected": 0.000942363479572829,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9990576365204265,
+            "oracle_mass": 0.9999999999999991,
+            "regret_mass": 2.370421279024299e-05,
+            "conditional_regret": 2.3726571845045237e-05,
+            "FN_candidate_fraction": 3.265895808413119e-05,
+            "FP_candidate_fraction": 3.267796209840037e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 118,
+            "legal_n": 236,
+            "legal_covered": 116
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.00047080979284369113,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9946543578633407,
+            "safe_suboptimal": 0.005345642136658987,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 0.9999999999999997,
+            "oracle_mass": 0.9999999999999997,
+            "regret_mass": 0.00014185059949910274,
+            "conditional_regret": 0.0001418505994991028,
+            "FN_candidate_fraction": 0.00023478482904190802,
+            "FP_candidate_fraction": 1.0077458791248916e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 237,
+            "legal_n": 236,
+            "legal_covered": 233
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": true,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "p_lowVth": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0009456670250393984,
+        "margin_decades": 0.0009456670250393984,
+        "factor": 1.002179851223401,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 0.2222222222222222,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.7777777777777779,
+            "safe_mass": 0.2222222222222222,
+            "oracle_mass": 0.2222222222222222,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.2961602237293934,
+            "safe_suboptimal": 0.00015603285701914327,
+            "false_selected": 0.000474358410129288,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.7032093850034582,
+            "safe_mass": 0.29631625658641253,
+            "oracle_mass": 0.2966973176574984,
+            "regret_mass": 1.1934654656836774e-06,
+            "conditional_regret": 4.027674618438074e-06,
+            "FN_candidate_fraction": 7.55292247459848e-06,
+            "FP_candidate_fraction": 2.0765227632536046e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 142,
+            "legal_n": 238,
+            "legal_covered": 141
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 0.2222222222222222,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.7777777777777779,
+            "safe_mass": 0.2222222222222222,
+            "oracle_mass": 0.2222222222222222,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.29455616829852066,
+            "safe_suboptimal": 0.001883093139151317,
+            "false_selected": 0.0,
+            "missed_feasible": 0.000258056219826247,
+            "correct_abstain": 0.7033026823425016,
+            "safe_mass": 0.29643926143767196,
+            "oracle_mass": 0.29669731765749824,
+            "regret_mass": 0.0001098565743320263,
+            "conditional_regret": 0.0003705871273570295,
+            "FN_candidate_fraction": 7.301703494695639e-05,
+            "FP_candidate_fraction": 2.0816390310647717e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 234,
+            "legal_n": 238,
+            "legal_covered": 232
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": false,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": false
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": false,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": false,
+          "continuum_zero_miss": true
+        }
+      }
+    },
+    "p_highVth": {
+      "train": 960,
+      "held": 240,
+      "calibration": {
+        "status": "COMPLETE",
+        "samples": 960,
+        "rank": 913,
+        "q95_signed_decades": 0.0009251851054248306,
+        "margin_decades": 0.0009251851054248306,
+        "factor": 1.0021325881703702,
+        "OOF_coverage": 0.9510416666666667,
+        "folds": [
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          },
+          {
+            "train": 640,
+            "held": 320,
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      "models": {
+        "offset_RBF": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9991110387422879,
+            "safe_suboptimal": 0.0008889612577121341,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0,
+            "oracle_mass": 1.0,
+            "regret_mass": 3.342721699463341e-05,
+            "conditional_regret": 3.342721699463341e-05,
+            "FN_candidate_fraction": 4.493164848327359e-05,
+            "FP_candidate_fraction": 1.358518572224731e-05
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 147,
+            "legal_n": 237,
+            "legal_covered": 147
+          }
+        },
+        "offset_RBF_upper": {
+          "grid": {
+            "safe_optimal": 1.0000000000000002,
+            "safe_suboptimal": 0.0,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0000000000000002,
+            "regret_mass": 0.0,
+            "conditional_regret": 0.0,
+            "FN_candidate_fraction": 0.0,
+            "FP_candidate_fraction": 0.0
+          },
+          "continuum": {
+            "safe_optimal": 0.9977621175286921,
+            "safe_suboptimal": 0.0022378824713080404,
+            "false_selected": 0.0,
+            "missed_feasible": 0.0,
+            "correct_abstain": 0.0,
+            "safe_mass": 1.0000000000000002,
+            "oracle_mass": 1.0,
+            "regret_mass": 7.95188933737135e-05,
+            "conditional_regret": 7.951889337371349e-05,
+            "FN_candidate_fraction": 0.00013386721669674708,
+            "FP_candidate_fraction": 1.493954183284843e-06
+          },
+          "held_coverage": {
+            "total_n": 240,
+            "total_covered": 231,
+            "legal_n": 237,
+            "legal_covered": 228
+          }
+        }
+      },
+      "status": "COMPLETE",
+      "base_metric_archive_max_abs": 0.0,
+      "original_screen_max_abs": 0.0,
+      "guards": {
+        "vs_original": {
+          "grid_false_nonincrease": true,
+          "grid_miss_nonincrease": true,
+          "grid_safe_optimal_nondecrease": true,
+          "grid_regret_nonincrease": true,
+          "continuum_false_nonincrease": true,
+          "continuum_miss_nonincrease": true,
+          "continuum_safe_optimal_nondecrease": false,
+          "continuum_regret_nonincrease": false
+        },
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      },
+      "original_strict_guards": {
+        "vs_B": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        },
+        "vs_B_RBF": {
+          "grid_false_nonincrease": true,
+          "grid_zero_miss": true,
+          "continuum_false_nonincrease": true,
+          "continuum_zero_miss": true
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "offset_RBF": {
+      "grid": {
+        "safe_optimal": 0.8111111111111112,
+        "safe_suboptimal": 0.0,
+        "false_selected": 0.0,
+        "missed_feasible": 0.0,
+        "correct_abstain": 0.1888888888888889,
+        "safe_mass": 0.8111111111111112,
+        "oracle_mass": 0.8111111111111112,
+        "regret_mass": 0.0,
+        "FN_candidate_fraction": 0.0,
+        "FP_candidate_fraction": 4.7080979284369114e-05,
+        "conditional_regret": 0.0
+      },
+      "continuum": {
+        "safe_optimal": 0.8309739540137813,
+        "safe_suboptimal": 0.003187949579407664,
+        "false_selected": 0.0008447393364263212,
+        "missed_feasible": 2.1716320075195582e-05,
+        "correct_abstain": 0.1649716407503096,
+        "safe_mass": 0.8341619035931889,
+        "oracle_mass": 0.835000272962138,
+        "regret_mass": 3.2037472244480003e-05,
+        "FN_candidate_fraction": 4.6108680234616884e-05,
+        "FP_candidate_fraction": 3.4166157206988995e-05,
+        "conditional_regret": 3.840677943511588e-05
+      },
+      "held_coverage": {
+        "total_n": 2137,
+        "total_covered": 1120,
+        "legal_n": 2112,
+        "legal_covered": 1113
+      }
+    },
+    "offset_RBF_upper": {
+      "grid": {
+        "safe_optimal": 0.8111111111111112,
+        "safe_suboptimal": 0.0,
+        "false_selected": 0.0,
+        "missed_feasible": 0.0,
+        "correct_abstain": 0.1888888888888889,
+        "safe_mass": 0.8111111111111112,
+        "oracle_mass": 0.8111111111111112,
+        "regret_mass": 0.0,
+        "FN_candidate_fraction": 0.00014124293785310735,
+        "FP_candidate_fraction": 4.7080979284369114e-05,
+        "conditional_regret": 0.0
+      },
+      "continuum": {
+        "safe_optimal": 0.8283896021983617,
+        "safe_suboptimal": 0.006424587021374976,
+        "false_selected": 6.0907018481990045e-05,
+        "missed_feasible": 0.00012517672391940726,
+        "correct_abstain": 0.1649997270378619,
+        "safe_mass": 0.8348141892197367,
+        "oracle_mass": 0.835000272962138,
+        "regret_mass": 0.0001406641253512693,
+        "FN_candidate_fraction": 0.00018776781429321183,
+        "FP_candidate_fraction": 3.286840448857356e-06,
+        "conditional_regret": 0.00016849752575808725
+      },
+      "held_coverage": {
+        "total_n": 2137,
+        "total_covered": 2048,
+        "legal_n": 2112,
+        "legal_covered": 2024
+      }
+    },
+    "equal_view_gates_vs_original": {
+      "grid_false_nonincrease": true,
+      "grid_miss_nonincrease": true,
+      "grid_safe_optimal_nondecrease": true,
+      "grid_regret_nonincrease": true,
+      "continuum_false_nonincrease": true,
+      "continuum_miss_nonincrease": false,
+      "continuum_safe_optimal_nondecrease": false,
+      "continuum_regret_nonincrease": false
+    }
+  },
+  "complete": true,
+  "all_cell_guards": false
+}

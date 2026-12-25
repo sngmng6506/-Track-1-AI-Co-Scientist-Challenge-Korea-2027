@@ -1,0 +1,655 @@
+{
+  "scope": "Input-only nominal TRAIN geometry and fixed model-query stencil; descriptive proximity, not coverage guarantee or circuit label",
+  "polarities": {
+    "n": {
+      "train_rows": 1200,
+      "LOO_q50_q90_q99_normalized": [
+        0.3743389578155394,
+        0.45165231477538975,
+        0.5278658178087364
+      ],
+      "LOO_q50_q90_q99_standardized": [
+        1.2815955746241816,
+        1.5730093322366787,
+        1.8552839074115075
+      ],
+      "nominal_reference": {
+        "rows": 1,
+        "exact_matches": 0,
+        "spec_exit": 0,
+        "empirical_exit": 1,
+        "spec_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 0,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "empirical_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 1,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "normalized_NN_quants": [
+          0.37050920459659054,
+          0.37050920459659054,
+          0.37050920459659054,
+          0.37050920459659054,
+          0.37050920459659054,
+          0.37050920459659054,
+          0.37050920459659054
+        ],
+        "standardized_NN_quants": [
+          1.246470171832578,
+          1.246470171832578,
+          1.246470171832578,
+          1.246470171832578,
+          1.246470171832578,
+          1.246470171832578,
+          1.246470171832578
+        ],
+        "normalized_within_radius_025_count": 0,
+        "normalized_within_loo_q90_count": 1,
+        "standardized_within_loo_q90_count": 1,
+        "standardized_within_loo_q99_count": 1,
+        "empirical_cdf": {
+          "Lg": 0.4925,
+          "Tsh": 0.5091666666666667,
+          "Tis": 0.515,
+          "Tsp": 0.6233333333333333,
+          "ksp": 1.0,
+          "logN": 0.305,
+          "Vth0": 0.9025,
+          "W": 0.5041666666666667
+        },
+        "empirical_gap_over_spec_span": {
+          "Lg": 0.0,
+          "Tsh": 0.0,
+          "Tis": 0.0,
+          "Tsp": 0.0,
+          "ksp": 0.00021666666666675383,
+          "logN": 0.0,
+          "Vth0": 0.0,
+          "W": 0.0
+        },
+        "neighbors_within_025": 0,
+        "neighbors_within_standardized_loo_q90": 7
+      },
+      "old_candidate_nominal_aggregate": {
+        "rows": 6,
+        "exact_matches": 0,
+        "spec_exit": 0,
+        "empirical_exit": 0,
+        "spec_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 0,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "empirical_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 0,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "normalized_NN_quants": [
+          0.2880261928706396,
+          0.3379280849329387,
+          0.3645040930641503,
+          0.40393299410248573,
+          0.42610771559597993,
+          0.4370946414212726,
+          0.4383154109574162
+        ],
+        "standardized_NN_quants": [
+          1.029581931313772,
+          1.136459537218204,
+          1.1871970657942326,
+          1.3552931638987065,
+          1.4559913610664488,
+          1.5014522824494558,
+          1.5065034959364567
+        ],
+        "normalized_within_radius_025_count": 0,
+        "normalized_within_loo_q90_count": 6,
+        "standardized_within_loo_q90_count": 6,
+        "standardized_within_loo_q99_count": 6
+      },
+      "stencil": {
+        "1024": {
+          "reference": {
+            "rows": 1024,
+            "exact_matches": 0,
+            "spec_exit": 17,
+            "empirical_exit": 1024,
+            "spec_exit_by_axis": {
+              "Lg": 13,
+              "Tsh": 4,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 0,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "empirical_exit_by_axis": {
+              "Lg": 13,
+              "Tsh": 4,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 1024,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "normalized_NN_quants": [
+              0.2422245370447933,
+              0.33174147541977045,
+              0.3615184023961838,
+              0.3902851081156852,
+              0.4198669513586042,
+              0.47262057810222113,
+              0.5811540999706506
+            ],
+            "standardized_NN_quants": [
+              0.7518166278574455,
+              1.0638728689723902,
+              1.1671020043974236,
+              1.277726809670013,
+              1.3851468313720343,
+              1.553114866092879,
+              2.0071054855098183
+            ],
+            "normalized_within_radius_025_count": 6,
+            "normalized_within_loo_q90_count": 1001,
+            "standardized_within_loo_q90_count": 1015,
+            "standardized_within_loo_q99_count": 1023
+          },
+          "old_candidate_aggregate": {
+            "spec_exit_fraction_min_median_max": [
+              0.03125,
+              0.373046875,
+              0.642578125
+            ],
+            "empirical_exit_fraction_min_median_max": [
+              0.03125,
+              0.37548828125,
+              0.64453125
+            ],
+            "normalized_within_loo_q90_count_fraction_min_median_max": [
+              0.44921875,
+              0.86083984375,
+              0.9228515625
+            ],
+            "standardized_within_loo_q90_count_fraction_min_median_max": [
+              0.41796875,
+              0.8798828125,
+              0.951171875
+            ],
+            "standardized_within_loo_q99_count_fraction_min_median_max": [
+              0.7568359375,
+              0.982421875,
+              0.9970703125
+            ],
+            "standardized_NN_quants_median_min_median_max": [
+              1.219774893605351,
+              1.3279524610721154,
+              1.6352970041280084
+            ],
+            "normalized_NN_quants_median_min_median_max": [
+              0.36566047282305014,
+              0.38975711244293343,
+              0.4630997890970134
+            ]
+          }
+        },
+        "4096": {
+          "reference": {
+            "rows": 4096,
+            "exact_matches": 0,
+            "spec_exit": 69,
+            "empirical_exit": 4096,
+            "spec_exit_by_axis": {
+              "Lg": 51,
+              "Tsh": 18,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 0,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "empirical_exit_by_axis": {
+              "Lg": 52,
+              "Tsh": 18,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 4096,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "normalized_NN_quants": [
+              0.22030200951141773,
+              0.3314730596626737,
+              0.36236763426556434,
+              0.3911138278312452,
+              0.4192270340678866,
+              0.4697203882898432,
+              0.5440269147718397
+            ],
+            "standardized_NN_quants": [
+              0.6735412190036267,
+              1.064579727085708,
+              1.169076934908693,
+              1.2800792483448684,
+              1.3844852116432393,
+              1.5838260448083938,
+              1.8969144726007874
+            ],
+            "normalized_within_radius_025_count": 17,
+            "normalized_within_loo_q90_count": 3999,
+            "standardized_within_loo_q90_count": 4051,
+            "standardized_within_loo_q99_count": 4094
+          },
+          "old_candidate_aggregate": {
+            "spec_exit_fraction_min_median_max": [
+              0.032470703125,
+              0.3743896484375,
+              0.641357421875
+            ],
+            "empirical_exit_fraction_min_median_max": [
+              0.032470703125,
+              0.3765869140625,
+              0.64404296875
+            ],
+            "normalized_within_loo_q90_count_fraction_min_median_max": [
+              0.44677734375,
+              0.8551025390625,
+              0.923583984375
+            ],
+            "standardized_within_loo_q90_count_fraction_min_median_max": [
+              0.41552734375,
+              0.884521484375,
+              0.94873046875
+            ],
+            "standardized_within_loo_q99_count_fraction_min_median_max": [
+              0.750732421875,
+              0.9815673828125,
+              0.997802734375
+            ],
+            "standardized_NN_quants_median_min_median_max": [
+              1.2213577946648841,
+              1.3299535068135298,
+              1.638411675725218
+            ],
+            "normalized_NN_quants_median_min_median_max": [
+              0.364453727193023,
+              0.38839555340798393,
+              0.462955758319079
+            ]
+          }
+        }
+      }
+    },
+    "p": {
+      "train_rows": 1200,
+      "LOO_q50_q90_q99_normalized": [
+        0.37111147912288794,
+        0.46132361595033167,
+        0.5372709593599058
+      ],
+      "LOO_q50_q90_q99_standardized": [
+        1.2840704594677792,
+        1.5938459194826236,
+        1.909569159888104
+      ],
+      "nominal_reference": {
+        "rows": 1,
+        "exact_matches": 0,
+        "spec_exit": 0,
+        "empirical_exit": 1,
+        "spec_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 0,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "empirical_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 1,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "normalized_NN_quants": [
+          0.23261934558402447,
+          0.23261934558402447,
+          0.23261934558402447,
+          0.23261934558402447,
+          0.23261934558402447,
+          0.23261934558402447,
+          0.23261934558402447
+        ],
+        "standardized_NN_quants": [
+          0.7735702823130963,
+          0.7735702823130963,
+          0.7735702823130963,
+          0.7735702823130963,
+          0.7735702823130963,
+          0.7735702823130963,
+          0.7735702823130963
+        ],
+        "normalized_within_radius_025_count": 1,
+        "normalized_within_loo_q90_count": 1,
+        "standardized_within_loo_q90_count": 1,
+        "standardized_within_loo_q99_count": 1,
+        "empirical_cdf": {
+          "Lg": 0.49833333333333335,
+          "Tsh": 0.5125,
+          "Tis": 0.4741666666666667,
+          "Tsp": 0.63,
+          "ksp": 1.0,
+          "logN": 0.3,
+          "Vth0": 0.9125,
+          "W": 0.5225
+        },
+        "empirical_gap_over_spec_span": {
+          "Lg": 0.0,
+          "Tsh": 0.0,
+          "Tis": 0.0,
+          "Tsp": 0.0,
+          "ksp": 0.0011700000000001154,
+          "logN": 0.0,
+          "Vth0": 0.0,
+          "W": 0.0
+        },
+        "neighbors_within_025": 1,
+        "neighbors_within_standardized_loo_q90": 4
+      },
+      "old_candidate_nominal_aggregate": {
+        "rows": 6,
+        "exact_matches": 0,
+        "spec_exit": 0,
+        "empirical_exit": 0,
+        "spec_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 0,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "empirical_exit_by_axis": {
+          "Lg": 0,
+          "Tsh": 0,
+          "Tis": 0,
+          "Tsp": 0,
+          "ksp": 0,
+          "logN": 0,
+          "Vth0": 0,
+          "W": 0
+        },
+        "normalized_NN_quants": [
+          0.2793059293068258,
+          0.3138047895815581,
+          0.3411044278749017,
+          0.3854318350301823,
+          0.40397617578736916,
+          0.4116045613256425,
+          0.41245215971878396
+        ],
+        "standardized_NN_quants": [
+          0.9811542327962409,
+          1.0720979725244393,
+          1.1133976243103632,
+          1.2832414748913072,
+          1.392604909881875,
+          1.4421012054040485,
+          1.4476007937954012
+        ],
+        "normalized_within_radius_025_count": 0,
+        "normalized_within_loo_q90_count": 6,
+        "standardized_within_loo_q90_count": 6,
+        "standardized_within_loo_q99_count": 6
+      },
+      "stencil": {
+        "1024": {
+          "reference": {
+            "rows": 1024,
+            "exact_matches": 0,
+            "spec_exit": 17,
+            "empirical_exit": 1024,
+            "spec_exit_by_axis": {
+              "Lg": 13,
+              "Tsh": 4,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 0,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "empirical_exit_by_axis": {
+              "Lg": 13,
+              "Tsh": 4,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 1024,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "normalized_NN_quants": [
+              0.10172590553101717,
+              0.2815037424303861,
+              0.3335229736579145,
+              0.378844129183877,
+              0.41605410893315514,
+              0.49168698033402425,
+              0.6057346610238505
+            ],
+            "standardized_NN_quants": [
+              0.3326135126851036,
+              0.9388922046805335,
+              1.1074191834515972,
+              1.2758379776075741,
+              1.4041995013157873,
+              1.6624632738799205,
+              2.0673385918346607
+            ],
+            "normalized_within_radius_025_count": 160,
+            "normalized_within_loo_q90_count": 996,
+            "standardized_within_loo_q90_count": 1004,
+            "standardized_within_loo_q99_count": 1023
+          },
+          "old_candidate_aggregate": {
+            "spec_exit_fraction_min_median_max": [
+              0.0322265625,
+              0.24853515625,
+              0.71875
+            ],
+            "empirical_exit_fraction_min_median_max": [
+              0.0322265625,
+              0.2490234375,
+              0.720703125
+            ],
+            "normalized_within_loo_q90_count_fraction_min_median_max": [
+              0.6796875,
+              0.853515625,
+              0.9404296875
+            ],
+            "standardized_within_loo_q90_count_fraction_min_median_max": [
+              0.7294921875,
+              0.85546875,
+              0.9736328125
+            ],
+            "standardized_within_loo_q99_count_fraction_min_median_max": [
+              0.94921875,
+              0.98046875,
+              0.9990234375
+            ],
+            "standardized_NN_quants_median_min_median_max": [
+              1.1649690405672026,
+              1.2912578139973543,
+              1.434727331664528
+            ],
+            "normalized_NN_quants_median_min_median_max": [
+              0.35375050095378724,
+              0.3875431158213524,
+              0.42114457540928907
+            ]
+          }
+        },
+        "4096": {
+          "reference": {
+            "rows": 4096,
+            "exact_matches": 0,
+            "spec_exit": 69,
+            "empirical_exit": 4096,
+            "spec_exit_by_axis": {
+              "Lg": 51,
+              "Tsh": 18,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 0,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "empirical_exit_by_axis": {
+              "Lg": 52,
+              "Tsh": 18,
+              "Tis": 0,
+              "Tsp": 0,
+              "ksp": 4096,
+              "logN": 0,
+              "Vth0": 0,
+              "W": 0
+            },
+            "normalized_NN_quants": [
+              0.10078694310000998,
+              0.279803570312642,
+              0.3319544092302935,
+              0.37797771079538056,
+              0.41769137900339937,
+              0.4922413151605539,
+              0.603372918600069
+            ],
+            "standardized_NN_quants": [
+              0.32941360980241596,
+              0.9359420221412788,
+              1.1076488294858224,
+              1.2697214960058252,
+              1.408091598769363,
+              1.6449682752537718,
+              2.0506280481281585
+            ],
+            "normalized_within_radius_025_count": 641,
+            "normalized_within_loo_q90_count": 3992,
+            "standardized_within_loo_q90_count": 4026,
+            "standardized_within_loo_q99_count": 4092
+          },
+          "old_candidate_aggregate": {
+            "spec_exit_fraction_min_median_max": [
+              0.032958984375,
+              0.24853515625,
+              0.71533203125
+            ],
+            "empirical_exit_fraction_min_median_max": [
+              0.032958984375,
+              0.2496337890625,
+              0.717041015625
+            ],
+            "normalized_within_loo_q90_count_fraction_min_median_max": [
+              0.6845703125,
+              0.85205078125,
+              0.939453125
+            ],
+            "standardized_within_loo_q90_count_fraction_min_median_max": [
+              0.7216796875,
+              0.8524169921875,
+              0.96533203125
+            ],
+            "standardized_within_loo_q99_count_fraction_min_median_max": [
+              0.94970703125,
+              0.9779052734375,
+              0.999267578125
+            ],
+            "standardized_NN_quants_median_min_median_max": [
+              1.1641454569894651,
+              1.293441262166009,
+              1.4385350920359623
+            ],
+            "normalized_NN_quants_median_min_median_max": [
+              0.3535548600946124,
+              0.38736811816187033,
+              0.42240325134239215
+            ]
+          }
+        }
+      }
+    }
+  },
+  "both": {
+    "1024": {
+      "nodes": 1024,
+      "spec_exit_either": 17,
+      "empirical_exit_either": 1024,
+      "normalized_loo_q90_both": 977,
+      "standardized_loo_q90_both": 996,
+      "standardized_loo_q99_both": 1022
+    },
+    "4096": {
+      "nodes": 4096,
+      "spec_exit_either": 69,
+      "empirical_exit_either": 4096,
+      "normalized_loo_q90_both": 3913,
+      "standardized_loo_q90_both": 3987,
+      "standardized_loo_q99_both": 4090
+    }
+  },
+  "qspec": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.99,
+    1
+  ],
+  "analytic_reference_spec_box_exit": 0.016671933267241257,
+  "analytic_old_spec_box_exit_min_median_max": [
+    0.03300209448216318,
+    0.37660406861611617,
+    0.7156544166127811
+  ],
+  "no_labels_read": true,
+  "source_sha256": "d652b95389b7040288cc3f5023dc82ee1bb3e82891a3920e7734ee7eb94acd91",
+  "lock_sha256": "3e7824b5aaea34aa4013e659b2f675bf9b342b79f484d02f6bf19d6156f7d986"
+}
