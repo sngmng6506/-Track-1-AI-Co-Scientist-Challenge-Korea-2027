@@ -1,0 +1,364 @@
+{
+  "scope": "held supplied noisy WAC CP totals and CP-derived Ieff/self-polarity delay only; no actual FO3 or optimum",
+  "lock_sha256": "597855467194bdf5b9c7e7207bd285509c20d2e7821a8e270711f9f87f4f354d",
+  "source_sha256": "4706f762bc4b0178dbf6aae19616041f1dcb9fe3f4eb5da744570bd84e3b4aec",
+  "dependencies_sha256": {
+    "wac_depth_hold/wac_depth.py": "1af35c4e728944dffa9a5f7abdf3542d3d55b969606f256504c10c0fd4f2d4ce",
+    "wac_depth_hold/LOCK.md": "5785819b19318c719b7ccb410114cb9f11b25e52c52fadcd89d90428fdff0a18",
+    "wac_depth_hold/wac_depth_aggregate.json": "c25aba649bd3385c5dabe27e9089f7c69d2ab15c2e8a2715251d54d4baafaa0c",
+    "wac_restricted/aggregate.json": "58689098618754902a5898dce0e88ef531389de5fd0fad92bd763d6b4811319e",
+    "wac_restricted/wac_restricted.py": "7267927f56a447681e93714be682eb7aeb9001a38a96f566b7fcaf5a50f0e764",
+    "pilot/root_pilot.py": "580d9751706e51e974e0178b81a60fa4968212670f510628b8bfbb5940ab20a3"
+  },
+  "equal_cell": {
+    "individual_cubic": {
+      "Rs_MARE": 0.01626058763547771,
+      "Rs_log_MAE": 0.007058209692126498,
+      "Rs_p95_abs_log": 0.018750014554826083,
+      "Rs_signed_log": 3.94512164872574e-05,
+      "Cside_MARE": 0.014387789379802075,
+      "Cside_log_MAE": 0.006258916167652207,
+      "Cside_p95_abs_log": 0.015209514101827838,
+      "Cside_signed_log": -0.0008656410796371806,
+      "Cint_MARE": 0.021716234750793574,
+      "Cint_log_MAE": 0.009394063091938566,
+      "Cint_p95_abs_log": 0.02331057702692724,
+      "Cint_signed_log": 0.0016077421525005464,
+      "Ieff_cp_proxy_MARE": 0.019330621673793232,
+      "Ieff_cp_proxy_log_MAE": 0.008372822676551522,
+      "Ieff_cp_proxy_p95_abs_log": 0.021267527538999863,
+      "Ieff_cp_proxy_signed_log": 0.0010195177900557842,
+      "self_polarity_delay_cp_proxy_MARE": 0.022179684656388674,
+      "self_polarity_delay_cp_proxy_log_MAE": 0.009647326805525287,
+      "self_polarity_delay_cp_proxy_p95_abs_log": 0.025077136153906606,
+      "self_polarity_delay_cp_proxy_signed_log": -0.0008105287408150947
+    },
+    "individual_RBF": {
+      "Rs_MARE": 0.01800144369027164,
+      "Rs_log_MAE": 0.00781942424235494,
+      "Rs_p95_abs_log": 0.02049260392077158,
+      "Rs_signed_log": -0.00033419633111310415,
+      "Cside_MARE": 0.016257441552167053,
+      "Cside_log_MAE": 0.007073047810288197,
+      "Cside_p95_abs_log": 0.017640679862391415,
+      "Cside_signed_log": -0.0011096756569502987,
+      "Cint_MARE": 0.023736175936609878,
+      "Cint_log_MAE": 0.010276113032182593,
+      "Cint_p95_abs_log": 0.02597673480757352,
+      "Cint_signed_log": 0.0010909910857924642,
+      "Ieff_cp_proxy_MARE": 0.021118210022196555,
+      "Ieff_cp_proxy_log_MAE": 0.009175656464808887,
+      "Ieff_cp_proxy_p95_abs_log": 0.023048160302175488,
+      "Ieff_cp_proxy_signed_log": -2.7124127785013046e-05,
+      "self_polarity_delay_cp_proxy_MARE": 0.02412792436373612,
+      "self_polarity_delay_cp_proxy_log_MAE": 0.010470749661572337,
+      "self_polarity_delay_cp_proxy_p95_abs_log": 0.02669830716158584,
+      "self_polarity_delay_cp_proxy_signed_log": -6.476774808324976e-05
+    },
+    "direct_cubic": {
+      "Rs_MARE": 0.01594150568380355,
+      "Rs_log_MAE": 0.00692792453894615,
+      "Rs_p95_abs_log": 0.017661731635956978,
+      "Rs_signed_log": -0.0004771522303489797,
+      "Cside_MARE": 0.014156353374466598,
+      "Cside_log_MAE": 0.006160809199156786,
+      "Cside_p95_abs_log": 0.015288966121716676,
+      "Cside_signed_log": -0.001034047853704151,
+      "Cint_MARE": 0.021716234750793595,
+      "Cint_log_MAE": 0.009394063091938576,
+      "Cint_p95_abs_log": 0.02331057702692724,
+      "Cint_signed_log": 0.0016077421525005132,
+      "Ieff_cp_proxy_MARE": 0.017563337048256737,
+      "Ieff_cp_proxy_log_MAE": 0.007606607671240215,
+      "Ieff_cp_proxy_p95_abs_log": 0.01849821919178644,
+      "Ieff_cp_proxy_signed_log": 0.0010966588148494222,
+      "self_polarity_delay_cp_proxy_MARE": 0.020072490804270204,
+      "self_polarity_delay_cp_proxy_log_MAE": 0.008735355846829287,
+      "self_polarity_delay_cp_proxy_p95_abs_log": 0.021947593535993234,
+      "self_polarity_delay_cp_proxy_signed_log": -0.0009732015288692579
+    },
+    "direct_RBF": {
+      "Rs_MARE": 0.017688714334022557,
+      "Rs_log_MAE": 0.007692641688008146,
+      "Rs_p95_abs_log": 0.01925463118273611,
+      "Rs_signed_log": -0.0007621460556773208,
+      "Cside_MARE": 0.016007116884307265,
+      "Cside_log_MAE": 0.006967448364769568,
+      "Cside_p95_abs_log": 0.017169722942935808,
+      "Cside_signed_log": -0.0013247719216475163,
+      "Cint_MARE": 0.023736175936608015,
+      "Cint_log_MAE": 0.010276113032181879,
+      "Cint_p95_abs_log": 0.025976734807571965,
+      "Cint_signed_log": 0.001090991085788884,
+      "Ieff_cp_proxy_MARE": 0.020231509790865684,
+      "Ieff_cp_proxy_log_MAE": 0.008786132482274434,
+      "Ieff_cp_proxy_p95_abs_log": 0.021601092187893085,
+      "Ieff_cp_proxy_signed_log": 0.0002868184138532529,
+      "self_polarity_delay_cp_proxy_MARE": 0.02321618760330174,
+      "self_polarity_delay_cp_proxy_log_MAE": 0.010083064157654368,
+      "self_polarity_delay_cp_proxy_p95_abs_log": 0.025263480093478934,
+      "self_polarity_delay_cp_proxy_signed_log": -0.0004812597758245246
+    }
+  },
+  "gates": {
+    "direct_cubic_vs_individual_cubic": {
+      "physical_components": {
+        "checks": {
+          "all_valid": true,
+          "equal_Rs_MARE": false,
+          "n_lowDepth_Rs_MARE": true,
+          "n_lowDepth_Rs_p95_abs_log": true,
+          "n_highDepth_Rs_MARE": true,
+          "n_highDepth_Rs_p95_abs_log": true,
+          "p_lowDepth_Rs_MARE": true,
+          "p_lowDepth_Rs_p95_abs_log": true,
+          "p_highDepth_Rs_MARE": true,
+          "p_highDepth_Rs_p95_abs_log": true,
+          "equal_Cside_MARE": false,
+          "n_lowDepth_Cside_MARE": true,
+          "n_lowDepth_Cside_p95_abs_log": true,
+          "n_highDepth_Cside_MARE": true,
+          "n_highDepth_Cside_p95_abs_log": true,
+          "p_lowDepth_Cside_MARE": true,
+          "p_lowDepth_Cside_p95_abs_log": true,
+          "p_highDepth_Cside_MARE": true,
+          "p_highDepth_Cside_p95_abs_log": true,
+          "equal_Cint_MARE": false,
+          "n_lowDepth_Cint_MARE": true,
+          "n_lowDepth_Cint_p95_abs_log": true,
+          "n_highDepth_Cint_MARE": true,
+          "n_highDepth_Cint_p95_abs_log": true,
+          "p_lowDepth_Cint_MARE": true,
+          "p_lowDepth_Cint_p95_abs_log": true,
+          "p_highDepth_Cint_MARE": true,
+          "p_highDepth_Cint_p95_abs_log": true
+        },
+        "pass": false
+      },
+      "secondary_proxies": {
+        "checks": {
+          "all_valid": true,
+          "equal_Ieff_cp_proxy_MARE": true,
+          "n_lowDepth_Ieff_cp_proxy_MARE": true,
+          "n_lowDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "n_highDepth_Ieff_cp_proxy_MARE": true,
+          "n_highDepth_Ieff_cp_proxy_p95_abs_log": false,
+          "p_lowDepth_Ieff_cp_proxy_MARE": true,
+          "p_lowDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "p_highDepth_Ieff_cp_proxy_MARE": true,
+          "p_highDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "equal_self_polarity_delay_cp_proxy_MARE": true,
+          "n_lowDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "n_lowDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "n_highDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "n_highDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "p_lowDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "p_lowDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "p_highDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "p_highDepth_self_polarity_delay_cp_proxy_p95_abs_log": true
+        },
+        "pass": false
+      }
+    },
+    "direct_RBF_vs_individual_RBF": {
+      "physical_components": {
+        "checks": {
+          "all_valid": true,
+          "equal_Rs_MARE": false,
+          "n_lowDepth_Rs_MARE": true,
+          "n_lowDepth_Rs_p95_abs_log": true,
+          "n_highDepth_Rs_MARE": true,
+          "n_highDepth_Rs_p95_abs_log": true,
+          "p_lowDepth_Rs_MARE": true,
+          "p_lowDepth_Rs_p95_abs_log": true,
+          "p_highDepth_Rs_MARE": true,
+          "p_highDepth_Rs_p95_abs_log": true,
+          "equal_Cside_MARE": false,
+          "n_lowDepth_Cside_MARE": true,
+          "n_lowDepth_Cside_p95_abs_log": true,
+          "n_highDepth_Cside_MARE": true,
+          "n_highDepth_Cside_p95_abs_log": true,
+          "p_lowDepth_Cside_MARE": true,
+          "p_lowDepth_Cside_p95_abs_log": true,
+          "p_highDepth_Cside_MARE": true,
+          "p_highDepth_Cside_p95_abs_log": true,
+          "equal_Cint_MARE": false,
+          "n_lowDepth_Cint_MARE": true,
+          "n_lowDepth_Cint_p95_abs_log": true,
+          "n_highDepth_Cint_MARE": true,
+          "n_highDepth_Cint_p95_abs_log": true,
+          "p_lowDepth_Cint_MARE": true,
+          "p_lowDepth_Cint_p95_abs_log": true,
+          "p_highDepth_Cint_MARE": true,
+          "p_highDepth_Cint_p95_abs_log": true
+        },
+        "pass": false
+      },
+      "secondary_proxies": {
+        "checks": {
+          "all_valid": true,
+          "equal_Ieff_cp_proxy_MARE": false,
+          "n_lowDepth_Ieff_cp_proxy_MARE": true,
+          "n_lowDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "n_highDepth_Ieff_cp_proxy_MARE": true,
+          "n_highDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "p_lowDepth_Ieff_cp_proxy_MARE": true,
+          "p_lowDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "p_highDepth_Ieff_cp_proxy_MARE": true,
+          "p_highDepth_Ieff_cp_proxy_p95_abs_log": true,
+          "equal_self_polarity_delay_cp_proxy_MARE": false,
+          "n_lowDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "n_lowDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "n_highDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "n_highDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "p_lowDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "p_lowDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "p_highDepth_self_polarity_delay_cp_proxy_MARE": true,
+          "p_highDepth_self_polarity_delay_cp_proxy_p95_abs_log": true
+        },
+        "pass": false
+      }
+    },
+    "direct_RBF_vs_direct_cubic": {
+      "physical_components": {
+        "checks": {
+          "all_valid": true,
+          "equal_Rs_MARE": false,
+          "n_lowDepth_Rs_MARE": true,
+          "n_lowDepth_Rs_p95_abs_log": false,
+          "n_highDepth_Rs_MARE": false,
+          "n_highDepth_Rs_p95_abs_log": true,
+          "p_lowDepth_Rs_MARE": false,
+          "p_lowDepth_Rs_p95_abs_log": false,
+          "p_highDepth_Rs_MARE": false,
+          "p_highDepth_Rs_p95_abs_log": false,
+          "equal_Cside_MARE": false,
+          "n_lowDepth_Cside_MARE": false,
+          "n_lowDepth_Cside_p95_abs_log": false,
+          "n_highDepth_Cside_MARE": false,
+          "n_highDepth_Cside_p95_abs_log": false,
+          "p_lowDepth_Cside_MARE": false,
+          "p_lowDepth_Cside_p95_abs_log": false,
+          "p_highDepth_Cside_MARE": false,
+          "p_highDepth_Cside_p95_abs_log": false,
+          "equal_Cint_MARE": false,
+          "n_lowDepth_Cint_MARE": false,
+          "n_lowDepth_Cint_p95_abs_log": true,
+          "n_highDepth_Cint_MARE": false,
+          "n_highDepth_Cint_p95_abs_log": false,
+          "p_lowDepth_Cint_MARE": false,
+          "p_lowDepth_Cint_p95_abs_log": false,
+          "p_highDepth_Cint_MARE": false,
+          "p_highDepth_Cint_p95_abs_log": false
+        },
+        "pass": false
+      },
+      "secondary_proxies": {
+        "checks": {
+          "all_valid": true,
+          "equal_Ieff_cp_proxy_MARE": false,
+          "n_lowDepth_Ieff_cp_proxy_MARE": false,
+          "n_lowDepth_Ieff_cp_proxy_p95_abs_log": false,
+          "n_highDepth_Ieff_cp_proxy_MARE": false,
+          "n_highDepth_Ieff_cp_proxy_p95_abs_log": false,
+          "p_lowDepth_Ieff_cp_proxy_MARE": false,
+          "p_lowDepth_Ieff_cp_proxy_p95_abs_log": false,
+          "p_highDepth_Ieff_cp_proxy_MARE": false,
+          "p_highDepth_Ieff_cp_proxy_p95_abs_log": false,
+          "equal_self_polarity_delay_cp_proxy_MARE": false,
+          "n_lowDepth_self_polarity_delay_cp_proxy_MARE": false,
+          "n_lowDepth_self_polarity_delay_cp_proxy_p95_abs_log": true,
+          "n_highDepth_self_polarity_delay_cp_proxy_MARE": false,
+          "n_highDepth_self_polarity_delay_cp_proxy_p95_abs_log": false,
+          "p_lowDepth_self_polarity_delay_cp_proxy_MARE": false,
+          "p_lowDepth_self_polarity_delay_cp_proxy_p95_abs_log": false,
+          "p_highDepth_self_polarity_delay_cp_proxy_MARE": false,
+          "p_highDepth_self_polarity_delay_cp_proxy_p95_abs_log": false
+        },
+        "pass": false
+      }
+    }
+  },
+  "legacy_same_mask_descriptive": {
+    "n_lowDepth": {
+      "restricted_B": {
+        "Rs_MARE": 0.008992445237475276,
+        "Cside_MARE": 0.010054373623585595,
+        "Cint_MARE": 0.012726183855652235,
+        "Ieff_cp_proxy_MARE": 0.010759366359755235,
+        "self_polarity_delay_cp_proxy_MARE": 0.013280741791174116
+      },
+      "direct_WAC": {
+        "Rs_MARE": 0.01451726151235717,
+        "Cside_MARE": 0.01619749156171723,
+        "Cint_MARE": 0.021538777947200022,
+        "Ieff_cp_proxy_MARE": 0.01948711992800873,
+        "self_polarity_delay_cp_proxy_MARE": 0.022335103774532166
+      }
+    },
+    "n_highDepth": {
+      "restricted_B": {
+        "Rs_MARE": 0.014296916609051264,
+        "Cside_MARE": 0.018731176418366875,
+        "Cint_MARE": 0.014197978736497724,
+        "Ieff_cp_proxy_MARE": 0.01212169398589999,
+        "self_polarity_delay_cp_proxy_MARE": 0.016250339636519045
+      },
+      "direct_WAC": {
+        "Rs_MARE": 0.017279573757906938,
+        "Cside_MARE": 0.014951877135601843,
+        "Cint_MARE": 0.021214790366691338,
+        "Ieff_cp_proxy_MARE": 0.01946979354996259,
+        "self_polarity_delay_cp_proxy_MARE": 0.02151712021294565
+      }
+    },
+    "p_lowDepth": {
+      "restricted_B": {
+        "Rs_MARE": 0.010146420278847521,
+        "Cside_MARE": 0.00994031434427158,
+        "Cint_MARE": 0.011787472213619874,
+        "Ieff_cp_proxy_MARE": 0.009754709521924304,
+        "self_polarity_delay_cp_proxy_MARE": 0.01207770560892504
+      },
+      "direct_WAC": {
+        "Rs_MARE": 0.017219150821528514,
+        "Cside_MARE": 0.014511782170377536,
+        "Cint_MARE": 0.022652621699506974,
+        "Ieff_cp_proxy_MARE": 0.01795947572536934,
+        "self_polarity_delay_cp_proxy_MARE": 0.022330950842142573
+      }
+    },
+    "p_highDepth": {
+      "restricted_B": {
+        "Rs_MARE": 0.019663045800916882,
+        "Cside_MARE": 0.013463465909374967,
+        "Cint_MARE": 0.013850525432442671,
+        "Ieff_cp_proxy_MARE": 0.011253290784959227,
+        "self_polarity_delay_cp_proxy_MARE": 0.013997774449599976
+      },
+      "direct_WAC": {
+        "Rs_MARE": 0.016026364450119127,
+        "Cside_MARE": 0.011890006651511425,
+        "Cint_MARE": 0.02145874898977402,
+        "Ieff_cp_proxy_MARE": 0.020406097491831605,
+        "self_polarity_delay_cp_proxy_MARE": 0.022535563795932554
+      }
+    }
+  },
+  "legacy_equal_cell": {
+    "restricted_B": {
+      "Rs_MARE": 0.013274706981572734,
+      "Cside_MARE": 0.013047332573899754,
+      "Cint_MARE": 0.013140540059553125,
+      "Ieff_cp_proxy_MARE": 0.01097226516313469,
+      "self_polarity_delay_cp_proxy_MARE": 0.013901640371554544
+    },
+    "direct_WAC": {
+      "Rs_MARE": 0.016260587635477938,
+      "Cside_MARE": 0.014387789379802007,
+      "Cint_MARE": 0.02171623475079309,
+      "Ieff_cp_proxy_MARE": 0.019330621673793066,
+      "self_polarity_delay_cp_proxy_MARE": 0.022179684656388234
+    }
+  }
+}

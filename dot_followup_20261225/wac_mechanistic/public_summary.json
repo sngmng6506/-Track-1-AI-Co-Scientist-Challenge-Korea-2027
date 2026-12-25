@@ -1,0 +1,238 @@
+{
+  "cells": {
+    "n_low": {
+      "B_fingerprint": 6.661338147750939e-16,
+      "metrics": {
+        "ion_mare": 0.0023592940948788973,
+        "ioff_log_mae": 0.0024523772067275183,
+        "Rs_mare": 0.012853077675096492,
+        "Cside_mare": 0.013528057012932216,
+        "Cint_mare": 0.012601130650440596,
+        "Ieff_cp_proxy_mare": 0.01101818445144446,
+        "self_polarity_delay_cp_proxy_mare": 0.014148450823790659
+      },
+      "full": {
+        "ion_mare": 0.0014401928385716547,
+        "ioff_log_mae": 0.0047977574198056535,
+        "Rs_mare": 0.008992445237475276,
+        "Cside_mare": 0.010054373623585595,
+        "Cint_mare": 0.012726183855652235,
+        "Ieff_cp_proxy_mare": 0.010719106149802513,
+        "self_polarity_delay_cp_proxy_mare": 0.013403990823774043
+      },
+      "restricted": {
+        "ion_mare": 0.0008030637634087765,
+        "ioff_log_mae": 0.002455447140825928,
+        "Rs_mare": 0.008992445237475276,
+        "Cside_mare": 0.010054373623585595,
+        "Cint_mare": 0.012726183855652235,
+        "Ieff_cp_proxy_mare": 0.010759366359755235,
+        "self_polarity_delay_cp_proxy_mare": 0.013280741791174116
+      },
+      "ratios": {
+        "ion_mare": 2.937866458902799,
+        "ioff_log_mae": 0.9987497453936731,
+        "Rs_mare": 1.4293195383089294,
+        "Cside_mare": 1.3454897857782049,
+        "Cint_mare": 0.9901735503250569,
+        "Ieff_cp_proxy_mare": 1.0240551425646511,
+        "self_polarity_delay_cp_proxy_mare": 1.0653358860717546
+      },
+      "gate_noninferior_all": false,
+      "gate_improvement_one_primary": false,
+      "gate_all": false,
+      "component_mare": {
+        "Rc": 0.05253638824457842,
+        "Rv": 0.12163296278092828,
+        "Rx": 0.5300376694614574,
+        "Cint": 0.012601130650440601,
+        "Cgc": 0.09917155381051468,
+        "Cfr": 0.08343265079784552,
+        "Cis": 0.17011746237794428
+      }
+    },
+    "n_high": {
+      "B_fingerprint": 6.661338147750939e-16,
+      "metrics": {
+        "ion_mare": 0.004970896258081898,
+        "ioff_log_mae": 0.0036702283591876993,
+        "Rs_mare": 0.027692567445394965,
+        "Cside_mare": 0.08403116102744312,
+        "Cint_mare": 0.012666504329888695,
+        "Ieff_cp_proxy_mare": 0.012726644125752737,
+        "self_polarity_delay_cp_proxy_mare": 0.037717671016882816
+      },
+      "full": {
+        "ion_mare": 0.005405966649963954,
+        "ioff_log_mae": 0.011381822076081521,
+        "Rs_mare": 0.014296916609051264,
+        "Cside_mare": 0.018731176418366875,
+        "Cint_mare": 0.014197978736497724,
+        "Ieff_cp_proxy_mare": 0.012574632287058057,
+        "self_polarity_delay_cp_proxy_mare": 0.016632857615957404
+      },
+      "restricted": {
+        "ion_mare": 0.002144440301527622,
+        "ioff_log_mae": 0.0036807069561781204,
+        "Rs_mare": 0.014296916609051264,
+        "Cside_mare": 0.018731176418366875,
+        "Cint_mare": 0.014197978736497724,
+        "Ieff_cp_proxy_mare": 0.01212169398589999,
+        "self_polarity_delay_cp_proxy_mare": 0.016250339636519045
+      },
+      "ratios": {
+        "ion_mare": 2.3180390027835283,
+        "ioff_log_mae": 0.9971531020765365,
+        "Rs_mare": 1.9369608288729208,
+        "Cside_mare": 4.486165692457324,
+        "Cint_mare": 0.8921343358070978,
+        "Ieff_cp_proxy_mare": 1.0499064025668712,
+        "self_polarity_delay_cp_proxy_mare": 2.321038935833728
+      },
+      "gate_noninferior_all": false,
+      "gate_improvement_one_primary": false,
+      "gate_all": false,
+      "component_mare": {
+        "Rc": 0.05012212332225678,
+        "Rv": 0.32668118156044673,
+        "Rx": 0.48808775286675876,
+        "Cint": 0.012666504329888695,
+        "Cgc": 0.11197110479202661,
+        "Cfr": 0.10026619615394745,
+        "Cis": 0.21259167268084758
+      }
+    },
+    "p_low": {
+      "B_fingerprint": 7.494005416219807e-16,
+      "metrics": {
+        "ion_mare": 0.002242808786039036,
+        "ioff_log_mae": 0.0035171142712154936,
+        "Rs_mare": 0.012038012178776732,
+        "Cside_mare": 0.015275271834030902,
+        "Cint_mare": 0.011758727887460444,
+        "Ieff_cp_proxy_mare": 0.009718399280930769,
+        "self_polarity_delay_cp_proxy_mare": 0.013143640449255001
+      },
+      "full": {
+        "ion_mare": 0.0022888009808120107,
+        "ioff_log_mae": 0.01155497987056502,
+        "Rs_mare": 0.010146420278847521,
+        "Cside_mare": 0.00994031434427158,
+        "Cint_mare": 0.011787472213619874,
+        "Ieff_cp_proxy_mare": 0.01007229736781327,
+        "self_polarity_delay_cp_proxy_mare": 0.011975260568523445
+      },
+      "restricted": {
+        "ion_mare": 0.0012288603772197392,
+        "ioff_log_mae": 0.003514597023206706,
+        "Rs_mare": 0.010146420278847521,
+        "Cside_mare": 0.00994031434427158,
+        "Cint_mare": 0.011787472213619874,
+        "Ieff_cp_proxy_mare": 0.009754709521924304,
+        "self_polarity_delay_cp_proxy_mare": 0.01207770560892504
+      },
+      "ratios": {
+        "ion_mare": 1.8251127854844875,
+        "ioff_log_mae": 1.0007162266376959,
+        "Rs_mare": 1.1864294842854732,
+        "Cside_mare": 1.5366990725835303,
+        "Cint_mare": 0.9975614512052705,
+        "Ieff_cp_proxy_mare": 0.9962776707074746,
+        "self_polarity_delay_cp_proxy_mare": 1.0882564019065235
+      },
+      "gate_noninferior_all": false,
+      "gate_improvement_one_primary": false,
+      "gate_all": false,
+      "component_mare": {
+        "Rc": 0.059382021653050995,
+        "Rv": 0.1301876907266981,
+        "Rx": 0.5515549831118103,
+        "Cint": 0.011758727887460439,
+        "Cgc": 0.10534890825783208,
+        "Cfr": 0.08421573347837484,
+        "Cis": 0.16341912277988616
+      }
+    },
+    "p_high": {
+      "B_fingerprint": 7.771561172376096e-16,
+      "metrics": {
+        "ion_mare": 0.005704074144888885,
+        "ioff_log_mae": 0.0024924496330323786,
+        "Rs_mare": 0.029493836777316346,
+        "Cside_mare": 0.0847412558277892,
+        "Cint_mare": 0.012032884544414984,
+        "Ieff_cp_proxy_mare": 0.011981368009650929,
+        "self_polarity_delay_cp_proxy_mare": 0.03494805332201695
+      },
+      "full": {
+        "ion_mare": 0.009635622911382305,
+        "ioff_log_mae": 0.027310356571200872,
+        "Rs_mare": 0.019663045800916882,
+        "Cside_mare": 0.013463465909374967,
+        "Cint_mare": 0.013850525432442671,
+        "Ieff_cp_proxy_mare": 0.013182650752449874,
+        "self_polarity_delay_cp_proxy_mare": 0.013640572057491057
+      },
+      "restricted": {
+        "ion_mare": 0.003560095205844728,
+        "ioff_log_mae": 0.002493196617961213,
+        "Rs_mare": 0.019663045800916882,
+        "Cside_mare": 0.013463465909374967,
+        "Cint_mare": 0.013850525432442671,
+        "Ieff_cp_proxy_mare": 0.011253290784959227,
+        "self_polarity_delay_cp_proxy_mare": 0.013997774449599976
+      },
+      "ratios": {
+        "ion_mare": 1.602225169575329,
+        "ioff_log_mae": 0.9997003906858155,
+        "Rs_mare": 1.4999627766691699,
+        "Cside_mare": 6.29416350872784,
+        "Cint_mare": 0.8687673693757386,
+        "Ieff_cp_proxy_mare": 1.0646990501360567,
+        "self_polarity_delay_cp_proxy_mare": 2.496686415962052
+      },
+      "gate_noninferior_all": false,
+      "gate_improvement_one_primary": false,
+      "gate_all": false,
+      "component_mare": {
+        "Rc": 0.05556357177198388,
+        "Rv": 0.36113805485985867,
+        "Rx": 0.48431917229858207,
+        "Cint": 0.012032884544414982,
+        "Cgc": 0.10050618127592847,
+        "Cfr": 0.09470169655276026,
+        "Cis": 0.23516800944979596
+      }
+    }
+  },
+  "equal_view": {
+    "metrics": {
+      "ion_mare": 0.003819268320972179,
+      "ioff_log_mae": 0.0030330423675407722,
+      "Rs_mare": 0.020519373519146133,
+      "Cside_mare": 0.04939393642554886,
+      "Cint_mare": 0.01226481185305118,
+      "Ieff_cp_proxy_mare": 0.011361148966944724,
+      "self_polarity_delay_cp_proxy_mare": 0.024989453902986358
+    },
+    "full": {
+      "ion_mare": 0.004692645845182481,
+      "ioff_log_mae": 0.013761228984413267,
+      "Rs_mare": 0.013274706981572734,
+      "Cside_mare": 0.013047332573899754,
+      "Cint_mare": 0.013140540059553125,
+      "Ieff_cp_proxy_mare": 0.011637171639280929,
+      "self_polarity_delay_cp_proxy_mare": 0.013913170266436486
+    },
+    "restricted": {
+      "ion_mare": 0.0019341149120002165,
+      "ioff_log_mae": 0.0030359869345429917,
+      "Rs_mare": 0.013274706981572734,
+      "Cside_mare": 0.013047332573899754,
+      "Cint_mare": 0.013140540059553125,
+      "Ieff_cp_proxy_mare": 0.01097226516313469,
+      "self_polarity_delay_cp_proxy_mare": 0.013901640371554544
+    }
+  },
+  "all_pass": false
+}

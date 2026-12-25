@@ -1,0 +1,227 @@
+{
+  "scope": "same held WAC noisy-CP self-polarity delay proxy; no actual INV or depth regret",
+  "source_sha256": "8d0ad5bf4370f53f565ec439a003df80a682509cd79001c24d6d428224f81d3d",
+  "lock_sha256": "ed8dab48a5a4a071d0bfbd8f6faf916ef7172476ec8dac8a7413efca5554a976",
+  "cells": {
+    "n_primary": {
+      "status": "COMPLETE",
+      "model_fit_rows": 744,
+      "held": 56,
+      "pairs": {
+        "legal_rows": 786,
+        "eligible_pairs": 31,
+        "disjoint_pairs": 28,
+        "qualified": true,
+        "depth_diff": [
+          0.259864,
+          0.525202,
+          0.73862
+        ],
+        "nuisance_l2": [
+          0.1594258911122798,
+          0.28964022086534114,
+          0.33803403234491153
+        ],
+        "nuisance_over_depth": [
+          0.22707782506777016,
+          0.5210228632628919,
+          0.9823886783588689
+        ]
+      },
+      "reference_high_depth_faster": 13,
+      "reference_near_ties": 1,
+      "models": {
+        "B": {
+          "n": 28,
+          "sign_hits": 25,
+          "mean_two_choice_proxy_regret": 0.0025076314398313642,
+          "p95_two_choice_proxy_regret": 0.016644463441524142,
+          "regret_le_0p3pct": 26,
+          "wrong_with_0p3pct_material_proxy_loss": 2,
+          "delta_mae": 0.01817370414650349
+        },
+        "direct": {
+          "n": 28,
+          "sign_hits": 24,
+          "mean_two_choice_proxy_regret": 0.0033220113064998708,
+          "p95_two_choice_proxy_regret": 0.024537981913135755,
+          "regret_le_0p3pct": 25,
+          "wrong_with_0p3pct_material_proxy_loss": 3,
+          "delta_mae": 0.018119471255504706
+        },
+        "full": {
+          "n": 28,
+          "sign_hits": 27,
+          "mean_two_choice_proxy_regret": 8.748174341051605e-05,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 28,
+          "wrong_with_0p3pct_material_proxy_loss": 0,
+          "delta_mae": 0.013964669554301494
+        },
+        "restricted": {
+          "n": 28,
+          "sign_hits": 25,
+          "mean_two_choice_proxy_regret": 0.00255406896968494,
+          "p95_two_choice_proxy_regret": 0.017489626484859223,
+          "regret_le_0p3pct": 26,
+          "wrong_with_0p3pct_material_proxy_loss": 2,
+          "delta_mae": 0.01580626626625065
+        },
+        "observed_Ion_oracle_only": {
+          "n": 28,
+          "sign_hits": 14,
+          "mean_two_choice_proxy_regret": 0.032447941239501905,
+          "p95_two_choice_proxy_regret": 0.11985706650132888,
+          "regret_le_0p3pct": 15,
+          "wrong_with_0p3pct_material_proxy_loss": 13
+        }
+      },
+      "gates": {
+        "direct": {
+          "mean_two_choice_proxy_regret": true,
+          "delta_mae": true,
+          "wrong_with_0p3pct_material_proxy_loss": true,
+          "sign_hits": true
+        },
+        "full": {
+          "mean_two_choice_proxy_regret": false,
+          "delta_mae": false,
+          "wrong_with_0p3pct_material_proxy_loss": false,
+          "sign_hits": false
+        }
+      }
+    },
+    "n_strict": {
+      "status": "ABSTAIN_INSUFFICIENT",
+      "legal_rows": 786,
+      "eligible_pairs": 4,
+      "disjoint_pairs": 4,
+      "qualified": false,
+      "depth_diff": [
+        0.37633099999999997,
+        0.4864465,
+        0.702076
+      ],
+      "nuisance_l2": [
+        0.1594258911122798,
+        0.2108964770190832,
+        0.24349826636674632
+      ],
+      "nuisance_over_depth": [
+        0.22707782506777016,
+        0.44899530015258476,
+        0.628463996109439
+      ]
+    },
+    "p_primary": {
+      "status": "COMPLETE",
+      "model_fit_rows": 750,
+      "held": 50,
+      "pairs": {
+        "legal_rows": 784,
+        "eligible_pairs": 27,
+        "disjoint_pairs": 25,
+        "qualified": true,
+        "depth_diff": [
+          0.25383500000000003,
+          0.42835,
+          0.7361896
+        ],
+        "nuisance_l2": [
+          0.18780438592189394,
+          0.2902268111370444,
+          0.3493950848828265
+        ],
+        "nuisance_over_depth": [
+          0.36995002281859796,
+          0.6130751321560431,
+          0.9082911586797786
+        ]
+      },
+      "reference_high_depth_faster": 12,
+      "reference_near_ties": 0,
+      "models": {
+        "B": {
+          "n": 25,
+          "sign_hits": 24,
+          "mean_two_choice_proxy_regret": 0.0005194309847877765,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 24,
+          "wrong_with_0p3pct_material_proxy_loss": 1,
+          "delta_mae": 0.021762992063228685
+        },
+        "direct": {
+          "n": 25,
+          "sign_hits": 24,
+          "mean_two_choice_proxy_regret": 0.0005194309847877765,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 24,
+          "wrong_with_0p3pct_material_proxy_loss": 1,
+          "delta_mae": 0.015000025373265778
+        },
+        "full": {
+          "n": 25,
+          "sign_hits": 24,
+          "mean_two_choice_proxy_regret": 0.00020267294069475027,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 24,
+          "wrong_with_0p3pct_material_proxy_loss": 1,
+          "delta_mae": 0.014712484489247722
+        },
+        "restricted": {
+          "n": 25,
+          "sign_hits": 25,
+          "mean_two_choice_proxy_regret": 0.0,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 25,
+          "wrong_with_0p3pct_material_proxy_loss": 0,
+          "delta_mae": 0.013612422175649121
+        },
+        "observed_Ion_oracle_only": {
+          "n": 25,
+          "sign_hits": 19,
+          "mean_two_choice_proxy_regret": 0.016164412776226246,
+          "p95_two_choice_proxy_regret": 0.09594495272341133,
+          "regret_le_0p3pct": 19,
+          "wrong_with_0p3pct_material_proxy_loss": 6
+        }
+      },
+      "gates": {
+        "direct": {
+          "mean_two_choice_proxy_regret": true,
+          "delta_mae": true,
+          "wrong_with_0p3pct_material_proxy_loss": true,
+          "sign_hits": true
+        },
+        "full": {
+          "mean_two_choice_proxy_regret": true,
+          "delta_mae": true,
+          "wrong_with_0p3pct_material_proxy_loss": true,
+          "sign_hits": true
+        }
+      }
+    },
+    "p_strict": {
+      "status": "ABSTAIN_INSUFFICIENT",
+      "legal_rows": 784,
+      "eligible_pairs": 4,
+      "disjoint_pairs": 4,
+      "qualified": false,
+      "depth_diff": [
+        0.25383500000000003,
+        0.3611645,
+        0.42835
+      ],
+      "nuisance_l2": [
+        0.18780438592189394,
+        0.21762925598440644,
+        0.2316123437845257
+      ],
+      "nuisance_over_depth": [
+        0.522444894847499,
+        0.6200799511917304,
+        0.7398679690424642
+      ]
+    }
+  }
+}

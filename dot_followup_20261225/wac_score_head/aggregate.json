@@ -1,0 +1,143 @@
+{
+  "scope": "paired supplied-noisy-CP self-polarity delay proxy only, no actual FO3 regret",
+  "cells": {
+    "n_primary": {
+      "status": "COMPLETE",
+      "pairs": 28,
+      "models": {
+        "component_ridge": {
+          "n": 28,
+          "sign_hits": 25,
+          "mean_two_choice_proxy_regret": 0.002599288209317469,
+          "p95_two_choice_proxy_regret": 0.018312616646171252,
+          "regret_le_0p3pct": 26,
+          "wrong_with_0p3pct_material_proxy_loss": 2,
+          "delta_mae": 0.016298744121867093
+        },
+        "component_RBF": {
+          "n": 28,
+          "sign_hits": 27,
+          "mean_two_choice_proxy_regret": 8.748174341051605e-05,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 28,
+          "wrong_with_0p3pct_material_proxy_loss": 0,
+          "delta_mae": 0.01936029326166237
+        }
+      },
+      "full_anchor_reference": {
+        "n": 28,
+        "sign_hits": 27,
+        "mean_two_choice_proxy_regret": 8.748174341051605e-05,
+        "p95_two_choice_proxy_regret": 0.0,
+        "regret_le_0p3pct": 28,
+        "wrong_with_0p3pct_material_proxy_loss": 0,
+        "delta_mae": 0.013964669554301494
+      },
+      "gates": {
+        "component_ridge": {
+          "regret": false,
+          "delta": false,
+          "sign": false,
+          "material": false
+        },
+        "component_RBF": {
+          "regret": true,
+          "delta": false,
+          "sign": true,
+          "material": true
+        }
+      }
+    },
+    "n_strict": {
+      "status": "ABSTAIN_INSUFFICIENT",
+      "legal_rows": 786,
+      "eligible_pairs": 4,
+      "disjoint_pairs": 4,
+      "qualified": false,
+      "depth_diff": [
+        0.37633099999999997,
+        0.4864465,
+        0.702076
+      ],
+      "nuisance_l2": [
+        0.1594258911122798,
+        0.2108964770190832,
+        0.24349826636674632
+      ],
+      "nuisance_over_depth": [
+        0.22707782506777016,
+        0.44899530015258476,
+        0.628463996109439
+      ]
+    },
+    "p_primary": {
+      "status": "COMPLETE",
+      "pairs": 25,
+      "models": {
+        "component_ridge": {
+          "n": 25,
+          "sign_hits": 24,
+          "mean_two_choice_proxy_regret": 0.0005194309847877765,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 24,
+          "wrong_with_0p3pct_material_proxy_loss": 1,
+          "delta_mae": 0.016056461713352857
+        },
+        "component_RBF": {
+          "n": 25,
+          "sign_hits": 24,
+          "mean_two_choice_proxy_regret": 0.0005194309847877765,
+          "p95_two_choice_proxy_regret": 0.0,
+          "regret_le_0p3pct": 24,
+          "wrong_with_0p3pct_material_proxy_loss": 1,
+          "delta_mae": 0.01865231969600871
+        }
+      },
+      "full_anchor_reference": {
+        "n": 25,
+        "sign_hits": 24,
+        "mean_two_choice_proxy_regret": 0.00020267294069475027,
+        "p95_two_choice_proxy_regret": 0.0,
+        "regret_le_0p3pct": 24,
+        "wrong_with_0p3pct_material_proxy_loss": 1,
+        "delta_mae": 0.014712484489247722
+      },
+      "gates": {
+        "component_ridge": {
+          "regret": false,
+          "delta": false,
+          "sign": true,
+          "material": true
+        },
+        "component_RBF": {
+          "regret": false,
+          "delta": false,
+          "sign": true,
+          "material": true
+        }
+      }
+    },
+    "p_strict": {
+      "status": "ABSTAIN_INSUFFICIENT",
+      "legal_rows": 784,
+      "eligible_pairs": 4,
+      "disjoint_pairs": 4,
+      "qualified": false,
+      "depth_diff": [
+        0.25383500000000003,
+        0.3611645,
+        0.42835
+      ],
+      "nuisance_l2": [
+        0.18780438592189394,
+        0.21762925598440644,
+        0.2316123437845257
+      ],
+      "nuisance_over_depth": [
+        0.522444894847499,
+        0.6200799511917304,
+        0.7398679690424642
+      ]
+    }
+  }
+}

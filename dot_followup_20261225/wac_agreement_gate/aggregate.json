@@ -1,0 +1,201 @@
+{
+  "scope": "descriptive selective decision with supplied noisy-CP self-polarity proxy on reused geometry-near WAC pairs; no real FO3/Task6 or confidence claim",
+  "original_rank_metric_max_abs_fingerprint": 0.0,
+  "prior_rank_aggregate_sha256": "90464efc7f15fe3540f8d47b4a12ec0356bfe620e1df3622272e5adc83fa6e11",
+  "lock_sha256": "5c86b0bda539f05b8d299879fb2c4150d46521ce417df1eae9409415983a764e",
+  "source_sha256": "59d2f36b2fe2528c3c864dbd2123544baf183664f939f71504814eda2ffbaedb",
+  "cells": {
+    "n_primary": {
+      "status": "COMPLETE",
+      "pairs": 28,
+      "model_fit_rows": 744,
+      "held": 56,
+      "policies": {
+        "full_alone": {
+          "n": 28,
+          "accepted": 28,
+          "correct": 27,
+          "wrong": 1,
+          "abstained": 0,
+          "abstained_full_correct": 0,
+          "abstained_full_wrong": 0,
+          "coverage": 1.0,
+          "correctness_conditional_on_accepted": 0.9642857142857143,
+          "mean_proxy_regret_conditional_on_accepted": 8.748174341051605e-05,
+          "material_proxy_loss_gt_0p3pct_accepted": 0,
+          "material_proxy_loss_gt_0p3pct_abstained": 0
+        },
+        "full_restricted_agree": {
+          "n": 28,
+          "accepted": 26,
+          "correct": 25,
+          "wrong": 1,
+          "abstained": 2,
+          "abstained_full_correct": 2,
+          "abstained_full_wrong": 0,
+          "coverage": 0.9285714285714286,
+          "correctness_conditional_on_accepted": 0.9615384615384616,
+          "mean_proxy_regret_conditional_on_accepted": 9.421110828824805e-05,
+          "material_proxy_loss_gt_0p3pct_accepted": 0,
+          "material_proxy_loss_gt_0p3pct_abstained": 0
+        },
+        "full_restricted_direct_unanimous": {
+          "n": 28,
+          "accepted": 24,
+          "correct": 23,
+          "wrong": 1,
+          "abstained": 4,
+          "abstained_full_correct": 4,
+          "abstained_full_wrong": 0,
+          "coverage": 0.8571428571428571,
+          "correctness_conditional_on_accepted": 0.9583333333333334,
+          "mean_proxy_regret_conditional_on_accepted": 0.00010206203397893539,
+          "material_proxy_loss_gt_0p3pct_accepted": 0,
+          "material_proxy_loss_gt_0p3pct_abstained": 0
+        }
+      }
+    },
+    "n_strict": {
+      "status": "ABSTAIN_INSUFFICIENT",
+      "pairs": {
+        "legal_rows": 786,
+        "eligible_pairs": 4,
+        "disjoint_pairs": 4,
+        "qualified": false,
+        "depth_diff": [
+          0.37633099999999997,
+          0.4864465,
+          0.702076
+        ],
+        "nuisance_l2": [
+          0.1594258911122798,
+          0.2108964770190832,
+          0.24349826636674632
+        ],
+        "nuisance_over_depth": [
+          0.22707782506777016,
+          0.44899530015258476,
+          0.628463996109439
+        ]
+      }
+    },
+    "p_primary": {
+      "status": "COMPLETE",
+      "pairs": 25,
+      "model_fit_rows": 750,
+      "held": 50,
+      "policies": {
+        "full_alone": {
+          "n": 25,
+          "accepted": 25,
+          "correct": 24,
+          "wrong": 1,
+          "abstained": 0,
+          "abstained_full_correct": 0,
+          "abstained_full_wrong": 0,
+          "coverage": 1.0,
+          "correctness_conditional_on_accepted": 0.96,
+          "mean_proxy_regret_conditional_on_accepted": 0.00020267294069475027,
+          "material_proxy_loss_gt_0p3pct_accepted": 1,
+          "material_proxy_loss_gt_0p3pct_abstained": 0
+        },
+        "full_restricted_agree": {
+          "n": 25,
+          "accepted": 24,
+          "correct": 24,
+          "wrong": 0,
+          "abstained": 1,
+          "abstained_full_correct": 0,
+          "abstained_full_wrong": 1,
+          "coverage": 0.96,
+          "correctness_conditional_on_accepted": 1.0,
+          "mean_proxy_regret_conditional_on_accepted": 0.0,
+          "material_proxy_loss_gt_0p3pct_accepted": 0,
+          "material_proxy_loss_gt_0p3pct_abstained": 1
+        },
+        "full_restricted_direct_unanimous": {
+          "n": 25,
+          "accepted": 23,
+          "correct": 23,
+          "wrong": 0,
+          "abstained": 2,
+          "abstained_full_correct": 1,
+          "abstained_full_wrong": 1,
+          "coverage": 0.92,
+          "correctness_conditional_on_accepted": 1.0,
+          "mean_proxy_regret_conditional_on_accepted": 0.0,
+          "material_proxy_loss_gt_0p3pct_accepted": 0,
+          "material_proxy_loss_gt_0p3pct_abstained": 1
+        }
+      }
+    },
+    "p_strict": {
+      "status": "ABSTAIN_INSUFFICIENT",
+      "pairs": {
+        "legal_rows": 784,
+        "eligible_pairs": 4,
+        "disjoint_pairs": 4,
+        "qualified": false,
+        "depth_diff": [
+          0.25383500000000003,
+          0.3611645,
+          0.42835
+        ],
+        "nuisance_l2": [
+          0.18780438592189394,
+          0.21762925598440644,
+          0.2316123437845257
+        ],
+        "nuisance_over_depth": [
+          0.522444894847499,
+          0.6200799511917304,
+          0.7398679690424642
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "full_alone": {
+      "n": 53,
+      "accepted": 53,
+      "correct": 51,
+      "wrong": 2,
+      "abstained": 0,
+      "abstained_full_correct": 0,
+      "abstained_full_wrong": 0,
+      "coverage": 1.0,
+      "correctness_conditional_on_accepted": 0.9622641509433962,
+      "mean_proxy_regret_conditional_on_accepted": 0.00014181721382760767,
+      "material_proxy_loss_gt_0p3pct_accepted": 1,
+      "material_proxy_loss_gt_0p3pct_abstained": 0
+    },
+    "full_restricted_agree": {
+      "n": 53,
+      "accepted": 50,
+      "correct": 49,
+      "wrong": 1,
+      "abstained": 3,
+      "abstained_full_correct": 2,
+      "abstained_full_wrong": 1,
+      "coverage": 0.9433962264150944,
+      "correctness_conditional_on_accepted": 0.98,
+      "mean_proxy_regret_conditional_on_accepted": 4.8989776309888987e-05,
+      "material_proxy_loss_gt_0p3pct_accepted": 0,
+      "material_proxy_loss_gt_0p3pct_abstained": 1
+    },
+    "full_restricted_direct_unanimous": {
+      "n": 53,
+      "accepted": 47,
+      "correct": 46,
+      "wrong": 1,
+      "abstained": 6,
+      "abstained_full_correct": 5,
+      "abstained_full_wrong": 1,
+      "coverage": 0.8867924528301887,
+      "correctness_conditional_on_accepted": 0.9787234042553191,
+      "mean_proxy_regret_conditional_on_accepted": 5.211678330839254e-05,
+      "material_proxy_loss_gt_0p3pct_accepted": 0,
+      "material_proxy_loss_gt_0p3pct_abstained": 1
+    }
+  }
+}

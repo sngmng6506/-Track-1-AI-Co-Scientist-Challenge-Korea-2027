@@ -41,3 +41,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [WAC 깊이 경계·물리 기전 분리 검증](research/DOT_WAC_MECHANISM_TRANSFER_2026_12_26.md): 실제 제공 WAC 데이터에서 직접 RBF 깊이 경계 Ion/Ioff 오차 공식 baseline 대비 97.25/96.58% 감소. 동일 깊이 부재·53 근접 쌍의 Rs 하락/Cside 증가·Ioff 깊이모델 악화 관측. 기전 제한 residual은 모든 CP depth residual 대비 Ion 58.8%, Ioff 77.9% 감소, 후속 개발 gate 56/56; 기존 CP secondary guard와 실제 FO3 optimum 미확인으로 R4 유지. WAC 반복 proxy optimizer 중단, 실제 paired depth 평가 또는 정확 R4 자료 우선.
+
+
+[WAC 의사결정 검증·구성량 및 모델 합의 분석](research/DOT_WAC_DECISION_VALIDATION_2026_12_26.md): 합산 CP·단순 기전/분리형 depth 모델 gate 미통과, Ieff가 noisy-CP 지연 proxy 오차 지배. 53쌍에서 Ion-only 33/53, full 51/53, restricted 50/53; 대체 reference에서 full 51/restricted 48. 두 모델 합의 조건부 49/50, material proxy loss 0, 3 보류(실제 안전·최적성 보증 아님). 실제 목표 개선은 미확인, R4 유지 및 동일 proxy 탐색 종료. 정확 R4/R11·독립 paired FO3 관측·과거 MC 확보가 다음 실질 관문.
