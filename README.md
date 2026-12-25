@@ -44,3 +44,5 @@
 - [2026-12-25 후속: 누설 혼합 모델의 회로·변동 전이 및 계산 가속](research/DOT_HYBRID_TRANSFER_2026_12_25.md)
 
 - [경계 검증·고정 후보 위험 안정성 및 안전 제약](research/DOT_BOUNDARY_AND_SAFETY_2026_12_26.md)
+
+- [관측 누설 오차·검증 예산 및 안전 판단 계약](research/DOT_OBSERVED_SAFETY_2026_12_26.md)
