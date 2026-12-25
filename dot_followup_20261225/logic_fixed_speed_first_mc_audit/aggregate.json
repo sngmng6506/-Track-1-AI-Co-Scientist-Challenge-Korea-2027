@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "Independent private stored metric aggregation; original class caps from two ordered archived results, no reconstruction or simulator rerun",
+  "public_numeric_fields_reconciled": 101,
+  "max_abs_error": 0,
+  "reference_parity_max_abs": 0,
+  "seed_hashes_distinct": 4,
+  "candidate_calls": 40,
+  "draw_memberships": 80000,
+  "class_histogram": {
+    "A": 2,
+    "B": 3
+  },
+  "same_fixed_cell_raw_speed_both_all4_count": 1,
+  "same_fixed_cell_best_worst_seed_gain_pct": 16.266148512070632,
+  "retrospective_best_both_raw_speed_gain_min_pct": 16.714197373892535,
+  "retrospective_best_is_different_than_fixed_cell": true,
+  "supplemental_scenario_and_stress": {
+    "scenario_exceedance_count_le_20": {
+      "both_by_seed": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "both_speed_by_seed": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "all4_both": 1,
+      "all4_both_speed": 1
+    },
+    "scenario_p99_le_2p645": {
+      "both_by_seed": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "both_speed_by_seed": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "all4_both": 1,
+      "all4_both_speed": 1
+    },
+    "empirical_stress": {
+      "both_by_seed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "both_speed_by_seed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "all4_both": 0,
+      "all4_both_speed": 0
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "scope": "geometry-only joint Tsh decrease/logN increase approximate finite secants, no isolated causal or matched same-leak response",
+  "input_match": {
+    "n": {
+      "nominal_legal_inputs": 1184,
+      "all_legal_joint_band_pairs": 41858,
+      "nuisance_rule_eligible_pairs": 20,
+      "disjoint_selected_pairs": 19,
+      "qualified": true,
+      "pairing_sha256": "cf83cec6381d6ec377c0ce2a42af0f7ce83618e202724bc9f5cf925f5ba50db2",
+      "Tsh_decrease_nm_rounded_median": 0.4,
+      "logN_increase_rounded_median": 0.21,
+      "Vth0_abs_diff_mV_rounded_median": 7.9,
+      "nuisance_L2_rounded_median": 0.19,
+      "nuisance_Linf_rounded_median": 0.13,
+      "nuisance_to_joint_target_displacement_rounded_median": 0.61
+    },
+    "p": {
+      "nominal_legal_inputs": 1179,
+      "all_legal_joint_band_pairs": 42097,
+      "nuisance_rule_eligible_pairs": 9,
+      "disjoint_selected_pairs": 9,
+      "qualified": false,
+      "pairing_sha256": "06fb6bc7841e1bbb27860c8ec1a4b189d79dd6002cbd81d11131b556c703846f",
+      "Tsh_decrease_nm_rounded_median": 0.41,
+      "logN_increase_rounded_median": 0.23,
+      "Vth0_abs_diff_mV_rounded_median": 11.5,
+      "nuisance_L2_rounded_median": 0.21,
+      "nuisance_Linf_rounded_median": 0.13,
+      "nuisance_to_joint_target_displacement_rounded_median": 0.62
+    }
+  },
+  "outcomes": {
+    "n": {
+      "signed_target_minus_baseline": {
+        "log_Ioff": {
+          "mean": -0.056099909419616484,
+          "median": 0.0030561669782223078,
+          "p05": -0.3233172018172904,
+          "p95": 0.18928685352748753,
+          "positive_count": 10,
+          "negative_count": 9,
+          "zero_count": 0
+        },
+        "log_Ion": {
+          "mean": -0.008502072533977266,
+          "median": -0.015277993514994925,
+          "p05": -0.04702947846335248,
+          "p95": 0.018402938412305916,
+          "positive_count": 8,
+          "negative_count": 11,
+          "zero_count": 0
+        },
+        "log_Ieff_proxy": {
+          "mean": -0.007678150722661127,
+          "median": -0.012062068429687933,
+          "p05": -0.05573165690588535,
+          "p95": 0.025543534610794248,
+          "positive_count": 9,
+          "negative_count": 10,
+          "zero_count": 0
+        },
+        "log_C_load_proxy": {
+          "mean": 0.0024243540623016344,
+          "median": 0.0031667960228691783,
+          "p05": -0.0303739525472988,
+          "p95": 0.02683909098593983,
+          "positive_count": 11,
+          "negative_count": 8,
+          "zero_count": 0
+        },
+        "log_cap_drive_proxy": {
+          "mean": 0.010102504784962574,
+          "median": 0.0010714180708131238,
+          "p05": -0.022582492681462972,
+          "p95": 0.04421203572886262,
+          "positive_count": 10,
+          "negative_count": 9,
+          "zero_count": 0
+        },
+        "log_Rs_extracted_CP": {
+          "mean": -0.008351141914481134,
+          "median": -0.005990586096605188,
+          "p05": -0.03907160787828938,
+          "p95": 0.018122507494455348,
+          "positive_count": 6,
+          "negative_count": 13,
+          "zero_count": 0
+        },
+        "log_full_vd_vg10": {
+          "mean": -0.048065263157894694,
+          "median": 0.013649999999999274,
+          "p05": -0.30657300000000054,
+          "p95": 0.1765399999999998,
+          "positive_count": 10,
+          "negative_count": 9,
+          "zero_count": 0
+        },
+        "log_full_vd_vg20": {
+          "mean": -0.043894210526315834,
+          "median": 0.004330000000000389,
+          "p05": -0.26801200000000025,
+          "p95": 0.12471300000000018,
+          "positive_count": 10,
+          "negative_count": 9,
+          "zero_count": 0
+        },
+        "SS_mV_dec": {
+          "mean": -0.40761578947368243,
+          "median": -0.471500000000006,
+          "p05": -1.3980199999999896,
+          "p95": 0.7318600000000003,
+          "positive_count": 3,
+          "negative_count": 16,
+          "zero_count": 0
+        },
+        "DIBL_proxy_mV_V": {
+          "mean": -1.8117543859649077,
+          "median": -2.0966666666666356,
+          "p05": -6.213666666666739,
+          "p95": 3.2540000000000644,
+          "positive_count": 3,
+          "negative_count": 16,
+          "zero_count": 0
+        }
+      },
+      "joint_Ieff_nonloss_load_Ioff_nonincrease": 0,
+      "joint_plus_SS_DIBL_nonincrease": 0
+    }
+  },
+  "status": "STOP_SPARSE",
+  "source_sha256": "f56f227e1123778d3951db3d0162f0f4c43f33a05bea25fd4e8d8d079f08f853",
+  "lock_sha256": "c71fa1928a609b8d16c514c7974b2fe538e0930d45646de598794e71fb928722",
+  "replay_identical_bytes": true
+}

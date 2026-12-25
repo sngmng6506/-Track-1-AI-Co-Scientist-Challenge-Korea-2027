@@ -1,0 +1,441 @@
+{
+  "scope": "Preexisting held secant aggregates only, no re-pairing or experiment; confounded nominal synthetic labels, no joint/circuit effect",
+  "source_aggregate_sha256": "1c9141d717e34567cbe1ec6e8e998fcd303facea6899b699e6371dab3957b064",
+  "pair_sha256": "5bce3f59691d14255add15cff7813cf23e852a4b0c4ae33ed29673bb9b828c08",
+  "logN_pairs": {
+    "n": 7,
+    "p": 11
+  },
+  "n_logN": "ABSTAIN (<10)",
+  "p_logN": {
+    "orientation": "official",
+    "pairs": 11,
+    "metrics": {
+      "SS_supplied_mV_dec": {
+        "mean_delta": 0.6412545454545463,
+        "median_delta": 0.9210000000000065,
+        "sign_positive_zero_negative": [
+          10,
+          0,
+          1
+        ],
+        "mean_relative_delta_pct": 0.9154126116326623
+      },
+      "SS_curve_lowVd_mV_dec": {
+        "mean_delta": 0.8301648114430161,
+        "median_delta": 0.9223769350877546,
+        "sign_positive_zero_negative": [
+          10,
+          0,
+          1
+        ],
+        "mean_relative_delta_pct": 1.1498736009394792
+      },
+      "SS_curve_highVd_mV_dec": {
+        "mean_delta": 0.9783041745129656,
+        "median_delta": 0.9321116671492291,
+        "sign_positive_zero_negative": [
+          10,
+          0,
+          1
+        ],
+        "mean_relative_delta_pct": 1.306850538433806
+      },
+      "DIBL_V_per_V": {
+        "mean_delta": 0.0028499090909091013,
+        "median_delta": 0.0040933333333333585,
+        "sign_positive_zero_negative": [
+          10,
+          0,
+          1
+        ],
+        "mean_relative_delta_pct": 6.551795772672054
+      },
+      "K_noisy_A_per_V": {
+        "mean_delta": -6.59090909090903e-07,
+        "median_delta": 1.2399999999999542e-06,
+        "sign_positive_zero_negative": [
+          6,
+          0,
+          5
+        ],
+        "mean_relative_delta_pct": -0.2933290432680835
+      },
+      "Rs_noisy_ohm": {
+        "mean_delta": -65.59210909090915,
+        "median_delta": -67.54500000000007,
+        "sign_positive_zero_negative": [
+          1,
+          0,
+          10
+        ],
+        "mean_relative_delta_pct": -5.881677857750236
+      },
+      "low_I_log": {
+        "mean_delta": 0.05485948338854627,
+        "median_delta": 0.009931900128468563,
+        "sign_positive_zero_negative": [
+          7,
+          0,
+          4
+        ],
+        "mean_relative_delta_pct": null,
+        "geometric_mean_change_pct": 13.46436406748377,
+        "median_ratio_change_pct": 2.3132546636357887
+      },
+      "high_I_proxy_log": {
+        "mean_delta": 0.015843062841095268,
+        "median_delta": 0.00965100572756672,
+        "sign_positive_zero_negative": [
+          9,
+          0,
+          2
+        ],
+        "mean_relative_delta_pct": null,
+        "geometric_mean_change_pct": 3.7153561076461727,
+        "median_ratio_change_pct": 2.2471015588870324
+      },
+      "Ioff_log": {
+        "mean_delta": 0.11139454545454547,
+        "median_delta": 0.05912999999999968,
+        "sign_positive_zero_negative": [
+          6,
+          0,
+          5
+        ],
+        "mean_relative_delta_pct": null,
+        "geometric_mean_change_pct": 29.239284637420383,
+        "median_ratio_change_pct": 14.585588610379041
+      },
+      "Cgg_high_log": {
+        "mean_delta": 0.0020629754383842554,
+        "median_delta": 0.0020212649454602882,
+        "sign_positive_zero_negative": [
+          7,
+          0,
+          4
+        ],
+        "mean_relative_delta_pct": null
+      },
+      "Cgg_zero_log": {
+        "mean_delta": 0.008358916085462909,
+        "median_delta": 0.010368085307465691,
+        "sign_positive_zero_negative": [
+          8,
+          0,
+          3
+        ],
+        "mean_relative_delta_pct": null
+      },
+      "load_proxy_log": {
+        "mean_delta": 0.004296306716391191,
+        "median_delta": 0.004546803421698442,
+        "sign_positive_zero_negative": [
+          9,
+          0,
+          2
+        ],
+        "mean_relative_delta_pct": null,
+        "geometric_mean_change_pct": 0.9941705438763382,
+        "median_ratio_change_pct": 1.052439772370506
+      }
+    },
+    "joint_counts": {
+      "SS_all_three_decrease": 0,
+      "SS_supplied_decrease": 1,
+      "direct_low_decrease": 1,
+      "direct_high_decrease": 1,
+      "supplied_low_curve_sign_agree": 9,
+      "supplied_high_curve_sign_agree": 9,
+      "SS_and_DIBL_decrease": 0,
+      "SS_and_low_current_nonloss": 0,
+      "SS_and_high_current_nonloss": 0,
+      "SS_and_leak_nonincrease": 0,
+      "SS_and_load_nonincrease": 0,
+      "SS_all_tradeoff": 0
+    },
+    "SS_all_three_increase": 9
+  },
+  "p_comparison": {
+    "Tsh": {
+      "orientation": "opposite",
+      "pairs": 15,
+      "metrics": {
+        "SS_supplied_mV_dec": {
+          "mean_delta": -1.0471000000000024,
+          "median_delta": -0.8778999999999968,
+          "sign_positive_zero_negative": [
+            1,
+            0,
+            14
+          ],
+          "mean_relative_delta_pct": -1.447996230805721
+        },
+        "SS_curve_lowVd_mV_dec": {
+          "mean_delta": -1.746348236125211,
+          "median_delta": -1.452201281576066,
+          "sign_positive_zero_negative": [
+            1,
+            0,
+            14
+          ],
+          "mean_relative_delta_pct": -2.3233626242010157
+        },
+        "SS_curve_highVd_mV_dec": {
+          "mean_delta": -2.5241544479215614,
+          "median_delta": -1.4973564308289298,
+          "sign_positive_zero_negative": [
+            1,
+            0,
+            14
+          ],
+          "mean_relative_delta_pct": -3.1705681046180088
+        },
+        "DIBL_V_per_V": {
+          "mean_delta": -0.004653644444444441,
+          "median_delta": -0.0039000000000000146,
+          "sign_positive_zero_negative": [
+            1,
+            0,
+            14
+          ],
+          "mean_relative_delta_pct": -8.601978514461267
+        },
+        "K_noisy_A_per_V": {
+          "mean_delta": -1.5729200000000002e-05,
+          "median_delta": -1.5421e-05,
+          "sign_positive_zero_negative": [
+            0,
+            0,
+            15
+          ],
+          "mean_relative_delta_pct": -4.997540880822885
+        },
+        "Rs_noisy_ohm": {
+          "mean_delta": 14.341526666666725,
+          "median_delta": 23.123000000000047,
+          "sign_positive_zero_negative": [
+            9,
+            0,
+            6
+          ],
+          "mean_relative_delta_pct": 1.4394404466068715
+        },
+        "low_I_log": {
+          "mean_delta": -0.15180101484820482,
+          "median_delta": -0.155867554131647,
+          "sign_positive_zero_negative": [
+            2,
+            0,
+            13
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "high_I_proxy_log": {
+          "mean_delta": -0.03257243480595774,
+          "median_delta": -0.03382074783225342,
+          "sign_positive_zero_negative": [
+            2,
+            0,
+            13
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "Ioff_log": {
+          "mean_delta": -0.44239666666666644,
+          "median_delta": -0.49965999999999866,
+          "sign_positive_zero_negative": [
+            2,
+            0,
+            13
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "Cgg_high_log": {
+          "mean_delta": -0.008812900176956144,
+          "median_delta": -0.005999583369973749,
+          "sign_positive_zero_negative": [
+            4,
+            0,
+            11
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "Cgg_zero_log": {
+          "mean_delta": -0.005434916642915037,
+          "median_delta": -0.002692012174836833,
+          "sign_positive_zero_negative": [
+            6,
+            0,
+            9
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "load_proxy_log": {
+          "mean_delta": -0.0075083268812673985,
+          "median_delta": -0.006778152493163603,
+          "sign_positive_zero_negative": [
+            7,
+            0,
+            8
+          ],
+          "mean_relative_delta_pct": null
+        }
+      },
+      "joint_counts": {
+        "SS_all_three_decrease": 14,
+        "SS_supplied_decrease": 14,
+        "direct_low_decrease": 14,
+        "direct_high_decrease": 14,
+        "supplied_low_curve_sign_agree": 15,
+        "supplied_high_curve_sign_agree": 15,
+        "SS_and_DIBL_decrease": 14,
+        "SS_and_low_current_nonloss": 1,
+        "SS_and_high_current_nonloss": 1,
+        "SS_and_leak_nonincrease": 13,
+        "SS_and_load_nonincrease": 7,
+        "SS_all_tradeoff": 0
+      }
+    },
+    "Lg": {
+      "orientation": "official",
+      "pairs": 15,
+      "metrics": {
+        "SS_supplied_mV_dec": {
+          "mean_delta": -1.770853333333333,
+          "median_delta": -1.7939000000000078,
+          "sign_positive_zero_negative": [
+            0,
+            0,
+            15
+          ],
+          "mean_relative_delta_pct": -2.435316905873511
+        },
+        "SS_curve_lowVd_mV_dec": {
+          "mean_delta": -2.1734361020537745,
+          "median_delta": -1.7977506847248605,
+          "sign_positive_zero_negative": [
+            0,
+            0,
+            15
+          ],
+          "mean_relative_delta_pct": -2.8936881240561645
+        },
+        "SS_curve_highVd_mV_dec": {
+          "mean_delta": -2.9356904736947844,
+          "median_delta": -1.8407690854255492,
+          "sign_positive_zero_negative": [
+            0,
+            0,
+            15
+          ],
+          "mean_relative_delta_pct": -3.677976968108493
+        },
+        "DIBL_V_per_V": {
+          "mean_delta": -0.00787068888888891,
+          "median_delta": -0.007973333333333353,
+          "sign_positive_zero_negative": [
+            0,
+            0,
+            15
+          ],
+          "mean_relative_delta_pct": -14.243638170593439
+        },
+        "K_noisy_A_per_V": {
+          "mean_delta": -8.069333333333319e-07,
+          "median_delta": 5.599999999999811e-07,
+          "sign_positive_zero_negative": [
+            9,
+            0,
+            6
+          ],
+          "mean_relative_delta_pct": -0.12212298646459044
+        },
+        "Rs_noisy_ohm": {
+          "mean_delta": 43.80143333333333,
+          "median_delta": 54.51240000000007,
+          "sign_positive_zero_negative": [
+            14,
+            0,
+            1
+          ],
+          "mean_relative_delta_pct": 4.337339644796314
+        },
+        "low_I_log": {
+          "mean_delta": -0.08981661060835447,
+          "median_delta": -0.05328263829386781,
+          "sign_positive_zero_negative": [
+            2,
+            0,
+            13
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "high_I_proxy_log": {
+          "mean_delta": -0.016840836071774994,
+          "median_delta": -0.018413296109244914,
+          "sign_positive_zero_negative": [
+            4,
+            0,
+            11
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "Ioff_log": {
+          "mean_delta": -0.345862,
+          "median_delta": -0.2351700000000001,
+          "sign_positive_zero_negative": [
+            2,
+            0,
+            13
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "Cgg_high_log": {
+          "mean_delta": 0.027184891450061126,
+          "median_delta": 0.03044205948430978,
+          "sign_positive_zero_negative": [
+            15,
+            0,
+            0
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "Cgg_zero_log": {
+          "mean_delta": 0.014927107208230931,
+          "median_delta": 0.010291876057273441,
+          "sign_positive_zero_negative": [
+            12,
+            0,
+            3
+          ],
+          "mean_relative_delta_pct": null
+        },
+        "load_proxy_log": {
+          "mean_delta": 0.022300808079393757,
+          "median_delta": 0.020953570235151986,
+          "sign_positive_zero_negative": [
+            15,
+            0,
+            0
+          ],
+          "mean_relative_delta_pct": null
+        }
+      },
+      "joint_counts": {
+        "SS_all_three_decrease": 15,
+        "SS_supplied_decrease": 15,
+        "direct_low_decrease": 15,
+        "direct_high_decrease": 15,
+        "supplied_low_curve_sign_agree": 15,
+        "supplied_high_curve_sign_agree": 15,
+        "SS_and_DIBL_decrease": 15,
+        "SS_and_low_current_nonloss": 2,
+        "SS_and_high_current_nonloss": 4,
+        "SS_and_leak_nonincrease": 13,
+        "SS_and_load_nonincrease": 0,
+        "SS_all_tradeoff": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "scope": "One fixed logN+.2 and one fixed Tsh\u2212.5/logN+.2 on frozen risk-first16; no current/model/fit or Vth selection. Analytical nominal input support intervals, not actual retune feasibility. Joint observed-pair availability only from geometry, no labels or paired curve estimation.",
+  "source_sha256": "105dcaf999aad5a986b34698bcad406e039c80245fed6f4031c89e400a85f20d",
+  "lock_sha256": "5827d9669d6dcce6e23c029e7d074fb8f10b01b68ed0f246d0dc1bc8183085a9",
+  "original_fingerprints_pass": true,
+  "Tsh_only_prior_fingerprint_pass": true,
+  "variants": {
+    "logN_plus_.2": {
+      "total": 16,
+      "legal": 13,
+      "nominal_bounds_pass": 13,
+      "nominal_process_pass": 16,
+      "base": {
+        "points": 13,
+        "nn": {
+          "7": {
+            "both": 13,
+            "n": 13,
+            "p": 13,
+            "max_both_role_ratio_stats": {
+              "min": 0.49490644335508455,
+              "mean": 0.8094353782464023,
+              "median": 0.8135425983268568,
+              "max": 0.9582129112251354
+            }
+          },
+          "8": {
+            "both": 12,
+            "n": 12,
+            "p": 13,
+            "max_both_role_ratio_stats": {
+              "min": 0.6263469065117993,
+              "mean": 0.8530026002344955,
+              "median": 0.8407129254865064,
+              "max": 1.1501304368748864
+            }
+          }
+        },
+        "analytic_box_exit_pct_stats": {
+          "min": 16.49854757604747,
+          "mean": 30.87487092629881,
+          "median": 29.040088255639752,
+          "max": 68.76359511220555
+        },
+        "support_A_B_counts": {
+          "A": 13,
+          "B": 11
+        },
+        "common_Vth_input_support_exists": 13,
+        "common_Vth_interval_total_length_mV_stats_all": {
+          "min": 172.76633061837077,
+          "mean": 221.4370776780837,
+          "median": 219.193428601287,
+          "max": 250.0
+        },
+        "common_Vth_interval_total_length_mV_stats_nonempty": {
+          "min": 172.76633061837077,
+          "mean": 221.4370776780837,
+          "median": 219.193428601287,
+          "max": 250.0
+        },
+        "common_Vth_support_possible_below_original": 13,
+        "common_Vth_support_possible_above_original": 12,
+        "common_Vth_support_possible_but_frozen_not_supported": 1,
+        "joint_7D_and_common_Vth_input_support": 13
+      },
+      "variant": {
+        "points": 13,
+        "nn": {
+          "7": {
+            "both": 13,
+            "n": 13,
+            "p": 13,
+            "max_both_role_ratio_stats": {
+              "min": 0.6912713551562103,
+              "mean": 0.8037279231114264,
+              "median": 0.778525399388507,
+              "max": 0.9365950713377091
+            }
+          },
+          "8": {
+            "both": 11,
+            "n": 11,
+            "p": 13,
+            "max_both_role_ratio_stats": {
+              "min": 0.6572028203785574,
+              "mean": 0.8560140740687069,
+              "median": 0.8512013057949709,
+              "max": 1.0377845568340411
+            }
+          }
+        },
+        "analytic_box_exit_pct_stats": {
+          "min": 16.49854757604747,
+          "mean": 30.87487092629881,
+          "median": 29.040088255639752,
+          "max": 68.76359511220555
+        },
+        "support_A_B_counts": {
+          "A": 13,
+          "B": 11
+        },
+        "common_Vth_input_support_exists": 13,
+        "common_Vth_interval_total_length_mV_stats_all": {
+          "min": 194.6540071691656,
+          "mean": 240.02907940809212,
+          "median": 250.0,
+          "max": 250.0
+        },
+        "common_Vth_interval_total_length_mV_stats_nonempty": {
+          "min": 194.6540071691656,
+          "mean": 240.02907940809212,
+          "median": 250.0,
+          "max": 250.0
+        },
+        "common_Vth_support_possible_below_original": 13,
+        "common_Vth_support_possible_above_original": 11,
+        "common_Vth_support_possible_but_frozen_not_supported": 2,
+        "joint_7D_and_common_Vth_input_support": 13
+      },
+      "paired": {
+        "support": {
+          "7D": {
+            "both_pass": 13,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "8D_original_Vth": {
+            "both_pass": 11,
+            "old_pass_new_fail": 1,
+            "old_fail_new_pass": 0,
+            "both_fail": 1
+          },
+          "8D_any_common_Vth": {
+            "both_pass": 13,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "classA": {
+            "both_pass": 13,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "classB": {
+            "both_pass": 11,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 2
+          }
+        },
+        "box_exit_delta_pp_stats": {
+          "min": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "Tsh_minus_.5_logn_plus_.2": {
+      "total": 16,
+      "legal": 11,
+      "nominal_bounds_pass": 11,
+      "nominal_process_pass": 16,
+      "base": {
+        "points": 11,
+        "nn": {
+          "7": {
+            "both": 11,
+            "n": 11,
+            "p": 11,
+            "max_both_role_ratio_stats": {
+              "min": 0.49490644335508455,
+              "mean": 0.8023396690513518,
+              "median": 0.8135425983268568,
+              "max": 0.9582129112251354
+            }
+          },
+          "8": {
+            "both": 10,
+            "n": 10,
+            "p": 11,
+            "max_both_role_ratio_stats": {
+              "min": 0.6263469065117993,
+              "mean": 0.8623050907871668,
+              "median": 0.847550328792203,
+              "max": 1.1501304368748864
+            }
+          }
+        },
+        "analytic_box_exit_pct_stats": {
+          "min": 16.49854757604747,
+          "mean": 28.79232292345691,
+          "median": 27.440027318522432,
+          "max": 68.76359511220555
+        },
+        "support_A_B_counts": {
+          "A": 11,
+          "B": 10
+        },
+        "common_Vth_input_support_exists": 11,
+        "common_Vth_interval_total_length_mV_stats_all": {
+          "min": 172.76633061837077,
+          "mean": 225.10448471308172,
+          "median": 226.52809194069067,
+          "max": 250.0
+        },
+        "common_Vth_interval_total_length_mV_stats_nonempty": {
+          "min": 172.76633061837077,
+          "mean": 225.10448471308172,
+          "median": 226.52809194069067,
+          "max": 250.0
+        },
+        "common_Vth_support_possible_below_original": 11,
+        "common_Vth_support_possible_above_original": 10,
+        "common_Vth_support_possible_but_frozen_not_supported": 1,
+        "joint_7D_and_common_Vth_input_support": 11
+      },
+      "variant": {
+        "points": 11,
+        "nn": {
+          "7": {
+            "both": 11,
+            "n": 11,
+            "p": 11,
+            "max_both_role_ratio_stats": {
+              "min": 0.7394633088083743,
+              "mean": 0.8111672036570586,
+              "median": 0.7875677329722959,
+              "max": 0.9262890750576591
+            }
+          },
+          "8": {
+            "both": 10,
+            "n": 11,
+            "p": 10,
+            "max_both_role_ratio_stats": {
+              "min": 0.6600289637839379,
+              "mean": 0.8163635144114507,
+              "median": 0.801920438599236,
+              "max": 1.064756708800758
+            }
+          }
+        },
+        "analytic_box_exit_pct_stats": {
+          "min": 10.066542582161976,
+          "mean": 36.359906120446276,
+          "median": 34.2173863901309,
+          "max": 82.57437417056302
+        },
+        "support_A_B_counts": {
+          "A": 10,
+          "B": 6
+        },
+        "common_Vth_input_support_exists": 11,
+        "common_Vth_interval_total_length_mV_stats_all": {
+          "min": 180.49366422627733,
+          "mean": 233.21736748811188,
+          "median": 247.85015238398478,
+          "max": 250.0
+        },
+        "common_Vth_interval_total_length_mV_stats_nonempty": {
+          "min": 180.49366422627733,
+          "mean": 233.21736748811188,
+          "median": 247.85015238398478,
+          "max": 250.0
+        },
+        "common_Vth_support_possible_below_original": 11,
+        "common_Vth_support_possible_above_original": 10,
+        "common_Vth_support_possible_but_frozen_not_supported": 1,
+        "joint_7D_and_common_Vth_input_support": 11
+      },
+      "paired": {
+        "support": {
+          "7D": {
+            "both_pass": 11,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "8D_original_Vth": {
+            "both_pass": 9,
+            "old_pass_new_fail": 1,
+            "old_fail_new_pass": 1,
+            "both_fail": 0
+          },
+          "8D_any_common_Vth": {
+            "both_pass": 11,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "classA": {
+            "both_pass": 10,
+            "old_pass_new_fail": 1,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "classB": {
+            "both_pass": 6,
+            "old_pass_new_fail": 4,
+            "old_fail_new_pass": 0,
+            "both_fail": 1
+          }
+        },
+        "box_exit_delta_pp_stats": {
+          "min": -17.373484736360457,
+          "mean": 7.56758319698937,
+          "median": 8.688037461890985,
+          "max": 29.452102575814433
+        }
+      },
+      "matched_Tsh_only": {
+        "points": 11,
+        "nn": {
+          "7": {
+            "both": 10,
+            "n": 10,
+            "p": 11,
+            "max_both_role_ratio_stats": {
+              "min": 0.6838872334956666,
+              "mean": 0.8078079862090806,
+              "median": 0.8077164633069479,
+              "max": 1.1302680882967702
+            }
+          },
+          "8": {
+            "both": 6,
+            "n": 9,
+            "p": 8,
+            "max_both_role_ratio_stats": {
+              "min": 0.7938378495217375,
+              "mean": 0.9367610783643127,
+              "median": 0.9213579882542274,
+              "max": 1.0848611884587394
+            }
+          }
+        },
+        "analytic_box_exit_pct_stats": {
+          "min": 10.066542582161976,
+          "mean": 36.359906120446276,
+          "median": 34.2173863901309,
+          "max": 82.57437417056302
+        },
+        "support_A_B_counts": {
+          "A": 10,
+          "B": 6
+        },
+        "common_Vth_input_support_exists": 11,
+        "common_Vth_interval_total_length_mV_stats_all": {
+          "min": 139.35489498772853,
+          "mean": 213.1999165650582,
+          "median": 227.67449633455718,
+          "max": 250.0
+        },
+        "common_Vth_interval_total_length_mV_stats_nonempty": {
+          "min": 139.35489498772853,
+          "mean": 213.1999165650582,
+          "median": 227.67449633455718,
+          "max": 250.0
+        },
+        "common_Vth_support_possible_below_original": 11,
+        "common_Vth_support_possible_above_original": 7,
+        "common_Vth_support_possible_but_frozen_not_supported": 5,
+        "joint_7D_and_common_Vth_input_support": 10
+      },
+      "paired_vs_Tsh_only": {
+        "support": {
+          "7D": {
+            "both_pass": 10,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 1,
+            "both_fail": 0
+          },
+          "8D_original_Vth": {
+            "both_pass": 6,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 4,
+            "both_fail": 1
+          },
+          "8D_any_common_Vth": {
+            "both_pass": 11,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 0
+          },
+          "classA": {
+            "both_pass": 10,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 1
+          },
+          "classB": {
+            "both_pass": 6,
+            "old_pass_new_fail": 0,
+            "old_fail_new_pass": 0,
+            "both_fail": 5
+          }
+        },
+        "box_exit_delta_pp_stats": {
+          "min": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      }
+    }
+  },
+  "joint_direction_observed_pair_availability": {
+    "n": {
+      "global_exact_controlled_pairs": 0,
+      "global_approximate": {
+        "eligible_pairs": 23,
+        "disjoint_pairs": 22,
+        "qualified": true
+      },
+      "global_highVth": {
+        "eligible_pairs": 3,
+        "disjoint_pairs": 3,
+        "qualified": false
+      },
+      "local_anchor": {
+        "eligible_pairs": 0,
+        "disjoint_pairs": 0,
+        "qualified": false,
+        "anchors_with_any_pair": 0,
+        "anchors_with_min10_disjoint": 0
+      },
+      "local_anchor_vth_le5mV": {
+        "eligible_pairs": 0,
+        "disjoint_pairs": 0,
+        "qualified": false,
+        "anchors_with_any_pair": 0,
+        "anchors_with_min10_disjoint": 0
+      }
+    },
+    "p": {
+      "global_exact_controlled_pairs": 0,
+      "global_approximate": {
+        "eligible_pairs": 13,
+        "disjoint_pairs": 13,
+        "qualified": true
+      },
+      "global_highVth": {
+        "eligible_pairs": 2,
+        "disjoint_pairs": 2,
+        "qualified": false
+      },
+      "local_anchor": {
+        "eligible_pairs": 0,
+        "disjoint_pairs": 0,
+        "qualified": false,
+        "anchors_with_any_pair": 0,
+        "anchors_with_min10_disjoint": 0
+      },
+      "local_anchor_vth_le5mV": {
+        "eligible_pairs": 0,
+        "disjoint_pairs": 0,
+        "qualified": false,
+        "anchors_with_any_pair": 0,
+        "anchors_with_min10_disjoint": 0
+      }
+    }
+  }
+}

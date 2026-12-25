@@ -1,0 +1,162 @@
+{
+  "scope": "fixed previously speed-first five, two existing model carriers and same four reference tapes with supplied nonlinear helper; not independent physical score, no candidate choice or changed guard",
+  "models": {
+    "B_RBF": {
+      "raw_pass_seed_counts": [
+        3,
+        1,
+        5,
+        5
+      ],
+      "raw_speed_seed_counts": [
+        2,
+        1,
+        5,
+        4
+      ],
+      "empirical_stress_speed_seed_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_all_seeds": 1,
+      "raw_speed_all_seeds": 1,
+      "empirical_stress_all_seeds": 0,
+      "all_seed_relative_gain_pct": {
+        "min": 11.193249913611059,
+        "mean": 13.802705935056048,
+        "median": 13.213069745044049,
+        "max": 16.726044131601235
+      },
+      "best_raw_feasible_relative_gain_pct_by_seed": [
+        16.839781975913613,
+        16.887720713543697,
+        16.872783723089213,
+        16.726044131601235
+      ],
+      "best_raw_speed_relative_gain_pct_by_seed": [
+        16.839781975913613,
+        16.887720713543697,
+        16.872783723089213,
+        16.726044131601235
+      ],
+      "raw_empirical_exceedance_fraction_mean": 0.0085,
+      "stress_empirical_exceedance_fraction_mean": 0.01775,
+      "p99_leak_nA": {
+        "min": 2.015820438886245,
+        "mean": 2.763965067250329,
+        "median": 2.9197061774847777,
+        "max": 3.2172034349231033
+      },
+      "p99_delay_ps": {
+        "min": 6.452460653280706,
+        "mean": 6.713243305148248,
+        "median": 6.781602018039428,
+        "max": 6.94743667551846
+      }
+    },
+    "offset_RBF": {
+      "raw_pass_seed_counts": [
+        3,
+        1,
+        4,
+        5
+      ],
+      "raw_speed_seed_counts": [
+        2,
+        1,
+        4,
+        4
+      ],
+      "empirical_stress_speed_seed_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw_all_seeds": 1,
+      "raw_speed_all_seeds": 1,
+      "empirical_stress_all_seeds": 0,
+      "all_seed_relative_gain_pct": {
+        "min": 11.04124364707989,
+        "mean": 13.73986147529887,
+        "median": 13.196764184833986,
+        "max": 16.714197373892535
+      },
+      "best_raw_feasible_relative_gain_pct_by_seed": [
+        16.800691464861085,
+        16.817119375754743,
+        16.819553462630587,
+        16.714197373892535
+      ],
+      "best_raw_speed_relative_gain_pct_by_seed": [
+        16.800691464861085,
+        16.817119375754743,
+        16.819553462630587,
+        16.714197373892535
+      ],
+      "raw_empirical_exceedance_fraction_mean": 0.00855,
+      "stress_empirical_exceedance_fraction_mean": 0.0178,
+      "p99_leak_nA": {
+        "min": 2.016816540421962,
+        "mean": 2.767057947591792,
+        "median": 2.92548623604577,
+        "max": 3.226922194645968
+      },
+      "p99_delay_ps": {
+        "min": 6.456680997394084,
+        "mean": 6.720098979178718,
+        "median": 6.784022492812181,
+        "max": 6.963338583529304
+      }
+    }
+  },
+  "candidate_calls": 40,
+  "draw_memberships": 80000,
+  "reference_calls": 8,
+  "exact_reference_parity_max_abs": 0.0,
+  "both_model_tape_hash_distinct_count": 4,
+  "prior_conditional_stress_pass": 0,
+  "joint": {
+    "both_raw_by_seed": [
+      3,
+      1,
+      4,
+      5
+    ],
+    "both_raw_speed_by_seed": [
+      2,
+      1,
+      4,
+      4
+    ],
+    "both_empirical_stress_speed_by_seed": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "both_raw_all_seeds": 1,
+    "both_raw_speed_all_seeds": 1,
+    "both_empirical_stress_speed_all_seeds": 0,
+    "each_seed_any_both_raw_speed": true,
+    "retrospective_best_both_raw_feasible_gain_pct_by_seed": [
+      16.800691464861085,
+      16.817119375754743,
+      16.819553462630587,
+      16.714197373892535
+    ],
+    "retrospective_best_both_raw_speed_gain_pct_by_seed": [
+      16.800691464861085,
+      16.817119375754743,
+      16.819553462630587,
+      16.714197373892535
+    ],
+    "best_worst_seed_both_raw_gain_pct": 16.266148512070632
+  },
+  "prior_risk_first_16_joint_raw_all_seeds": 16,
+  "prior_risk_first_16_joint_raw_speed_all_seeds": 0,
+  "source_sha256": "06e0cc62987178a171d9811ccad1431d9b3cf617e7240b3f562fde61b194b071",
+  "lock_sha256": "73baab307e29987a706929b83759aeb33d2b2fb7bd7ba28e589f273f3276a34e"
+}

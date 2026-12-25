@@ -77,3 +77,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [H4b 동일 누설 SS·전류·전체지연 상충 검증](research/DOT_H4B_MATCHED_LEAK_ELECTROSTATICS_2026_12_26.md): 제공 2400 OOF 관련 half-gate MARE offset n/p −75.48/77.08%, 고Vth·얇은 Tsh 61/63 보류 −74.71/84.57%; 24/24 gate. 동일 Ioff 직접 n−1 20% 가상 개선 nominal+spread 지연3.53% A, strict0; ideal n=1은 비실현 가상. 합법 Tsh−.5nm 12/16 공통 nominal Ioff root, A 저게이트 +9.57%이나 high−1.51%, K−4.7%, Ieff−.91%, CL−.805%, delay+1.08%, strict0; 실제 평가 없음. H4b 조건부 가설 성립·허용 Tsh 실제 설계 개선 기각, 직접 관측 부족. 추가 동일 knob 재탐색 중단; independent matched evaluation protocol 및 실용 계획 유지.
+
+
+[H4c 전류 보완 결합과 고정 speed-first 후보 비선형 검증](research/DOT_H4C_TRANSPORT_COMPENSATION_AND_PORTFOLIO_2026_12_26.md): 고정 Tsh−.5/logN+.2 factorial matched A7에서 도핑 high drive+.93%/Rs 감소, joint low +6.49%·Ieff−.189%·CL−.807%이나 p99 proxy+.790%; all combo A10/B6 max joint Ieff+.799%, speed0. 직접 관측 joint n19/p9(sparse) n의 Pareto0; 8D support6→10이나 anchor-local matched0. 가상 equal-Ioff K/Rs 최대 시험도 speed0. 별도 기존 speed-first5의 2모델×4seed×2000 nonlinear helper 80000: 같은 고정1개 raw3nA+기존 speed all-seed 통과, own-reference worst-seed/model16.266% 지연 감소. strict stressed0 유지, 후보 채택 아님. H4c 단일 조합에 대한 근거 보존 및 동일 proxy 탐색 STOP; 독립 참 평가와 원본 archive 우선.

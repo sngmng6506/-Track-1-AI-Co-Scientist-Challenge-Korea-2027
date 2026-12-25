@@ -37,3 +37,9 @@
 
 ## 5. H4b 검증과 남은 공학적 문제 (02:08 KST)
 [H4b 동일 누설 SS·전류·전체지연 상충 검증](research/DOT_H4B_MATCHED_LEAK_ELECTROSTATICS_2026_12_26.md): 동일 Ioff·K/Rs의 CP 가상 n−1 10/20% 감소는 half-gate 전류를 ~10.7/22.5% 회복하지만 Ieff 및 optimistic delay는 ~1.8/3.5%만 개선하여 speed0. ideal n=1은 비실현 counterfactual이다. 제공 관측에서도 Lg↑/Tsh↓ SS 감소는 양극성 재현, K·drive 손실 동반. 고정 합법 Tsh−.5nm 공통 누설 동일화에서 저게이트 +9.57%, 고게이트−1.51%, K−4.7%, Ieff−.91%, delay+1.08%로 **H4b 조건부 관계는 지지하되 이 허용 레버로 전체 목표 개선은 기각**. 실제 OOF 관련 바이어스 예측은 n/p 75/77%, 고Vth·얇은 Tsh 75/85% 상대 개선으로 긍정 결과 보존. 다음 질문: electrostatics 개선과 transport/high-gate 보존을 동시에 실현할 합법 물리 레버를 독립 matched 평가로 식별할 수 있는가? 같은 knob 또는 proxy 재탐색 대신 독립 검증 프로토콜, 원래 모델·후보 archive, 연구계획 정리 우선. 실제 회로·공식 점수 미검증.
+
+
+## 6. H4c 검증 및 실제 의사결정에 가까운 모델 증거 (02:14 KST)
+[H4c 전류 보완 결합과 고정 speed-first 후보 비선형 검증](research/DOT_H4C_TRANSPORT_COMPENSATION_AND_PORTFOLIO_2026_12_26.md): **H4c**(Tsh 감소의 electrostatics 이득을 logN 증가로 transport 보완)는 4-arm 동결 비교에서 일부 상쇄 확인(저항 감소 및 interaction 약+0.121×100ln Ieff), 그러나 joint 평균 Ieff−.189% 및 p99 proxy+.790%로 속도 목표 미달. 직접 관측 근접 조합 n19/p9 표본, 지원 부족 및 n Pareto0. Virtual transport 회복도 speed0. **시험한 조합 기각**, 동일 knob 대리탐색 중단.
+
+**H4d (포트폴리오 검증)**: 기존 속도 우선 5개를 새 설계 생성 없이 정확한 nonlinear helper로 평가한 결과 같은 고정 1개가 raw 누설과 기존 speed guard 모두 2모델·4seed 전체에서 수치 통과하며 최소 model-reference 지연 감소16.266%. 그러나 이전 조건부 stress와 empirical stress all-seed0, 실제 독립 안전·공식 점수 미검증. 기존 16 보수 후보는 raw all16·speed0, 최대 보수 개선4.01%. 실용적 이득 후보와 불확실성을 함께 남겼고, 다음은 실제 evaluator 또는 원본 자료의 동일 조건에서 그 고정 안을 검증하는 것. 사용자 승인 없이 strict guard 완화/후보 승격 금지. 이미 기록된 음성 결과의 반복 대신 연구계획 및 재현 검증 준비를 선행한다.
