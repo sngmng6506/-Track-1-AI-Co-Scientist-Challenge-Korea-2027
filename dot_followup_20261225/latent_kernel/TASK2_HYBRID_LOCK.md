@@ -1,0 +1,1 @@
+Same fixed seven official Task2 knob steps, model-specific reference, unmodified task2_iso_replay.replay; same 101-grid .2–.7, strict decreasing grid/bracket, Brent and 30-bisection parity, numerical and nominal range gates separate. No gate relaxation/clipping, no new optimization. Report root discrepancies, model differences, no official scorer or R11 parity.

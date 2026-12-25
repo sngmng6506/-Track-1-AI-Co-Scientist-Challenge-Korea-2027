@@ -40,3 +40,5 @@
 - [2026-12-25 후속: Top-5 설계 후보·관측 방향 검증·변동 및 SRAM 한계](research/DOT_PRACTICAL_DECISIONS_2026_12_25.md)
 
 - [2026-12-25 후속: 강한 비교군·질의 예산·누설 좌표 혼합 모델](research/DOT_STRONG_BASELINES_AND_LATENT_HYBRID_2026_12_25.md)
+
+- [2026-12-25 후속: 누설 혼합 모델의 회로·변동 전이 및 계산 가속](research/DOT_HYBRID_TRANSFER_2026_12_25.md)
