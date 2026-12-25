@@ -1,0 +1,7 @@
+{
+  "scope": "Compare primary and independent frozen A/B held aggregate metrics, no model rerun",
+  "numeric_fields": 288,
+  "exact_fields": 264,
+  "max_abs_delta": 3.7990444123892075e-16,
+  "pass": true
+}

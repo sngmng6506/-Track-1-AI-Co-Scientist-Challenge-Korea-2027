@@ -1,0 +1,241 @@
+{
+  "scope": "reported aggregate gates independently recomputed; no raw label access or new models",
+  "source_and_lock_SHA_match": true,
+  "G0_invariants_and_parity_pass_reported": true,
+  "old_comparator_max_abs_parity": 0.0,
+  "zero_depth_max_relative": 4.107825191113079e-15,
+  "max_Cint_log_diff": 0.0,
+  "G1_group_gates": {
+    "depth4": true,
+    "hash4": true,
+    "n_depth2": true,
+    "p_depth2": true
+  },
+  "G1_means": [
+    11,
+    16
+  ],
+  "G1_tails": [
+    16,
+    24
+  ],
+  "G1_pass": false,
+  "G1_failed_mean_cells": {
+    "ion_mare": [],
+    "ioff_log_mae": [
+      "n_low",
+      "n_high",
+      "n_random",
+      "n_random_new",
+      "p_random_new"
+    ]
+  },
+  "G1_failed_tail_cells": {
+    "Ion_p95_abs_log": [],
+    "Ioff_p95_abs_log": [
+      "n_low",
+      "n_high",
+      "n_random",
+      "n_random_new",
+      "p_low"
+    ],
+    "Ioff_p95_optimistic_log": [
+      "n_low",
+      "n_high",
+      "p_low"
+    ]
+  },
+  "G2_legacy": [
+    56,
+    56
+  ],
+  "G2_A_secondary": [
+    40,
+    40
+  ],
+  "G2_pass": true,
+  "G3_equal_group": [
+    9,
+    12
+  ],
+  "G3_cell": [
+    42,
+    48
+  ],
+  "G3_pass": false,
+  "groups": {
+    "depth4": {
+      "Ion_MARE_relative_reduction_pct": 40.42165075942486,
+      "direct_metrics": {
+        "A": {
+          "Ion_MARE": 0.0018387326016363562,
+          "Ioff_log_MAE": 0.0002668708400813513
+        },
+        "B": {
+          "Ion_MARE": 0.0010954865310032198,
+          "Ioff_log_MAE": 0.0002657560651998181
+        },
+        "direct_CP": {
+          "Ion_MARE": 0.014584194216547143,
+          "Ioff_log_MAE": 0.042204221157636466
+        },
+        "direct_cubic": {
+          "Ion_MARE": 0.0008236113835014177,
+          "Ioff_log_MAE": 0.006538237479802488
+        },
+        "direct_RBF": {
+          "Ion_MARE": 0.0007528832126839222,
+          "Ioff_log_MAE": 0.0047899704547894285
+        }
+      },
+      "G3_equal_cell_guard": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "hash4": {
+      "Ion_MARE_relative_reduction_pct": 79.26473153547687,
+      "direct_metrics": {
+        "A": {
+          "Ion_MARE": 0.0024754251010745947,
+          "Ioff_log_MAE": 0.00025708840855577926
+        },
+        "B": {
+          "Ion_MARE": 0.0005132860403460136,
+          "Ioff_log_MAE": 0.0002584290368741776
+        },
+        "direct_CP": {
+          "Ion_MARE": 0.008691480404326442,
+          "Ioff_log_MAE": 0.02714226426937357
+        },
+        "direct_cubic": {
+          "Ion_MARE": 0.000570823057489079,
+          "Ioff_log_MAE": 0.003984191485892184
+        },
+        "direct_RBF": {
+          "Ion_MARE": 0.0004703633947340361,
+          "Ioff_log_MAE": 0.0027181334042729694
+        }
+      },
+      "G3_equal_cell_guard": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "n_depth2": {
+      "Ion_MARE_relative_reduction_pct": 39.791303806398716,
+      "direct_metrics": {
+        "A": {
+          "Ion_MARE": 0.0013624516035393019,
+          "Ioff_log_MAE": 0.00025112841742460366
+        },
+        "B": {
+          "Ion_MARE": 0.0008203143467598254,
+          "Ioff_log_MAE": 0.00025479031401061945
+        },
+        "direct_CP": {
+          "Ion_MARE": 0.014876254156035967,
+          "Ioff_log_MAE": 0.03733895234393348
+        },
+        "direct_cubic": {
+          "Ion_MARE": 0.0008066237096733979,
+          "Ioff_log_MAE": 0.0046504012236545135
+        },
+        "direct_RBF": {
+          "Ion_MARE": 0.0007026688865650374,
+          "Ioff_log_MAE": 0.0035298394883746505
+        }
+      },
+      "G3_equal_cell_guard": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "p_depth2": {
+      "Ion_MARE_relative_reduction_pct": 40.79262793944465,
+      "direct_metrics": {
+        "A": {
+          "Ion_MARE": 0.0023150135997334104,
+          "Ioff_log_MAE": 0.000282613262738099
+        },
+        "B": {
+          "Ion_MARE": 0.0013706587152466144,
+          "Ioff_log_MAE": 0.00027672181638901673
+        },
+        "direct_CP": {
+          "Ion_MARE": 0.014292134277058322,
+          "Ioff_log_MAE": 0.047069489971339445
+        },
+        "direct_cubic": {
+          "Ion_MARE": 0.0008405990573294376,
+          "Ioff_log_MAE": 0.008426073735950463
+        },
+        "direct_RBF": {
+          "Ion_MARE": 0.0008030975388028071,
+          "Ioff_log_MAE": 0.006050101421204207
+        }
+      },
+      "G3_equal_cell_guard": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    }
+  },
+  "post_depth_accounting": {
+    "Rs": {
+      "unequal": 1280,
+      "nonzero_depth": 1280,
+      "changed": 1280,
+      "max_relative_change": 0.06761956362501431
+    },
+    "Cside": {
+      "unequal": 1280,
+      "nonzero_depth": 1280,
+      "changed": 1280,
+      "max_relative_change": 0.1075430884423677
+    }
+  },
+  "all_locked_gates_pass": false,
+  "actual_FO3_or_regret_verified": false,
+  "adoption": false
+}

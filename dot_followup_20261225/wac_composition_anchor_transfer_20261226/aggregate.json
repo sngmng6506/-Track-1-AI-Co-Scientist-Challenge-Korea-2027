@@ -1,0 +1,2369 @@
+{
+  "scope": "prelocked WAC held observed direct endpoints and noisy CP comparison; no official FO3/depth regret, candidate/optimizer/score. Same nominal aggregate checkpoint; train-only composition and separate restricted WAC residual.",
+  "lock_sha256": "08cca98b035d4329bf452b35a1ed2e818310033b2a4a34b53ff15819e8f72cf1",
+  "code_sha256": "aa707ec7abd4bb9773d631e22b4fe308e1c1107749dbb9e7d205151cf13e463d",
+  "input_only_fold_support": {
+    "n": {
+      "nominal_rows": 1200,
+      "WAC_rows": 800,
+      "nominal_WAC_ID_overlap": 0,
+      "nominal_WAC_geometry_overlap": 0,
+      "WAC_outside_nominal_empirical_box_count": 10,
+      "WAC_above_nominal_NN_q90_count": 71,
+      "nominal_NN_q90": 1.5730093322366787,
+      "max_WAC_NN": 2.0852153164571456
+    },
+    "p": {
+      "nominal_rows": 1200,
+      "WAC_rows": 800,
+      "nominal_WAC_ID_overlap": 0,
+      "nominal_WAC_geometry_overlap": 0,
+      "WAC_outside_nominal_empirical_box_count": 8,
+      "WAC_above_nominal_NN_q90_count": 86,
+      "nominal_NN_q90": 1.5938459194826236,
+      "max_WAC_NN": 2.2758246887770572
+    }
+  },
+  "nominal_checks": {
+    "n": {
+      "allocation": {
+        "Rs": {
+          "rows": 800,
+          "exact_float_sum_count": 800,
+          "max_abs_relative_sum_error": 0.0,
+          "immutable_total_bitwise_preserved": true,
+          "refinalize_max_rel_sum_error": 0.0
+        },
+        "Cside": {
+          "rows": 800,
+          "exact_float_sum_count": 800,
+          "max_abs_relative_sum_error": 0.0,
+          "immutable_total_bitwise_preserved": true,
+          "refinalize_max_rel_sum_error": 0.0
+        }
+      },
+      "zero_depth_compatibility": {
+        "A_zero_decoded_max_rel": 1.1102230246251565e-15,
+        "B_zero_decoded_max_rel": 3.3306690738754696e-15,
+        "zero_A_B_max_rel": 3.9968028886505635e-15
+      },
+      "checkpoint_loaded_source_checked": true
+    },
+    "p": {
+      "allocation": {
+        "Rs": {
+          "rows": 800,
+          "exact_float_sum_count": 800,
+          "max_abs_relative_sum_error": 0.0,
+          "immutable_total_bitwise_preserved": true,
+          "refinalize_max_rel_sum_error": 0.0
+        },
+        "Cside": {
+          "rows": 800,
+          "exact_float_sum_count": 800,
+          "max_abs_relative_sum_error": 0.0,
+          "immutable_total_bitwise_preserved": true,
+          "refinalize_max_rel_sum_error": 0.0
+        }
+      },
+      "zero_depth_compatibility": {
+        "A_zero_decoded_max_rel": 1.2212453270876722e-15,
+        "B_zero_decoded_max_rel": 3.219646771412954e-15,
+        "zero_A_B_max_rel": 4.107825191113079e-15
+      },
+      "checkpoint_loaded_source_checked": true
+    }
+  },
+  "cells": {
+    "n_low": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0,
+        "prior_direct_cubic": 0.0,
+        "prior_direct_RBF": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.016480628336987935,
+          "post_depth_mean_abs_rel_change": 0.003729870540042198
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.012806155244507567,
+          "post_depth_mean_abs_rel_change": 0.004685332132635887
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0006587824598482683,
+          "ioff_log_mae": 0.00025547582899172473,
+          "Rs_mare": 0.008992445237475276,
+          "Cside_mare": 0.010054373623585595,
+          "Cint_mare": 0.012726183855652235,
+          "Ieff_cp_proxy_mare": 0.010719288962157864,
+          "self_polarity_delay_cp_proxy_mare": 0.013220648707431898
+        },
+        "B": {
+          "ion_mare": 0.0005031069400138807,
+          "ioff_log_mae": 0.00025683169284075326,
+          "Rs_mare": 0.009087729567169408,
+          "Cside_mare": 0.008673445820928456,
+          "Cint_mare": 0.012726183855652235,
+          "Ieff_cp_proxy_mare": 0.01072029378295032,
+          "self_polarity_delay_cp_proxy_mare": 0.013063971414050038
+        },
+        "legacy": {
+          "ion_mare": 0.0008030637634087765,
+          "ioff_log_mae": 0.002455447140825928,
+          "Rs_mare": 0.008992445237475276,
+          "Cside_mare": 0.010054373623585595,
+          "Cint_mare": 0.012726183855652235,
+          "Ieff_cp_proxy_mare": 0.010759366359755235,
+          "self_polarity_delay_cp_proxy_mare": 0.013280741791174116
+        },
+        "direct_CP": {
+          "ion_mare": 0.01554426124222677,
+          "ioff_log_mae": 0.03851766447661232,
+          "Rs_mare": 0.01451726151235717,
+          "Cside_mare": 0.01619749156171723,
+          "Cint_mare": 0.021538777947200022,
+          "Ieff_cp_proxy_mare": 0.01948711992800873,
+          "self_polarity_delay_cp_proxy_mare": 0.022335103774532166
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0002861302857664116,
+          "Ion_p95_abs_log": 0.0007791533014300131,
+          "Ion_MARE": 0.0006587824598482672,
+          "Ion_mean_signed_log_error": 8.499223996737415e-05,
+          "Ioff_log_MAE": 0.00025547582899172473,
+          "Ioff_p95_abs_log": 0.0007210809060947278,
+          "Ioff_MARE": 0.0005883009294574915,
+          "Ioff_mean_signed_log_error": -1.1771462094556373e-05,
+          "Ioff_p95_optimistic_log": 0.0005646001698726531
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00021858906367112075,
+          "Ion_p95_abs_log": 0.0006046957338888824,
+          "Ion_MARE": 0.0005031069400138838,
+          "Ion_mean_signed_log_error": -0.0001997999530746031,
+          "Ioff_log_MAE": 0.00025683169284075326,
+          "Ioff_p95_abs_log": 0.000721106809743909,
+          "Ioff_MARE": 0.0005914195118514667,
+          "Ioff_mean_signed_log_error": -1.567313024479766e-05,
+          "Ioff_p95_optimistic_log": 0.000570930315522533
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00034874272010607387,
+          "Ion_p95_abs_log": 0.0008455590293459097,
+          "Ion_MARE": 0.0008030637634087769,
+          "Ion_mean_signed_log_error": 0.00010081112559603145,
+          "Ioff_log_MAE": 0.002455447140825928,
+          "Ioff_p95_abs_log": 0.006623793352759304,
+          "Ioff_MARE": 0.005656813369467914,
+          "Ioff_mean_signed_log_error": 0.00014718110436166,
+          "Ioff_p95_optimistic_log": 0.005736429889096906
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.006702683785657024,
+          "Ion_p95_abs_log": 0.015516179514015155,
+          "Ion_MARE": 0.015544261242226765,
+          "Ion_mean_signed_log_error": 0.003496984732589162,
+          "Ioff_log_MAE": 0.03851766447661232,
+          "Ioff_p95_abs_log": 0.1129206362080415,
+          "Ioff_MARE": 0.09004643412247437,
+          "Ioff_mean_signed_log_error": 0.0039016984957892685,
+          "Ioff_p95_optimistic_log": 0.08588516491629407
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0003684134763346475,
+          "Ion_p95_abs_log": 0.0009463423598372153,
+          "Ion_MARE": 0.0008482716237275297,
+          "Ion_mean_signed_log_error": -2.338846566366237e-05,
+          "Ioff_log_MAE": 0.004416176756189683,
+          "Ioff_p95_abs_log": 0.010870050641592764,
+          "Ioff_MARE": 0.010155533998624223,
+          "Ioff_mean_signed_log_error": -0.0013756690156890628,
+          "Ioff_p95_optimistic_log": 0.009644467427826237
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0003158114421230568,
+          "Ion_p95_abs_log": 0.0009781843368176445,
+          "Ion_MARE": 0.000727260854513119,
+          "Ion_mean_signed_log_error": 2.3920776925903665e-05,
+          "Ioff_log_MAE": 0.0033534618919995986,
+          "Ioff_p95_abs_log": 0.007883742232711986,
+          "Ioff_MARE": 0.007724045724310199,
+          "Ioff_mean_signed_log_error": -0.0011490413287654321,
+          "Ioff_p95_optimistic_log": 0.007140530946449529
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.10588156917824351,
+          "Cfr": 0.04898311659708625,
+          "Rc": 0.0337991958540836,
+          "Cgc": 0.059287865523323116,
+          "Rv": 0.07479263375824544,
+          "Rx": 0.30292430115087987
+        },
+        "B": {
+          "Cis": 0.013155207948860862,
+          "Cfr": 0.0124960325511815,
+          "Rc": 0.011788444460522527,
+          "Cgc": 0.011987121508169316,
+          "Rv": 0.012575604284232645,
+          "Rx": 0.013822742483199368
+        },
+        "legacy": {
+          "Cis": 0.10588156917824351,
+          "Cfr": 0.04898311659708625,
+          "Rc": 0.0337991958540836,
+          "Cgc": 0.059287865523323116,
+          "Rv": 0.07479263375824544,
+          "Rx": 0.30292430115087987
+        },
+        "direct_CP": {
+          "Cis": 0.018794945156974448,
+          "Cfr": 0.02039286991394689,
+          "Rc": 0.018500707913550407,
+          "Cgc": 0.02398124162444775,
+          "Rv": 0.02947750982957751,
+          "Rx": 0.01567324702308093
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": false
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": false,
+        "Ioff_p95_optimistic_log": false
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "n_high": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0,
+        "prior_direct_cubic": 0.0,
+        "prior_direct_RBF": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.03847569955391694,
+          "post_depth_mean_abs_rel_change": 0.010185770339749595
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.06050637279268756,
+          "post_depth_mean_abs_rel_change": 0.01224988531275379
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0020661207472303334,
+          "ioff_log_mae": 0.00024678100585748264,
+          "Rs_mare": 0.014296916609051264,
+          "Cside_mare": 0.018731176418366875,
+          "Cint_mare": 0.014197978736497724,
+          "Ieff_cp_proxy_mare": 0.01196004048114946,
+          "self_polarity_delay_cp_proxy_mare": 0.015999020548971878
+        },
+        "B": {
+          "ion_mare": 0.0011375217535057726,
+          "ioff_log_mae": 0.0002527489351804857,
+          "Rs_mare": 0.010924000351952307,
+          "Cside_mare": 0.012946504219369872,
+          "Cint_mare": 0.014197978736497724,
+          "Ieff_cp_proxy_mare": 0.01186033380435526,
+          "self_polarity_delay_cp_proxy_mare": 0.014328396368596688
+        },
+        "legacy": {
+          "ion_mare": 0.002144440301527622,
+          "ioff_log_mae": 0.0036807069561781204,
+          "Rs_mare": 0.014296916609051264,
+          "Cside_mare": 0.018731176418366875,
+          "Cint_mare": 0.014197978736497724,
+          "Ieff_cp_proxy_mare": 0.01212169398589999,
+          "self_polarity_delay_cp_proxy_mare": 0.016250339636519045
+        },
+        "direct_CP": {
+          "ion_mare": 0.014208247069845175,
+          "ioff_log_mae": 0.03616024021125464,
+          "Rs_mare": 0.017279573757906938,
+          "Cside_mare": 0.014951877135601843,
+          "Cint_mare": 0.021214790366691338,
+          "Ieff_cp_proxy_mare": 0.01946979354996259,
+          "self_polarity_delay_cp_proxy_mare": 0.02151712021294565
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0008975007588439638,
+          "Ion_p95_abs_log": 0.00200445303035186,
+          "Ion_MARE": 0.0020661207472303365,
+          "Ion_mean_signed_log_error": 5.678608750454839e-05,
+          "Ioff_log_MAE": 0.00024678100585748264,
+          "Ioff_p95_abs_log": 0.000678489451942353,
+          "Ioff_MARE": 0.0005681798924133723,
+          "Ioff_mean_signed_log_error": -1.3218628429784162e-05,
+          "Ioff_p95_optimistic_log": 0.000572186951709241
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0004941627342956972,
+          "Ion_p95_abs_log": 0.001320829157171932,
+          "Ion_MARE": 0.0011375217535057672,
+          "Ion_mean_signed_log_error": -0.00013641452290438506,
+          "Ioff_log_MAE": 0.0002527489351804857,
+          "Ioff_p95_abs_log": 0.0007468055653702342,
+          "Ioff_MARE": 0.0005819129128841971,
+          "Ioff_mean_signed_log_error": -1.7386672486602306e-05,
+          "Ioff_p95_optimistic_log": 0.0006047939919239459
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0009314373574329876,
+          "Ion_p95_abs_log": 0.0019937926761341537,
+          "Ion_MARE": 0.0021444403015276137,
+          "Ion_mean_signed_log_error": 8.220586391517181e-05,
+          "Ioff_log_MAE": 0.0036807069561781204,
+          "Ioff_p95_abs_log": 0.008659035720595254,
+          "Ioff_MARE": 0.008646223885410125,
+          "Ioff_mean_signed_log_error": 0.0004642146188648721,
+          "Ioff_p95_optimistic_log": 0.006605605505298747
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.006137096006367826,
+          "Ion_p95_abs_log": 0.01650250580938092,
+          "Ion_MARE": 0.014208247069845168,
+          "Ion_mean_signed_log_error": 0.002717802286736065,
+          "Ioff_log_MAE": 0.03616024021125464,
+          "Ioff_p95_abs_log": 0.09449985461555975,
+          "Ioff_MARE": 0.08282956359772489,
+          "Ioff_mean_signed_log_error": -0.0012478290855098607,
+          "Ioff_p95_optimistic_log": 0.08931072588008035
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00033213052340814455,
+          "Ion_p95_abs_log": 0.0009713464449608187,
+          "Ion_MARE": 0.000764975795619266,
+          "Ion_mean_signed_log_error": 6.947445940864438e-05,
+          "Ioff_log_MAE": 0.004884625691119343,
+          "Ioff_p95_abs_log": 0.012640468786527474,
+          "Ioff_MARE": 0.011541991833249493,
+          "Ioff_mean_signed_log_error": -0.00023034260359437454,
+          "Ioff_p95_optimistic_log": 0.008694993737365922
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0002943903392033487,
+          "Ion_p95_abs_log": 0.0008448575452957955,
+          "Ion_MARE": 0.0006780769186169558,
+          "Ion_mean_signed_log_error": 0.00010047513766462956,
+          "Ioff_log_MAE": 0.0037062170847497024,
+          "Ioff_p95_abs_log": 0.008675624693693993,
+          "Ioff_MARE": 0.00880343462480973,
+          "Ioff_mean_signed_log_error": 0.0002731976456050667,
+          "Ioff_p95_optimistic_log": 0.006327562723008203
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.053489728022462754,
+          "Cfr": 0.03622209592903392,
+          "Rc": 0.022134428987732123,
+          "Cgc": 0.03693217604647204,
+          "Rv": 0.06580629537808406,
+          "Rx": 0.11087850878404311
+        },
+        "B": {
+          "Cis": 0.01430637383766482,
+          "Cfr": 0.01610501537320195,
+          "Rc": 0.01420318191091694,
+          "Cgc": 0.0192025128084713,
+          "Rv": 0.03061104888140852,
+          "Rx": 0.01882345481510819
+        },
+        "legacy": {
+          "Cis": 0.053489728022462754,
+          "Cfr": 0.03622209592903392,
+          "Rc": 0.022134428987732123,
+          "Cgc": 0.03693217604647204,
+          "Rv": 0.06580629537808406,
+          "Rx": 0.11087850878404311
+        },
+        "direct_CP": {
+          "Cis": 0.019545851216122484,
+          "Cfr": 0.018478672980501695,
+          "Rc": 0.02215207568369188,
+          "Cgc": 0.024810707598716553,
+          "Rv": 0.030417247464745813,
+          "Rx": 0.02171664133207988
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": false
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": false,
+        "Ioff_p95_optimistic_log": false
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "n_random": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.06259767999751609,
+          "post_depth_mean_abs_rel_change": 0.010472424843719658
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.05370138291127158,
+          "post_depth_mean_abs_rel_change": 0.011754877423178817
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0021825480353020814,
+          "ioff_log_mae": 0.0002570565196144292,
+          "Rs_mare": 0.015681986755780773,
+          "Cside_mare": 0.01574269616414788,
+          "Cint_mare": 0.011818725144205452,
+          "Ieff_cp_proxy_mare": 0.01222410546196329,
+          "self_polarity_delay_cp_proxy_mare": 0.015606965545189339
+        },
+        "B": {
+          "ion_mare": 0.0005689296302969738,
+          "ioff_log_mae": 0.0002614284256299337,
+          "Rs_mare": 0.010365833590130217,
+          "Cside_mare": 0.009500750264669709,
+          "Cint_mare": 0.011818725144205452,
+          "Ieff_cp_proxy_mare": 0.011655046190384011,
+          "self_polarity_delay_cp_proxy_mare": 0.013372079689348736
+        },
+        "legacy": {
+          "ion_mare": 0.002225512931013388,
+          "ioff_log_mae": 0.0026332898508893755,
+          "Rs_mare": 0.015681986755780773,
+          "Cside_mare": 0.01574269616414788,
+          "Cint_mare": 0.011818725144205452,
+          "Ieff_cp_proxy_mare": 0.012152597298244791,
+          "self_polarity_delay_cp_proxy_mare": 0.015457352711070921
+        },
+        "direct_CP": {
+          "ion_mare": 0.009735414959918243,
+          "ioff_log_mae": 0.025312696038380027,
+          "Rs_mare": 0.013301661193860993,
+          "Cside_mare": 0.011559046381660113,
+          "Cint_mare": 0.015409887332676902,
+          "Ieff_cp_proxy_mare": 0.016658354422912663,
+          "self_polarity_delay_cp_proxy_mare": 0.017418596355189143
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0009494988820374861,
+          "Ion_p95_abs_log": 0.0032820573177811726,
+          "Ion_MARE": 0.0021825480353020858,
+          "Ion_mean_signed_log_error": -0.0002661509437655085,
+          "Ioff_log_MAE": 0.0002570565196144292,
+          "Ioff_p95_abs_log": 0.0006372576039916474,
+          "Ioff_MARE": 0.0005918778869608822,
+          "Ioff_mean_signed_log_error": 6.473089489444916e-06,
+          "Ioff_p95_optimistic_log": 0.0005519741503757554
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00024718249477684583,
+          "Ion_p95_abs_log": 0.0006814442473822567,
+          "Ion_MARE": 0.0005689296302969771,
+          "Ion_mean_signed_log_error": -0.00017104148319700696,
+          "Ioff_log_MAE": 0.0002614284256299337,
+          "Ioff_p95_abs_log": 0.0006552332037955907,
+          "Ioff_MARE": 0.0006019511410677407,
+          "Ioff_mean_signed_log_error": 1.0039826593249978e-05,
+          "Ioff_p95_optimistic_log": 0.0005518240089185328
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0009681940927188743,
+          "Ion_p95_abs_log": 0.003302375593340433,
+          "Ion_MARE": 0.002225512931013395,
+          "Ion_mean_signed_log_error": -0.0002742422678902928,
+          "Ioff_log_MAE": 0.0026332898508893755,
+          "Ioff_p95_abs_log": 0.0071447363585593225,
+          "Ioff_MARE": 0.006057170441697403,
+          "Ioff_mean_signed_log_error": -0.00022284004410465518,
+          "Ioff_p95_optimistic_log": 0.005866614509834137
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.004233417430429806,
+          "Ion_p95_abs_log": 0.01126313517174957,
+          "Ion_MARE": 0.009735414959918247,
+          "Ion_mean_signed_log_error": 8.589982817527043e-05,
+          "Ioff_log_MAE": 0.025312696038380027,
+          "Ioff_p95_abs_log": 0.05800529338921914,
+          "Ioff_MARE": 0.057986900984269174,
+          "Ioff_mean_signed_log_error": 0.0014061193069253408,
+          "Ioff_p95_optimistic_log": 0.05364074266669221
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00023649632310049628,
+          "Ion_p95_abs_log": 0.0006068474641241824,
+          "Ion_MARE": 0.0005444666138898074,
+          "Ion_mean_signed_log_error": -5.967863332400902e-05,
+          "Ioff_log_MAE": 0.0035278901208156297,
+          "Ioff_p95_abs_log": 0.010188234811586476,
+          "Ioff_MARE": 0.008134247594546123,
+          "Ioff_mean_signed_log_error": 5.2369960753823055e-05,
+          "Ioff_p95_optimistic_log": 0.006161135405136426
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00019638544871926068,
+          "Ion_p95_abs_log": 0.000575293502470342,
+          "Ion_MARE": 0.00045214221413843734,
+          "Ion_mean_signed_log_error": -4.622349590283625e-05,
+          "Ioff_log_MAE": 0.0024618813591456568,
+          "Ioff_p95_abs_log": 0.0074599112767796015,
+          "Ioff_MARE": 0.005669777209073473,
+          "Ioff_mean_signed_log_error": -3.878761506501682e-05,
+          "Ioff_p95_optimistic_log": 0.0054241156248196355
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.034061863537033686,
+          "Cfr": 0.02173152117258076,
+          "Rc": 0.020806213670998424,
+          "Cgc": 0.024867872609710465,
+          "Rv": 0.02942476550894583,
+          "Rx": 0.07644261292920432
+        },
+        "B": {
+          "Cis": 0.012955464913969528,
+          "Cfr": 0.013083603275620784,
+          "Rc": 0.013576546299475417,
+          "Cgc": 0.012739358168843732,
+          "Rv": 0.012814928638636442,
+          "Rx": 0.01372486253493555
+        },
+        "legacy": {
+          "Cis": 0.034061863537033686,
+          "Cfr": 0.02173152117258076,
+          "Rc": 0.020806213670998424,
+          "Cgc": 0.024867872609710465,
+          "Rv": 0.02942476550894583,
+          "Rx": 0.07644261292920432
+        },
+        "direct_CP": {
+          "Cis": 0.017083088701417913,
+          "Cfr": 0.015059272100675819,
+          "Rc": 0.01726882902359178,
+          "Cgc": 0.015998798851996208,
+          "Rv": 0.014237589578633466,
+          "Rx": 0.015513385549821379
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": false
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": false,
+        "Ioff_p95_optimistic_log": true
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "n_random_new": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.06761956362501431,
+          "post_depth_mean_abs_rel_change": 0.009922211161245692
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.07655199977799798,
+          "post_depth_mean_abs_rel_change": 0.011372144393432057
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0021792535659264103,
+          "ioff_log_mae": 0.0002733675319196216,
+          "Rs_mare": 0.015200123820114587,
+          "Cside_mare": 0.014385668088966238,
+          "Cint_mare": 0.012773752298202979,
+          "Ieff_cp_proxy_mare": 0.011445199127743128,
+          "self_polarity_delay_cp_proxy_mare": 0.014144866220169822
+        },
+        "B": {
+          "ion_mare": 0.0005704649612723777,
+          "ioff_log_mae": 0.00027516603148338147,
+          "Rs_mare": 0.01010733941755684,
+          "Cside_mare": 0.008298292065043771,
+          "Cint_mare": 0.012773752298202979,
+          "Ieff_cp_proxy_mare": 0.011252782672456515,
+          "self_polarity_delay_cp_proxy_mare": 0.0128187071856047
+        },
+        "legacy": {
+          "ion_mare": 0.0022859052064367813,
+          "ioff_log_mae": 0.00253197385198467,
+          "Rs_mare": 0.015200123820114587,
+          "Cside_mare": 0.014385668088966238,
+          "Cint_mare": 0.012773752298202979,
+          "Ieff_cp_proxy_mare": 0.011456939806480392,
+          "self_polarity_delay_cp_proxy_mare": 0.014164932802293678
+        },
+        "direct_CP": {
+          "ion_mare": 0.008963168473581546,
+          "ioff_log_mae": 0.024355871603262302,
+          "Rs_mare": 0.013178174503239038,
+          "Cside_mare": 0.01053538037589444,
+          "Cint_mare": 0.015068474226412448,
+          "Ieff_cp_proxy_mare": 0.015058234052653996,
+          "self_polarity_delay_cp_proxy_mare": 0.017270465871047764
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0009478520014537777,
+          "Ion_p95_abs_log": 0.0029074399290054715,
+          "Ion_MARE": 0.0021792535659264168,
+          "Ion_mean_signed_log_error": -0.00019839027662163776,
+          "Ioff_log_MAE": 0.0002733675319196216,
+          "Ioff_p95_abs_log": 0.0006908603493243066,
+          "Ioff_MARE": 0.0006294102371332836,
+          "Ioff_mean_signed_log_error": -1.389046517551451e-05,
+          "Ioff_p95_optimistic_log": 0.0005262936297493854
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0002478390365202726,
+          "Ion_p95_abs_log": 0.0006675880333097958,
+          "Ion_MARE": 0.0005704649612723829,
+          "Ion_mean_signed_log_error": -0.00013684350927073153,
+          "Ioff_log_MAE": 0.00027516603148338147,
+          "Ioff_p95_abs_log": 0.0006916043184297389,
+          "Ioff_MARE": 0.0006335543920716697,
+          "Ioff_mean_signed_log_error": -1.4275486349218935e-05,
+          "Ioff_p95_optimistic_log": 0.0005112613537007419
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0009942867112814418,
+          "Ion_p95_abs_log": 0.0029632068968935246,
+          "Ion_MARE": 0.0022859052064367765,
+          "Ion_mean_signed_log_error": -0.000220227777516932,
+          "Ioff_log_MAE": 0.00253197385198467,
+          "Ioff_p95_abs_log": 0.006331237357176164,
+          "Ioff_MARE": 0.005822913985680079,
+          "Ioff_mean_signed_log_error": -0.0003402550535201554,
+          "Ioff_p95_optimistic_log": 0.005237700192157692
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0038948041207986115,
+          "Ion_p95_abs_log": 0.009829262709252662,
+          "Ion_MARE": 0.008963168473581548,
+          "Ion_mean_signed_log_error": 0.0001265512668548352,
+          "Ioff_log_MAE": 0.024355871603262302,
+          "Ioff_p95_abs_log": 0.06574668448346747,
+          "Ioff_MARE": 0.05703295785432705,
+          "Ioff_mean_signed_log_error": 0.003362489369447652,
+          "Ioff_p95_optimistic_log": 0.04055386905568141
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00024375418228040623,
+          "Ion_p95_abs_log": 0.0006779922093602449,
+          "Ion_MARE": 0.0005612657967368921,
+          "Ion_mean_signed_log_error": -8.879117630802847e-06,
+          "Ioff_log_MAE": 0.0035054092900837163,
+          "Ioff_p95_abs_log": 0.009134250913437014,
+          "Ioff_MARE": 0.008055247855640116,
+          "Ioff_mean_signed_log_error": -0.00077814241465608,
+          "Ioff_p95_optimistic_log": 0.008806640626356893
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00018875440556375967,
+          "Ion_p95_abs_log": 0.0004937694894419305,
+          "Ion_MARE": 0.0004346714699461081,
+          "Ion_mean_signed_log_error": 1.882177771052318e-05,
+          "Ioff_log_MAE": 0.002330134209779666,
+          "Ioff_p95_abs_log": 0.0065553456832907805,
+          "Ioff_MARE": 0.005368407380567755,
+          "Ioff_mean_signed_log_error": -0.000394352072945614,
+          "Ioff_p95_optimistic_log": 0.0061440917505694685
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.04139548169988577,
+          "Cfr": 0.021982532151060195,
+          "Rc": 0.02126551898766124,
+          "Cgc": 0.025320195501742283,
+          "Rv": 0.03369535226909973,
+          "Rx": 0.07217185936736825
+        },
+        "B": {
+          "Cis": 0.012264832504356424,
+          "Cfr": 0.014383002307891718,
+          "Rc": 0.012608948790746838,
+          "Cgc": 0.012451189062727328,
+          "Rv": 0.012465971933483108,
+          "Rx": 0.013119029333384477
+        },
+        "legacy": {
+          "Cis": 0.04139548169988577,
+          "Cfr": 0.021982532151060195,
+          "Rc": 0.02126551898766124,
+          "Cgc": 0.025320195501742283,
+          "Rv": 0.03369535226909973,
+          "Rx": 0.07217185936736825
+        },
+        "direct_CP": {
+          "Cis": 0.01504979723874027,
+          "Cfr": 0.01606608276624029,
+          "Rc": 0.016612643678322787,
+          "Cgc": 0.014453495645777737,
+          "Rv": 0.01403604022613875,
+          "Rx": 0.017037015311323365
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": false
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": false,
+        "Ioff_p95_optimistic_log": true
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "p_low": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0,
+        "prior_direct_cubic": 0.0,
+        "prior_direct_RBF": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.013737421623698065,
+          "post_depth_mean_abs_rel_change": 0.004298007240069065
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.011044676212535354,
+          "post_depth_mean_abs_rel_change": 0.0038519630239634848
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0011215337975186237,
+          "ioff_log_mae": 0.00027926258825012874,
+          "Rs_mare": 0.010146420278847521,
+          "Cside_mare": 0.00994031434427158,
+          "Cint_mare": 0.011787472213619874,
+          "Ieff_cp_proxy_mare": 0.00968926607532937,
+          "self_polarity_delay_cp_proxy_mare": 0.01195080188828004
+        },
+        "B": {
+          "ion_mare": 0.00034353497008022757,
+          "ioff_log_mae": 0.0002770564974435952,
+          "Rs_mare": 0.00941920375780208,
+          "Cside_mare": 0.008964240835861203,
+          "Cint_mare": 0.011787472213619874,
+          "Ieff_cp_proxy_mare": 0.00954379576617611,
+          "self_polarity_delay_cp_proxy_mare": 0.011782795267904673
+        },
+        "legacy": {
+          "ion_mare": 0.0012288603772197392,
+          "ioff_log_mae": 0.003514597023206706,
+          "Rs_mare": 0.010146420278847521,
+          "Cside_mare": 0.00994031434427158,
+          "Cint_mare": 0.011787472213619874,
+          "Ieff_cp_proxy_mare": 0.009754709521924304,
+          "self_polarity_delay_cp_proxy_mare": 0.01207770560892504
+        },
+        "direct_CP": {
+          "ion_mare": 0.013823528501133702,
+          "ioff_log_mae": 0.04577928099994065,
+          "Rs_mare": 0.017219150821528514,
+          "Cside_mare": 0.014511782170377536,
+          "Cint_mare": 0.022652621699506974,
+          "Ieff_cp_proxy_mare": 0.01795947572536934,
+          "self_polarity_delay_cp_proxy_mare": 0.022330950842142573
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00048671762087267587,
+          "Ion_p95_abs_log": 0.001228770152596614,
+          "Ion_MARE": 0.001121533797518625,
+          "Ion_mean_signed_log_error": 0.00037976126841862966,
+          "Ioff_log_MAE": 0.00027926258825012874,
+          "Ioff_p95_abs_log": 0.0007641326316895722,
+          "Ioff_MARE": 0.0006430163922618367,
+          "Ioff_mean_signed_log_error": 1.764807058417528e-05,
+          "Ioff_p95_optimistic_log": 0.0006188549019140664
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00014921055959849495,
+          "Ion_p95_abs_log": 0.0004074733174507673,
+          "Ion_MARE": 0.0003435349700802226,
+          "Ion_mean_signed_log_error": -4.7861212542127386e-05,
+          "Ioff_log_MAE": 0.0002770564974435952,
+          "Ioff_p95_abs_log": 0.0007642543118828713,
+          "Ioff_MARE": 0.0006379228967272263,
+          "Ioff_mean_signed_log_error": 8.805859786298331e-06,
+          "Ioff_p95_optimistic_log": 0.0006227739524980779
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0005332102372310965,
+          "Ion_p95_abs_log": 0.001420253862424747,
+          "Ion_MARE": 0.0012288603772197342,
+          "Ion_mean_signed_log_error": 0.00039293788112630955,
+          "Ioff_log_MAE": 0.003514597023206706,
+          "Ioff_p95_abs_log": 0.009592835865666591,
+          "Ioff_MARE": 0.008151435618406134,
+          "Ioff_mean_signed_log_error": 0.00021776876105578658,
+          "Ioff_p95_optimistic_log": 0.00656834655109674
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.006050827986427329,
+          "Ion_p95_abs_log": 0.016811084319957634,
+          "Ion_MARE": 0.013823528501133702,
+          "Ion_mean_signed_log_error": -0.002640350101837832,
+          "Ioff_log_MAE": 0.04577928099994065,
+          "Ioff_p95_abs_log": 0.13714731461186042,
+          "Ioff_MARE": 0.10705212850488008,
+          "Ioff_mean_signed_log_error": 0.0028563860419865304,
+          "Ioff_p95_optimistic_log": 0.09987443862764024
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0003693613429212872,
+          "Ion_p95_abs_log": 0.0011017239973965837,
+          "Ion_MARE": 0.0008507512339787713,
+          "Ion_mean_signed_log_error": 4.1702216606070985e-05,
+          "Ioff_log_MAE": 0.008661916742893034,
+          "Ioff_p95_abs_log": 0.025457723751495416,
+          "Ioff_MARE": 0.019600052591466383,
+          "Ioff_mean_signed_log_error": -0.0028727383471725265,
+          "Ioff_p95_optimistic_log": 0.025457723751495416
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00038322493859640203,
+          "Ion_p95_abs_log": 0.0011358296150983938,
+          "Ion_MARE": 0.0008826937644493702,
+          "Ion_mean_signed_log_error": 6.024492534101589e-05,
+          "Ioff_log_MAE": 0.006920435906366262,
+          "Ioff_p95_abs_log": 0.020286076734386895,
+          "Ioff_MARE": 0.01570808915126102,
+          "Ioff_mean_signed_log_error": -0.001797623781852009,
+          "Ioff_p95_optimistic_log": 0.01955023539137181
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.10241636598627835,
+          "Cfr": 0.05286928274031858,
+          "Rc": 0.03662897691282885,
+          "Cgc": 0.0670643570775084,
+          "Rv": 0.07716481210948845,
+          "Rx": 0.3185132009768943
+        },
+        "B": {
+          "Cis": 0.012763003183061158,
+          "Cfr": 0.011403109347924007,
+          "Rc": 0.011946720283303038,
+          "Cgc": 0.014103415491566984,
+          "Rv": 0.01333359789068272,
+          "Rx": 0.012472133862710583
+        },
+        "legacy": {
+          "Cis": 0.10241636598627835,
+          "Cfr": 0.05286928274031858,
+          "Rc": 0.03662897691282885,
+          "Cgc": 0.0670643570775084,
+          "Rv": 0.07716481210948845,
+          "Rx": 0.3185132009768943
+        },
+        "direct_CP": {
+          "Cis": 0.02225186335940599,
+          "Cfr": 0.0201461906575705,
+          "Rc": 0.02175476710476291,
+          "Cgc": 0.020457710292559033,
+          "Rv": 0.02286893417067683,
+          "Rx": 0.019309036539738457
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": true
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": false,
+        "Ioff_p95_optimistic_log": false
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "p_high": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0,
+        "prior_direct_cubic": 0.0,
+        "prior_direct_RBF": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.05575612326725121,
+          "post_depth_mean_abs_rel_change": 0.014343101947621017
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.036463257881719446,
+          "post_depth_mean_abs_rel_change": 0.009537369774927527
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0035084934019481975,
+          "ioff_log_mae": 0.0002859639372260692,
+          "Rs_mare": 0.019663045800916882,
+          "Cside_mare": 0.013463465909374967,
+          "Cint_mare": 0.013850525432442671,
+          "Ieff_cp_proxy_mare": 0.011196362498723925,
+          "self_polarity_delay_cp_proxy_mare": 0.013906677335585729
+        },
+        "B": {
+          "ion_mare": 0.002397782460413005,
+          "ioff_log_mae": 0.00027638713533443827,
+          "Rs_mare": 0.015667613130934267,
+          "Cside_mare": 0.008270590792037232,
+          "Cint_mare": 0.013850525432442671,
+          "Ieff_cp_proxy_mare": 0.010637275302293952,
+          "self_polarity_delay_cp_proxy_mare": 0.011965815095090588
+        },
+        "legacy": {
+          "ion_mare": 0.003560095205844728,
+          "ioff_log_mae": 0.002493196617961213,
+          "Rs_mare": 0.019663045800916882,
+          "Cside_mare": 0.013463465909374967,
+          "Cint_mare": 0.013850525432442671,
+          "Ieff_cp_proxy_mare": 0.011253290784959227,
+          "self_polarity_delay_cp_proxy_mare": 0.013997774449599976
+        },
+        "direct_CP": {
+          "ion_mare": 0.014760740052982946,
+          "ioff_log_mae": 0.04835969894273825,
+          "Rs_mare": 0.016026364450119127,
+          "Cside_mare": 0.011890006651511425,
+          "Cint_mare": 0.02145874898977402,
+          "Ieff_cp_proxy_mare": 0.020406097491831605,
+          "self_polarity_delay_cp_proxy_mare": 0.022535563795932554
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00152720010341153,
+          "Ion_p95_abs_log": 0.004007357409353404,
+          "Ion_MARE": 0.0035084934019481958,
+          "Ion_mean_signed_log_error": -0.0009106485013659182,
+          "Ioff_log_MAE": 0.0002859639372260692,
+          "Ioff_p95_abs_log": 0.0009916704903940577,
+          "Ioff_MARE": 0.0006582170970766673,
+          "Ioff_mean_signed_log_error": -4.3441489880963194e-05,
+          "Ioff_p95_optimistic_log": 0.0008588776063303415
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0010431628221671708,
+          "Ion_p95_abs_log": 0.0025960928990685903,
+          "Ion_MARE": 0.002397782460413006,
+          "Ion_mean_signed_log_error": -0.0010328330830728816,
+          "Ioff_log_MAE": 0.00027638713533443827,
+          "Ioff_p95_abs_log": 0.0009404264312782293,
+          "Ioff_MARE": 0.0006362080822282755,
+          "Ioff_mean_signed_log_error": -3.0324382259810932e-05,
+          "Ioff_p95_optimistic_log": 0.0008151991698324139
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0015498932340693994,
+          "Ion_p95_abs_log": 0.004038886227366344,
+          "Ion_MARE": 0.0035600952058447285,
+          "Ion_mean_signed_log_error": -0.0009353582701780938,
+          "Ioff_log_MAE": 0.002493196617961213,
+          "Ioff_p95_abs_log": 0.005873443154532463,
+          "Ioff_MARE": 0.005731708820774056,
+          "Ioff_mean_signed_log_error": -0.0004139938127364018,
+          "Ioff_p95_optimistic_log": 0.0051402848664456845
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.006401816492680562,
+          "Ion_p95_abs_log": 0.016451325751257302,
+          "Ion_MARE": 0.01476074005298294,
+          "Ion_mean_signed_log_error": 0.0004568777134693003,
+          "Ioff_log_MAE": 0.04835969894273825,
+          "Ioff_p95_abs_log": 0.1471180096445961,
+          "Ioff_MARE": 0.1179223750062786,
+          "Ioff_mean_signed_log_error": 0.008564812744691619,
+          "Ioff_p95_optimistic_log": 0.0834120085064871
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00036069702856763864,
+          "Ion_p95_abs_log": 0.0008991850806702614,
+          "Ion_MARE": 0.0008304468806801038,
+          "Ion_mean_signed_log_error": -1.3766668655409985e-05,
+          "Ioff_log_MAE": 0.008190230729007892,
+          "Ioff_p95_abs_log": 0.02219997444446684,
+          "Ioff_MARE": 0.01886430873778292,
+          "Ioff_mean_signed_log_error": 0.0008742876239507813,
+          "Ioff_p95_optimistic_log": 0.015316528108087986
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0003142462462209478,
+          "Ion_p95_abs_log": 0.0007561337052154556,
+          "Ion_MARE": 0.000723501313156244,
+          "Ion_mean_signed_log_error": -2.4655179640567514e-05,
+          "Ioff_log_MAE": 0.0051797669360421515,
+          "Ioff_p95_abs_log": 0.014275210757795073,
+          "Ioff_MARE": 0.011935188274636577,
+          "Ioff_mean_signed_log_error": 0.00025268310013073505,
+          "Ioff_p95_optimistic_log": 0.010381929412352196
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.06395835518760959,
+          "Cfr": 0.04091742598428273,
+          "Rc": 0.026974636792767258,
+          "Cgc": 0.04346768366521235,
+          "Rv": 0.06585556990412134,
+          "Rx": 0.17611454941709564
+        },
+        "B": {
+          "Cis": 0.013198584020025161,
+          "Cfr": 0.016653344265983507,
+          "Rc": 0.01817100081692187,
+          "Cgc": 0.013960014970723165,
+          "Rv": 0.03095335978186158,
+          "Rx": 0.01304857839383101
+        },
+        "legacy": {
+          "Cis": 0.06395835518760959,
+          "Cfr": 0.04091742598428273,
+          "Rc": 0.026974636792767258,
+          "Cgc": 0.04346768366521235,
+          "Rv": 0.06585556990412134,
+          "Rx": 0.17611454941709564
+        },
+        "direct_CP": {
+          "Cis": 0.018551899446549825,
+          "Cfr": 0.01881863124753092,
+          "Rc": 0.019363639235138497,
+          "Cgc": 0.020836151934830325,
+          "Rv": 0.02222528962835058,
+          "Rx": 0.020815999918412733
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": true
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": true,
+        "Ioff_p95_optimistic_log": true
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "p_random": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.054099522425878455,
+          "post_depth_mean_abs_rel_change": 0.011843828954681135
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.08409837404184461,
+          "post_depth_mean_abs_rel_change": 0.01030312794759149
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0027632157914669296,
+          "ioff_log_mae": 0.0002428999070178517,
+          "Rs_mare": 0.015373970828064187,
+          "Cside_mare": 0.013575904733897698,
+          "Cint_mare": 0.011658203031049346,
+          "Ieff_cp_proxy_mare": 0.010587667667631624,
+          "self_polarity_delay_cp_proxy_mare": 0.013386893700429189
+        },
+        "B": {
+          "ion_mare": 0.0004404899343015335,
+          "ioff_log_mae": 0.00024084315468043683,
+          "Rs_mare": 0.010010189594334496,
+          "Cside_mare": 0.007597953977816799,
+          "Cint_mare": 0.011658203031049346,
+          "Ieff_cp_proxy_mare": 0.010285520577982413,
+          "self_polarity_delay_cp_proxy_mare": 0.012124318600938492
+        },
+        "legacy": {
+          "ion_mare": 0.0027977852893627335,
+          "ioff_log_mae": 0.0027178289974271073,
+          "Rs_mare": 0.015373970828064187,
+          "Cside_mare": 0.013575904733897698,
+          "Cint_mare": 0.011658203031049346,
+          "Ieff_cp_proxy_mare": 0.01061990316776323,
+          "self_polarity_delay_cp_proxy_mare": 0.013539628777918162
+        },
+        "direct_CP": {
+          "ion_mare": 0.007950786233469884,
+          "ioff_log_mae": 0.03065660158878804,
+          "Rs_mare": 0.011606144021018266,
+          "Cside_mare": 0.009182027798148383,
+          "Cint_mare": 0.015338846270620366,
+          "Ieff_cp_proxy_mare": 0.014544572363263392,
+          "self_polarity_delay_cp_proxy_mare": 0.015908020706582336
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.001201319109355356,
+          "Ion_p95_abs_log": 0.003395417610709072,
+          "Ion_MARE": 0.0027632157914669283,
+          "Ion_mean_signed_log_error": 1.4455913313718427e-05,
+          "Ioff_log_MAE": 0.0002428999070178517,
+          "Ioff_p95_abs_log": 0.0007651034716423572,
+          "Ioff_MARE": 0.0005591702329260644,
+          "Ioff_mean_signed_log_error": -6.469731439746052e-05,
+          "Ioff_p95_optimistic_log": 0.0006113175749716131
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00019129122695032698,
+          "Ion_p95_abs_log": 0.000501742809841632,
+          "Ion_MARE": 0.0004404899343015439,
+          "Ion_mean_signed_log_error": 2.6529330710065025e-05,
+          "Ioff_log_MAE": 0.00024084315468043683,
+          "Ioff_p95_abs_log": 0.0007634420660309161,
+          "Ioff_MARE": 0.000554425676898869,
+          "Ioff_mean_signed_log_error": -6.846549411271274e-05,
+          "Ioff_p95_optimistic_log": 0.0006113059250817604
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0012163442698417044,
+          "Ion_p95_abs_log": 0.0033172329861288017,
+          "Ion_MARE": 0.0027977852893627335,
+          "Ion_mean_signed_log_error": 3.6465686453820975e-05,
+          "Ioff_log_MAE": 0.0027178289974271073,
+          "Ioff_p95_abs_log": 0.006954093540584424,
+          "Ioff_MARE": 0.006257810427014314,
+          "Ioff_mean_signed_log_error": 0.00023447106292736608,
+          "Ioff_p95_optimistic_log": 0.006284988090307704
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0034518173292732296,
+          "Ion_p95_abs_log": 0.009421393111166717,
+          "Ion_MARE": 0.007950786233469884,
+          "Ion_mean_signed_log_error": -0.00016510970464055086,
+          "Ioff_log_MAE": 0.03065660158878804,
+          "Ioff_p95_abs_log": 0.07524530421593456,
+          "Ioff_MARE": 0.07166012729336964,
+          "Ioff_mean_signed_log_error": 0.0005773003888805362,
+          "Ioff_p95_optimistic_log": 0.05280370070266128
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0002530600044953646,
+          "Ion_p95_abs_log": 0.0006140284177134081,
+          "Ion_MARE": 0.000582745671296072,
+          "Ion_mean_signed_log_error": 1.9269815989220174e-05,
+          "Ioff_log_MAE": 0.004704239409332856,
+          "Ioff_p95_abs_log": 0.013939261075359312,
+          "Ioff_MARE": 0.010796623052417907,
+          "Ioff_mean_signed_log_error": 0.00016993183565309212,
+          "Ioff_p95_optimistic_log": 0.009002698708673701
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00020277003935907368,
+          "Ion_p95_abs_log": 0.0005408968955014525,
+          "Ion_MARE": 0.000466938690017156,
+          "Ion_mean_signed_log_error": 1.2455948275591489e-05,
+          "Ioff_log_MAE": 0.0031289138656876436,
+          "Ioff_p95_abs_log": 0.00884157926916485,
+          "Ioff_MARE": 0.007174056069912356,
+          "Ioff_mean_signed_log_error": -4.4377374889592594e-05,
+          "Ioff_p95_optimistic_log": 0.0056135488407042695
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.030121994784020566,
+          "Cfr": 0.023620611219649916,
+          "Rc": 0.022601735742516883,
+          "Cgc": 0.02294568308448957,
+          "Rv": 0.03467169410106156,
+          "Rx": 0.0785780692744342
+        },
+        "B": {
+          "Cis": 0.012385257303130646,
+          "Cfr": 0.011724403964832047,
+          "Rc": 0.012840731688726372,
+          "Cgc": 0.01111192788908876,
+          "Rv": 0.013170708042281033,
+          "Rx": 0.013353969771553379
+        },
+        "legacy": {
+          "Cis": 0.030121994784020566,
+          "Cfr": 0.023620611219649916,
+          "Rc": 0.022601735742516883,
+          "Cgc": 0.02294568308448957,
+          "Rv": 0.03467169410106156,
+          "Rx": 0.0785780692744342
+        },
+        "direct_CP": {
+          "Cis": 0.016232097898049115,
+          "Cfr": 0.01381945843806004,
+          "Rc": 0.015194672790086298,
+          "Cgc": 0.013823595459003307,
+          "Rv": 0.014637736478646154,
+          "Rx": 0.016632546089581125
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": true
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": true,
+        "Ioff_p95_optimistic_log": true
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "p_random_new": {
+      "train": 640,
+      "held": 160,
+      "old_archive_parity": {
+        "A_restricted_offset": 0.0,
+        "legacy_restricted_B": 0.0,
+        "legacy_restricted_B_old": 0.0,
+        "direct_CP": 0.0
+      },
+      "old_gate_count": 7,
+      "Cint_log_diff_max_abs": 0.0,
+      "parasitic_change_accounting": {
+        "Rs": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.06144667738197218,
+          "post_depth_mean_abs_rel_change": 0.011443749350261634
+        },
+        "Cside": {
+          "unequal_multiplier_memberships": 160,
+          "held_nonzero_depth_memberships": 160,
+          "post_depth_relative_change_gt1e_12_count": 160,
+          "post_depth_max_abs_rel_change": 0.1075430884423677,
+          "post_depth_mean_abs_rel_change": 0.011410582710012478
+        }
+      },
+      "legacy_7_metrics": {
+        "A": {
+          "ion_mare": 0.0027766830116029498,
+          "ioff_log_mae": 0.0002550296756712145,
+          "Rs_mare": 0.015418619176574921,
+          "Cside_mare": 0.01500070694124404,
+          "Cint_mare": 0.0107935390985177,
+          "Ieff_cp_proxy_mare": 0.010002340310667058,
+          "self_polarity_delay_cp_proxy_mare": 0.013342297545725723
+        },
+        "B": {
+          "ion_mare": 0.00047325963551315427,
+          "ioff_log_mae": 0.0002562785357029584,
+          "Rs_mare": 0.010198253650278507,
+          "Cside_mare": 0.007986787254935896,
+          "Cint_mare": 0.0107935390985177,
+          "Ieff_cp_proxy_mare": 0.009571179671082392,
+          "self_polarity_delay_cp_proxy_mare": 0.011440840250607884
+        },
+        "legacy": {
+          "ion_mare": 0.002817008330603819,
+          "ioff_log_mae": 0.002635785421762171,
+          "Rs_mare": 0.015418619176574921,
+          "Cside_mare": 0.01500070694124404,
+          "Cint_mare": 0.0107935390985177,
+          "Ieff_cp_proxy_mare": 0.010030238454068231,
+          "self_polarity_delay_cp_proxy_mare": 0.013436415237832048
+        },
+        "direct_CP": {
+          "ion_mare": 0.008116551950336084,
+          "ioff_log_mae": 0.028243887847063907,
+          "Rs_mare": 0.01218380646343881,
+          "Cside_mare": 0.010265911422436854,
+          "Cint_mare": 0.013196381159332133,
+          "Ieff_cp_proxy_mare": 0.013525962981337602,
+          "self_polarity_delay_cp_proxy_mare": 0.015883675608937546
+        }
+      },
+      "direct_endpoint_metrics": {
+        "A": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.001206958215020862,
+          "Ion_p95_abs_log": 0.002956918633864134,
+          "Ion_MARE": 0.0027766830116029485,
+          "Ion_mean_signed_log_error": 0.00012411832917821053,
+          "Ioff_log_MAE": 0.0002550296756712145,
+          "Ioff_p95_abs_log": 0.0007804908107198464,
+          "Ioff_MARE": 0.0005872154616022752,
+          "Ioff_mean_signed_log_error": 2.0845666898261506e-05,
+          "Ioff_p95_optimistic_log": 0.0004860227147087669
+        },
+        "B": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00020554467566754331,
+          "Ion_p95_abs_log": 0.0005707072429907975,
+          "Ion_MARE": 0.00047325963551315064,
+          "Ion_mean_signed_log_error": -3.428303441262714e-05,
+          "Ioff_log_MAE": 0.0002562785357029584,
+          "Ioff_p95_abs_log": 0.0007429730169363762,
+          "Ioff_MARE": 0.0005900948232829502,
+          "Ioff_mean_signed_log_error": 2.4454355296787966e-05,
+          "Ioff_p95_optimistic_log": 0.0004835910711789459
+        },
+        "legacy": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0012243445603806803,
+          "Ion_p95_abs_log": 0.002983785485322232,
+          "Ion_MARE": 0.0028170083306038192,
+          "Ion_mean_signed_log_error": 0.00013003487136459269,
+          "Ioff_log_MAE": 0.002635785421762171,
+          "Ioff_p95_abs_log": 0.006536193678833734,
+          "Ioff_MARE": 0.0060723774132371,
+          "Ioff_mean_signed_log_error": -2.080834798698916e-05,
+          "Ioff_p95_optimistic_log": 0.006044142875461887
+        },
+        "direct_CP": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0035391244305431864,
+          "Ion_p95_abs_log": 0.008511756471849583,
+          "Ion_MARE": 0.008116551950336087,
+          "Ion_mean_signed_log_error": -0.0003331848362073425,
+          "Ioff_log_MAE": 0.028243887847063907,
+          "Ioff_p95_abs_log": 0.07898226902270644,
+          "Ioff_MARE": 0.06428020654271645,
+          "Ioff_mean_signed_log_error": -0.0025573822843262817,
+          "Ioff_p95_optimistic_log": 0.055370798427611397
+        },
+        "direct_cubic": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.0002582809441453532,
+          "Ion_p95_abs_log": 0.0006396960952271599,
+          "Ion_MARE": 0.0005948141480335442,
+          "Ion_mean_signed_log_error": 5.5645030565962264e-05,
+          "Ioff_log_MAE": 0.004199227123336535,
+          "Ioff_p95_abs_log": 0.013621718453034991,
+          "Ioff_MARE": 0.009646715080293647,
+          "Ioff_mean_signed_log_error": -3.996641786230271e-06,
+          "Ioff_p95_optimistic_log": 0.008819743976286154
+        },
+        "direct_RBF": {
+          "rows": 160,
+          "invalid_currents": 0,
+          "Ion_log_MAE": 0.00022912064598819837,
+          "Ion_p95_abs_log": 0.0006622109892806972,
+          "Ion_MARE": 0.000527701204834443,
+          "Ion_mean_signed_log_error": 7.325524252362048e-05,
+          "Ioff_log_MAE": 0.002951604182478912,
+          "Ioff_p95_abs_log": 0.009248097813153135,
+          "Ioff_MARE": 0.006754259188117728,
+          "Ioff_mean_signed_log_error": -0.0002591805269913927,
+          "Ioff_p95_optimistic_log": 0.0066025122647253
+        }
+      },
+      "noisy_component_MARE": {
+        "A": {
+          "Cis": 0.03345714555264413,
+          "Cfr": 0.026119636307585892,
+          "Rc": 0.022071033245864225,
+          "Cgc": 0.02771094198006769,
+          "Rv": 0.03751639332786061,
+          "Rx": 0.08692408565199543
+        },
+        "B": {
+          "Cis": 0.013048875793046904,
+          "Cfr": 0.012143110744413533,
+          "Rc": 0.012949983465672384,
+          "Cgc": 0.01175581948904037,
+          "Rv": 0.01328419537784635,
+          "Rx": 0.014271136097181331
+        },
+        "legacy": {
+          "Cis": 0.03345714555264413,
+          "Cfr": 0.026119636307585892,
+          "Rc": 0.022071033245864225,
+          "Cgc": 0.02771094198006769,
+          "Rv": 0.03751639332786061,
+          "Rx": 0.08692408565199543
+        },
+        "direct_CP": {
+          "Cis": 0.015339138633331842,
+          "Cfr": 0.013129348851931052,
+          "Rc": 0.015965920579386186,
+          "Cgc": 0.014552397507778408,
+          "Rv": 0.013082307143141281,
+          "Rx": 0.015507704151770208
+        }
+      },
+      "G1_cell_means": {
+        "ion_mare": true,
+        "ioff_log_mae": false
+      },
+      "G1_cell_tails": {
+        "Ion_p95_abs_log": true,
+        "Ioff_p95_abs_log": true,
+        "Ioff_p95_optimistic_log": true
+      },
+      "G2_legacy_guards": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G2_fixed_A_secondary_guard": {
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      },
+      "G3_direct_comparator_per_cell": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        }
+      }
+    }
+  },
+  "groups": {
+    "depth4": {
+      "cells": 4,
+      "memberships": 640,
+      "equal_cell_7_metrics": {
+        "A": {
+          "ion_mare": 0.0018387326016363558,
+          "ioff_log_mae": 0.00026687084008135127,
+          "Rs_mare": 0.013274706981572734,
+          "Cside_mare": 0.013047332573899754,
+          "Cint_mare": 0.013140540059553125,
+          "Ieff_cp_proxy_mare": 0.010891239504340155,
+          "self_polarity_delay_cp_proxy_mare": 0.013769287120067388
+        },
+        "B": {
+          "ion_mare": 0.0010954865310032215,
+          "ioff_log_mae": 0.00026575606519981806,
+          "Rs_mare": 0.011274636701964515,
+          "Cside_mare": 0.009713695417049192,
+          "Cint_mare": 0.013140540059553125,
+          "Ieff_cp_proxy_mare": 0.01069042466394391,
+          "self_polarity_delay_cp_proxy_mare": 0.012785244536410495
+        },
+        "legacy": {
+          "ion_mare": 0.0019341149120002165,
+          "ioff_log_mae": 0.0030359869345429917,
+          "Rs_mare": 0.013274706981572734,
+          "Cside_mare": 0.013047332573899754,
+          "Cint_mare": 0.013140540059553125,
+          "Ieff_cp_proxy_mare": 0.01097226516313469,
+          "self_polarity_delay_cp_proxy_mare": 0.013901640371554544
+        },
+        "direct_CP": {
+          "ion_mare": 0.014584194216547148,
+          "ioff_log_mae": 0.042204221157636466,
+          "Rs_mare": 0.016260587635477938,
+          "Cside_mare": 0.014387789379802007,
+          "Cint_mare": 0.02171623475079309,
+          "Ieff_cp_proxy_mare": 0.019330621673793066,
+          "self_polarity_delay_cp_proxy_mare": 0.022179684656388234
+        }
+      },
+      "equal_cell_direct_endpoint_metrics": {
+        "A": {
+          "Ion_log_MAE": 0.0007993871922236453,
+          "Ion_p95_abs_log": 0.002004933473432973,
+          "Ion_MARE": 0.0018387326016363562,
+          "Ion_mean_signed_log_error": -9.72772263688415e-05,
+          "Ioff_log_MAE": 0.00026687084008135127,
+          "Ioff_p95_abs_log": 0.0007888433700301777,
+          "Ioff_MARE": 0.000614428577802342,
+          "Ioff_mean_signed_log_error": -1.2695877455282112e-05,
+          "Ioff_p95_optimistic_log": 0.0006536299074565755
+        },
+        "B": {
+          "Ion_log_MAE": 0.0004762812949331209,
+          "Ion_p95_abs_log": 0.001232272776895043,
+          "Ion_MARE": 0.0010954865310032198,
+          "Ion_mean_signed_log_error": -0.0003542271928984993,
+          "Ioff_log_MAE": 0.00026575606519981806,
+          "Ioff_p95_abs_log": 0.0007931482795688111,
+          "Ioff_MARE": 0.0006118658509227914,
+          "Ioff_mean_signed_log_error": -1.3644581301228143e-05,
+          "Ioff_p95_optimistic_log": 0.0006534243574442427
+        },
+        "legacy": {
+          "Ion_log_MAE": 0.0008408208872098894,
+          "Ion_p95_abs_log": 0.0020746229488177886,
+          "Ion_MARE": 0.0019341149120002132,
+          "Ion_mean_signed_log_error": -8.985084988514524e-05,
+          "Ioff_log_MAE": 0.0030359869345429917,
+          "Ioff_p95_abs_log": 0.007687277023388403,
+          "Ioff_MARE": 0.007046545423514557,
+          "Ioff_mean_signed_log_error": 0.00010379266788647921,
+          "Ioff_p95_optimistic_log": 0.006012666702984519
+        },
+        "direct_CP": {
+          "Ion_log_MAE": 0.0063231060677831855,
+          "Ion_p95_abs_log": 0.016320273848652755,
+          "Ion_MARE": 0.014584194216547145,
+          "Ion_mean_signed_log_error": 0.0010078286577391738,
+          "Ioff_log_MAE": 0.042204221157636466,
+          "Ioff_p95_abs_log": 0.12292145377001444,
+          "Ioff_MARE": 0.09946262530783949,
+          "Ioff_mean_signed_log_error": 0.0035187670492393894,
+          "Ioff_p95_optimistic_log": 0.08962058448262544
+        },
+        "direct_cubic": {
+          "Ion_log_MAE": 0.0003576505928079295,
+          "Ion_p95_abs_log": 0.0009796494707162199,
+          "Ion_MARE": 0.0008236113835014177,
+          "Ion_mean_signed_log_error": 1.850538542391075e-05,
+          "Ioff_log_MAE": 0.006538237479802488,
+          "Ioff_p95_abs_log": 0.01779205440602062,
+          "Ioff_MARE": 0.015040471790280755,
+          "Ioff_mean_signed_log_error": -0.0009011155856262956,
+          "Ioff_p95_optimistic_log": 0.01477842825619389
+        },
+        "direct_RBF": {
+          "Ion_log_MAE": 0.0003269182415359388,
+          "Ion_p95_abs_log": 0.0009287513006068223,
+          "Ion_MARE": 0.0007528832126839222,
+          "Ion_mean_signed_log_error": 3.999641507274541e-05,
+          "Ioff_log_MAE": 0.0047899704547894285,
+          "Ioff_p95_abs_log": 0.012780163604646986,
+          "Ioff_MARE": 0.011042689443754382,
+          "Ioff_mean_signed_log_error": -0.0006051960912204099,
+          "Ioff_p95_optimistic_log": 0.010850064618295435
+        }
+      },
+      "Ion_MARE_reduction_vs_A": 0.40421650759424843,
+      "Ion_5pct_reduction_gate": true,
+      "G3_equal_cell_endpoint_guards": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "hash4": {
+      "cells": 4,
+      "memberships": 640,
+      "equal_cell_7_metrics": {
+        "A": {
+          "ion_mare": 0.002475425101074593,
+          "ioff_log_mae": 0.0002570884085557792,
+          "Rs_mare": 0.015418675145133618,
+          "Cside_mare": 0.014676243982063963,
+          "Cint_mare": 0.01176105489299387,
+          "Ieff_cp_proxy_mare": 0.011064828142001276,
+          "self_polarity_delay_cp_proxy_mare": 0.014120255752878518
+        },
+        "B": {
+          "ion_mare": 0.0005132860403460098,
+          "ioff_log_mae": 0.00025842903687417755,
+          "Rs_mare": 0.010170404063075015,
+          "Cside_mare": 0.008345945890616543,
+          "Cint_mare": 0.01176105489299387,
+          "Ieff_cp_proxy_mare": 0.010691132277976332,
+          "self_polarity_delay_cp_proxy_mare": 0.012438986431624952
+        },
+        "legacy": {
+          "ion_mare": 0.0025315529393541807,
+          "ioff_log_mae": 0.002629719530515831,
+          "Rs_mare": 0.015418675145133618,
+          "Cside_mare": 0.014676243982063963,
+          "Cint_mare": 0.01176105489299387,
+          "Ieff_cp_proxy_mare": 0.011064919681639161,
+          "self_polarity_delay_cp_proxy_mare": 0.0141495823822787
+        },
+        "direct_CP": {
+          "ion_mare": 0.008691480404326438,
+          "ioff_log_mae": 0.02714226426937357,
+          "Rs_mare": 0.012567446545389275,
+          "Cside_mare": 0.010385591494534947,
+          "Cint_mare": 0.014753397247260462,
+          "Ieff_cp_proxy_mare": 0.014946780955041913,
+          "self_polarity_delay_cp_proxy_mare": 0.0166201896354392
+        }
+      },
+      "equal_cell_direct_endpoint_metrics": {
+        "A": {
+          "Ion_log_MAE": 0.0010764070519668706,
+          "Ion_p95_abs_log": 0.0031354583728399623,
+          "Ion_MARE": 0.0024754251010745947,
+          "Ion_mean_signed_log_error": -8.149174447380432e-05,
+          "Ioff_log_MAE": 0.0002570884085557792,
+          "Ioff_p95_abs_log": 0.0007184280589195394,
+          "Ioff_MARE": 0.0005919184546556264,
+          "Ioff_mean_signed_log_error": -1.2817255796317151e-05,
+          "Ioff_p95_optimistic_log": 0.0005439020174513802
+        },
+        "B": {
+          "Ion_log_MAE": 0.00022296435847874718,
+          "Ion_p95_abs_log": 0.0006053705833811205,
+          "Ion_MARE": 0.0005132860403460137,
+          "Ion_mean_signed_log_error": -7.890967404257515e-05,
+          "Ioff_log_MAE": 0.00025842903687417755,
+          "Ioff_p95_abs_log": 0.0007133131512981556,
+          "Ioff_MARE": 0.0005950065083303073,
+          "Ioff_mean_signed_log_error": -1.2061699642973434e-05,
+          "Ioff_p95_optimistic_log": 0.0005394955897199952
+        },
+        "legacy": {
+          "Ion_log_MAE": 0.0011007924085556751,
+          "Ion_p95_abs_log": 0.003141650240421248,
+          "Ion_MARE": 0.002531552939354181,
+          "Ion_mean_signed_log_error": -8.199237189720277e-05,
+          "Ioff_log_MAE": 0.002629719530515831,
+          "Ioff_p95_abs_log": 0.006741565233788412,
+          "Ioff_MARE": 0.006052568066907224,
+          "Ioff_mean_signed_log_error": -8.73580956711084e-05,
+          "Ioff_p95_optimistic_log": 0.005858361416940355
+        },
+        "direct_CP": {
+          "Ion_log_MAE": 0.0037797908277612084,
+          "Ion_p95_abs_log": 0.009756386866004633,
+          "Ion_MARE": 0.008691480404326442,
+          "Ion_mean_signed_log_error": -7.146086145444694e-05,
+          "Ioff_log_MAE": 0.02714226426937357,
+          "Ioff_p95_abs_log": 0.0694948877778319,
+          "Ioff_MARE": 0.06274004816867057,
+          "Ioff_mean_signed_log_error": 0.0006971316952318119,
+          "Ioff_p95_optimistic_log": 0.05059227771316157
+        },
+        "direct_cubic": {
+          "Ion_log_MAE": 0.00024789786350540505,
+          "Ion_p95_abs_log": 0.0006346410466062488,
+          "Ion_MARE": 0.000570823057489079,
+          "Ion_mean_signed_log_error": 1.5892739000926408e-06,
+          "Ioff_log_MAE": 0.003984191485892184,
+          "Ioff_p95_abs_log": 0.011720866313354448,
+          "Ioff_MARE": 0.009158208395724449,
+          "Ioff_mean_signed_log_error": -0.00013995931500884878,
+          "Ioff_p95_optimistic_log": 0.008197554679113293
+        },
+        "direct_RBF": {
+          "Ion_log_MAE": 0.0002042576349075731,
+          "Ion_p95_abs_log": 0.0005680427191736055,
+          "Ion_MARE": 0.00047036339473403616,
+          "Ion_mean_signed_log_error": 1.4577368151724724e-05,
+          "Ioff_log_MAE": 0.00271813340427297,
+          "Ioff_p95_abs_log": 0.008026233510597093,
+          "Ioff_MARE": 0.006241624961917828,
+          "Ioff_mean_signed_log_error": -0.00018417439747290404,
+          "Ioff_p95_optimistic_log": 0.0059460671202046685
+        }
+      },
+      "Ion_MARE_reduction_vs_A": 0.7926473153547687,
+      "Ion_5pct_reduction_gate": true,
+      "G3_equal_cell_endpoint_guards": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "n_depth2": {
+      "cells": 2,
+      "memberships": 320,
+      "equal_cell_7_metrics": {
+        "A": {
+          "ion_mare": 0.0013624516035393008,
+          "ioff_log_mae": 0.00025112841742460366,
+          "Rs_mare": 0.011644680923263269,
+          "Cside_mare": 0.014392775020976235,
+          "Cint_mare": 0.01346208129607498,
+          "Ieff_cp_proxy_mare": 0.011339664721653663,
+          "self_polarity_delay_cp_proxy_mare": 0.014609834628201888
+        },
+        "B": {
+          "ion_mare": 0.0008203143467598266,
+          "ioff_log_mae": 0.00025479031401061945,
+          "Rs_mare": 0.010005864959560858,
+          "Cside_mare": 0.010809975020149163,
+          "Cint_mare": 0.01346208129607498,
+          "Ieff_cp_proxy_mare": 0.011290313793652789,
+          "self_polarity_delay_cp_proxy_mare": 0.013696183891323363
+        },
+        "legacy": {
+          "ion_mare": 0.0014737520324681992,
+          "ioff_log_mae": 0.0030680770485020242,
+          "Rs_mare": 0.011644680923263269,
+          "Cside_mare": 0.014392775020976235,
+          "Cint_mare": 0.01346208129607498,
+          "Ieff_cp_proxy_mare": 0.011440530172827612,
+          "self_polarity_delay_cp_proxy_mare": 0.01476554071384658
+        },
+        "direct_CP": {
+          "ion_mare": 0.014876254156035973,
+          "ioff_log_mae": 0.03733895234393348,
+          "Rs_mare": 0.015898417635132056,
+          "Cside_mare": 0.015574684348659537,
+          "Cint_mare": 0.02137678415694568,
+          "Ieff_cp_proxy_mare": 0.01947845673898566,
+          "self_polarity_delay_cp_proxy_mare": 0.02192611199373891
+        }
+      },
+      "equal_cell_direct_endpoint_metrics": {
+        "A": {
+          "Ion_log_MAE": 0.0005918155223051877,
+          "Ion_p95_abs_log": 0.0013918031658909367,
+          "Ion_MARE": 0.0013624516035393019,
+          "Ion_mean_signed_log_error": 7.088916373596126e-05,
+          "Ioff_log_MAE": 0.00025112841742460366,
+          "Ioff_p95_abs_log": 0.0006997851790185404,
+          "Ioff_MARE": 0.0005782404109354319,
+          "Ioff_mean_signed_log_error": -1.2495045262170268e-05,
+          "Ioff_p95_optimistic_log": 0.000568393560790947
+        },
+        "B": {
+          "Ion_log_MAE": 0.00035637589898340896,
+          "Ion_p95_abs_log": 0.0009627624455304073,
+          "Ion_MARE": 0.0008203143467598254,
+          "Ion_mean_signed_log_error": -0.00016810723798949407,
+          "Ioff_log_MAE": 0.00025479031401061945,
+          "Ioff_p95_abs_log": 0.0007339561875570716,
+          "Ioff_MARE": 0.0005866662123678319,
+          "Ioff_mean_signed_log_error": -1.6529901365699985e-05,
+          "Ioff_p95_optimistic_log": 0.0005878621537232394
+        },
+        "legacy": {
+          "Ion_log_MAE": 0.0006400900387695307,
+          "Ion_p95_abs_log": 0.0014196758527400318,
+          "Ion_MARE": 0.0014737520324681953,
+          "Ion_mean_signed_log_error": 9.150849475560163e-05,
+          "Ioff_log_MAE": 0.0030680770485020242,
+          "Ioff_p95_abs_log": 0.007641414536677279,
+          "Ioff_MARE": 0.00715151862743902,
+          "Ioff_mean_signed_log_error": 0.00030569786161326604,
+          "Ioff_p95_optimistic_log": 0.006171017697197826
+        },
+        "direct_CP": {
+          "Ion_log_MAE": 0.0064198898960124255,
+          "Ion_p95_abs_log": 0.01600934266169804,
+          "Ion_MARE": 0.014876254156035967,
+          "Ion_mean_signed_log_error": 0.0031073935096626133,
+          "Ioff_log_MAE": 0.03733895234393348,
+          "Ioff_p95_abs_log": 0.10371024541180063,
+          "Ioff_MARE": 0.08643799886009963,
+          "Ioff_mean_signed_log_error": 0.0013269347051397039,
+          "Ioff_p95_optimistic_log": 0.08759794539818722
+        },
+        "direct_cubic": {
+          "Ion_log_MAE": 0.00035027199987139605,
+          "Ion_p95_abs_log": 0.000958844402399017,
+          "Ion_MARE": 0.0008066237096733979,
+          "Ion_mean_signed_log_error": 2.3042996872491002e-05,
+          "Ioff_log_MAE": 0.0046504012236545135,
+          "Ioff_p95_abs_log": 0.011755259714060119,
+          "Ioff_MARE": 0.010848762915936859,
+          "Ioff_mean_signed_log_error": -0.0008030058096417187,
+          "Ioff_p95_optimistic_log": 0.00916973058259608
+        },
+        "direct_RBF": {
+          "Ion_log_MAE": 0.00030510089066320274,
+          "Ion_p95_abs_log": 0.00091152094105672,
+          "Ion_MARE": 0.0007026688865650374,
+          "Ion_mean_signed_log_error": 6.219795729526662e-05,
+          "Ioff_log_MAE": 0.0035298394883746505,
+          "Ioff_p95_abs_log": 0.00827968346320299,
+          "Ioff_MARE": 0.008263740174559966,
+          "Ioff_mean_signed_log_error": -0.00043792184158018274,
+          "Ioff_p95_optimistic_log": 0.006734046834728866
+        }
+      },
+      "Ion_MARE_reduction_vs_A": 0.39791303806398715,
+      "Ion_5pct_reduction_gate": true,
+      "G3_equal_cell_endpoint_guards": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    },
+    "p_depth2": {
+      "cells": 2,
+      "memberships": 320,
+      "equal_cell_7_metrics": {
+        "A": {
+          "ion_mare": 0.002315013599733411,
+          "ioff_log_mae": 0.000282613262738099,
+          "Rs_mare": 0.014904733039882202,
+          "Cside_mare": 0.011701890126823274,
+          "Cint_mare": 0.012818998823031273,
+          "Ieff_cp_proxy_mare": 0.010442814287026647,
+          "self_polarity_delay_cp_proxy_mare": 0.012928739611932884
+        },
+        "B": {
+          "ion_mare": 0.0013706587152466161,
+          "ioff_log_mae": 0.00027672181638901673,
+          "Rs_mare": 0.012543408444368173,
+          "Cside_mare": 0.008617415813949217,
+          "Cint_mare": 0.012818998823031273,
+          "Ieff_cp_proxy_mare": 0.01009053553423503,
+          "self_polarity_delay_cp_proxy_mare": 0.011874305181497631
+        },
+        "legacy": {
+          "ion_mare": 0.0023944777915322337,
+          "ioff_log_mae": 0.0030038968205839595,
+          "Rs_mare": 0.014904733039882202,
+          "Cside_mare": 0.011701890126823274,
+          "Cint_mare": 0.012818998823031273,
+          "Ieff_cp_proxy_mare": 0.010504000153441766,
+          "self_polarity_delay_cp_proxy_mare": 0.013037740029262508
+        },
+        "direct_CP": {
+          "ion_mare": 0.014292134277058324,
+          "ioff_log_mae": 0.047069489971339445,
+          "Rs_mare": 0.01662275763582382,
+          "Cside_mare": 0.013200894410944481,
+          "Cint_mare": 0.022055685344640495,
+          "Ieff_cp_proxy_mare": 0.019182786608600472,
+          "self_polarity_delay_cp_proxy_mare": 0.022433257319037565
+        }
+      },
+      "equal_cell_direct_endpoint_metrics": {
+        "A": {
+          "Ion_log_MAE": 0.001006958862142103,
+          "Ion_p95_abs_log": 0.002618063780975009,
+          "Ion_MARE": 0.0023150135997334104,
+          "Ion_mean_signed_log_error": -0.00026544361647364424,
+          "Ioff_log_MAE": 0.000282613262738099,
+          "Ioff_p95_abs_log": 0.0008779015610418149,
+          "Ioff_MARE": 0.000650616744669252,
+          "Ioff_mean_signed_log_error": -1.2896709648393958e-05,
+          "Ioff_p95_optimistic_log": 0.0007388662541222039
+        },
+        "B": {
+          "Ion_log_MAE": 0.0005961866908828329,
+          "Ion_p95_abs_log": 0.0015017831082596788,
+          "Ion_MARE": 0.0013706587152466144,
+          "Ion_mean_signed_log_error": -0.0005403471478075045,
+          "Ioff_log_MAE": 0.00027672181638901673,
+          "Ioff_p95_abs_log": 0.0008523403715805503,
+          "Ioff_MARE": 0.0006370654894777509,
+          "Ioff_mean_signed_log_error": -1.07592612367563e-05,
+          "Ioff_p95_optimistic_log": 0.0007189865611652459
+        },
+        "legacy": {
+          "Ion_log_MAE": 0.001041551735650248,
+          "Ion_p95_abs_log": 0.0027295700448955454,
+          "Ion_MARE": 0.002394477791532231,
+          "Ion_mean_signed_log_error": -0.00027121019452589217,
+          "Ioff_log_MAE": 0.0030038968205839595,
+          "Ioff_p95_abs_log": 0.007733139510099527,
+          "Ioff_MARE": 0.006941572219590094,
+          "Ioff_mean_signed_log_error": -9.811252584030762e-05,
+          "Ioff_p95_optimistic_log": 0.005854315708771212
+        },
+        "direct_CP": {
+          "Ion_log_MAE": 0.0062263222395539455,
+          "Ion_p95_abs_log": 0.016631205035607468,
+          "Ion_MARE": 0.014292134277058322,
+          "Ion_mean_signed_log_error": -0.001091736194184266,
+          "Ioff_log_MAE": 0.047069489971339445,
+          "Ioff_p95_abs_log": 0.14213266212822825,
+          "Ioff_MARE": 0.11248725175557933,
+          "Ioff_mean_signed_log_error": 0.005710599393339075,
+          "Ioff_p95_optimistic_log": 0.09164322356706367
+        },
+        "direct_cubic": {
+          "Ion_log_MAE": 0.0003650291857444629,
+          "Ion_p95_abs_log": 0.0010004545390334225,
+          "Ion_MARE": 0.0008405990573294376,
+          "Ion_mean_signed_log_error": 1.39677739753305e-05,
+          "Ioff_log_MAE": 0.008426073735950463,
+          "Ioff_p95_abs_log": 0.02382884909798113,
+          "Ioff_MARE": 0.019232180664624652,
+          "Ioff_mean_signed_log_error": -0.0009992253616108726,
+          "Ioff_p95_optimistic_log": 0.0203871259297917
+        },
+        "direct_RBF": {
+          "Ion_log_MAE": 0.00034873559240867493,
+          "Ion_p95_abs_log": 0.0009459816601569246,
+          "Ion_MARE": 0.0008030975388028071,
+          "Ion_mean_signed_log_error": 1.7794872850224186e-05,
+          "Ioff_log_MAE": 0.006050101421204207,
+          "Ioff_p95_abs_log": 0.017280643746090986,
+          "Ioff_MARE": 0.013821638712948798,
+          "Ioff_mean_signed_log_error": -0.000772470340860637,
+          "Ioff_p95_optimistic_log": 0.014966082401862002
+        }
+      },
+      "Ion_MARE_reduction_vs_A": 0.4079262793944465,
+      "Ion_5pct_reduction_gate": true,
+      "G3_equal_cell_endpoint_guards": {
+        "direct_CP": {
+          "Ion_MARE": true,
+          "Ioff_log_MAE": true
+        },
+        "direct_cubic": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        },
+        "direct_RBF": {
+          "Ion_MARE": false,
+          "Ioff_log_MAE": true
+        }
+      }
+    }
+  },
+  "gates": {
+    "G0": {
+      "all_invariants_and_prior_parity_pass": true,
+      "unequal_multiplier_pathway": true
+    },
+    "G1": {
+      "all_5pct_reduction_groups": true,
+      "cell_means_pass": 11,
+      "cell_tails_pass": 16,
+      "pass": false
+    },
+    "G2": {
+      "legacy_guard_pass": 56,
+      "A_secondary_guard_pass": 40,
+      "pass": true
+    },
+    "G3": {
+      "equal_group_guard_pass": 9,
+      "cell_guard_pass": 42,
+      "pass": false
+    }
+  },
+  "all_pass": false,
+  "adoption": false
+}

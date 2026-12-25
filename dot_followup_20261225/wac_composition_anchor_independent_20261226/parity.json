@@ -1,0 +1,12 @@
+{
+  "metrics": {
+    "count": 112,
+    "bitwise": 88,
+    "max_abs": 3.7990444123892075e-16
+  },
+  "endpoints": {
+    "count": 176,
+    "bitwise": 176,
+    "max_abs": 0.0
+  }
+}

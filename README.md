@@ -86,3 +86,5 @@
 - [동일 동결모델 단계 재사용과 보정된 관측 R/C](research/DOT_CANONICAL_STAGE_REUSE_AND_ADJUSTED_RC_2026_12_26.md)
 
 - [동결 총량 유지 설명용 R/C 구성비 모델 검증](research/DOT_EXPLANATION_COMPOSITION_HEAD_2026_12_26.md)
+
+- [해석용 구성비 head WAC 직접 관측 전이 검증](research/DOT_WAC_COMPOSITION_ANCHOR_TRANSFER_2026_12_26.md)

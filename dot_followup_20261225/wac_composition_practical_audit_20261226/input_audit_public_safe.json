@@ -1,0 +1,74 @@
+{
+  "scope": "strict input columns only, no WAC responses or nominal CP labels read",
+  "all_input_only_split_gates_pass": true,
+  "by_pol": {
+    "n": {
+      "nominal_count": 1200,
+      "WAC_count": 800,
+      "nominal_wac_ID_overlap": 0,
+      "nominal_wac_8D_geometry_overlap": 0,
+      "WAC_unique_8D_geometries": 800,
+      "panels": {
+        "low": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        },
+        "high": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        },
+        "random": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        },
+        "random_new": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        }
+      },
+      "total_held_memberships_reused": 640
+    },
+    "p": {
+      "nominal_count": 1200,
+      "WAC_count": 800,
+      "nominal_wac_ID_overlap": 0,
+      "nominal_wac_8D_geometry_overlap": 0,
+      "WAC_unique_8D_geometries": 800,
+      "panels": {
+        "low": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        },
+        "high": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        },
+        "random": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        },
+        "random_new": {
+          "train": 640,
+          "held": 160,
+          "ID_overlap": 0,
+          "8D_geometry_overlap": 0
+        }
+      },
+      "total_held_memberships_reused": 640
+    }
+  }
+}

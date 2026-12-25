@@ -100,3 +100,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [설명 전용 R/C 구성비 모델](research/DOT_EXPLANATION_COMPOSITION_HEAD_2026_12_26.md): 기존 fixed share vs geometry ALR (degree2 Ridge fixed) 2400 OOF fraction MAF 90.43–91.76% 감소, 4/4·20/20. 기존 16 경계뷰 2793 memberships 8/8 pooled 32/32 individual, 최악89.86%; C 선형 약간 우세라는 부정 결과 유지. true-held-total 조건부 component contrast MAF3.429→.065pp, 방향245/287→287/287, 지배부품84/136→136/136; 총량 재구성 1e−15 이내, 독립 parity. 이는 제공 noisy CP 설명 정확도만 개선, frozen carrier·후보 변경 없음. WAC component-depth multiplier가 불변성을 깨는 예외가 있으므로 별도 사전 잠금 held WAC 관측 transfer 검증 없이는 적용 금지.
+
+
+[구성비 head WAC 관측 전이 검증](research/DOT_WAC_COMPOSITION_ANCHOR_TRANSFER_2026_12_26.md): 동결 nominal 총량/기타 CP 그대로, 동일 WAC depth residual 조건. depth4 Ion MARE .183873→.109549%(40.42% 감소), hash4 .247543→.051329%(79.26%), all8 개선. Ioff mean5/8 악화, G1 11/16 means·16/24 tails fail, G2 56/56+40/40 pass, G3 9/12+42/48 fail(직접 RBF Ion 우세). Noisy Rs/Cside 및 proxy 개선이나 실제 FO3 아님. 독립 A/B+direct controls exact parity. 동일1280 held membership에서 component multiplier 비균일, 재적합 보상 Rs/Cside 순 변화 mean abs .953/.940%, 기하 파티션 효과 크게 상쇄. **공식 선택/기존 R4/guard 유지, 반복 WAC 혼합 탐색 STOP**, 긍정·부정 결과 보존.

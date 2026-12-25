@@ -69,3 +69,7 @@
 
 ## 12. H4g: 총량을 보존하는 기생 구성비 설명 (04:03 KST)
 [설명용 head 검증](research/DOT_EXPLANATION_COMPOSITION_HEAD_2026_12_26.md): train-only ALR geometry+fixed Ridge, 기존 5fold actual supplied noisy nominal 2400 held; MAF90.43–91.76% 감소, all4/all20. 16 기존 경계뷰 2793 memberships all8 pooled/all32, 최고 성능 선택 없음, C에서 선형이 약간 우세. 조건부 true-held total contrast 3.429→.065pp, sign245/287→287/287, dominant84/136→136/136, independent parity max6.44e−15. **보조 설명 gate 통과**, IV/CV/Rs/Cside 총량/후보/guard 그대로. R5 per-point 동일 총량의 불변 및 4 비식별 방향; WAC componentwise depth 보정은 예외이므로 기존 WAC held 관측에서 별도 고정 이전 검증 가능. 방금 결과를 WAC 실제 gain/optimal regret으로 해석 금지. 단순한 ALR 최초성 주장 안함.
+
+
+## 13. H4h: 설명 구성비가 WAC 관측 전이에 미치는 영향 (04:09 KST)
+[WAC 잠금 전이 검증](research/DOT_WAC_COMPOSITION_ANCHOR_TRANSFER_2026_12_26.md): 같은 frozen nominal 총량, 새 geometry share head만 변화+같은 WAC 8fold residual refit. 3200/3200 anchor sums exact, zero-depth rel4.11e−15, no overlap. 실제 제공 held Ion MARE depth4 −40.42%(0.183873→0.109549%), hash4 −79.26%(0.247543→0.051329%), all8 개선. Ioff 5/8 미세 악화·꼬리8/24 fail→G1 fail, G2 56/56+40/40 pass, strong direct controls G3 9/12+42/48 fail. 독립 288 fields max3.8e−16, controls 388+144 exact; 선택 미채택. 1280 same held computational attribution: Rs share term +2.532%, refit−2.390%, net+.142; Cside +1.916−1.825→+.092; 반대항944/790. 개선 설명과 실제 FO3/최적 깊이 미식별 구분. H4h 관측 Ion 전이는 지지, 공식 실용 gate 기각. 반복 동일 share-to-WAC 탐색 종료, 독립 evaluator/기존 R4/R11/R19 필요. 새 설계/후보 없음.
