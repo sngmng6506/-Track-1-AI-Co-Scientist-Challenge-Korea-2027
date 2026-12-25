@@ -1,0 +1,251 @@
+{
+  "scope": "direct nominal TRAIN observational conditional linear-association characterization; not predictions, causal effects, independent physical results or score",
+  "primary_factors": [
+    "Lg",
+    "Tis",
+    "Tsp",
+    "ksp",
+    "logN",
+    "W"
+  ],
+  "certified_top_per_cell": {
+    "n": {
+      "lowV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "lowV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "highV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": null,
+        "Cgg_high_gate": "W"
+      },
+      "highV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": null,
+        "Cgg_high_gate": "W"
+      }
+    },
+    "p": {
+      "lowV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "lowV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "highV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": null,
+        "Cgg_high_gate": "W"
+      },
+      "highV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": null,
+        "Cgg_high_gate": "W"
+      }
+    }
+  },
+  "observed_descriptive_top_by_cell": {
+    "n": {
+      "lowV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "lowV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "highV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "highV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      }
+    },
+    "p": {
+      "lowV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "lowV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "highV_thick": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      },
+      "highV_thin": {
+        "I_low_full_drain": "Lg",
+        "I_high_full_drain": "W",
+        "Cgg_high_gate": "W"
+      }
+    }
+  },
+  "support_counts": {
+    "n": {
+      "lowV_thick": {
+        "n": 711,
+        "full": true,
+        "rank_eligible": true
+      },
+      "lowV_thin": {
+        "n": 239,
+        "full": true,
+        "rank_eligible": true
+      },
+      "highV_thick": {
+        "n": 189,
+        "full": true,
+        "rank_eligible": true
+      },
+      "highV_thin": {
+        "n": 61,
+        "full": true,
+        "rank_eligible": true
+      }
+    },
+    "p": {
+      "lowV_thick": {
+        "n": 708,
+        "full": true,
+        "rank_eligible": true
+      },
+      "lowV_thin": {
+        "n": 250,
+        "full": true,
+        "rank_eligible": true
+      },
+      "highV_thick": {
+        "n": 179,
+        "full": true,
+        "rank_eligible": true
+      },
+      "highV_thin": {
+        "n": 63,
+        "full": true,
+        "rank_eligible": true
+      }
+    }
+  },
+  "rank_switches_by_polarity": {
+    "n": [],
+    "p": []
+  },
+  "material_heterogeneity_count_by_polarity": {
+    "n": 4,
+    "p": 4
+  },
+  "bilateral_shared_rank_switches": [],
+  "coefficient_rank_across_outcomes": {
+    "n": {
+      "lowV_thick": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": "W",
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      },
+      "lowV_thin": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": "W",
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      },
+      "highV_thick": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": null,
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      },
+      "highV_thin": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": null,
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      }
+    },
+    "p": {
+      "lowV_thick": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": "W",
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      },
+      "lowV_thin": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": "W",
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      },
+      "highV_thick": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": null,
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      },
+      "highV_thin": {
+        "dominant_factors_by_outcome": {
+          "I_low_full_drain": "Lg",
+          "I_high_full_drain": null,
+          "Cgg_high_gate": "W"
+        },
+        "distinct_supported_across_outcomes": true
+      }
+    }
+  },
+  "bilateral_material_same_direction_contrasts": [
+    {
+      "edge": "Vth0_high_minus_low_thick",
+      "outcome": "I_low_full_drain",
+      "factor": "Lg",
+      "n_delta": -0.14827072803130764,
+      "p_delta": -0.13945968217392715
+    },
+    {
+      "edge": "Vth0_high_minus_low_thick",
+      "outcome": "I_low_full_drain",
+      "factor": "logN",
+      "n_delta": 0.034813801063092245,
+      "p_delta": 0.04159814560024948
+    },
+    {
+      "edge": "Vth0_high_minus_low_thin",
+      "outcome": "I_low_full_drain",
+      "factor": "Lg",
+      "n_delta": -0.15742286722121868,
+      "p_delta": -0.171988457581143
+    }
+  ]
+}

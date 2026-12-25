@@ -80,3 +80,5 @@
 - [문턱전압 잔차 및 검증 관련 선행연구](research/DOT_THRESHOLD_PRIMARY_ART_2026_12_26.md)
 
 - [동결 Task1–3 산출물·검증기·공식 예선 양식 확보](research/DOT_TASK123_FROZEN_DELIVERY_AND_TEMPLATE_2026_12_26.md)
+
+- [제공 관측 설계요인·저게이트 상호작용·기생 R/C](research/DOT_OBSERVED_DESIGN_FACTORS_AND_RC_2026_12_26.md)

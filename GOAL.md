@@ -91,3 +91,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 [동결 Task1–3 산출물·검증기·공식 예선양식 복구](research/DOT_TASK123_FROZEN_DELIVERY_AND_TEMPLATE_2026_12_26.md): Task2 모든 모델 7×7 복원·이전 집계 exact, 독립 max4.73e−12pp, 7/7 수치·6/7 내부 nominal HOLD 그대로. Task3 동결 대안 40×4 두 개 독립 max6.94e−18; B 대비 예측차 .134/.222%는 오차 아님, 한 학습그룹 제외 최대 .81%로 기존 선택 유지. 16/16 구조검사 테스트, 각 가족 Task1–3 형식만 통과·4–6 누락. 공식 익명 HWPX 원본 복구, 본문5쪽(참고·6 제외), 팀명/역할·자원 확인 필요; 이름/소속/연락처는 계획서 금지. 신규 모델·후보 채택/제출 없음.
 
 공식 HWPX 편집용 비공개 초안 생성: 19필드/8표/ZIP/XML 구조 독립 검증 통과, 팀명·역할·자원 미확정, 개인정보 배제. 한컴 native 렌더 불가로 본문 5쪽은 아직 확인 필요. 원본·초안·텍스트 대안 별도 제공, 제출 아님.
+
+
+[제공 관측 설계요인·저게이트 상호작용·기생 R/C 분해](research/DOT_OBSERVED_DESIGN_FACTORS_AND_RC_2026_12_26.md): 2400명목행, broad Vth0 off/on/Vtsat·W Cgg 8/8 bootstrap top. 실제 7 knob은 Vth0 보상 제외, W 포함. 지원 상대 reference 16/16 top3 동일, .65 radius 표본부족. 고Vth0에서 Lg 저게이트 연관 2.28–2.49×; 40개 고정 2×2에서 Lg×Vth0/Tsh×Vth0 저게이트 양극성 4 material, 나머지36 미충족. 관측 noisy CP 기생 분해 Tsp Rs+31%/Cside−26~29%, W Rs−26%/Cside+30%, 38개 material legal sign 모두 유지. 공식 문제 p4–5 단계형 동일모델·기생 R/C 해석 확인. 설명·기전 확인이지 동일누설 FO3·실제 설계 개선 아님; 독립 평가 이전 모델/후보/guard 유지. 신규 source simulator 없음.

@@ -57,3 +57,7 @@
 [검증·재현 증거](research/DOT_TASK123_FROZEN_DELIVERY_AND_TEMPLATE_2026_12_26.md): 새로운 모델/MC 대신 Task2 3개 고정 진단 7×7(기존 exact, 독립 max4.73e−12pp, Tsh HOLD), Task3 고정 checkpoint + 훈련 MC 보정 40×4 두 대안(독립 max6.94e−18, B replay byte-identical). **새 실험적 진단**: 고정 80 training group leave-one coefficient 최대 sigma 변화 .575/.809% n/p, 모델 교체 차이 평균 .134/.222%; 실제 예측 오차/독립 공식 점수 아님. 기존 Task3 유지. 일반 구조검증기16/16, 세 가족 각각 1–3 형식 통과·4–6 미완성. 원본 공식 익명 19필드 HWPX 확보, 비공개 원본 보존 및 양식 맞춤 작업; 이름·소속·연락처 기재 금지, 팀 정보/자원 미확정. 검증용 비공개 가족별 산출물 및 별도 진단 기록 유지, 기존 guard/선택 그대로.
 
 공식 HWPX 편집용 비공개 초안 생성: 19필드/8표/ZIP/XML 구조 독립 검증 통과, 팀명·역할·자원 미확정, 개인정보 배제. 한컴 native 렌더 불가로 본문 5쪽은 아직 확인 필요. 원본·초안·텍스트 대안 별도 제공, 제출 아님.
+
+
+## 10. 명목 실제 제공 관측에서의 설계 영향과 저게이트 비가산성 (03:36 KST)
+[직접 관측 기전 검증](research/DOT_OBSERVED_DESIGN_FACTORS_AND_RC_2026_12_26.md): 2400개 nominal 제공 합성 관측에 사전 고정 global·partial·strata·2×2·noisy CP 기생분해. broad Vth0가 누설/구동/문턱, W가 Cgg dominant; 공식 7 knob Vth0 보상 제외/W 포함. 지원된 상대 reference 16/16 top3, 너무 좁은 그룹 abstain. 저게이트 Lg 영향 고Vth0 조건 2.28–2.49배, 조건별 robust top 역전 없음. 40개 interaction 중 양극성 Lg×Vth0 및 Tsh×Vth0 저게이트 4개만 가족보정·material 통과, 36미달. 기생 CP Tsp의 저항↑·용량↓, W 저항↓·용량↑ 관측 분해(38개 legal stable); noisy CP·관측 그룹 비인과 구분. 공식 지정 문제 p4–5의 단계별 동일 예측모델과 knob 기생 R/C 해석 요구 확인. **H4e: 설명 단계 지지, 회로 최적화/실제 독립 평가 gate 미통과.** 같은 proxy knob 재탐색 금지, 이미 동결 후보의 실제 독립 12 bias current / C_L / FO3와 기존 원본 우선. 동일 checkpoint downstream 실행은 향후 provenance 검증 대상; guard 유지. OOF raw 행별 보존 부재로 ranking model fidelity 분석 STOP. 선행연구 일반 변수 중요도/최적화 최초성 없음.
