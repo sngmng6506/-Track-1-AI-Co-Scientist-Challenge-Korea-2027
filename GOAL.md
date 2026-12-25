@@ -71,3 +71,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [누적 가설 지도](HYPOTHESIS_LEDGER.md): 가설 ID·사전 잠금·실험 수치/반례·원인·다음 검증을 연결하고 매 유의미한 연구 뒤 갱신한다. 다음 실질 가설 H4a는 안전 후보의 낮은 게이트 전압 구동력 부족과 관측된 누설/전류 trade-off. 제공 관측의 fixed input-only secant에서 먼저 새로운 방향을 확인하며 기존 proxy 탐색 반복은 중단한다.
+
+
+[H4a 저게이트 구동전류 개선과 관측 증거 한계](research/DOT_H4A_LOW_GATE_DRIVE_2026_12_26.md): 동일 관측 206방향 Pareto 1/206 공식방향, 0 reverse, bilateral0. 새로운 근사 등누설 504/512 input edges 중 7/7 matched, .01dec 각3; anchor 주변 모든 합법 방향 관측 비교0, Vth0 방향 n2/p3 지원 부족. 132 model iso-leak local stencils, 18 가상 방향 drive≥10% 및 CL 비증가0; speed guard0. CP 가상 분해 low-gate deficit electrostatics 85.5/91.1%, 단순 Vt0/SS·DIBL 복원시 누설도 증가. 가설 H4b: 같은 누설에서 낮은 n/SS를 실현하면서 K/Rs 손실이 충분히 작아야 함; 실제 matched I–V 필요. 다음 실험은 관측 SS 응답 확인/독립 paired evaluation 또는 동결 실용 검증 준비. 기존 후보/guard 유지.

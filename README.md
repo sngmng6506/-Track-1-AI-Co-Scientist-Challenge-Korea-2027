@@ -67,3 +67,5 @@
 - [Task3 제공 관측 산포의 재현성과 실제 개선 여력](research/DOT_TASK3_VARIANCE_DECISION_2026_12_26.md)
 
 - [Task2·Task4 관측 방향성 및 고정 후보 비선형 FO3 검증](research/DOT_TASK2_TASK4_OBSERVED_AND_NONLINEAR_2026_12_26.md)
+
+- [H4a 저게이트 구동전류 개선과 관측 증거 한계](research/DOT_H4A_LOW_GATE_DRIVE_2026_12_26.md)

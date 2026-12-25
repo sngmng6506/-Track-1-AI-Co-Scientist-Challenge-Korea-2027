@@ -1,0 +1,36 @@
+{
+  "scope": "observed synthetic device finite secants with input-only matching; no causal or actual iso-leak inference, no new model or MC",
+  "minimum_pairs_per_polarity": 10,
+  "input_lock": {
+    "n": {
+      "legal_nominal_inputs": 1184,
+      "all_legal_target_band_pairs": 185190,
+      "pairs_passing_nuisance_rules": 2,
+      "disjoint_selected_pairs": 2,
+      "qualified": false,
+      "pairing_sha256": "a6cb3a66a7db618e5b59ab8a3af3814bdb9cb337f4cf5fcb23c2db61747c39d0",
+      "Vth0_step_mV_rounded_median": 51.6,
+      "nuisance_L2_rounded_median": 0.17,
+      "nuisance_Linf_rounded_median": 0.11,
+      "nuisance_to_target_normalized_displacement_rounded_median": 0.85
+    },
+    "p": {
+      "legal_nominal_inputs": 1179,
+      "all_legal_target_band_pairs": 185792,
+      "pairs_passing_nuisance_rules": 3,
+      "disjoint_selected_pairs": 3,
+      "qualified": false,
+      "pairing_sha256": "11979d8237aa49f95e2d0f1bf8c9f4dde5c26649441ae96ed2bb9b6e143539d1",
+      "Vth0_step_mV_rounded_median": 54.6,
+      "nuisance_L2_rounded_median": 0.17,
+      "nuisance_Linf_rounded_median": 0.12,
+      "nuisance_to_target_normalized_displacement_rounded_median": 0.77
+    }
+  },
+  "qualified_polarities": [],
+  "comparative_portability_status": "STOP_SPARSE",
+  "outcomes": {},
+  "source_sha256": "4042411f02ec470fc471e6919677a1dec7de17d7dced3f7e13b4e3f29a0594ce",
+  "lock_sha256": "89160dd6704e0143397087ef751eebc306e2c800908d8723852164848a00f3a2",
+  "replay_identical_bytes": true
+}
