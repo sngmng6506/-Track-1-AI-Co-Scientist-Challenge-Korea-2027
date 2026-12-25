@@ -53,3 +53,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [지원 기반 위험 우선 INV 및 SRAM 기전 검증](research/DOT_RISK_FIRST_SRAM_MECHANISMS_2026_12_26.md): 새로운 입력 지원 256개 pool, 16/16 두 모델·시드 stress 통과, 속도 guard0. 동일 reference proxy 대비 최선6.32% 낮음(실제 score 아님); private 보수 후보 보존. SRAM Lg/Tsh 유효면적+Tsp 결합 균형 마진 평균 최대22mV·읽기전류+1.4µA, R19/geometry-residual strict1/18, naive kit 및 합성 adverse AVT 0; 독립 Task3 잔차 AVT SD MARE9.30 vs naive+geometry16.60%. 실제 회로 안전 미확정; guard 및 과거 후보 유지.
+
+
+[지원 기반 SRAM 및 고정 FD 후보 비선형 검증](research/DOT_SRAM_NONLINEAR_VALIDATION_2026_12_26.md): 신규 입력 지원도 64×3/총 282 합법 셀, 결합 기전 57/63·24/27 paired improvement 네 AVT 모두 재현, robust strict0. full residual FD 통과 고정5개를 3 AVT×4 seed×2000 제공 nonlinear helper model MC(120000 modeled draws) 후 strict0/20 each; raw 4-seed 통과0/5 each. WM6 선형 근사 대비 −13.62mV 중 −10.83mV가 추가 SD penalty, 원인 모델 수치 분석일 뿐 실제 SRAM safety 아님. 새로운 후속은 비선형 margin 안정성을 고려한 사전 고정 검증, 실제 oracle/원본 자료 우선. 기존 후보 미변경.

@@ -1,0 +1,1 @@
+Both private seed-cell and public aggregate byte-exact on fresh independent process.

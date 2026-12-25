@@ -1,0 +1,27 @@
+{
+  "scope": "input-only prior-locked pool; no label or circuit output read",
+  "pool_counts": {
+    "unique_input_geometries": 2400,
+    "legal": 2363,
+    "old_exact_overlap_excluded": 0,
+    "both_supported_for_all_area_widths": 1735,
+    "selected": 64
+  },
+  "q90": {
+    "n": 1.5730093322366787,
+    "p": 1.5938459194826236
+  },
+  "selected_max_nn_ratio_n_each_area_p": [
+    0.9697891626963696,
+    0.9551187217004129,
+    0.9896731159260894,
+    0.9974372557765872
+  ],
+  "selected_nearest_pairwise_distance_standardized": [
+    2.5250971068575403,
+    2.688770842541584,
+    3.1958136219417694
+  ],
+  "pool_sha256_numeric_bytes": "c4b6273e76419a18f71e2c15964aa9c014adb8c42fb98c06b7b2cbf52ce74320",
+  "lock_sha256": "a0f0a5a8c43a1070c4a1472cafc7b70a2d013bb6cd2ac32636b1d5b7e431cb85"
+}
