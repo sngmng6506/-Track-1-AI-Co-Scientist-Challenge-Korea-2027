@@ -1,0 +1,58 @@
+{
+  "scope": "Independent separately computed per-common-bank finite raw best envelope; not cross-bank experiment, actual score or physical proof",
+  "static_checks": 904,
+  "all_pass": true,
+  "banks": {
+    "logic_fixed_speed_first_mc": {
+      "library_rows": 5,
+      "common_tapes": 4,
+      "raw_covered_tapes": 4,
+      "raw_worst_best_gain_pct": 16.714197373892535,
+      "raw_mean_gain_pct": 16.787890419284736,
+      "same_winner_count_max": 3
+    },
+    "logic_fixed_shortlist_mc": {
+      "library_rows": 16,
+      "common_tapes": 4,
+      "raw_covered_tapes": 4,
+      "raw_worst_best_gain_pct": 4.065034685801527,
+      "raw_mean_gain_pct": 4.637888571600069,
+      "same_winner_count_max": 2
+    },
+    "logic_raw_portfolio_20261226": {
+      "library_rows": 5,
+      "common_tapes": 4,
+      "raw_covered_tapes": 4,
+      "raw_worst_best_gain_pct": 16.361195893707514,
+      "raw_mean_gain_pct": 16.857412782903317,
+      "same_winner_count_max": 3
+    },
+    "logic_p99_headroom_ladder_20261226": {
+      "library_rows": 12,
+      "common_tapes": 4,
+      "raw_covered_tapes": 4,
+      "raw_worst_best_gain_pct": 18.29381077264006,
+      "raw_mean_gain_pct": 18.716653339641816,
+      "same_winner_count_max": 4
+    },
+    "logic_implicit_boundary_20261226": {
+      "library_rows": 3,
+      "common_tapes": 4,
+      "raw_covered_tapes": 4,
+      "raw_worst_best_gain_pct": 16.283383169546497,
+      "raw_mean_gain_pct": 16.710498486382726,
+      "same_winner_count_max": 4
+    },
+    "logic_reviewer_mixed_portfolio_20261226": {
+      "library_rows": 5,
+      "common_tapes": 4,
+      "raw_covered_tapes": 4,
+      "raw_worst_best_gain_pct": 18.78040792469424,
+      "raw_mean_gain_pct": 19.047265168331602,
+      "same_winner_count_max": 4
+    }
+  },
+  "no_model_eval": true,
+  "no_private_values_emitted": true,
+  "adopted": false
+}

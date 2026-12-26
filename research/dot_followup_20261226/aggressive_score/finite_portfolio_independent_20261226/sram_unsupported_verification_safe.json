@@ -1,0 +1,22 @@
+{
+  "scope": "Independent static private receipt arithmetic/lineage/selection only, no new model calls. Speculative rows never qualified irrespective modeled raw passes.",
+  "checks": 540,
+  "all_pass": true,
+  "admissible_dev_sets": 21,
+  "dev_gate": true,
+  "fresh_gate": false,
+  "dev_worst_mean_improvement_pp": [
+    0.25,
+    0.25
+  ],
+  "fresh_worst_mean_improvement_pp": [
+    0.0,
+    0.1875
+  ],
+  "prior_tape_digests_checked_count": 26,
+  "total_new_helper_calls_in_worker": 80,
+  "no_new_auditor_model_calls": true,
+  "no_private_values_emitted": true,
+  "adopted": false,
+  "official_score_verified": false
+}

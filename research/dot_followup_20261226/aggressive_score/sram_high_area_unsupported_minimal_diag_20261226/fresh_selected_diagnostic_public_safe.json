@@ -1,0 +1,11 @@
+{
+  "direction": "Tsp_minus_0p75",
+  "fraction": 0.25,
+  "area_saving_pct": 2.25,
+  "nominal_support": false,
+  "fresh_worst_joint_margin_mV": -7.452364474459239,
+  "fresh_worst_read_slack_uA": 22.402184094645037,
+  "fresh_mean_modeled_box_exit_pct": 99.25,
+  "new_model_calls": 0,
+  "adopted": false
+}

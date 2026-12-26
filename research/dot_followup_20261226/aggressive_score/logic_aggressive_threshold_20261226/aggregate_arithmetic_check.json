@@ -1,0 +1,7 @@
+{
+  "scope": "Worker reported compact aggregate only; source parsed, arithmetic consistent; no private receipt or independent model execution",
+  "checks_passed": 11,
+  "new_helper_calls": 0,
+  "gate": "STOP_DEV_NO_MATERIAL",
+  "adopted": false
+}

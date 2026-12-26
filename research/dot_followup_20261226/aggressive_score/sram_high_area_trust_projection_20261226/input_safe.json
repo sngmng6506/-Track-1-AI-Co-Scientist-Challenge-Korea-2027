@@ -1,0 +1,124 @@
+{
+  "scope": "Input-only fixed fractional trust projections, largest supported per area/direction; no model outputs",
+  "input_checks": 16,
+  "nominal_legal": 10,
+  "legal_supported": 0,
+  "selected_count": 0,
+  "cells": [
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.25,
+      "saving": 0.025,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.5,
+      "saving": 0.025,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.75,
+      "saving": 0.025,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 1.0,
+      "saving": 0.025,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.25,
+      "saving": 0.025,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.5,
+      "saving": 0.025,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.75,
+      "saving": 0.025,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 1.0,
+      "saving": 0.025,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.25,
+      "saving": 0.0225,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.5,
+      "saving": 0.0225,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.75,
+      "saving": 0.0225,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 1.0,
+      "saving": 0.0225,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.25,
+      "saving": 0.0225,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.5,
+      "saving": 0.0225,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.75,
+      "saving": 0.0225,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 1.0,
+      "saving": 0.0225,
+      "nominal_legal": true,
+      "nominal_support": false
+    }
+  ],
+  "selected": [],
+  "new_model_calls": 0,
+  "adopted": false
+}

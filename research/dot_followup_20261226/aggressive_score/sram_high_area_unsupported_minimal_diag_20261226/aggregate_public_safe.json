@@ -1,0 +1,209 @@
+{
+  "scope": "Legal but support-failed model-only diagnostic; not eligible for final adoption",
+  "dev_calls": 32,
+  "modeled_development_draws": 64000,
+  "invalid_dev_calls": 0,
+  "speculative_rows": 4,
+  "support_fail_rows": 4,
+  "incumbent_rows": 5,
+  "adopted": false,
+  "official_score_verified": false,
+  "incumbent_dev": {
+    "area_histogram_pct": {
+      "1.25": 1,
+      "1.5": 2,
+      "1.75": 1,
+      "2.0": 1
+    },
+    "actual_rows": 5,
+    "geometry_groups": 4,
+    "unsupported_rows": 0,
+    "passing_counts": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "best_area_pct": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 2.0,
+    "mean_best_area_pct": 2.0,
+    "minimum_passing_slots": 5,
+    "total_passing_slots": 20,
+    "fixed_all8_primary_raw_rows": 5,
+    "primary_strict_circuit_all8_rows": 1,
+    "full_old_strict_admission": 0,
+    "modeled_any_input_box_exit_mean_pct": 99.07
+  },
+  "best_exploratory_dev": {
+    "area_histogram_pct": {
+      "1.25": 1,
+      "1.5": 2,
+      "2.0": 1,
+      "2.25": 1
+    },
+    "actual_rows": 5,
+    "geometry_groups": 4,
+    "unsupported_rows": 1,
+    "passing_counts": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "best_area_pct": [
+      2.25,
+      2.25,
+      2.25,
+      2.25
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 2.25,
+    "mean_best_area_pct": 2.25,
+    "minimum_passing_slots": 5,
+    "total_passing_slots": 20,
+    "fixed_all8_primary_raw_rows": 5,
+    "primary_strict_circuit_all8_rows": 1,
+    "full_old_strict_admission": 0,
+    "modeled_any_input_box_exit_mean_pct": 99.0775
+  },
+  "arms": [
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.25,
+      "saving_pct": 2.5,
+      "nominal_legal": true,
+      "nominal_support": false,
+      "primary_joint_raw_passing_tapes": 0,
+      "raw_by_mode_counts": {
+        "full_geometry_residual": 4,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "worst_joint_margin_mV": -2.657041068051508,
+      "worst_read_slack_uA": 22.240197122222575,
+      "mean_modeled_box_exit_pct": 99.2
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.25,
+      "saving_pct": 2.5,
+      "nominal_legal": true,
+      "nominal_support": false,
+      "primary_joint_raw_passing_tapes": 0,
+      "raw_by_mode_counts": {
+        "full_geometry_residual": 4,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "worst_joint_margin_mV": -2.34010907798457,
+      "worst_read_slack_uA": 21.262404298789562,
+      "mean_modeled_box_exit_pct": 99.2
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "fraction": 0.25,
+      "saving_pct": 2.25,
+      "nominal_legal": true,
+      "nominal_support": false,
+      "primary_joint_raw_passing_tapes": 4,
+      "raw_by_mode_counts": {
+        "full_geometry_residual": 4,
+        "upper_marginal_nested_bc_p95_scenario": 4
+      },
+      "worst_joint_margin_mV": 0.2267256052146116,
+      "worst_read_slack_uA": 22.43712369972161,
+      "mean_modeled_box_exit_pct": 99.2
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "fraction": 0.25,
+      "saving_pct": 2.25,
+      "nominal_legal": true,
+      "nominal_support": false,
+      "primary_joint_raw_passing_tapes": 4,
+      "raw_by_mode_counts": {
+        "full_geometry_residual": 4,
+        "upper_marginal_nested_bc_p95_scenario": 4
+      },
+      "worst_joint_margin_mV": 0.5385364507208834,
+      "worst_read_slack_uA": 21.451636074067913,
+      "mean_modeled_box_exit_pct": 99.2
+    }
+  ],
+  "admissible_portfolios": 21,
+  "material_dev_gate": true,
+  "fresh_calls": 48,
+  "fresh_modeled_draws": 96000,
+  "invalid_fresh_calls": 0,
+  "incumbent_fresh": {
+    "area_histogram_pct": {
+      "1.25": 1,
+      "1.5": 2,
+      "1.75": 1,
+      "2.0": 1
+    },
+    "actual_rows": 5,
+    "geometry_groups": 4,
+    "unsupported_rows": 0,
+    "passing_counts": [
+      1,
+      5,
+      5,
+      5
+    ],
+    "best_area_pct": [
+      1.25,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 1.25,
+    "mean_best_area_pct": 1.8125,
+    "minimum_passing_slots": 1,
+    "total_passing_slots": 16,
+    "fixed_all8_primary_raw_rows": 1,
+    "primary_strict_circuit_all8_rows": 0,
+    "full_old_strict_admission": 0,
+    "modeled_any_input_box_exit_mean_pct": 99.0275
+  },
+  "exploratory_fresh": {
+    "area_histogram_pct": {
+      "1.25": 1,
+      "1.5": 2,
+      "2.0": 1,
+      "2.25": 1
+    },
+    "actual_rows": 5,
+    "geometry_groups": 4,
+    "unsupported_rows": 1,
+    "passing_counts": [
+      1,
+      5,
+      5,
+      5
+    ],
+    "best_area_pct": [
+      1.25,
+      2.25,
+      2.25,
+      2.25
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 1.25,
+    "mean_best_area_pct": 2.0,
+    "minimum_passing_slots": 1,
+    "total_passing_slots": 16,
+    "fixed_all8_primary_raw_rows": 1,
+    "primary_strict_circuit_all8_rows": 0,
+    "full_old_strict_admission": 0,
+    "modeled_any_input_box_exit_mean_pct": 99.0625
+  },
+  "material_fresh_gate": false,
+  "decision": "HOLD_NO_FRESH_DISTINCTION_STOP",
+  "wall_s": 17.084582554999997
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Independent input-only legal geometry, exact arm/lineage and all-role nominal nearest support; training inputs only, no labels/evaluator calls",
+  "checks": 48,
+  "all_pass": true,
+  "fixed_arms": 4,
+  "nominal_legal": 2,
+  "legal_supported": 0,
+  "new_model_calls": 0,
+  "adopted": false,
+  "decision": "STOP_PREDECLARED_INPUT_GATE",
+  "no_private_values_emitted": true
+}
