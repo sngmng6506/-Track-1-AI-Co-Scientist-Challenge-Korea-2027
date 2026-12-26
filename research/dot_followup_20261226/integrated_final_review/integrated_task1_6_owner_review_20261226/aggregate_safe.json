@@ -1,0 +1,95 @@
+{
+  "scope": "Six existing owner-only review files statically integrated, not submission; no raw rows/digests or identities in this aggregate",
+  "archive_members": 9,
+  "task_csv_count": 6,
+  "task_rows": {
+    "task1_curves.csv": 600,
+    "task2_knob.csv": 7,
+    "task3_sigma.csv": 40,
+    "task4_stdcell.csv": 5,
+    "task5_sram.csv": 5,
+    "task6_wac.csv": 15
+  },
+  "static_checks": {
+    "task1_curves.csv": {
+      "rows": 600,
+      "columns": 70,
+      "exact_header": true,
+      "finite_numeric_values": 40800,
+      "nonblank_text_fields": 1200,
+      "type_counts": {
+        "n": 300,
+        "p": 300
+      },
+      "unique_design_type_pairs": 600
+    },
+    "task2_knob.csv": {
+      "rows": 7,
+      "columns": 7,
+      "exact_header": true,
+      "finite_numeric_values": 42,
+      "nonblank_text_fields": 7,
+      "unique_knobs": 7,
+      "rank_order_exact": true
+    },
+    "task3_sigma.csv": {
+      "rows": 40,
+      "columns": 4,
+      "exact_header": true,
+      "finite_numeric_values": 80,
+      "nonblank_text_fields": 80,
+      "type_counts": {
+        "n": 20,
+        "p": 20
+      },
+      "unique_design_type_pairs": 40
+    },
+    "task4_stdcell.csv": {
+      "rows": 5,
+      "columns": 12,
+      "exact_header": true,
+      "finite_numeric_values": 60,
+      "nonblank_text_fields": 0,
+      "rank_order_exact": true,
+      "unique_full_designs": 5,
+      "nominal_bounds_contact_pass": 5
+    },
+    "task5_sram.csv": {
+      "rows": 5,
+      "columns": 14,
+      "exact_header": true,
+      "finite_numeric_values": 70,
+      "nonblank_text_fields": 0,
+      "rank_order_exact": true,
+      "unique_full_designs": 5,
+      "nominal_bounds_contact_pass": 5
+    },
+    "task6_wac.csv": {
+      "rows": 15,
+      "columns": 4,
+      "exact_header": true,
+      "finite_numeric_values": 45,
+      "nonblank_text_fields": 15,
+      "official_context_order_exact": true,
+      "unique_case_width": 15,
+      "legal_grid_depths": 15
+    }
+  },
+  "task123_previous_zip_crc_manifest_and_exact_bytes": true,
+  "task4_static_receipt_byte_reconstruction": true,
+  "task5_task6_existing_binding_verified": true,
+  "all_six_exact_source_bytes": true,
+  "all_templates_exact": true,
+  "zip_crc_all_pass": true,
+  "private_manifest_verified": true,
+  "mode_0600": true,
+  "contains_HWPX_or_final_report": false,
+  "no_new_model_or_mc_calls": true,
+  "task2_hold": true,
+  "original_R11_R19_R4_reproduced": false,
+  "official_score_verified": false,
+  "submission_ready": false,
+  "adopted": false,
+  "submitted": false,
+  "final_format_pending": true
+}

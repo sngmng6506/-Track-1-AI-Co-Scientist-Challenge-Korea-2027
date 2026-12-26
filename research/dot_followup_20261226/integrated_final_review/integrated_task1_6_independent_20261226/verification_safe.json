@@ -1,0 +1,84 @@
+{
+  "1": {
+    "shape": [
+      600,
+      70
+    ],
+    "exact_source_bytes": true,
+    "template_compatible": true
+  },
+  "2": {
+    "shape": [
+      7,
+      7
+    ],
+    "exact_source_bytes": true,
+    "template_compatible": true
+  },
+  "3": {
+    "shape": [
+      40,
+      4
+    ],
+    "exact_source_bytes": true,
+    "template_compatible": true
+  },
+  "4": {
+    "shape": [
+      5,
+      12
+    ],
+    "exact_source_bytes": true,
+    "template_compatible": true
+  },
+  "5": {
+    "shape": [
+      5,
+      14
+    ],
+    "exact_source_bytes": true,
+    "template_compatible": true
+  },
+  "6": {
+    "shape": [
+      15,
+      4
+    ],
+    "exact_source_bytes": true,
+    "template_compatible": true
+  },
+  "readme_scan": {
+    "has_HOLD": true,
+    "has_Tsh": true,
+    "has_R4": true,
+    "has_official_caveat": true,
+    "has_no_submission_caveat": true,
+    "has_original_missing_caveat": true,
+    "has_final_format_pending_caveat": true,
+    "has_no_actual_safety_caveat": true,
+    "has_no_preliminary_handoff_claim": true,
+    "has_task2_internal_not_official_disqualification": true,
+    "has_correct_private_manifest_reference": true
+  },
+  "archive_member_count": 9,
+  "scope": "Static private archive identity/schema/nominal legality only; not scoring or actual safety.",
+  "passed": true,
+  "checks_by_area": {
+    "prior_task123_manifest": 123,
+    "zip": 74,
+    "task1": 46814,
+    "device_test": 601,
+    "task2": 95,
+    "task3": 253,
+    "mc_test": 41,
+    "task4": 140,
+    "task5": 179,
+    "task6": 123
+  },
+  "checks_total": 48443,
+  "official_score_verified": false,
+  "submission_ready": false,
+  "adopted": false,
+  "no_model_simulator_calls": true,
+  "no_rows_coordinates_depth_choices_or_private_digests_emitted": true
+}

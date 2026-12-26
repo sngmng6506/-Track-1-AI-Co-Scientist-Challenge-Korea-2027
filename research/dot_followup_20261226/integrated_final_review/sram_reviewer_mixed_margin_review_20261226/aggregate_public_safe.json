@@ -1,0 +1,2649 @@
+{
+  "scope": "Read-only hypothetical simultaneous absolute margin/current loss sensitivity; existing model helper outputs, not actual scorer/confidence. No new calls.",
+  "margin_loss_mV": [
+    0.0,
+    1.0,
+    2.0,
+    4.0,
+    6.0
+  ],
+  "read_loss_uA": [
+    0.0,
+    1.0,
+    2.0
+  ],
+  "fixed_schemes": 2,
+  "fresh_records": 48,
+  "archived_records": 84,
+  "receipt_rows_verified": 5,
+  "receipt_primary_records_verified": 40,
+  "new_simulation_calls": 0,
+  "old_full_strict_guard_unchanged": true,
+  "naive_fresh_evaluated": false,
+  "fresh": {
+    "grids": {
+      "reserve": {
+        "0mV_0uA": {
+          "passing_counts": [
+            4,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.7500000000000002,
+          "worst_best_area_pct": 1.7500000000000002,
+          "fixed_rows_all4": 4,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "0mV_1uA": {
+          "passing_counts": [
+            4,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.7500000000000002,
+          "worst_best_area_pct": 1.7500000000000002,
+          "fixed_rows_all4": 4,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "0mV_2uA": {
+          "passing_counts": [
+            4,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.7500000000000002,
+          "worst_best_area_pct": 1.7500000000000002,
+          "fixed_rows_all4": 4,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "1mV_0uA": {
+          "passing_counts": [
+            3,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 3,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "1mV_1uA": {
+          "passing_counts": [
+            3,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 3,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "1mV_2uA": {
+          "passing_counts": [
+            3,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 3,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "2mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            4,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.5,
+              1.7500000000000002
+            ]
+          }
+        },
+        "2mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            4,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.5,
+              1.7500000000000002
+            ]
+          }
+        },
+        "2mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            4,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.5,
+              1.7500000000000002
+            ]
+          }
+        },
+        "4mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.5,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "4mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.5,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "4mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.5,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "6mV_0uA": {
+          "passing_counts": [
+            1,
+            5,
+            2,
+            4
+          ],
+          "best_area_pct": [
+            1.25,
+            1.7500000000000002,
+            1.5,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.25,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              1.25,
+              1.5
+            ]
+          }
+        },
+        "6mV_1uA": {
+          "passing_counts": [
+            1,
+            5,
+            2,
+            4
+          ],
+          "best_area_pct": [
+            1.25,
+            1.7500000000000002,
+            1.5,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.25,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              1.25,
+              1.5
+            ]
+          }
+        },
+        "6mV_2uA": {
+          "passing_counts": [
+            1,
+            5,
+            2,
+            4
+          ],
+          "best_area_pct": [
+            1.25,
+            1.7500000000000002,
+            1.5,
+            1.7500000000000002
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.25,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              1.25,
+              1.5
+            ]
+          }
+        }
+      },
+      "mixed": {
+        "0mV_0uA": {
+          "passing_counts": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 2.0,
+          "worst_best_area_pct": 2.0,
+          "fixed_rows_all4": 5,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.7500000000000002,
+            "worst_worst_best_area_pct_over_removals": 1.7500000000000002,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "0mV_1uA": {
+          "passing_counts": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 2.0,
+          "worst_best_area_pct": 2.0,
+          "fixed_rows_all4": 5,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.7500000000000002,
+            "worst_worst_best_area_pct_over_removals": 1.7500000000000002,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "0mV_2uA": {
+          "passing_counts": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 2.0,
+          "worst_best_area_pct": 2.0,
+          "fixed_rows_all4": 5,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.7500000000000002,
+            "worst_worst_best_area_pct_over_removals": 1.7500000000000002,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "1mV_0uA": {
+          "passing_counts": [
+            3,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 3,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "1mV_1uA": {
+          "passing_counts": [
+            3,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 3,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "1mV_2uA": {
+          "passing_counts": [
+            3,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 3,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.5,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "2mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "2mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "2mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            5,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.875,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.6875,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ]
+          }
+        },
+        "4mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.75,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "4mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.75,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "4mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.75,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "6mV_0uA": {
+          "passing_counts": [
+            1,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.25,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.25,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "6mV_1uA": {
+          "passing_counts": [
+            1,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.25,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.25,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        },
+        "6mV_2uA": {
+          "passing_counts": [
+            1,
+            5,
+            2,
+            5
+          ],
+          "best_area_pct": [
+            1.25,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.6875,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.25,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              1.25,
+              1.7500000000000002
+            ]
+          }
+        }
+      }
+    },
+    "paired": {
+      "0mV_0uA": {
+        "mean_difference_pct": 0.24999999999999978,
+        "worst_difference_pct": 0.24999999999999978,
+        "mixed_wins_tapes": 4,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "0mV_1uA": {
+        "mean_difference_pct": 0.24999999999999978,
+        "worst_difference_pct": 0.24999999999999978,
+        "mixed_wins_tapes": 4,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "0mV_2uA": {
+        "mean_difference_pct": 0.24999999999999978,
+        "worst_difference_pct": 0.24999999999999978,
+        "mixed_wins_tapes": 4,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "1mV_0uA": {
+        "mean_difference_pct": 0.18749999999999983,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 3,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "1mV_1uA": {
+        "mean_difference_pct": 0.18749999999999983,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 3,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "1mV_2uA": {
+        "mean_difference_pct": 0.18749999999999983,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 3,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "2mV_0uA": {
+        "mean_difference_pct": 0.18749999999999983,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 3,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "2mV_1uA": {
+        "mean_difference_pct": 0.18749999999999983,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 3,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "2mV_2uA": {
+        "mean_difference_pct": 0.18749999999999983,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 3,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "4mV_0uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "4mV_1uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "4mV_2uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "6mV_0uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "6mV_1uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "6mV_2uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      }
+    },
+    "joint_min_slack": {
+      "reserve": {
+        "geometry_groups": 5,
+        "joint_min_margin_mV_all_candidate_tapes": {
+          "min": -1.7591216045066416,
+          "median": 7.005640824851583,
+          "mean": 7.048587640686537,
+          "max": 17.218610248166705
+        },
+        "joint_min_read_slack_uA_all_candidate_tapes": {
+          "min": 9.266766683680999,
+          "median": 13.159910884725264,
+          "mean": 14.432026911410077,
+          "max": 23.089888724649434
+        },
+        "worst_all4_margin_mV_by_fixed_row_summary": {
+          "min": -1.7591216045066416,
+          "median": 1.209897724661374,
+          "mean": 2.5454598599984997,
+          "max": 8.828035528539225
+        },
+        "worst_all4_read_slack_uA_by_fixed_row_summary": {
+          "min": 9.266766683680999,
+          "median": 12.981788379484279,
+          "mean": 14.320969675705754,
+          "max": 22.789991129901175
+        },
+        "area_levels": {
+          "1.25": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 8.828035528539225,
+              "median": 8.828035528539225,
+              "mean": 8.828035528539225,
+              "max": 8.828035528539225
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 22.789991129901175,
+              "median": 22.789991129901175,
+              "mean": 22.789991129901175,
+              "max": 22.789991129901175
+            }
+          },
+          "1.5": {
+            "slots": 2,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 1.209897724661374,
+              "median": 2.6333348056578054,
+              "mean": 2.6333348056578054,
+              "max": 4.056771886654237
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 9.266766683680999,
+              "median": 11.45519216174425,
+              "mean": 11.45519216174425,
+              "max": 13.643617639807502
+            }
+          },
+          "1.75": {
+            "slots": 2,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": -1.7591216045066416,
+              "median": -0.6837029199311673,
+              "mean": -0.6837029199311673,
+              "max": 0.391715764644307
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 12.922684545654818,
+              "median": 12.952236462569548,
+              "mean": 12.952236462569548,
+              "max": 12.981788379484279
+            }
+          }
+        },
+        "margin_capacity_at_read_loss_uA": {
+          "0.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              8.828035528539225,
+              17.218610248166705,
+              11.900945214843277,
+              15.081449992220108
+            ],
+            "worst_tape_capacity_mV": 8.828035528539225
+          },
+          "1.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              8.828035528539225,
+              17.218610248166705,
+              11.900945214843277,
+              15.081449992220108
+            ],
+            "worst_tape_capacity_mV": 8.828035528539225
+          },
+          "2.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              8.828035528539225,
+              17.218610248166705,
+              11.900945214843277,
+              15.081449992220108
+            ],
+            "worst_tape_capacity_mV": 8.828035528539225
+          }
+        }
+      },
+      "mixed": {
+        "geometry_groups": 4,
+        "joint_min_margin_mV_all_candidate_tapes": {
+          "min": 0.391715764644307,
+          "median": 7.443009174505063,
+          "mean": 7.54490003023046,
+          "max": 17.218610248166705
+        },
+        "joint_min_read_slack_uA_all_candidate_tapes": {
+          "min": 9.266766683680999,
+          "median": 13.715252031632392,
+          "mean": 16.275050143308313,
+          "max": 23.089888724649434
+        },
+        "worst_all4_margin_mV_by_fixed_row_summary": {
+          "min": 0.391715764644307,
+          "median": 1.209897724661374,
+          "mean": 3.049904097481043,
+          "max": 8.828035528539225
+        },
+        "worst_all4_read_slack_uA_by_fixed_row_summary": {
+          "min": 9.266766683680999,
+          "median": 13.643617639807502,
+          "mean": 16.17220208162926,
+          "max": 22.789991129901175
+        },
+        "area_levels": {
+          "1.25": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 8.828035528539225,
+              "median": 8.828035528539225,
+              "mean": 8.828035528539225,
+              "max": 8.828035528539225
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 22.789991129901175,
+              "median": 22.789991129901175,
+              "mean": 22.789991129901175,
+              "max": 22.789991129901175
+            }
+          },
+          "1.5": {
+            "slots": 2,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 1.209897724661374,
+              "median": 2.6333348056578054,
+              "mean": 2.6333348056578054,
+              "max": 4.056771886654237
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 9.266766683680999,
+              "median": 11.45519216174425,
+              "mean": 11.45519216174425,
+              "max": 13.643617639807502
+            }
+          },
+          "1.75": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 0.391715764644307,
+              "median": 0.391715764644307,
+              "mean": 0.391715764644307,
+              "max": 0.391715764644307
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 12.922684545654818,
+              "median": 12.922684545654818,
+              "mean": 12.922684545654818,
+              "max": 12.922684545654818
+            }
+          },
+          "2.0": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 0.7630995829060738,
+              "median": 0.7630995829060738,
+              "mean": 0.7630995829060738,
+              "max": 0.7630995829060738
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 22.237950409101785,
+              "median": 22.237950409101785,
+              "mean": 22.237950409101785,
+              "max": 22.237950409101785
+            }
+          }
+        },
+        "margin_capacity_at_read_loss_uA": {
+          "0.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              8.828035528539225,
+              17.218610248166705,
+              11.900945214843277,
+              15.081449992220108
+            ],
+            "worst_tape_capacity_mV": 8.828035528539225
+          },
+          "1.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              8.828035528539225,
+              17.218610248166705,
+              11.900945214843277,
+              15.081449992220108
+            ],
+            "worst_tape_capacity_mV": 8.828035528539225
+          },
+          "2.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              8.828035528539225,
+              17.218610248166705,
+              11.900945214843277,
+              15.081449992220108
+            ],
+            "worst_tape_capacity_mV": 8.828035528539225
+          }
+        }
+      }
+    },
+    "unperturbed_old_strict_circuit_diagnostic": {
+      "reserve": {
+        "passing_counts": [
+          1,
+          4,
+          1,
+          2
+        ],
+        "best_area_pct": [
+          1.25,
+          1.7500000000000002,
+          1.25,
+          1.5
+        ],
+        "any_feasible_tapes": 4,
+        "mean_best_area_pct": 1.4375,
+        "worst_best_area_pct": 1.25,
+        "fixed_rows_all4": 1
+      },
+      "mixed": {
+        "passing_counts": [
+          1,
+          5,
+          1,
+          2
+        ],
+        "best_area_pct": [
+          1.25,
+          2.0,
+          1.25,
+          1.5
+        ],
+        "any_feasible_tapes": 4,
+        "mean_best_area_pct": 1.5,
+        "worst_best_area_pct": 1.25,
+        "fixed_rows_all4": 1
+      }
+    },
+    "archived_naive_mode_raw": {},
+    "old_full_strict_guard_pass_count": 0
+  },
+  "archive": {
+    "grids": {
+      "reserve": {
+        "0mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            4,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.5,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.5,
+              1.25
+            ]
+          }
+        },
+        "0mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            4,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.5,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.5,
+              1.25
+            ]
+          }
+        },
+        "0mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            4,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.7500000000000002,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.5,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.5,
+              1.25
+            ]
+          }
+        },
+        "1mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.375,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "1mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.375,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "1mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.375,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "2mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            1
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.1875,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              0.0
+            ]
+          }
+        },
+        "2mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            1
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.1875,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              0.0
+            ]
+          }
+        },
+        "2mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            1
+          ],
+          "best_area_pct": [
+            1.5,
+            1.7500000000000002,
+            1.5,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.1875,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              0.0
+            ]
+          }
+        },
+        "4mV_0uA": {
+          "passing_counts": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.7500000000000002,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.375,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.43750000000000006,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.5,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "4mV_1uA": {
+          "passing_counts": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.7500000000000002,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.375,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.43750000000000006,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.5,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "4mV_2uA": {
+          "passing_counts": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.7500000000000002,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.375,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.43750000000000006,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.5,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "6mV_0uA": {
+          "passing_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.5,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.3125,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.375,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "6mV_1uA": {
+          "passing_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.5,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.3125,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.375,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "6mV_2uA": {
+          "passing_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.5,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.3125,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 5,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.375,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.25,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "mixed": {
+        "0mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            5,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.75,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.25
+            ]
+          }
+        },
+        "0mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            5,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.75,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.25
+            ]
+          }
+        },
+        "0mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            5,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            2.0,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.75,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.625,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.25
+            ]
+          }
+        },
+        "1mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.4375,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "1mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.4375,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "1mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            2
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            1.5
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.625,
+          "worst_best_area_pct": 1.5,
+          "fixed_rows_all4": 2,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 4,
+            "worst_mean_best_area_pct_over_removals": 1.4375,
+            "worst_worst_best_area_pct_over_removals": 1.25,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          }
+        },
+        "2mV_0uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            1
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.1875,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              0.0
+            ]
+          }
+        },
+        "2mV_1uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            1
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.1875,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              0.0
+            ]
+          }
+        },
+        "2mV_2uA": {
+          "passing_counts": [
+            2,
+            5,
+            2,
+            1
+          ],
+          "best_area_pct": [
+            1.5,
+            2.0,
+            1.5,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.5625,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 3,
+            "worst_mean_best_area_pct_over_removals": 1.1875,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              0.0
+            ]
+          }
+        },
+        "4mV_0uA": {
+          "passing_counts": [
+            1,
+            5,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            2.0,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.4375,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.43750000000000006,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "4mV_1uA": {
+          "passing_counts": [
+            1,
+            5,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            2.0,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.4375,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.43750000000000006,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "4mV_2uA": {
+          "passing_counts": [
+            1,
+            5,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            2.0,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.4375,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.43750000000000006,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.7500000000000002,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "6mV_0uA": {
+          "passing_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.5,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.3125,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.375,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "6mV_1uA": {
+          "passing_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.5,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.3125,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.375,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "6mV_2uA": {
+          "passing_counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "best_area_pct": [
+            1.25,
+            1.5,
+            1.25,
+            1.25
+          ],
+          "any_feasible_tapes": 4,
+          "mean_best_area_pct": 1.3125,
+          "worst_best_area_pct": 1.25,
+          "fixed_rows_all4": 1,
+          "leave_one_geometry_out": {
+            "removals": 4,
+            "worst_any_feasible_tapes_over_removals": 1,
+            "worst_mean_best_area_pct_over_removals": 0.375,
+            "worst_worst_best_area_pct_over_removals": 0.0,
+            "per_tape_worst_best_area_pct_over_removals": [
+              0.0,
+              1.25,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "paired": {
+      "0mV_0uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "0mV_1uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "0mV_2uA": {
+        "mean_difference_pct": 0.12499999999999989,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 2,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "1mV_0uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "1mV_1uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "1mV_2uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "2mV_0uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "2mV_1uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "2mV_2uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "4mV_0uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "4mV_1uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "4mV_2uA": {
+        "mean_difference_pct": 0.062499999999999944,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 1,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "6mV_0uA": {
+        "mean_difference_pct": 0.0,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 0,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "6mV_1uA": {
+        "mean_difference_pct": 0.0,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 0,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      },
+      "6mV_2uA": {
+        "mean_difference_pct": 0.0,
+        "worst_difference_pct": 0.0,
+        "mixed_wins_tapes": 0,
+        "mixed_loses_tapes": 0,
+        "reserve_positive_mixed_zero": 0,
+        "reserve_zero_mixed_positive": 0
+      }
+    },
+    "joint_min_slack": {
+      "reserve": {
+        "geometry_groups": 5,
+        "joint_min_margin_mV_all_candidate_tapes": {
+          "min": -3.711261431413926,
+          "median": 2.2722669127667876,
+          "mean": 2.7114887860541392,
+          "max": 12.672590009318474
+        },
+        "joint_min_read_slack_uA_all_candidate_tapes": {
+          "min": 9.225794000600203,
+          "median": 13.122883550293999,
+          "mean": 14.413561182284733,
+          "max": 23.08596939719262
+        },
+        "worst_all4_margin_mV_by_fixed_row_summary": {
+          "min": -3.711261431413926,
+          "median": -1.3957784230219927,
+          "mean": 0.40552616918466117,
+          "max": 7.005813001815603
+        },
+        "worst_all4_read_slack_uA_by_fixed_row_summary": {
+          "min": 9.225794000600203,
+          "median": 12.882368651769752,
+          "mean": 14.2371289485523,
+          "max": 22.686137811373058
+        },
+        "area_levels": {
+          "1.25": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 7.005813001815603,
+              "median": 7.005813001815603,
+              "mean": 7.005813001815603,
+              "max": 7.005813001815603
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 22.686137811373058,
+              "median": 22.686137811373058,
+              "mean": 22.686137811373058,
+              "max": 22.686137811373058
+            }
+          },
+          "1.5": {
+            "slots": 2,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": -1.706887057995099,
+              "median": 0.06442884927181092,
+              "mean": 0.06442884927181092,
+              "max": 1.8357447565387208
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 9.225794000600203,
+              "median": 11.385653443144925,
+              "mean": 11.385653443144925,
+              "max": 13.545512885689647
+            }
+          },
+          "1.75": {
+            "slots": 2,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": -3.711261431413926,
+              "median": -2.5535199272179594,
+              "mean": -2.5535199272179594,
+              "max": -1.3957784230219927
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 12.84583139332883,
+              "median": 12.864100022549291,
+              "mean": 12.864100022549291,
+              "max": 12.882368651769752
+            }
+          }
+        },
+        "margin_capacity_at_read_loss_uA": {
+          "0.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              7.782517029926189,
+              12.672590009318474,
+              8.389374211692669,
+              7.005813001815603
+            ],
+            "worst_tape_capacity_mV": 7.005813001815603
+          },
+          "1.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              7.782517029926189,
+              12.672590009318474,
+              8.389374211692669,
+              7.005813001815603
+            ],
+            "worst_tape_capacity_mV": 7.005813001815603
+          },
+          "2.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              7.782517029926189,
+              12.672590009318474,
+              8.389374211692669,
+              7.005813001815603
+            ],
+            "worst_tape_capacity_mV": 7.005813001815603
+          }
+        }
+      },
+      "mixed": {
+        "geometry_groups": 4,
+        "joint_min_margin_mV_all_candidate_tapes": {
+          "min": -1.706887057995099,
+          "median": 2.403993011497435,
+          "mean": 3.2087218904388513,
+          "max": 12.672590009318474
+        },
+        "joint_min_read_slack_uA_all_candidate_tapes": {
+          "min": 9.225794000600203,
+          "median": 13.735298671869657,
+          "mean": 16.260084819682,
+          "max": 23.08596939719262
+        },
+        "worst_all4_margin_mV_by_fixed_row_summary": {
+          "min": -1.706887057995099,
+          "median": -0.9540792886099936,
+          "mean": 0.9569625977454477,
+          "max": 7.005813001815603
+        },
+        "worst_all4_read_slack_uA_by_fixed_row_summary": {
+          "min": 9.225794000600203,
+          "median": 13.545512885689647,
+          "mean": 16.08432889263812,
+          "max": 22.686137811373058
+        },
+        "area_levels": {
+          "1.25": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": 7.005813001815603,
+              "median": 7.005813001815603,
+              "mean": 7.005813001815603,
+              "max": 7.005813001815603
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 22.686137811373058,
+              "median": 22.686137811373058,
+              "mean": 22.686137811373058,
+              "max": 22.686137811373058
+            }
+          },
+          "1.5": {
+            "slots": 2,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": -1.706887057995099,
+              "median": 0.06442884927181092,
+              "mean": 0.06442884927181092,
+              "max": 1.8357447565387208
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 9.225794000600203,
+              "median": 11.385653443144925,
+              "mean": 11.385653443144925,
+              "max": 13.545512885689647
+            }
+          },
+          "1.75": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": -1.3957784230219927,
+              "median": -1.3957784230219927,
+              "mean": -1.3957784230219927,
+              "max": -1.3957784230219927
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 12.84583139332883,
+              "median": 12.84583139332883,
+              "mean": 12.84583139332883,
+              "max": 12.84583139332883
+            }
+          },
+          "2.0": {
+            "slots": 1,
+            "worst_across_modes_tapes_margin_mV": {
+              "min": -0.9540792886099936,
+              "median": -0.9540792886099936,
+              "mean": -0.9540792886099936,
+              "max": -0.9540792886099936
+            },
+            "worst_across_modes_tapes_read_slack_uA": {
+              "min": 22.11836837219885,
+              "median": 22.11836837219885,
+              "mean": 22.11836837219885,
+              "max": 22.11836837219885
+            }
+          }
+        },
+        "margin_capacity_at_read_loss_uA": {
+          "0.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              7.782517029926189,
+              12.672590009318474,
+              8.389374211692669,
+              7.005813001815603
+            ],
+            "worst_tape_capacity_mV": 7.005813001815603
+          },
+          "1.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              7.782517029926189,
+              12.672590009318474,
+              8.389374211692669,
+              7.005813001815603
+            ],
+            "worst_tape_capacity_mV": 7.005813001815603
+          },
+          "2.0": {
+            "per_tape_max_joint_margin_mV_among_read_eligible_rows": [
+              7.782517029926189,
+              12.672590009318474,
+              8.389374211692669,
+              7.005813001815603
+            ],
+            "worst_tape_capacity_mV": 7.005813001815603
+          }
+        }
+      }
+    },
+    "unperturbed_old_strict_circuit_diagnostic": {
+      "reserve": {
+        "passing_counts": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          1.5,
+          1.25,
+          0.0
+        ],
+        "any_feasible_tapes": 2,
+        "mean_best_area_pct": 0.6875,
+        "worst_best_area_pct": 0.0,
+        "fixed_rows_all4": 0
+      },
+      "mixed": {
+        "passing_counts": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          1.5,
+          1.25,
+          0.0
+        ],
+        "any_feasible_tapes": 2,
+        "mean_best_area_pct": 0.6875,
+        "worst_best_area_pct": 0.0,
+        "fixed_rows_all4": 0
+      }
+    },
+    "archived_naive_mode_raw": {
+      "reserve": {
+        "passing_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_feasible_tapes": 0,
+        "mean_best_area_pct": 0.0,
+        "worst_best_area_pct": 0.0,
+        "fixed_rows_all4": 0
+      },
+      "mixed": {
+        "passing_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_feasible_tapes": 0,
+        "mean_best_area_pct": 0.0,
+        "worst_best_area_pct": 0.0,
+        "fixed_rows_all4": 0
+      }
+    },
+    "old_full_strict_guard_pass_count": 0
+  },
+  "adopted": false,
+  "submission_ready": false,
+  "official_score_verified": false
+}

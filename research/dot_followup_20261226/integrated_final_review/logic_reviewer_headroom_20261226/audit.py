@@ -1,0 +1,33 @@
+import json,hashlib,time
+from pathlib import Path
+import numpy as np
+P=Path('track1_private/logic_reviewer_mixed_portfolio_20261226/receipt');R=P/'PRIVATE_RECEIPTS.json';S=P/'public_summary.json';LABEL=['priority_2.55','priority_2.3','priority_anchor','conservative_2.2','H4k_fast_24_all'];MUL={'raw':1.,'8pct_plus':1.08,'13pct_plus':1.13,'20pct_plus':1.20,'F1':1.13*1.08,'F2':1/(.87*.92),'1.25':1.25,'1.30':1.30,'1.35_amplitude_only':1.35};D_RATIO=(1.,1.05,1.10)
+def read(x):return json.loads(x.read_text())
+def sha(x):return hashlib.sha256(x.read_bytes()).hexdigest()
+def stats(ceil,g,ids,m):
+ ii=np.asarray(ids,int);ok=ceil[:,ii]>=m;hit=ok.any(1);fixed=ok.all(0);vals=np.where(ok,g[:,ii],-np.inf);arg=np.argmax(vals,axis=1);best=vals[np.arange(4),arg];worst=float(best.min()) if hit.all() else None;winners=[LABEL[ii[k]] if hit[j] else None for j,k in enumerate(arg)];aok=(ceil[:,2]>=m) if 2 in ids else np.zeros(4,bool);shared=hit&aok
+ return dict(coverage=int(hit.sum()),fixed_members_all4=int(fixed.sum()),per_tape_eligible_counts=ok.sum(1).tolist(),best_gain_by_tape=[float(v) if np.isfinite(v) else None for v in best],worst_best_gain_pct=worst,mean_gain_covered_pct=float(best[hit].mean()) if hit.any() else None,worst_gain_covered_pct=float(best[hit].min()) if hit.any() else None,winners=winners,anchor_coverage=int(aok.sum()),coverage_rescues_vs_anchor=int((hit&~aok).sum()),min_paired_gain_vs_anchor_pp=float((best[shared]-g[:,2][shared]).min()) if shared.any() else None,corrected_worst_gain_pct={str(q):None if worst is None else float(100*(1-q*(1-worst/100))) for q in D_RATIO},break_even_delay_ratio=None if worst is None else float(1/(1-worst/100)))
+def thresholds(ceil,ids):
+ z=ceil[:,ids];mx=z.max(1);fixed=z.min(0);return dict(per_tape_max_uniform_factor=mx.tolist(),all_tapes_max_factor=float(mx.min()),single_fixed_member_all_tapes_max_factor=float(fixed.max()),max_factor_covered_by_member=[float(v) for v in fixed])
+def main():
+ t=time.monotonic();d=read(R);s=read(S);orig=[sha(R),sha(S)];assert s['labels']==LABEL and s['helper_calls']==48 and s['model_draw_memberships']==96000 and s['seed_tapes']==4 and s['draws_per_panel']==2000;assert all(sha(Path(p))==v for p,v in zip(d['source_paths'],d['source_sha256']))
+ X=np.array(d['x']);V=np.array(d['Vth0']);assert X.shape==(5,8) and V.shape==(5,) and len(np.unique(np.c_[X,V],axis=0))==5;assert len(np.unique(X,axis=0))==3 and np.array_equal(X[0],X[1]) and np.array_equal(X[0],X[2]);assert not np.array_equal(X[0],X[3]) and not np.array_equal(X[0],X[4]) and not np.array_equal(X[3],X[4]);rec=d['records'];refs=d['reference_records'];assert len(rec)==5 and all(len(r)==2 for r in rec) and len(refs)==2 and all(len(r)==4 for r in refs) and all(len(p)==4 for r in rec for p in r)
+ tape=[q['tape']for q in refs[0]];assert len(set(tape))==4 and [q['tape']for q in refs[1]]==tape and all([q['tape']for q in p]==tape for r in rec for p in r)
+ L=np.array([[[q['leak']for q in p]for p in r]for r in rec]).transpose(1,2,0);D=np.array([[[q['delay']for q in p]for p in r]for r in rec]).transpose(1,2,0);RD=np.array([[q['delay']for q in p]for p in refs]);assert L.shape==D.shape==(2,4,5) and RD.shape==(2,4) and (L>0).all() and (D>0).all() and (RD>0).all() and np.isfinite([L,D]).all() and np.isfinite(RD).all();G=100*(1-D/RD[:,:,None]);J=3/L.max(axis=0);O=3/L[1];GG=G.min(0);GO=G[1];co={'offset_only':(O,GO),'joint_both_carriers':(J,GG)}
+ stress=np.array([[[q['counts']['stress']for q in p]for p in r]for r in rec]).transpose(1,2,0)/2000;assert stress.shape==(2,4,5) and np.all(stress>.001090908) and s['strict_old_archived_joint_pass_count']==0 and s['empirical_strict_diagnostic_all_members_count']==0 and s['old_strict_joint_fresh_unknown']
+ for k,k0 in [('raw','raw'),('F1','F1_hypothetical'),('F2','F2_hypothetical')]:
+  m=MUL[k];olds=s['portfolio'][k0];ok=L*m<=3;assert (ok.sum((0,1))==olds['per_candidate_raw_like_pass_memberships']).all()
+  for key,(ceil,g) in co.items():
+   v=stats(ceil,g,range(5),m);old=olds['offset_only_score_facing' if key=='offset_only' else 'joint_both_carrier'];assert v['coverage']==old['coverage'] and np.allclose(v['best_gain_by_tape'],old['best_gain_pct'],rtol=0,atol=1e-12) and v['anchor_coverage']==old['anchor_coverage']
+ out={'scope':'Static only: hypothetical uniform leakage and correlated base-family removal; no new MC, actual safety, score or redesign.','source_bindings_verified':len(d['source_paths']),'paired_tape_memberships_verified':48,'tapes':4,'full_designs':5,'base_families':3,'draws_per_saved_panel':2000,'labels':LABEL,'factor_scenarios':MUL,'delay_ratio_scenarios':D_RATIO,'old_raw_F1_F2_summary_verified':True,'empirical_old_stress_all_members_pass_count':0,'old_strict_archived_unchanged':0,'fresh_conditional_strict_unknown':True,'candidate_thresholds':{},'set_thresholds':{},'scenario_table':{},'family_removal':{},'new_helper_calls':0,'candidate_reselection':False,'adopted':False}
+ groups={'all':[0,1,2,3,4],'anchor_only':[2],'priority_family_only':[0,1,2],'drop_priority_family':[3,4],'drop_conservative_family':[0,1,2,4],'drop_fast_family':[0,1,2,3]}
+ for name,(C,g) in co.items():
+  out['candidate_thresholds'][name]=[dict(role=LABEL[i],per_tape_max_factor=C[:,i].tolist(),all4_max_factor=float(C[:,i].min()),uniform_headroom_pct=float(100*(C[:,i].min()-1)))for i in range(5)];out['set_thresholds'][name]={k:thresholds(C,ids) for k,ids in groups.items()};out['scenario_table'][name]={k:stats(C,g,groups['all'],m)for k,m in MUL.items()};out['family_removal'][name]={family:{k:stats(C,g,ids,m)for k,m in MUL.items()}for family,ids in groups.items() if family.startswith('drop_') or family=='priority_family_only'}
+  for k,m in MUL.items():
+   f=out['family_removal'][name]['drop_priority_family'][k];p=out['family_removal'][name]['priority_family_only'][k];a=out['scenario_table'][name][k];f['loss_vs_full_worst_best_gain_pp']=None if f['worst_best_gain_pct'] is None or a['worst_best_gain_pct'] is None else float(a['worst_best_gain_pct']-f['worst_best_gain_pct']);f['modeled_coverage_without_priority_vs_priority_only']=f['coverage']-p['coverage']
+ # Post hoc deterministic delay differential sensitivity, not measured error bound.
+ out['additional_winner_vs_anchor_break_even_delay_ratio']={}
+ for k,m in MUL.items():
+  v=(L*m<=3).all(0);assert v.any(1).all();i=np.argmax(np.where(v,G.min(0),-np.inf),axis=1);oi=np.argmax(np.where(L[1]*m<=3,G[1],-np.inf),axis=1);out['additional_winner_vs_anchor_break_even_delay_ratio'][k]={'joint':float((D[:,:,2]/D[:,np.arange(4),i]).min()),'offset_only':float((D[1,:,2]/D[1,np.arange(4),oi]).min())}
+ assert orig==[sha(R),sha(S)];out['wall_seconds']=time.monotonic()-t;print(json.dumps(out,allow_nan=False,indent=2))
+if __name__=='__main__':main()

@@ -1,0 +1,3506 @@
+{
+  "scope": "Static only: hypothetical uniform leakage and correlated base-family removal; no new MC, actual safety, score or redesign.",
+  "source_bindings_verified": 7,
+  "paired_tape_memberships_verified": 48,
+  "tapes": 4,
+  "full_designs": 5,
+  "base_families": 3,
+  "draws_per_saved_panel": 2000,
+  "labels": [
+    "priority_2.55",
+    "priority_2.3",
+    "priority_anchor",
+    "conservative_2.2",
+    "H4k_fast_24_all"
+  ],
+  "factor_scenarios": {
+    "raw": 1.0,
+    "8pct_plus": 1.08,
+    "13pct_plus": 1.13,
+    "20pct_plus": 1.2,
+    "F1": 1.2204,
+    "F2": 1.249375312343828,
+    "1.25": 1.25,
+    "1.30": 1.3,
+    "1.35_amplitude_only": 1.35
+  },
+  "delay_ratio_scenarios": [
+    1.0,
+    1.05,
+    1.1
+  ],
+  "old_raw_F1_F2_summary_verified": true,
+  "empirical_old_stress_all_members_pass_count": 0,
+  "old_strict_archived_unchanged": 0,
+  "fresh_conditional_strict_unknown": true,
+  "candidate_thresholds": {
+    "offset_only": [
+      {
+        "role": "priority_2.55",
+        "per_tape_max_factor": [
+          1.246542482136109,
+          1.159319265537294,
+          1.2088729574925896,
+          1.2848617192771812
+        ],
+        "all4_max_factor": 1.159319265537294,
+        "uniform_headroom_pct": 15.931926553729392
+      },
+      {
+        "role": "priority_2.3",
+        "per_tape_max_factor": [
+          1.384036261408088,
+          1.2861958222113679,
+          1.3405173365419774,
+          1.4236051200623325
+        ],
+        "all4_max_factor": 1.2861958222113679,
+        "uniform_headroom_pct": 28.619582221136785
+      },
+      {
+        "role": "priority_anchor",
+        "per_tape_max_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.5949476407720735
+        ],
+        "all4_max_factor": 1.443101319547659,
+        "uniform_headroom_pct": 44.31013195476589
+      },
+      {
+        "role": "conservative_2.2",
+        "per_tape_max_factor": [
+          1.4661088709303876,
+          1.35440731540272,
+          1.3947088157009069,
+          1.4918713243247175
+        ],
+        "all4_max_factor": 1.35440731540272,
+        "uniform_headroom_pct": 35.44073154027201
+      },
+      {
+        "role": "H4k_fast_24_all",
+        "per_tape_max_factor": [
+          1.4415214223058088,
+          1.275202800603914,
+          1.3316376598386699,
+          1.4843115299948924
+        ],
+        "all4_max_factor": 1.275202800603914,
+        "uniform_headroom_pct": 27.5202800603914
+      }
+    ],
+    "joint_both_carriers": [
+      {
+        "role": "priority_2.55",
+        "per_tape_max_factor": [
+          1.246542482136109,
+          1.159319265537294,
+          1.2088729574925896,
+          1.284162877186001
+        ],
+        "all4_max_factor": 1.159319265537294,
+        "uniform_headroom_pct": 15.931926553729392
+      },
+      {
+        "role": "priority_2.3",
+        "per_tape_max_factor": [
+          1.384036261408088,
+          1.2861958222113679,
+          1.3405173365419774,
+          1.4231995281748409
+        ],
+        "all4_max_factor": 1.2861958222113679,
+        "uniform_headroom_pct": 28.619582221136785
+      },
+      {
+        "role": "priority_anchor",
+        "per_tape_max_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.594934755106299
+        ],
+        "all4_max_factor": 1.443101319547659,
+        "uniform_headroom_pct": 44.31013195476589
+      },
+      {
+        "role": "conservative_2.2",
+        "per_tape_max_factor": [
+          1.4661088709303876,
+          1.35440731540272,
+          1.3947088157009069,
+          1.4918713243247175
+        ],
+        "all4_max_factor": 1.35440731540272,
+        "uniform_headroom_pct": 35.44073154027201
+      },
+      {
+        "role": "H4k_fast_24_all",
+        "per_tape_max_factor": [
+          1.4415214223058088,
+          1.2742033013738387,
+          1.3316376598386699,
+          1.4843115299948924
+        ],
+        "all4_max_factor": 1.2742033013738387,
+        "uniform_headroom_pct": 27.420330137383875
+      }
+    ]
+  },
+  "set_thresholds": {
+    "offset_only": {
+      "all": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.5949476407720735
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659,
+          1.35440731540272,
+          1.275202800603914
+        ]
+      },
+      "anchor_only": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.5949476407720735
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.443101319547659
+        ]
+      },
+      "priority_family_only": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.5949476407720735
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659
+        ]
+      },
+      "drop_priority_family": {
+        "per_tape_max_uniform_factor": [
+          1.4661088709303876,
+          1.35440731540272,
+          1.3947088157009069,
+          1.4918713243247175
+        ],
+        "all_tapes_max_factor": 1.35440731540272,
+        "single_fixed_member_all_tapes_max_factor": 1.35440731540272,
+        "max_factor_covered_by_member": [
+          1.35440731540272,
+          1.275202800603914
+        ]
+      },
+      "drop_conservative_family": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.5949476407720735
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659,
+          1.275202800603914
+        ]
+      },
+      "drop_fast_family": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.5949476407720735
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659,
+          1.35440731540272
+        ]
+      }
+    },
+    "joint_both_carriers": {
+      "all": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.594934755106299
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659,
+          1.35440731540272,
+          1.2742033013738387
+        ]
+      },
+      "anchor_only": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.594934755106299
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.443101319547659
+        ]
+      },
+      "priority_family_only": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.594934755106299
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659
+        ]
+      },
+      "drop_priority_family": {
+        "per_tape_max_uniform_factor": [
+          1.4661088709303876,
+          1.35440731540272,
+          1.3947088157009069,
+          1.4918713243247175
+        ],
+        "all_tapes_max_factor": 1.35440731540272,
+        "single_fixed_member_all_tapes_max_factor": 1.35440731540272,
+        "max_factor_covered_by_member": [
+          1.35440731540272,
+          1.2742033013738387
+        ]
+      },
+      "drop_conservative_family": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.594934755106299
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659,
+          1.2742033013738387
+        ]
+      },
+      "drop_fast_family": {
+        "per_tape_max_uniform_factor": [
+          1.5532998336058352,
+          1.443101319547659,
+          1.503234566861586,
+          1.594934755106299
+        ],
+        "all_tapes_max_factor": 1.443101319547659,
+        "single_fixed_member_all_tapes_max_factor": 1.443101319547659,
+        "max_factor_covered_by_member": [
+          1.159319265537294,
+          1.2861958222113679,
+          1.443101319547659,
+          1.35440731540272
+        ]
+      }
+    }
+  },
+  "scenario_table": {
+    "offset_only": {
+      "raw": {
+        "coverage": 4,
+        "fixed_members_all4": 5,
+        "per_tape_eligible_counts": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "mean_gain_covered_pct": 19.047265168331602,
+        "worst_gain_covered_pct": 18.78040792469424,
+        "winners": [
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.78040792469424,
+          "1.05": 14.719428320928952,
+          "1.1": 10.65844871716366
+        },
+        "break_even_delay_ratio": 1.2312300203044764
+      },
+      "8pct_plus": {
+        "coverage": 4,
+        "fixed_members_all4": 5,
+        "per_tape_eligible_counts": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "mean_gain_covered_pct": 19.047265168331602,
+        "worst_gain_covered_pct": 18.78040792469424,
+        "winners": [
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.78040792469424,
+          "1.05": 14.719428320928952,
+          "1.1": 10.65844871716366
+        },
+        "break_even_delay_ratio": 1.2312300203044764
+      },
+      "13pct_plus": {
+        "coverage": 4,
+        "fixed_members_all4": 5,
+        "per_tape_eligible_counts": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "mean_gain_covered_pct": 19.047265168331602,
+        "worst_gain_covered_pct": 18.78040792469424,
+        "winners": [
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.78040792469424,
+          "1.05": 14.719428320928952,
+          "1.1": 10.65844871716366
+        },
+        "break_even_delay_ratio": 1.2312300203044764
+      },
+      "20pct_plus": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          5,
+          4,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          18.07750990644934,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.07750990644934,
+        "mean_gain_covered_pct": 18.79821356521382,
+        "worst_gain_covered_pct": 18.07750990644934,
+        "winners": [
+          "priority_2.55",
+          "priority_2.3",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.07750990644934,
+          "1.05": 13.981385401771806,
+          "1.1": 9.885260897094273
+        },
+        "break_even_delay_ratio": 1.220666020842456
+      },
+      "F1": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          5,
+          4,
+          4,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "mean_gain_covered_pct": 18.54805170598623,
+        "worst_gain_covered_pct": 17.819016891157446,
+        "winners": [
+          "priority_2.55",
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+        "corrected_worst_gain_pct": {
+          "1.0": 17.819016891157446,
+          "1.05": 13.709967735715312,
+          "1.1": 9.600918580273188
+        },
+        "break_even_delay_ratio": 1.2168265238146092
+      },
+      "F2": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "mean_gain_covered_pct": 18.30072715102426,
+        "worst_gain_covered_pct": 17.819016891157446,
+        "winners": [
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+        "corrected_worst_gain_pct": {
+          "1.0": 17.819016891157446,
+          "1.05": 13.709967735715312,
+          "1.1": 9.600918580273188
+        },
+        "break_even_delay_ratio": 1.2168265238146092
+      },
+      "1.25": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "mean_gain_covered_pct": 18.30072715102426,
+        "worst_gain_covered_pct": 17.819016891157446,
+        "winners": [
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+        "corrected_worst_gain_pct": {
+          "1.0": 17.819016891157446,
+          "1.05": 13.709967735715312,
+          "1.1": 9.600918580273188
+        },
+        "break_even_delay_ratio": 1.2168265238146092
+      },
+      "1.30": {
+        "coverage": 4,
+        "fixed_members_all4": 2,
+        "per_tape_eligible_counts": [
+          4,
+          2,
+          4,
+          4
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          16.96439931089737,
+          17.819016891157446,
+          17.780822469790493
+        ],
+        "worst_best_gain_pct": 16.96439931089737,
+        "mean_gain_covered_pct": 17.77255313841033,
+        "worst_gain_covered_pct": 16.96439931089737,
+        "winners": [
+          "priority_2.3",
+          "priority_anchor",
+          "priority_2.3",
+          "priority_2.3"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 0.0,
+        "corrected_worst_gain_pct": {
+          "1.0": 16.96439931089737,
+          "1.05": 12.812619276442238,
+          "1.1": 8.660839241987105
+        },
+        "break_even_delay_ratio": 1.2043027228093954
+      },
+      "1.35_amplitude_only": {
+        "coverage": 4,
+        "fixed_members_all4": 2,
+        "per_tape_eligible_counts": [
+          4,
+          2,
+          2,
+          4
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          16.96439931089737,
+          16.700828648370557,
+          17.780822469790493
+        ],
+        "worst_best_gain_pct": 16.700828648370557,
+        "mean_gain_covered_pct": 17.49300607771361,
+        "worst_gain_covered_pct": 16.700828648370557,
+        "winners": [
+          "priority_2.3",
+          "priority_anchor",
+          "priority_anchor",
+          "priority_2.3"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 0.0,
+        "corrected_worst_gain_pct": {
+          "1.0": 16.700828648370557,
+          "1.05": 12.53587008078908,
+          "1.1": 8.370911513207602
+        },
+        "break_even_delay_ratio": 1.200492134283925
+      }
+    },
+    "joint_both_carriers": {
+      "raw": {
+        "coverage": 4,
+        "fixed_members_all4": 5,
+        "per_tape_eligible_counts": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "mean_gain_covered_pct": 19.047265168331602,
+        "worst_gain_covered_pct": 18.78040792469424,
+        "winners": [
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.78040792469424,
+          "1.05": 14.719428320928952,
+          "1.1": 10.65844871716366
+        },
+        "break_even_delay_ratio": 1.2312300203044764
+      },
+      "8pct_plus": {
+        "coverage": 4,
+        "fixed_members_all4": 5,
+        "per_tape_eligible_counts": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "mean_gain_covered_pct": 19.047265168331602,
+        "worst_gain_covered_pct": 18.78040792469424,
+        "winners": [
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.78040792469424,
+          "1.05": 14.719428320928952,
+          "1.1": 10.65844871716366
+        },
+        "break_even_delay_ratio": 1.2312300203044764
+      },
+      "13pct_plus": {
+        "coverage": 4,
+        "fixed_members_all4": 5,
+        "per_tape_eligible_counts": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "mean_gain_covered_pct": 19.047265168331602,
+        "worst_gain_covered_pct": 18.78040792469424,
+        "winners": [
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.78040792469424,
+          "1.05": 14.719428320928952,
+          "1.1": 10.65844871716366
+        },
+        "break_even_delay_ratio": 1.2312300203044764
+      },
+      "20pct_plus": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          5,
+          4,
+          5,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          18.07750990644934,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.07750990644934,
+        "mean_gain_covered_pct": 18.79821356521382,
+        "worst_gain_covered_pct": 18.07750990644934,
+        "winners": [
+          "priority_2.55",
+          "priority_2.3",
+          "priority_2.55",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+        "corrected_worst_gain_pct": {
+          "1.0": 18.07750990644934,
+          "1.05": 13.981385401771806,
+          "1.1": 9.885260897094273
+        },
+        "break_even_delay_ratio": 1.220666020842456
+      },
+      "F1": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          5,
+          4,
+          4,
+          5
+        ],
+        "best_gain_by_tape": [
+          19.515272101643887,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "mean_gain_covered_pct": 18.54805170598623,
+        "worst_gain_covered_pct": 17.819016891157446,
+        "winners": [
+          "priority_2.55",
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+        "corrected_worst_gain_pct": {
+          "1.0": 17.819016891157446,
+          "1.05": 13.709967735715312,
+          "1.1": 9.600918580273188
+        },
+        "break_even_delay_ratio": 1.2168265238146092
+      },
+      "F2": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "mean_gain_covered_pct": 18.30072715102426,
+        "worst_gain_covered_pct": 17.819016891157446,
+        "winners": [
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+        "corrected_worst_gain_pct": {
+          "1.0": 17.819016891157446,
+          "1.05": 13.709967735715312,
+          "1.1": 9.600918580273188
+        },
+        "break_even_delay_ratio": 1.2168265238146092
+      },
+      "1.25": {
+        "coverage": 4,
+        "fixed_members_all4": 4,
+        "per_tape_eligible_counts": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "mean_gain_covered_pct": 18.30072715102426,
+        "worst_gain_covered_pct": 17.819016891157446,
+        "winners": [
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.3",
+          "priority_2.55"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+        "corrected_worst_gain_pct": {
+          "1.0": 17.819016891157446,
+          "1.05": 13.709967735715312,
+          "1.1": 9.600918580273188
+        },
+        "break_even_delay_ratio": 1.2168265238146092
+      },
+      "1.30": {
+        "coverage": 4,
+        "fixed_members_all4": 2,
+        "per_tape_eligible_counts": [
+          4,
+          2,
+          4,
+          4
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          16.96439931089737,
+          17.819016891157446,
+          17.77597434584608
+        ],
+        "worst_best_gain_pct": 16.96439931089737,
+        "mean_gain_covered_pct": 17.771341107424227,
+        "worst_gain_covered_pct": 16.96439931089737,
+        "winners": [
+          "priority_2.3",
+          "priority_anchor",
+          "priority_2.3",
+          "priority_2.3"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 0.0,
+        "corrected_worst_gain_pct": {
+          "1.0": 16.96439931089737,
+          "1.05": 12.812619276442238,
+          "1.1": 8.660839241987105
+        },
+        "break_even_delay_ratio": 1.2043027228093954
+      },
+      "1.35_amplitude_only": {
+        "coverage": 4,
+        "fixed_members_all4": 2,
+        "per_tape_eligible_counts": [
+          4,
+          2,
+          2,
+          4
+        ],
+        "best_gain_by_tape": [
+          18.52597388179602,
+          16.96439931089737,
+          16.700828648370557,
+          17.77597434584608
+        ],
+        "worst_best_gain_pct": 16.700828648370557,
+        "mean_gain_covered_pct": 17.491794046727506,
+        "worst_gain_covered_pct": 16.700828648370557,
+        "winners": [
+          "priority_2.3",
+          "priority_anchor",
+          "priority_anchor",
+          "priority_2.3"
+        ],
+        "anchor_coverage": 4,
+        "coverage_rescues_vs_anchor": 0,
+        "min_paired_gain_vs_anchor_pp": 0.0,
+        "corrected_worst_gain_pct": {
+          "1.0": 16.700828648370557,
+          "1.05": 12.53587008078908,
+          "1.1": 8.370911513207602
+        },
+        "break_even_delay_ratio": 1.200492134283925
+      }
+    }
+  },
+  "family_removal": {
+    "offset_only": {
+      "priority_family_only": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.07750990644934,
+          "mean_gain_covered_pct": 18.79821356521382,
+          "worst_gain_covered_pct": 18.07750990644934,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.07750990644934,
+            "1.05": 13.981385401771806,
+            "1.1": 9.885260897094273
+          },
+          "break_even_delay_ratio": 1.220666020842456
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.54805170598623,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            17.819016891157446,
+            17.780822469790493
+          ],
+          "worst_best_gain_pct": 16.96439931089737,
+          "mean_gain_covered_pct": 17.77255313841033,
+          "worst_gain_covered_pct": 16.96439931089737,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_2.3",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.96439931089737,
+            "1.05": 12.812619276442238,
+            "1.1": 8.660839241987105
+          },
+          "break_even_delay_ratio": 1.2043027228093954
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            16.700828648370557,
+            17.780822469790493
+          ],
+          "worst_best_gain_pct": 16.700828648370557,
+          "mean_gain_covered_pct": 17.49300607771361,
+          "worst_gain_covered_pct": 16.700828648370557,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_anchor",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.700828648370557,
+            "1.05": 12.53587008078908,
+            "1.1": 8.370911513207602
+          },
+          "break_even_delay_ratio": 1.200492134283925
+        }
+      },
+      "drop_priority_family": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 2.3163905707600634,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 2.3163905707600634,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 2.3163905707600634,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.6134925525151615,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.354999537223268,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.354999537223268,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.354999537223268,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            13.756830856190927,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 13.756830856190927,
+          "mean_gain_covered_pct": 16.097806755951247,
+          "worst_gain_covered_pct": 13.756830856190927,
+          "winners": [
+            "H4k_fast_24_all",
+            "conservative_2.2",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 13.756830856190927,
+            "1.05": 9.444672399000464,
+            "1.1": 5.1325139418100125
+          },
+          "break_even_delay_ratio": 1.1595121212817636,
+          "loss_vs_full_worst_best_gain_pp": 3.2075684547064434,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            13.756830856190927,
+            13.385552364368126,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 13.385552364368126,
+          "mean_gain_covered_pct": 15.171361313546301,
+          "worst_gain_covered_pct": 13.385552364368126,
+          "winners": [
+            "H4k_fast_24_all",
+            "conservative_2.2",
+            "conservative_2.2",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 13.385552364368126,
+            "1.05": 9.054829982586533,
+            "1.1": 4.724107600804928
+          },
+          "break_even_delay_ratio": 1.1545417967759632,
+          "loss_vs_full_worst_best_gain_pp": 3.3152762840024312,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        }
+      },
+      "drop_conservative_family": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.07750990644934,
+          "mean_gain_covered_pct": 18.79821356521382,
+          "worst_gain_covered_pct": 18.07750990644934,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.07750990644934,
+            "1.05": 13.981385401771806,
+            "1.1": 9.885260897094273
+          },
+          "break_even_delay_ratio": 1.220666020842456
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.54805170598623,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            17.819016891157446,
+            17.780822469790493
+          ],
+          "worst_best_gain_pct": 16.96439931089737,
+          "mean_gain_covered_pct": 17.77255313841033,
+          "worst_gain_covered_pct": 16.96439931089737,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_2.3",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.96439931089737,
+            "1.05": 12.812619276442238,
+            "1.1": 8.660839241987105
+          },
+          "break_even_delay_ratio": 1.2043027228093954
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            16.700828648370557,
+            17.780822469790493
+          ],
+          "worst_best_gain_pct": 16.700828648370557,
+          "mean_gain_covered_pct": 17.49300607771361,
+          "worst_gain_covered_pct": 16.700828648370557,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_anchor",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.700828648370557,
+            "1.05": 12.53587008078908,
+            "1.1": 8.370911513207602
+          },
+          "break_even_delay_ratio": 1.200492134283925
+        }
+      },
+      "drop_fast_family": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.07750990644934,
+          "mean_gain_covered_pct": 18.79821356521382,
+          "worst_gain_covered_pct": 18.07750990644934,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.07750990644934,
+            "1.05": 13.981385401771806,
+            "1.1": 9.885260897094273
+          },
+          "break_even_delay_ratio": 1.220666020842456
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.54805170598623,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            17.819016891157446,
+            17.780822469790493
+          ],
+          "worst_best_gain_pct": 16.96439931089737,
+          "mean_gain_covered_pct": 17.77255313841033,
+          "worst_gain_covered_pct": 16.96439931089737,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_2.3",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.96439931089737,
+            "1.05": 12.812619276442238,
+            "1.1": 8.660839241987105
+          },
+          "break_even_delay_ratio": 1.2043027228093954
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            16.700828648370557,
+            17.780822469790493
+          ],
+          "worst_best_gain_pct": 16.700828648370557,
+          "mean_gain_covered_pct": 17.49300607771361,
+          "worst_gain_covered_pct": 16.700828648370557,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_anchor",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.700828648370557,
+            "1.05": 12.53587008078908,
+            "1.1": 8.370911513207602
+          },
+          "break_even_delay_ratio": 1.200492134283925
+        }
+      }
+    },
+    "joint_both_carriers": {
+      "priority_family_only": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.07750990644934,
+          "mean_gain_covered_pct": 18.79821356521382,
+          "worst_gain_covered_pct": 18.07750990644934,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.07750990644934,
+            "1.05": 13.981385401771806,
+            "1.1": 9.885260897094273
+          },
+          "break_even_delay_ratio": 1.220666020842456
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.54805170598623,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            17.819016891157446,
+            17.77597434584608
+          ],
+          "worst_best_gain_pct": 16.96439931089737,
+          "mean_gain_covered_pct": 17.771341107424227,
+          "worst_gain_covered_pct": 16.96439931089737,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_2.3",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.96439931089737,
+            "1.05": 12.812619276442238,
+            "1.1": 8.660839241987105
+          },
+          "break_even_delay_ratio": 1.2043027228093954
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            16.700828648370557,
+            17.77597434584608
+          ],
+          "worst_best_gain_pct": 16.700828648370557,
+          "mean_gain_covered_pct": 17.491794046727506,
+          "worst_gain_covered_pct": 16.700828648370557,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_anchor",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.700828648370557,
+            "1.05": 12.53587008078908,
+            "1.1": 8.370911513207602
+          },
+          "break_even_delay_ratio": 1.200492134283925
+        }
+      },
+      "drop_priority_family": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 2.3163905707600634,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 2.3163905707600634,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 2.3163905707600634,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.6134925525151615,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.354999537223268,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.354999537223268,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            16.464017353934178,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 16.464017353934178,
+          "mean_gain_covered_pct": 16.774603380387063,
+          "worst_gain_covered_pct": 16.464017353934178,
+          "winners": [
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.464017353934178,
+            "1.05": 12.28721822163088,
+            "1.1": 8.110419089327593
+          },
+          "break_even_delay_ratio": 1.197088929015065,
+          "loss_vs_full_worst_best_gain_pp": 1.354999537223268,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            13.756830856190927,
+            17.091334133987914,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 13.756830856190927,
+          "mean_gain_covered_pct": 16.097806755951247,
+          "worst_gain_covered_pct": 13.756830856190927,
+          "winners": [
+            "H4k_fast_24_all",
+            "conservative_2.2",
+            "H4k_fast_24_all",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 13.756830856190927,
+            "1.05": 9.444672399000464,
+            "1.1": 5.1325139418100125
+          },
+          "break_even_delay_ratio": 1.1595121212817636,
+          "loss_vs_full_worst_best_gain_pp": 3.2075684547064434,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "best_gain_by_tape": [
+            16.650479998740565,
+            13.756830856190927,
+            13.385552364368126,
+            16.892582034885585
+          ],
+          "worst_best_gain_pct": 13.385552364368126,
+          "mean_gain_covered_pct": 15.171361313546301,
+          "worst_gain_covered_pct": 13.385552364368126,
+          "winners": [
+            "H4k_fast_24_all",
+            "conservative_2.2",
+            "conservative_2.2",
+            "H4k_fast_24_all"
+          ],
+          "anchor_coverage": 0,
+          "coverage_rescues_vs_anchor": 4,
+          "min_paired_gain_vs_anchor_pp": null,
+          "corrected_worst_gain_pct": {
+            "1.0": 13.385552364368126,
+            "1.05": 9.054829982586533,
+            "1.1": 4.724107600804928
+          },
+          "break_even_delay_ratio": 1.1545417967759632,
+          "loss_vs_full_worst_best_gain_pp": 3.3152762840024312,
+          "modeled_coverage_without_priority_vs_priority_only": 0
+        }
+      },
+      "drop_conservative_family": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.07750990644934,
+          "mean_gain_covered_pct": 18.79821356521382,
+          "worst_gain_covered_pct": 18.07750990644934,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.07750990644934,
+            "1.05": 13.981385401771806,
+            "1.1": 9.885260897094273
+          },
+          "break_even_delay_ratio": 1.220666020842456
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.54805170598623,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            3,
+            1,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            17.819016891157446,
+            17.77597434584608
+          ],
+          "worst_best_gain_pct": 16.96439931089737,
+          "mean_gain_covered_pct": 17.771341107424227,
+          "worst_gain_covered_pct": 16.96439931089737,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_2.3",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.96439931089737,
+            "1.05": 12.812619276442238,
+            "1.1": 8.660839241987105
+          },
+          "break_even_delay_ratio": 1.2043027228093954
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 1,
+          "per_tape_eligible_counts": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            16.700828648370557,
+            17.77597434584608
+          ],
+          "worst_best_gain_pct": 16.700828648370557,
+          "mean_gain_covered_pct": 17.491794046727506,
+          "worst_gain_covered_pct": 16.700828648370557,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_anchor",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.700828648370557,
+            "1.05": 12.53587008078908,
+            "1.1": 8.370911513207602
+          },
+          "break_even_delay_ratio": 1.200492134283925
+        }
+      },
+      "drop_fast_family": {
+        "raw": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "8pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "13pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 4,
+          "per_tape_eligible_counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            19.073716318920464,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.78040792469424,
+          "mean_gain_covered_pct": 19.047265168331602,
+          "worst_gain_covered_pct": 18.78040792469424,
+          "winners": [
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 2.0955548849010057,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.78040792469424,
+            "1.05": 14.719428320928952,
+            "1.1": 10.65844871716366
+          },
+          "break_even_delay_ratio": 1.2312300203044764
+        },
+        "20pct_plus": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            4,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            18.81966432806782,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 18.07750990644934,
+          "mean_gain_covered_pct": 18.79821356521382,
+          "worst_gain_covered_pct": 18.07750990644934,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.55",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 18.07750990644934,
+            "1.05": 13.981385401771806,
+            "1.1": 9.885260897094273
+          },
+          "break_even_delay_ratio": 1.220666020842456
+        },
+        "F1": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            4,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            19.515272101643887,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.54805170598623,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.55",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.1131105955519693,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "F2": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.25": {
+          "coverage": 4,
+          "fixed_members_all4": 3,
+          "per_tape_eligible_counts": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            18.07750990644934,
+            17.819016891157446,
+            18.78040792469424
+          ],
+          "worst_best_gain_pct": 17.819016891157446,
+          "mean_gain_covered_pct": 18.30072715102426,
+          "worst_gain_covered_pct": 17.819016891157446,
+          "winners": [
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.3",
+            "priority_2.55"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 1.106256665053138,
+          "corrected_worst_gain_pct": {
+            "1.0": 17.819016891157446,
+            "1.05": 13.709967735715312,
+            "1.1": 9.600918580273188
+          },
+          "break_even_delay_ratio": 1.2168265238146092
+        },
+        "1.30": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            17.819016891157446,
+            17.77597434584608
+          ],
+          "worst_best_gain_pct": 16.96439931089737,
+          "mean_gain_covered_pct": 17.771341107424227,
+          "worst_gain_covered_pct": 16.96439931089737,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_2.3",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.96439931089737,
+            "1.05": 12.812619276442238,
+            "1.1": 8.660839241987105
+          },
+          "break_even_delay_ratio": 1.2043027228093954
+        },
+        "1.35_amplitude_only": {
+          "coverage": 4,
+          "fixed_members_all4": 2,
+          "per_tape_eligible_counts": [
+            3,
+            2,
+            2,
+            3
+          ],
+          "best_gain_by_tape": [
+            18.52597388179602,
+            16.96439931089737,
+            16.700828648370557,
+            17.77597434584608
+          ],
+          "worst_best_gain_pct": 16.700828648370557,
+          "mean_gain_covered_pct": 17.491794046727506,
+          "worst_gain_covered_pct": 16.700828648370557,
+          "winners": [
+            "priority_2.3",
+            "priority_anchor",
+            "priority_anchor",
+            "priority_2.3"
+          ],
+          "anchor_coverage": 4,
+          "coverage_rescues_vs_anchor": 0,
+          "min_paired_gain_vs_anchor_pp": 0.0,
+          "corrected_worst_gain_pct": {
+            "1.0": 16.700828648370557,
+            "1.05": 12.53587008078908,
+            "1.1": 8.370911513207602
+          },
+          "break_even_delay_ratio": 1.200492134283925
+        }
+      }
+    }
+  },
+  "new_helper_calls": 0,
+  "candidate_reselection": false,
+  "adopted": false,
+  "additional_winner_vs_anchor_break_even_delay_ratio": {
+    "raw": {
+      "joint": 1.0258940688758045,
+      "offset_only": 1.0260366772631384
+    },
+    "8pct_plus": {
+      "joint": 1.0258940688758045,
+      "offset_only": 1.0260366772631384
+    },
+    "13pct_plus": {
+      "joint": 1.0258940688758045,
+      "offset_only": 1.0260366772631384
+    },
+    "20pct_plus": {
+      "joint": 1.013581164954119,
+      "offset_only": 1.0135873628143
+    },
+    "F1": {
+      "joint": 1.013581164954119,
+      "offset_only": 1.0135873628143
+    },
+    "F2": {
+      "joint": 1.0135005394786278,
+      "offset_only": 1.0135780287014189
+    },
+    "1.25": {
+      "joint": 1.0135005394786278,
+      "offset_only": 1.0135780287014189
+    },
+    "1.30": {
+      "joint": 1.0,
+      "offset_only": 1.0
+    },
+    "1.35_amplitude_only": {
+      "joint": 1.0,
+      "offset_only": 1.0
+    }
+  },
+  "wall_seconds": 0.028338811999674363
+}
