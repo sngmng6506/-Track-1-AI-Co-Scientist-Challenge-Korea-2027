@@ -1,0 +1,13 @@
+{
+  "scope": "Static tied-midrank weights reconstructed from input-only train depths, no repeated model eval; source, matched prior replay, parity and gate arithmetic.",
+  "checks_passed": 476,
+  "max_prior_unweighted_replay_difference": 0.0,
+  "global_weight_min": 0.5015624999999999,
+  "global_weight_max": 1.4984375,
+  "cell_noharm": 66,
+  "matched_noharm": 53,
+  "low_depth_strong_noharm": 18,
+  "pooled_pass": 2,
+  "research_gate": false,
+  "relevance_gate": false
+}

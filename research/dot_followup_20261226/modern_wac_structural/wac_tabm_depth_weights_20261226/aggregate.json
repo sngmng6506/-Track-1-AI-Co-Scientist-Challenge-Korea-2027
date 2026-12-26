@@ -1,0 +1,1194 @@
+{
+  "scope": "Official TabM 0.0.3 matched three-total depth-symmetric weighting, local WAC TRAIN only; no circuit/score claim. Reused development panels.",
+  "targets": [
+    "log total Rs residual",
+    "log Cint residual",
+    "log total Cside residual"
+  ],
+  "batch": 128,
+  "epoch": 256,
+  "version": "0.0.3",
+  "torch": "2.10.0+cpu",
+  "groups": {
+    "depth4": {
+      "restricted": {
+        "ion_mare": 0.0018387326016363558,
+        "ioff_log_mae": 0.00026687084008135127,
+        "Rs_mare": 0.013274706981572734,
+        "Cside_mare": 0.013047332573899754,
+        "Cint_mare": 0.013140540059553125,
+        "Ieff_cp_proxy_mare": 0.010891239504340155,
+        "self_polarity_delay_cp_proxy_mare": 0.013769287120067388
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0007528832126839222,
+        "ioff_log_mae": 0.0047899704547894285
+      },
+      "unweighted": {
+        "ion_mare": 0.0008147333552713935,
+        "ioff_log_mae": 0.00026430946421978073,
+        "Rs_mare": 0.010605964030700004,
+        "Cside_mare": 0.008837896370918412,
+        "Cint_mare": 0.012303445338869588,
+        "Ieff_cp_proxy_mare": 0.010650478183213234,
+        "self_polarity_delay_cp_proxy_mare": 0.012414519351353018
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0008365496832341357,
+        "ioff_log_mae": 0.00026448624028428956,
+        "Rs_mare": 0.010614359647518277,
+        "Cside_mare": 0.0089172206770757,
+        "Cint_mare": 0.012338495412533759,
+        "Ieff_cp_proxy_mare": 0.010668913499726838,
+        "self_polarity_delay_cp_proxy_mare": 0.012445606696702825
+      }
+    },
+    "hash4": {
+      "restricted": {
+        "ion_mare": 0.002475425101074593,
+        "ioff_log_mae": 0.0002570884085557792,
+        "Rs_mare": 0.015418675145133618,
+        "Cside_mare": 0.014676243982063963,
+        "Cint_mare": 0.01176105489299387,
+        "Ieff_cp_proxy_mare": 0.011064828142001276,
+        "self_polarity_delay_cp_proxy_mare": 0.014120255752878518
+      },
+      "direct_RBF": {
+        "ion_mare": 0.00047036339473403616,
+        "ioff_log_mae": 0.00271813340427297
+      },
+      "unweighted": {
+        "ion_mare": 0.0006443816006367008,
+        "ioff_log_mae": 0.00025838437535396634,
+        "Rs_mare": 0.010383728465145766,
+        "Cside_mare": 0.00823297341345176,
+        "Cint_mare": 0.011719300325057918,
+        "Ieff_cp_proxy_mare": 0.010626184922459899,
+        "self_polarity_delay_cp_proxy_mare": 0.012457119536051824
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0006959017488926788,
+        "ioff_log_mae": 0.00025828106192674755,
+        "Rs_mare": 0.010447890130425627,
+        "Cside_mare": 0.008271817243917796,
+        "Cint_mare": 0.011802529853108692,
+        "Ieff_cp_proxy_mare": 0.010642121186211771,
+        "self_polarity_delay_cp_proxy_mare": 0.01247096163215217
+      }
+    },
+    "low2": {
+      "restricted": {
+        "ion_mare": 0.000890158128683446,
+        "ioff_log_mae": 0.00026736920862092673,
+        "Rs_mare": 0.009569432758161397,
+        "Cside_mare": 0.009997343983928587,
+        "Cint_mare": 0.012256828034636055,
+        "Ieff_cp_proxy_mare": 0.010204277518743617,
+        "self_polarity_delay_cp_proxy_mare": 0.012585725297855968
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0008049773094812446,
+        "ioff_log_mae": 0.00513694889918293
+      },
+      "unweighted": {
+        "ion_mare": 0.00030514282495588735,
+        "ioff_log_mae": 0.0002670266599262228,
+        "Rs_mare": 0.009174292605379723,
+        "Cside_mare": 0.00869744313515048,
+        "Cint_mare": 0.01215362159626784,
+        "Ieff_cp_proxy_mare": 0.010097541894822494,
+        "self_polarity_delay_cp_proxy_mare": 0.012414435870580966
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0003104291250295398,
+        "ioff_log_mae": 0.0002669397667295237,
+        "Rs_mare": 0.009188783277942817,
+        "Cside_mare": 0.008704441428743282,
+        "Cint_mare": 0.01214834548375732,
+        "Ieff_cp_proxy_mare": 0.01010110304711108,
+        "self_polarity_delay_cp_proxy_mare": 0.012417105999784583
+      }
+    },
+    "high2": {
+      "restricted": {
+        "ion_mare": 0.0027873070745892655,
+        "ioff_log_mae": 0.0002663724715417759,
+        "Rs_mare": 0.016979981204984073,
+        "Cside_mare": 0.01609732116387092,
+        "Cint_mare": 0.014024252084470197,
+        "Ieff_cp_proxy_mare": 0.011578201489936692,
+        "self_polarity_delay_cp_proxy_mare": 0.014952848942278803
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0007007891158865999,
+        "ioff_log_mae": 0.004442992010395927
+      },
+      "unweighted": {
+        "ion_mare": 0.0013243238855868995,
+        "ioff_log_mae": 0.0002615922685133387,
+        "Rs_mare": 0.012037635456020284,
+        "Cside_mare": 0.008978349606686344,
+        "Cint_mare": 0.012453269081471336,
+        "Ieff_cp_proxy_mare": 0.01120341447160397,
+        "self_polarity_delay_cp_proxy_mare": 0.012414602832125074
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0013626702414387317,
+        "ioff_log_mae": 0.00026203271383905545,
+        "Rs_mare": 0.012039936017093739,
+        "Cside_mare": 0.009129999925408116,
+        "Cint_mare": 0.012528645341310193,
+        "Ieff_cp_proxy_mare": 0.011236723952342594,
+        "self_polarity_delay_cp_proxy_mare": 0.012474107393621068
+      }
+    },
+    "all8": {
+      "restricted": {
+        "ion_mare": 0.002157078851355474,
+        "ioff_log_mae": 0.00026197962431856524,
+        "Rs_mare": 0.014346691063353177,
+        "Cside_mare": 0.01386178827798186,
+        "Cint_mare": 0.012450797476273498,
+        "Ieff_cp_proxy_mare": 0.010978033823170716,
+        "self_polarity_delay_cp_proxy_mare": 0.013944771436472951
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0006116233037089791,
+        "ioff_log_mae": 0.0037540519295311994
+      },
+      "unweighted": {
+        "ion_mare": 0.0007295574779540473,
+        "ioff_log_mae": 0.00026134691978687354,
+        "Rs_mare": 0.010494846247922884,
+        "Cside_mare": 0.008535434892185084,
+        "Cint_mare": 0.012011372831963754,
+        "Ieff_cp_proxy_mare": 0.010638331552836566,
+        "self_polarity_delay_cp_proxy_mare": 0.012435819443702421
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0007662257160634072,
+        "ioff_log_mae": 0.0002613836511055186,
+        "Rs_mare": 0.010531124888971951,
+        "Cside_mare": 0.008594518960496747,
+        "Cint_mare": 0.012070512632821224,
+        "Ieff_cp_proxy_mare": 0.010655517342969305,
+        "self_polarity_delay_cp_proxy_mare": 0.012458284164427498
+      }
+    }
+  },
+  "gates_all8": {
+    "restricted_ion_mare": true,
+    "restricted_ioff_log_mae": false,
+    "direct_RBF_ion_mare": false,
+    "direct_RBF_ioff_log_mae": true
+  },
+  "diagnostic_group_gates": {
+    "depth4": {
+      "restricted_ion_mare": true,
+      "restricted_ioff_log_mae": false,
+      "direct_RBF_ion_mare": false,
+      "direct_RBF_ioff_log_mae": true
+    },
+    "hash4": {
+      "restricted_ion_mare": true,
+      "restricted_ioff_log_mae": false,
+      "direct_RBF_ion_mare": false,
+      "direct_RBF_ioff_log_mae": true
+    },
+    "low2": {
+      "restricted_ion_mare": true,
+      "restricted_ioff_log_mae": false,
+      "direct_RBF_ion_mare": true,
+      "direct_RBF_ioff_log_mae": true
+    },
+    "high2": {
+      "restricted_ion_mare": true,
+      "restricted_ioff_log_mae": false,
+      "direct_RBF_ion_mare": false,
+      "direct_RBF_ioff_log_mae": true
+    },
+    "all8": {
+      "restricted_ion_mare": true,
+      "restricted_ioff_log_mae": false,
+      "direct_RBF_ion_mare": false,
+      "direct_RBF_ioff_log_mae": true
+    }
+  },
+  "weight_ablation_gates": {
+    "depth4": {
+      "ion_improve10": false,
+      "ioff_nonharm5": true
+    },
+    "hash4": {
+      "ion_improve10": false,
+      "ioff_nonharm5": true
+    },
+    "low2": {
+      "ion_improve10": false,
+      "ioff_nonharm5": true
+    },
+    "high2": {
+      "ion_improve10": false,
+      "ioff_nonharm5": true
+    },
+    "all8": {
+      "ion_improve10": false,
+      "ioff_nonharm5": true
+    }
+  },
+  "cell_no_harm_pass": 66,
+  "cell_no_harm_total": 72,
+  "research_gate": false,
+  "weight_no_harm_pass": 53,
+  "weight_no_harm_total": 56,
+  "low_depth_strong_no_harm_pass": 18,
+  "low_depth_strong_no_harm_total": 18,
+  "weight_relevance_gate": false,
+  "cells": {
+    "n_low": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122613450,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0006587824598482683,
+        "ioff_log_mae": 0.00025547582899172473,
+        "Rs_mare": 0.008992445237475276,
+        "Cside_mare": 0.010054373623585595,
+        "Cint_mare": 0.012726183855652235,
+        "Ieff_cp_proxy_mare": 0.010719288962157864,
+        "self_polarity_delay_cp_proxy_mare": 0.013220648707431898
+      },
+      "direct_RBF": {
+        "ion_mare": 0.000727260854513119,
+        "ioff_log_mae": 0.0033534618919995986
+      },
+      "unweighted": {
+        "ion_mare": 0.0003021375623810968,
+        "ioff_log_mae": 0.0002567614685221875,
+        "Rs_mare": 0.00888827800914183,
+        "Cside_mare": 0.008607296937033607,
+        "Cint_mare": 0.012583157174359991,
+        "Ieff_cp_proxy_mare": 0.01068894581648138,
+        "self_polarity_delay_cp_proxy_mare": 0.013040711379583264
+      },
+      "depth_weighted": {
+        "ion_mare": 0.000302963667859753,
+        "ioff_log_mae": 0.00025666224334010556,
+        "Rs_mare": 0.00890504911904948,
+        "Cside_mare": 0.008616352846231627,
+        "Cint_mare": 0.012555427228510902,
+        "Ieff_cp_proxy_mare": 0.010695460172948779,
+        "self_polarity_delay_cp_proxy_mare": 0.013044400768539502
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.4292092840000805,
+          "target_sd": [
+            0.09041520819065989,
+            0.014935888583530978,
+            0.04691166863698039
+          ],
+          "applied_scale": [
+            0.059438190007900564,
+            0.059438190007900564,
+            0.059438190007900564
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.5045078749999448,
+          "target_sd": [
+            0.09041520819065989,
+            0.014935888583530978,
+            0.04691166863698039
+          ],
+          "applied_scale": [
+            0.059438190007900564,
+            0.059438190007900564,
+            0.059438190007900564
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": true,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "n_high": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122613550,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0020661207472303334,
+        "ioff_log_mae": 0.00024678100585748264,
+        "Rs_mare": 0.014296916609051264,
+        "Cside_mare": 0.018731176418366875,
+        "Cint_mare": 0.014197978736497724,
+        "Ieff_cp_proxy_mare": 0.01196004048114946,
+        "self_polarity_delay_cp_proxy_mare": 0.015999020548971878
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0006780769186169558,
+        "ioff_log_mae": 0.0037062170847497024
+      },
+      "unweighted": {
+        "ion_mare": 0.001262790760070565,
+        "ioff_log_mae": 0.0002491355210743673,
+        "Rs_mare": 0.012048649471033769,
+        "Cside_mare": 0.0098078137778455,
+        "Cint_mare": 0.012685859195099089,
+        "Ieff_cp_proxy_mare": 0.012282376713044841,
+        "self_polarity_delay_cp_proxy_mare": 0.013225329544685397
+      },
+      "depth_weighted": {
+        "ion_mare": 0.001298260297146453,
+        "ioff_log_mae": 0.00025020375112314583,
+        "Rs_mare": 0.011941801680954036,
+        "Cside_mare": 0.010005212401582735,
+        "Cint_mare": 0.012801506512243144,
+        "Ieff_cp_proxy_mare": 0.01230388181672803,
+        "self_polarity_delay_cp_proxy_mare": 0.013332103432656584
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.453238878999855,
+          "target_sd": [
+            0.0903274874893374,
+            0.015008709164539702,
+            0.048616536040897294
+          ],
+          "applied_scale": [
+            0.05985505805287194,
+            0.05985505805287194,
+            0.05985505805287194
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.5910098939998534,
+          "target_sd": [
+            0.0903274874893374,
+            0.015008709164539702,
+            0.048616536040897294
+          ],
+          "applied_scale": [
+            0.05985505805287194,
+            0.05985505805287194,
+            0.05985505805287194
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "n_random": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122613650,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0021825480353020814,
+        "ioff_log_mae": 0.0002570565196144292,
+        "Rs_mare": 0.015681986755780773,
+        "Cside_mare": 0.01574269616414788,
+        "Cint_mare": 0.011818725144205452,
+        "Ieff_cp_proxy_mare": 0.01222410546196329,
+        "self_polarity_delay_cp_proxy_mare": 0.015606965545189339
+      },
+      "direct_RBF": {
+        "ion_mare": 0.00045214221413843734,
+        "ioff_log_mae": 0.0024618813591456568
+      },
+      "unweighted": {
+        "ion_mare": 0.0008978883182235445,
+        "ioff_log_mae": 0.00026169595518411024,
+        "Rs_mare": 0.010514032872544918,
+        "Cside_mare": 0.00908069796916899,
+        "Cint_mare": 0.012078851854666586,
+        "Ieff_cp_proxy_mare": 0.011519551616762682,
+        "self_polarity_delay_cp_proxy_mare": 0.013435365906233187
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0009839373395300072,
+        "ioff_log_mae": 0.0002616626360624263,
+        "Rs_mare": 0.010786242495904257,
+        "Cside_mare": 0.009257952526978494,
+        "Cint_mare": 0.0123396065015877,
+        "Ieff_cp_proxy_mare": 0.011527344116017932,
+        "self_polarity_delay_cp_proxy_mare": 0.013507047458435038
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.3166528199999448,
+          "target_sd": [
+            0.11236672941580103,
+            0.015248725149689713,
+            0.05992632024513979
+          ],
+          "applied_scale": [
+            0.07404946400080079,
+            0.07404946400080079,
+            0.07404946400080079
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.296904555999845,
+          "target_sd": [
+            0.11236672941580103,
+            0.015248725149689713,
+            0.05992632024513979
+          ],
+          "applied_scale": [
+            0.07404946400080079,
+            0.07404946400080079,
+            0.07404946400080079
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": false,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "n_random_new": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122613750,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0021792535659264103,
+        "ioff_log_mae": 0.0002733675319196216,
+        "Rs_mare": 0.015200123820114587,
+        "Cside_mare": 0.014385668088966238,
+        "Cint_mare": 0.012773752298202979,
+        "Ieff_cp_proxy_mare": 0.011445199127743128,
+        "self_polarity_delay_cp_proxy_mare": 0.014144866220169822
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0004346714699461081,
+        "ioff_log_mae": 0.002330134209779666
+      },
+      "unweighted": {
+        "ion_mare": 0.0006435399056129564,
+        "ioff_log_mae": 0.00027457321757031193,
+        "Rs_mare": 0.010475218826799183,
+        "Cside_mare": 0.008227047515431091,
+        "Cint_mare": 0.012705279723082108,
+        "Ieff_cp_proxy_mare": 0.011262385544024995,
+        "self_polarity_delay_cp_proxy_mare": 0.012922881532445557
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0006523617515326397,
+        "ioff_log_mae": 0.0002741898422967459,
+        "Rs_mare": 0.010378769420075337,
+        "Cside_mare": 0.008189500646785402,
+        "Cint_mare": 0.01273407695802889,
+        "Ieff_cp_proxy_mare": 0.011271305283368645,
+        "self_polarity_delay_cp_proxy_mare": 0.012913617633127423
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.3403695249999146,
+          "target_sd": [
+            0.11048964098980098,
+            0.015163858338932001,
+            0.05911083687809282
+          ],
+          "applied_scale": [
+            0.07287430823503989,
+            0.07287430823503989,
+            0.07287430823503989
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.6157435300001453,
+          "target_sd": [
+            0.11048964098980098,
+            0.015163858338932001,
+            0.05911083687809282
+          ],
+          "applied_scale": [
+            0.07287430823503989,
+            0.07287430823503989,
+            0.07287430823503989
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "p_low": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122614450,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0011215337975186237,
+        "ioff_log_mae": 0.00027926258825012874,
+        "Rs_mare": 0.010146420278847521,
+        "Cside_mare": 0.00994031434427158,
+        "Cint_mare": 0.011787472213619874,
+        "Ieff_cp_proxy_mare": 0.00968926607532937,
+        "self_polarity_delay_cp_proxy_mare": 0.01195080188828004
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0008826937644493702,
+        "ioff_log_mae": 0.006920435906366262
+      },
+      "unweighted": {
+        "ion_mare": 0.00030814808753067786,
+        "ioff_log_mae": 0.000277291851330258,
+        "Rs_mare": 0.009460307201617613,
+        "Cside_mare": 0.008787589333267353,
+        "Cint_mare": 0.011724086018175688,
+        "Ieff_cp_proxy_mare": 0.009506137973163607,
+        "self_polarity_delay_cp_proxy_mare": 0.011788160361578669
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0003178945821993266,
+        "ioff_log_mae": 0.0002772172901189418,
+        "Rs_mare": 0.009472517436836152,
+        "Cside_mare": 0.008792530011254938,
+        "Cint_mare": 0.01174126373900374,
+        "Ieff_cp_proxy_mare": 0.009506745921273383,
+        "self_polarity_delay_cp_proxy_mare": 0.011789811231029665
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.271447599000112,
+          "target_sd": [
+            0.08890961853591078,
+            0.014778389300404458,
+            0.04621304087571427
+          ],
+          "applied_scale": [
+            0.0584778197424628,
+            0.0584778197424628,
+            0.0584778197424628
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.487157158000173,
+          "target_sd": [
+            0.08890961853591078,
+            0.014778389300404458,
+            0.04621304087571427
+          ],
+          "applied_scale": [
+            0.0584778197424628,
+            0.0584778197424628,
+            0.0584778197424628
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": true,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "p_high": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122614550,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0035084934019481975,
+        "ioff_log_mae": 0.0002859639372260692,
+        "Rs_mare": 0.019663045800916882,
+        "Cside_mare": 0.013463465909374967,
+        "Cint_mare": 0.013850525432442671,
+        "Ieff_cp_proxy_mare": 0.011196362498723925,
+        "self_polarity_delay_cp_proxy_mare": 0.013906677335585729
+      },
+      "direct_RBF": {
+        "ion_mare": 0.000723501313156244,
+        "ioff_log_mae": 0.0051797669360421515
+      },
+      "unweighted": {
+        "ion_mare": 0.001385857011103234,
+        "ioff_log_mae": 0.0002740490159523101,
+        "Rs_mare": 0.012026621441006798,
+        "Cside_mare": 0.008148885435527189,
+        "Cint_mare": 0.012220678967843585,
+        "Ieff_cp_proxy_mare": 0.0101244522301631,
+        "self_polarity_delay_cp_proxy_mare": 0.01160387611956475
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0014270801857310103,
+        "ioff_log_mae": 0.00027386167655496507,
+        "Rs_mare": 0.012138070353233442,
+        "Cside_mare": 0.008254787449233497,
+        "Cint_mare": 0.012255784170377242,
+        "Ieff_cp_proxy_mare": 0.010169566087957157,
+        "self_polarity_delay_cp_proxy_mare": 0.01161611135458555
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.2794776380001167,
+          "target_sd": [
+            0.08545574305404359,
+            0.014737326833643405,
+            0.046105152899851565
+          ],
+          "applied_scale": [
+            0.05670261001352888,
+            0.05670261001352888,
+            0.05670261001352888
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.4830230699999447,
+          "target_sd": [
+            0.08545574305404359,
+            0.014737326833643405,
+            0.046105152899851565
+          ],
+          "applied_scale": [
+            0.05670261001352888,
+            0.05670261001352888,
+            0.05670261001352888
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": true,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "p_random": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122614650,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0027632157914669296,
+        "ioff_log_mae": 0.0002428999070178517,
+        "Rs_mare": 0.015373970828064187,
+        "Cside_mare": 0.013575904733897698,
+        "Cint_mare": 0.011658203031049346,
+        "Ieff_cp_proxy_mare": 0.010587667667631624,
+        "self_polarity_delay_cp_proxy_mare": 0.013386893700429189
+      },
+      "direct_RBF": {
+        "ion_mare": 0.000466938690017156,
+        "ioff_log_mae": 0.0031289138656876436
+      },
+      "unweighted": {
+        "ion_mare": 0.0005045078588766757,
+        "ioff_log_mae": 0.00024036075327948936,
+        "Rs_mare": 0.010187169911518823,
+        "Cside_mare": 0.007657266613409076,
+        "Cint_mare": 0.011409147413339489,
+        "Ieff_cp_proxy_mare": 0.01015262494441793,
+        "self_polarity_delay_cp_proxy_mare": 0.012066351716420226
+      },
+      "depth_weighted": {
+        "ion_mare": 0.0005603553052518382,
+        "ioff_log_mae": 0.00024025889646991927,
+        "Rs_mare": 0.01024199476189323,
+        "Cside_mare": 0.007642145449047432,
+        "Cint_mare": 0.011428759878237781,
+        "Ieff_cp_proxy_mare": 0.010184492558503452,
+        "self_polarity_delay_cp_proxy_mare": 0.012054986437246043
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.4518134439999812,
+          "target_sd": [
+            0.10999801469417875,
+            0.014952537616510378,
+            0.05789309690453093
+          ],
+          "applied_scale": [
+            0.07228359031627056,
+            0.07228359031627056,
+            0.07228359031627056
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.93300133799994,
+          "target_sd": [
+            0.10999801469417875,
+            0.014952537616510378,
+            0.05789309690453093
+          ],
+          "applied_scale": [
+            0.07228359031627056,
+            0.07228359031627056,
+            0.07228359031627056
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": false,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    },
+    "p_random_new": {
+      "train": 640,
+      "held": 160,
+      "seed": 2026122614750,
+      "config": {
+        "k": 8,
+        "width": 32,
+        "blocks": 2,
+        "dropout": 0.0,
+        "lr": 0.002,
+        "weight_decay": 0.0003,
+        "loss": "huber",
+        "max_epochs": 256
+      },
+      "epoch": 256,
+      "restricted": {
+        "ion_mare": 0.0027766830116029498,
+        "ioff_log_mae": 0.0002550296756712145,
+        "Rs_mare": 0.015418619176574921,
+        "Cside_mare": 0.01500070694124404,
+        "Cint_mare": 0.0107935390985177,
+        "Ieff_cp_proxy_mare": 0.010002340310667058,
+        "self_polarity_delay_cp_proxy_mare": 0.013342297545725723
+      },
+      "direct_RBF": {
+        "ion_mare": 0.000527701204834443,
+        "ioff_log_mae": 0.002951604182478912
+      },
+      "unweighted": {
+        "ion_mare": 0.000531590319833627,
+        "ioff_log_mae": 0.00025690757538195385,
+        "Rs_mare": 0.010358492249720139,
+        "Cside_mare": 0.007966881555797879,
+        "Cint_mare": 0.010683922309143492,
+        "Ieff_cp_proxy_mare": 0.009570177584633988,
+        "self_polarity_delay_cp_proxy_mare": 0.011403878989108324
+      },
+      "depth_weighted": {
+        "ion_mare": 0.00058695259925623,
+        "ioff_log_mae": 0.00025701287287789864,
+        "Rs_mare": 0.010384553843829677,
+        "Cside_mare": 0.007997670352859861,
+        "Cint_mare": 0.010707676074580405,
+        "Ieff_cp_proxy_mare": 0.00958534278695706,
+        "self_polarity_delay_cp_proxy_mare": 0.011408194999800173
+      },
+      "diagnostics": {
+        "unweighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.6712176349997208,
+          "target_sd": [
+            0.10953933492387088,
+            0.015268714301468752,
+            0.057411070510127823
+          ],
+          "applied_scale": [
+            0.07194449376452818,
+            0.07194449376452818,
+            0.07194449376452818
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 1.0,
+          "weight_max": 1.0,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        },
+        "depth_weighted": {
+          "parameters": 3456,
+          "train_wall_s": 2.517061548000129,
+          "target_sd": [
+            0.10953933492387088,
+            0.015268714301468752,
+            0.057411070510127823
+          ],
+          "applied_scale": [
+            0.07194449376452818,
+            0.07194449376452818,
+            0.07194449376452818
+          ],
+          "weight_mean": 1.0,
+          "weight_min": 0.5015624999999999,
+          "weight_max": 1.4984375,
+          "zero_depth_exact": true,
+          "intrinsic_exact": true,
+          "total_log_closure_le_1e-14": true,
+          "share_log_closure_le_1e-14": true,
+          "train_steps": 1280
+        }
+      },
+      "parity": {
+        "restricted": 0.0,
+        "direct_RBF": 0,
+        "unweighted": 0.0
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      },
+      "weight_no_harm": {
+        "ion_mare": false,
+        "ioff_log_mae": true,
+        "Rs_mare": true,
+        "Cside_mare": true,
+        "Cint_mare": true,
+        "Ieff_cp_proxy_mare": true,
+        "self_polarity_delay_cp_proxy_mare": true
+      }
+    }
+  },
+  "adopted": false
+}
