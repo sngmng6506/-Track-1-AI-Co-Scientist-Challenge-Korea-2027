@@ -1,0 +1,15 @@
+{
+  "scope": "Static exact new-hash replay, scale receipts, geometry masks, previous comparator parity and all gate arithmetic",
+  "checks_passed": 318,
+  "prior_replay_max_difference": 0.0,
+  "prior_overlap_min": 20,
+  "prior_overlap_max": 39,
+  "same_polarity_overlap": 0,
+  "cell_noharm": 33,
+  "matched_noharm": 28,
+  "scale_noharm": 28,
+  "pooled_pass": 2,
+  "matched_pooled_pass": 1,
+  "scale_pooled_pass": 1,
+  "research_gate": false
+}

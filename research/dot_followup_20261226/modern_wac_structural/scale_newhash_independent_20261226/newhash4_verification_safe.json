@@ -1,0 +1,12 @@
+{
+  "scope": "Static geometry byte hash and overlap reconstruction, training source and matched comparator recipe audit (no numeric replay on new folds), aggregate arithmetic",
+  "checks_passed": 142,
+  "prior_overlap_min": 20,
+  "prior_overlap_max": 39,
+  "same_polarity_overlap": 0,
+  "cell_noharm": 31,
+  "matched_noharm": 26,
+  "pooled_pass": 2,
+  "matched_pooled_pass": 1,
+  "research_gate": false
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "Static verification of matched scale source, receipt scales, arithmetic and parity only",
+  "checks_passed": 372,
+  "prior_standardized_replay_max_difference": 0.0,
+  "cell_noharm": 67,
+  "scale_noharm": 56,
+  "pooled_pass": 2,
+  "scale_pooled_pass": 1,
+  "research_gate": false,
+  "scale_relevance_gate": false
+}
