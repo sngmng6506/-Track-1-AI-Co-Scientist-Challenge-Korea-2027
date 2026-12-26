@@ -126,3 +126,7 @@
 - [n/p 공동 학습 명목 모델: 5분할](research/dot_followup_20261226/joint_physics/nominal_shared_classical_20261226/REPORT.md), [경계 조건](research/dot_followup_20261226/joint_physics/nominal_shared_classical_stress_20261226/REPORT.md)
 - [Task5 후보 5칸을 최고점 1개 방식에 맞게 재배분 (제안)](research/DOT_SRAM_SLOT_VALUE_2026_12_26.md)
 - [물리식 발견과 파레토 재탐색 진행 기록 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)
+
+- [n/p 공동학습과 Compact 물리 손실 비교](research/dot_followup_20261226/joint_physics/JOINT_COMPACT_RESEARCH_20261226.md)
+- [H6 독립 근거·성능 병목 검토](research/dot_followup_20261226/joint_physics/h6_independent_evidence_20261226/REPORT.md)
+- [Task3 변동량 우도 추정 검증](research/dot_followup_20261226/joint_physics/h6_variability_likelihood_audit_20261226/REPORT.md) ([독립 검산](research/dot_followup_20261226/joint_physics/h6_variability_likelihood_audit_20261226/INDEPENDENT_AUDIT.md))
