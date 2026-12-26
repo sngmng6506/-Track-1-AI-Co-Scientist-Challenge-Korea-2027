@@ -1,0 +1,189 @@
+{
+  "scope": "Post-lock descriptive comparison on exact locked candidates, 256 common pilot and 2,000 fresh tapes, changing tape and sample count confounded; no inference of cause",
+  "metric_units": [
+    "mV",
+    "mV",
+    "uA"
+  ],
+  "component_order": [
+    "RM6",
+    "WM6",
+    "median_Iread"
+  ],
+  "mode_order": [
+    "kit_area",
+    "full_geometry_residual",
+    "upper_marginal_nested_bc_p95_scenario"
+  ],
+  "all_selected_candidates_by_arm": {
+    "sobol": {
+      "candidates": 5,
+      "holdout_candidate_tape_memberships": 20,
+      "pilot_both_mode_raw_count": 3,
+      "fresh_both_mode_raw_memberships": 0,
+      "fresh_component_failures_by_mode": [
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ]
+      ],
+      "fresh_both_mode_component_failures": [
+        0,
+        20,
+        0
+      ],
+      "pilot_worst_two_mode_mean": [
+        51.1945837527624,
+        -4.215881294216317,
+        41.58240128144412
+      ],
+      "fresh_worst_two_mode_mean": [
+        41.53273191845961,
+        -27.880024536768,
+        41.78350796939159
+      ],
+      "fresh_minus_pilot_mean": [
+        -9.661851834302793,
+        -23.66414324255168,
+        0.20110668794747077
+      ],
+      "fresh_minus_pilot_mean_absolute_difference": [
+        9.661851834302793,
+        23.66414324255168,
+        0.20602579851798133
+      ],
+      "fresh_minus_pilot_negative_counts": [
+        20,
+        20,
+        1
+      ]
+    },
+    "pareto": {
+      "candidates": 5,
+      "holdout_candidate_tape_memberships": 20,
+      "pilot_both_mode_raw_count": 1,
+      "fresh_both_mode_raw_memberships": 0,
+      "fresh_component_failures_by_mode": [
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ]
+      ],
+      "fresh_both_mode_component_failures": [
+        0,
+        20,
+        0
+      ],
+      "pilot_worst_two_mode_mean": [
+        36.00667970601253,
+        -11.392448417727184,
+        40.61938215602407
+      ],
+      "fresh_worst_two_mode_mean": [
+        26.047836319239167,
+        -33.91871522957753,
+        40.83736515750114
+      ],
+      "fresh_minus_pilot_mean": [
+        -9.958843386773358,
+        -22.52626681185033,
+        0.2179830014770694
+      ],
+      "fresh_minus_pilot_mean_absolute_difference": [
+        9.958843386773358,
+        22.52626681185033,
+        0.2179830014770694
+      ],
+      "fresh_minus_pilot_negative_counts": [
+        20,
+        20,
+        0
+      ]
+    }
+  },
+  "pooled_four_pilot_feasible_candidates": {
+    "candidates": 4,
+    "holdout_candidate_tape_memberships": 16,
+    "pilot_both_mode_raw_count": 4,
+    "fresh_both_mode_raw_memberships": 0,
+    "fresh_component_failures_by_mode": [
+      [
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        16,
+        0
+      ]
+    ],
+    "fresh_both_mode_component_failures": [
+      0,
+      16,
+      0
+    ],
+    "pilot_worst_two_mode_mean": [
+      47.90123953086857,
+      6.68947406205387,
+      41.867207003705026
+    ],
+    "fresh_worst_two_mode_mean": [
+      38.2981899198918,
+      -16.31123089411923,
+      42.07914784186346
+    ],
+    "fresh_minus_pilot_mean": [
+      -9.60304961097677,
+      -23.000704956173102,
+      0.21194083815842735
+    ],
+    "fresh_minus_pilot_mean_absolute_difference": [
+      9.60304961097677,
+      23.000704956173102,
+      0.21808972637156554
+    ],
+    "fresh_minus_pilot_negative_counts": [
+      16,
+      16,
+      1
+    ]
+  },
+  "pilot_feasible_counts_by_arm": {
+    "sobol": 3,
+    "pareto": 1
+  },
+  "pilot_feasible_candidates_still_preferred_raw_any_fresh_tape_by_arm": {
+    "sobol": 0,
+    "pareto": 0
+  },
+  "private_candidate_rows_published": false,
+  "new_MC": 0
+}

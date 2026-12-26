@@ -1,0 +1,12 @@
+{
+  "verified_H5_development_records": 360,
+  "H5_exact_selected_set_binding": true,
+  "H5_missing_held_rows": 2,
+  "H5_independent_full_held_scoring": false,
+  "H5_LOTO_folds_verified": 4,
+  "H4_same_bank_rows": 12,
+  "H4_LOTO_folds_verified": 4,
+  "H4_locked_selected_set_binding": true,
+  "H4_exact_held_math_verified": true,
+  "no_new_model_calls": true
+}

@@ -1,0 +1,17 @@
+{
+  "all_input_sequences_reconstructed_without_models": true,
+  "input_candidates_legal_and_support_checked": 256,
+  "common_initial_exact": 32,
+  "crossarm_same_input_verified": 56,
+  "matched_objective_max_abs_difference": 0.0,
+  "unique_input_candidates_total_verified": 200,
+  "charged_total": 256,
+  "actual_screen_calls_first_run": 224,
+  "deterministic_replay_calls_same_data": 224,
+  "raw_feasible_count_and_front_verified": true,
+  "portfolio_selection_roles_gain_diversity_verified": true,
+  "old_strict_proxy_verified": true,
+  "development_gate_failed_as_locked": true,
+  "holdout_calls": 0,
+  "no_new_MC_or_model_calls": true
+}

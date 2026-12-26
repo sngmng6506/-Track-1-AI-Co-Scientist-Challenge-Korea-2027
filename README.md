@@ -108,3 +108,4 @@
 - [Task4 점수 중심 누설 여유·고정 pool portfolio fresh 검증](research/DOT_LOGIC_SCORE_FACING_P99_AND_PORTFOLIO_2026_12_26.md)
 - [동결 score-facing 후보 오차 여유 및 실용 handoff](research/DOT_SCORE_FACING_PORTFOLIO_SLACK_AND_HANDOFF_2026_12_26.md)
 - [새 성능 중심 5가설·결정 한계 검증](research/DOT_FRESH_SCORE_MECHANISMS_AND_DECISION_LIMITS_2026_12_26.md)
+- [동일 예산 Pareto 제약 최적화 및 portfolio 검증](research/DOT_PARETO_CONSTRAINED_OPTIMIZATION_2026_12_26.md)

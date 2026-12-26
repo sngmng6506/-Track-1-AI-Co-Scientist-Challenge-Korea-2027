@@ -1,0 +1,84 @@
+{
+  "scope": "provided-model conditional Pareto vs direct Sobol, no actual scorer or safety",
+  "common_initial": 32,
+  "warm_locked_existing": 5,
+  "common_raw_feasible": 10,
+  "raw_screen_target": 0.008,
+  "qmc_screen_nodes": 512,
+  "logical_charged_calls_each": 128,
+  "actual_screen_model_candidate_calls": 224,
+  "unique_input_candidates_total": 200,
+  "crossarm_overlap_inputs": 56,
+  "selected_overlap": 4,
+  "input_sobol_prefilter_total": 4096,
+  "input_sobol_eligible": 3803,
+  "evo_generated": 72,
+  "evo_input_rejects": 0,
+  "development": {
+    "sobol": {
+      "charged_calls": 128,
+      "finite": 128,
+      "dev_raw_feasible": 21,
+      "dev_feasible_pareto_front": 13,
+      "old_strict_proxy_count": 0,
+      "portfolio_n": 5,
+      "portfolio_roles": [
+        "fast_raw",
+        "fast_F1",
+        "fast_F2",
+        "low_stress",
+        "low_support"
+      ],
+      "portfolio_raw_pass": 5,
+      "portfolio_F1_pass": 5,
+      "portfolio_F2_pass": 5,
+      "best_gains_raw_F1_F2_pct": [
+        17.216005036112247,
+        17.216005036112247,
+        17.216005036112247
+      ],
+      "portfolio_pairwise_dist_min": 0.7825943284105056,
+      "selected_from_common": 3
+    },
+    "pareto": {
+      "charged_calls": 128,
+      "finite": 128,
+      "dev_raw_feasible": 64,
+      "dev_feasible_pareto_front": 30,
+      "old_strict_proxy_count": 0,
+      "portfolio_n": 5,
+      "portfolio_roles": [
+        "fast_raw",
+        "fast_F1",
+        "fast_F2",
+        "low_stress",
+        "low_support"
+      ],
+      "portfolio_raw_pass": 5,
+      "portfolio_F1_pass": 5,
+      "portfolio_F2_pass": 5,
+      "best_gains_raw_F1_F2_pct": [
+        17.216005036112247,
+        17.216005036112247,
+        17.216005036112247
+      ],
+      "portfolio_pairwise_dist_min": 0.7825943284105056,
+      "selected_from_common": 3
+    }
+  },
+  "development_gates": {
+    "both_five_raw_dev": true,
+    "both_F2_dev": true,
+    "F2_gain_improvement_ge_0p3pp": false,
+    "raw_gain_no_degradation": true,
+    "F1_gain_no_degradation": true
+  },
+  "development_pass": false,
+  "old_strict_rule_changed": false,
+  "adopted": false,
+  "guard": "no actual independent labels",
+  "status": "HOLD_STOP_DEVELOPMENT",
+  "holdout_new_mc_calls": 0,
+  "repeat_is_deterministic_verification_not_new_evidence": true,
+  "seconds": 3.699542027000007
+}

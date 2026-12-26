@@ -1,0 +1,177 @@
+{
+  "scope": "frozen model-only constrained Pareto evolution vs same-budget Sobol, no new training labels, no actual yield/official points/adoption",
+  "pilot_draws_per_call": 256,
+  "pilot_modes": [
+    "full_geometry_residual",
+    "upper_marginal_nested_bc_p95_scenario"
+  ],
+  "unique_within_arm_candidates": 64,
+  "charged_calls_per_arm": 128,
+  "actual_helper_calls": 224,
+  "actual_draws": 57344,
+  "prefilter": {
+    "sobol": {
+      "proposed": 81,
+      "accepted": 64,
+      "support": 17
+    },
+    "pareto": {
+      "proposed": 70,
+      "accepted": 64,
+      "support": 6
+    }
+  },
+  "curves": {
+    "sobol": {
+      "16": {
+        "evaluated": 16,
+        "valid": 16,
+        "raw_feasible": 0,
+        "best_area_pct": 0.0,
+        "hv": 0.0,
+        "pareto_raw_count": 0,
+        "strict_both_modes_area_old": 0
+      },
+      "32": {
+        "evaluated": 32,
+        "valid": 32,
+        "raw_feasible": 2,
+        "best_area_pct": 1.6006582090630994,
+        "hv": 0.48311567547616474,
+        "pareto_raw_count": 2,
+        "strict_both_modes_area_old": 0
+      },
+      "48": {
+        "evaluated": 48,
+        "valid": 48,
+        "raw_feasible": 3,
+        "best_area_pct": 1.6006582090630994,
+        "hv": 0.5632012105500673,
+        "pareto_raw_count": 3,
+        "strict_both_modes_area_old": 0
+      },
+      "64": {
+        "evaluated": 64,
+        "valid": 64,
+        "raw_feasible": 3,
+        "best_area_pct": 1.6006582090630994,
+        "hv": 0.5632012105500673,
+        "pareto_raw_count": 3,
+        "strict_both_modes_area_old": 0
+      }
+    },
+    "pareto": {
+      "16": {
+        "evaluated": 16,
+        "valid": 16,
+        "raw_feasible": 0,
+        "best_area_pct": 0.0,
+        "hv": 0.0,
+        "pareto_raw_count": 0,
+        "strict_both_modes_area_old": 0
+      },
+      "32": {
+        "evaluated": 32,
+        "valid": 32,
+        "raw_feasible": 0,
+        "best_area_pct": 0.0,
+        "hv": 0.0,
+        "pareto_raw_count": 0,
+        "strict_both_modes_area_old": 0
+      },
+      "48": {
+        "evaluated": 48,
+        "valid": 48,
+        "raw_feasible": 0,
+        "best_area_pct": 0.0,
+        "hv": 0.0,
+        "pareto_raw_count": 0,
+        "strict_both_modes_area_old": 0
+      },
+      "64": {
+        "evaluated": 64,
+        "valid": 64,
+        "raw_feasible": 1,
+        "best_area_pct": 2.454051458857487,
+        "hv": 0.366150403366239,
+        "pareto_raw_count": 1,
+        "strict_both_modes_area_old": 0
+      }
+    }
+  },
+  "selected": {
+    "sobol": {
+      "evaluated": 5,
+      "valid": 5,
+      "raw_feasible": 3,
+      "best_area_pct": 1.6006582090630994,
+      "hv": 0.5632012105500673,
+      "pareto_raw_count": 3,
+      "strict_both_modes_area_old": 0
+    },
+    "pareto": {
+      "evaluated": 5,
+      "valid": 5,
+      "raw_feasible": 1,
+      "best_area_pct": 2.454051458857487,
+      "hv": 0.366150403366239,
+      "pareto_raw_count": 1,
+      "strict_both_modes_area_old": 0
+    }
+  },
+  "adopted": false,
+  "pilot_gate": true,
+  "gate": "HOLD_CONFIRMATION_STOP",
+  "holdout": {
+    "calls": 120,
+    "draws": 240000,
+    "unique_rows": 10,
+    "invalid": 0,
+    "policies": {
+      "sobol": {
+        "raw_preferred_by_tape": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_preferred_any_tapes": 0,
+        "raw_preferred_fixed_all_four": 0,
+        "best_area_by_tape_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "best_area_mean_pct": 0.0,
+        "best_area_worst_pct": 0.0,
+        "all12_raw": 0,
+        "all12_strict": 0,
+        "old_guard_count": 0
+      },
+      "pareto": {
+        "raw_preferred_by_tape": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_preferred_any_tapes": 0,
+        "raw_preferred_fixed_all_four": 0,
+        "best_area_by_tape_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "best_area_mean_pct": 0.0,
+        "best_area_worst_pct": 0.0,
+        "all12_raw": 0,
+        "all12_strict": 0,
+        "old_guard_count": 0
+      }
+    },
+    "gate": "HOLD_CONFIRMATION_STOP"
+  },
+  "wall_seconds": 37.38903598799993
+}

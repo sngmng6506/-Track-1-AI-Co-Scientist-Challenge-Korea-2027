@@ -1,0 +1,1358 @@
+{
+  "scope": "Static archived modeled metrics only; original old guard unchanged, no official scores or actual physical claim; held tape disjointness in H5 where complete; H4 retrospective LOTO only",
+  "model_calls": 0,
+  "training": 0,
+  "adoption": false,
+  "Task5": {
+    "development_front": {
+      "enumerated_sets": 288,
+      "unique_objective_vectors": 48,
+      "pareto_vector_count": 5,
+      "pareto_objective_vectors": [
+        [
+          1.5,
+          1.25,
+          1.75,
+          10.381382770203063,
+          1.5625,
+          1.75
+        ],
+        [
+          1.5,
+          1.25,
+          2.0,
+          8.807581304959372,
+          1.625,
+          2.0
+        ],
+        [
+          1.5,
+          1.25,
+          2.0,
+          10.381382770203063,
+          1.5,
+          2.0
+        ],
+        [
+          1.75,
+          0.0,
+          2.0,
+          7.739609215654308,
+          1.75,
+          2.0
+        ],
+        [
+          1.75,
+          1.25,
+          1.75,
+          8.807581304959372,
+          1.75,
+          1.75
+        ]
+      ],
+      "lex_winner_objectives": [
+        1.75,
+        1.25,
+        1.75,
+        8.807581304959372,
+        1.75,
+        1.75
+      ],
+      "eligible_rows": 16
+    },
+    "development": {
+      "baseline": {
+        "0mV_0uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "best_area_by_tape_pct": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "worst_best_area_pct": 2.0,
+          "mean_best_area_pct": 2.0
+        },
+        "4mV_1uA": {
+          "covered_tapes": 1,
+          "passing_counts_by_tape": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "best_area_by_tape_pct": [
+            0.0,
+            0.0,
+            0.0,
+            2.0
+          ],
+          "worst_best_area_pct": 0.0,
+          "mean_best_area_pct": 0.5
+        },
+        "8mV_1uA": {
+          "covered_tapes": 0,
+          "passing_counts_by_tape": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "best_area_by_tape_pct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "worst_best_area_pct": 0.0,
+          "mean_best_area_pct": 0.0
+        },
+        "margin_ceiling_mV_at_read30": 3.2774593845640023,
+        "selected_count": 5,
+        "fixed_all_tape_primary_raw": 5,
+        "all_modes_tapes_raw_candidate_count": 0,
+        "old_strict_full_guard_count": 0,
+        "area_histogram_pct": {
+          "1.5": 1,
+          "1.75": 2,
+          "2.0": 2
+        }
+      },
+      "pareto": {
+        "0mV_0uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "best_area_by_tape_pct": [
+            1.75,
+            1.75,
+            1.75,
+            1.75
+          ],
+          "worst_best_area_pct": 1.75,
+          "mean_best_area_pct": 1.75
+        },
+        "4mV_1uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            2,
+            2,
+            2,
+            4
+          ],
+          "best_area_by_tape_pct": [
+            1.75,
+            1.75,
+            1.75,
+            1.75
+          ],
+          "worst_best_area_pct": 1.75,
+          "mean_best_area_pct": 1.75
+        },
+        "8mV_1uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "best_area_by_tape_pct": [
+            1.25,
+            1.25,
+            1.25,
+            1.25
+          ],
+          "worst_best_area_pct": 1.25,
+          "mean_best_area_pct": 1.25
+        },
+        "margin_ceiling_mV_at_read30": 8.807581304959372,
+        "selected_count": 5,
+        "fixed_all_tape_primary_raw": 5,
+        "all_modes_tapes_raw_candidate_count": 0,
+        "old_strict_full_guard_count": 0,
+        "area_histogram_pct": {
+          "1.25": 1,
+          "1.5": 1,
+          "1.75": 3
+        }
+      },
+      "manual_reserve": {
+        "0mV_0uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "best_area_by_tape_pct": [
+            1.75,
+            1.75,
+            1.75,
+            1.75
+          ],
+          "worst_best_area_pct": 1.75,
+          "mean_best_area_pct": 1.75
+        },
+        "4mV_1uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            2,
+            2,
+            2,
+            4
+          ],
+          "best_area_by_tape_pct": [
+            1.5,
+            1.5,
+            1.5,
+            1.75
+          ],
+          "worst_best_area_pct": 1.5,
+          "mean_best_area_pct": 1.5625
+        },
+        "8mV_1uA": {
+          "covered_tapes": 4,
+          "passing_counts_by_tape": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "best_area_by_tape_pct": [
+            1.25,
+            1.25,
+            1.25,
+            1.5
+          ],
+          "worst_best_area_pct": 1.25,
+          "mean_best_area_pct": 1.3125
+        },
+        "margin_ceiling_mV_at_read30": 10.381382770203063,
+        "selected_count": 5,
+        "fixed_all_tape_primary_raw": 5,
+        "all_modes_tapes_raw_candidate_count": 0,
+        "old_strict_full_guard_count": 0,
+        "area_histogram_pct": {
+          "1.25": 1,
+          "1.5": 2,
+          "1.75": 2
+        }
+      }
+    },
+    "selected_overlap_with_baseline": 3,
+    "selected_overlap_with_manual_reserve": 3,
+    "held_archive_selected_slots_covered": 3,
+    "held_archive_policy_fully_observed": false,
+    "held_archive": null,
+    "retrospective_loto_H5f": [
+      {
+        "train_front": {
+          "enumerated_sets": 360,
+          "unique_objective_vectors": 70,
+          "pareto_vector_count": 9,
+          "pareto_objective_vectors": [
+            [
+              1.5,
+              0.0,
+              2.25,
+              6.298020184925424,
+              1.5833333333333333,
+              2.25
+            ],
+            [
+              1.5,
+              1.25,
+              1.75,
+              11.199565085382723,
+              1.5833333333333333,
+              1.75
+            ],
+            [
+              1.5,
+              1.25,
+              2.0,
+              9.020801176792103,
+              1.6666666666666667,
+              2.0
+            ],
+            [
+              1.5,
+              1.25,
+              2.0,
+              11.199565085382723,
+              1.5,
+              2.0
+            ],
+            [
+              1.5,
+              1.25,
+              2.25,
+              9.020801176792103,
+              1.5,
+              2.25
+            ],
+            [
+              1.5,
+              1.5,
+              1.75,
+              9.020801176792103,
+              1.5833333333333333,
+              1.75
+            ],
+            [
+              1.5,
+              1.5,
+              2.0,
+              8.63873876082122,
+              1.5833333333333333,
+              2.0
+            ],
+            [
+              1.75,
+              0.0,
+              2.0,
+              7.98243686495359,
+              1.75,
+              2.0
+            ],
+            [
+              1.75,
+              1.25,
+              1.75,
+              9.020801176792103,
+              1.75,
+              1.75
+            ]
+          ],
+          "lex_winner_objectives": [
+            1.75,
+            1.25,
+            1.75,
+            9.020801176792103,
+            1.75,
+            1.75
+          ],
+          "eligible_rows": 17
+        },
+        "held": {
+          "baseline": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                4
+              ],
+              "best_area_by_tape_pct": [
+                2.0
+              ],
+              "worst_best_area_pct": 2.0,
+              "mean_best_area_pct": 2.0
+            },
+            "4mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "8mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "margin_ceiling_mV_at_read30": 3.3254681336802596,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 4,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.5": 1,
+              "1.75": 2,
+              "2.0": 1,
+              "2.25": 1
+            }
+          },
+          "pareto": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "4mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "8mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                1
+              ],
+              "best_area_by_tape_pct": [
+                1.25
+              ],
+              "worst_best_area_pct": 1.25,
+              "mean_best_area_pct": 1.25
+            },
+            "margin_ceiling_mV_at_read30": 8.807581304959372,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.25": 1,
+              "1.5": 1,
+              "1.75": 3
+            }
+          }
+        },
+        "selected_overlap": 3
+      },
+      {
+        "train_front": {
+          "enumerated_sets": 288,
+          "unique_objective_vectors": 48,
+          "pareto_vector_count": 5,
+          "pareto_objective_vectors": [
+            [
+              1.5,
+              1.25,
+              1.75,
+              10.381382770203063,
+              1.5833333333333333,
+              1.75
+            ],
+            [
+              1.5,
+              1.25,
+              2.0,
+              8.807581304959372,
+              1.6666666666666667,
+              2.0
+            ],
+            [
+              1.5,
+              1.25,
+              2.0,
+              10.381382770203063,
+              1.5,
+              2.0
+            ],
+            [
+              1.75,
+              0.0,
+              2.0,
+              7.739609215654308,
+              1.75,
+              2.0
+            ],
+            [
+              1.75,
+              1.25,
+              1.75,
+              8.807581304959372,
+              1.75,
+              1.75
+            ]
+          ],
+          "lex_winner_objectives": [
+            1.75,
+            1.25,
+            1.75,
+            8.807581304959372,
+            1.75,
+            1.75
+          ],
+          "eligible_rows": 16
+        },
+        "held": {
+          "baseline": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                2.0
+              ],
+              "worst_best_area_pct": 2.0,
+              "mean_best_area_pct": 2.0
+            },
+            "4mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "8mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "margin_ceiling_mV_at_read30": 3.3529811537889866,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.5": 1,
+              "1.75": 2,
+              "2.0": 2
+            }
+          },
+          "pareto": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "4mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "8mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                1
+              ],
+              "best_area_by_tape_pct": [
+                1.25
+              ],
+              "worst_best_area_pct": 1.25,
+              "mean_best_area_pct": 1.25
+            },
+            "margin_ceiling_mV_at_read30": 9.058922980067885,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.25": 1,
+              "1.5": 1,
+              "1.75": 3
+            }
+          }
+        },
+        "selected_overlap": 3
+      },
+      {
+        "train_front": {
+          "enumerated_sets": 288,
+          "unique_objective_vectors": 41,
+          "pareto_vector_count": 5,
+          "pareto_objective_vectors": [
+            [
+              1.5,
+              1.25,
+              1.75,
+              10.381382770203063,
+              1.5833333333333333,
+              1.75
+            ],
+            [
+              1.5,
+              1.25,
+              2.0,
+              8.807581304959372,
+              1.6666666666666667,
+              2.0
+            ],
+            [
+              1.5,
+              1.25,
+              2.0,
+              10.381382770203063,
+              1.5,
+              2.0
+            ],
+            [
+              1.75,
+              0.0,
+              2.0,
+              7.739609215654308,
+              1.75,
+              2.0
+            ],
+            [
+              1.75,
+              1.25,
+              1.75,
+              8.807581304959372,
+              1.75,
+              1.75
+            ]
+          ],
+          "lex_winner_objectives": [
+            1.75,
+            1.25,
+            1.75,
+            8.807581304959372,
+            1.75,
+            1.75
+          ],
+          "eligible_rows": 16
+        },
+        "held": {
+          "baseline": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                2.0
+              ],
+              "worst_best_area_pct": 2.0,
+              "mean_best_area_pct": 2.0
+            },
+            "4mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "8mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "margin_ceiling_mV_at_read30": 3.2774593845640023,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.5": 1,
+              "1.75": 2,
+              "2.0": 2
+            }
+          },
+          "pareto": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "4mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "8mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                1
+              ],
+              "best_area_by_tape_pct": [
+                1.25
+              ],
+              "worst_best_area_pct": 1.25,
+              "mean_best_area_pct": 1.25
+            },
+            "margin_ceiling_mV_at_read30": 9.020801176792103,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.25": 1,
+              "1.5": 1,
+              "1.75": 3
+            }
+          }
+        },
+        "selected_overlap": 3
+      },
+      {
+        "train_front": {
+          "enumerated_sets": 288,
+          "unique_objective_vectors": 40,
+          "pareto_vector_count": 3,
+          "pareto_objective_vectors": [
+            [
+              1.5,
+              1.25,
+              2.0,
+              10.381382770203063,
+              1.5,
+              2.0
+            ],
+            [
+              1.75,
+              0.0,
+              2.0,
+              7.739609215654308,
+              1.75,
+              2.0
+            ],
+            [
+              1.75,
+              1.25,
+              1.75,
+              8.807581304959372,
+              1.75,
+              1.75
+            ]
+          ],
+          "lex_winner_objectives": [
+            1.75,
+            1.25,
+            1.75,
+            8.807581304959372,
+            1.75,
+            1.75
+          ],
+          "eligible_rows": 16
+        },
+        "held": {
+          "baseline": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                2.0
+              ],
+              "worst_best_area_pct": 2.0,
+              "mean_best_area_pct": 2.0
+            },
+            "4mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                3
+              ],
+              "best_area_by_tape_pct": [
+                2.0
+              ],
+              "worst_best_area_pct": 2.0,
+              "mean_best_area_pct": 2.0
+            },
+            "8mV_1uA": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_area_by_tape_pct": [
+                0.0
+              ],
+              "worst_best_area_pct": 0.0,
+              "mean_best_area_pct": 0.0
+            },
+            "margin_ceiling_mV_at_read30": 5.936421789940222,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.5": 1,
+              "1.75": 2,
+              "2.0": 2
+            }
+          },
+          "pareto": {
+            "0mV_0uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "4mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                4
+              ],
+              "best_area_by_tape_pct": [
+                1.75
+              ],
+              "worst_best_area_pct": 1.75,
+              "mean_best_area_pct": 1.75
+            },
+            "8mV_1uA": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                1
+              ],
+              "best_area_by_tape_pct": [
+                1.25
+              ],
+              "worst_best_area_pct": 1.25,
+              "mean_best_area_pct": 1.25
+            },
+            "margin_ceiling_mV_at_read30": 10.88015776834711,
+            "selected_count": 5,
+            "fixed_all_tape_primary_raw": 5,
+            "all_modes_tapes_raw_candidate_count": 0,
+            "old_strict_full_guard_count": 0,
+            "area_histogram_pct": {
+              "1.25": 1,
+              "1.5": 1,
+              "1.75": 3
+            }
+          }
+        },
+        "selected_overlap": 3
+      }
+    ]
+  },
+  "Task4": {
+    "retrospective_loto_only": true,
+    "H4k_not_combined": true,
+    "H4k_rows_only_five": true,
+    "folds": [
+      {
+        "train_front": {
+          "enumerated_sets": 780,
+          "unique_objective_vectors": 134,
+          "pareto_vector_count": 1,
+          "pareto_objective_vectors": [
+            [
+              3.0,
+              17.29016876808712,
+              3.0,
+              17.7052112466768,
+              3.0,
+              18.29381077264006,
+              3.0825636487689656
+            ]
+          ],
+          "lex_winner_objectives": [
+            3.0,
+            17.29016876808712,
+            3.0,
+            17.7052112466768,
+            3.0,
+            18.29381077264006,
+            3.0825636487689656
+          ],
+          "eligible_rows": 12
+        },
+        "held": {
+          "baseline": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.990795949704832
+              ],
+              "worst_best_gain_pct": 18.990795949704832
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                1
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.57723429905671
+              ],
+              "worst_best_gain_pct": 17.57723429905671
+            },
+            "F2": {
+              "covered_tapes": 0,
+              "passing_counts_by_tape": [
+                0
+              ],
+              "best_relative_gain_pct_by_tape": [
+                null
+              ],
+              "worst_best_gain_pct": null
+            },
+            "common_factor_headroom": 1.2415780742929905,
+            "old_strict_full_guard_count": 0
+          },
+          "pareto": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.990795949704832
+              ],
+              "worst_best_gain_pct": 18.990795949704832
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.57723429905671
+              ],
+              "worst_best_gain_pct": 17.57723429905671
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                1
+              ],
+              "best_relative_gain_pct_by_tape": [
+                4.57139723179969
+              ],
+              "worst_best_gain_pct": 4.57139723179969
+            },
+            "common_factor_headroom": 2.9552162427846693,
+            "old_strict_full_guard_count": 0
+          }
+        },
+        "selected_overlap": 4
+      },
+      {
+        "train_front": {
+          "enumerated_sets": 780,
+          "unique_objective_vectors": 167,
+          "pareto_vector_count": 3,
+          "pareto_objective_vectors": [
+            [
+              3.0,
+              16.85505099079103,
+              3.0,
+              17.57723429905671,
+              3.0,
+              18.29381077264006,
+              2.9552162427846693
+            ],
+            [
+              3.0,
+              16.89988854687734,
+              3.0,
+              17.29016876808712,
+              3.0,
+              18.29381077264006,
+              2.9552162427846693
+            ],
+            [
+              3.0,
+              16.89988854687734,
+              3.0,
+              17.57723429905671,
+              3.0,
+              17.7052112466768,
+              2.9552162427846693
+            ]
+          ],
+          "lex_winner_objectives": [
+            3.0,
+            16.89988854687734,
+            3.0,
+            17.57723429905671,
+            3.0,
+            17.7052112466768,
+            2.9552162427846693
+          ],
+          "eligible_rows": 12
+        },
+        "held": {
+          "baseline": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.467535111502663
+              ],
+              "worst_best_gain_pct": 18.467535111502663
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.467535111502663
+              ],
+              "worst_best_gain_pct": 18.467535111502663
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.467535111502663
+              ],
+              "worst_best_gain_pct": 18.467535111502663
+            },
+            "common_factor_headroom": 1.5743917504301312,
+            "old_strict_full_guard_count": 0
+          },
+          "pareto": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.876826322843918
+              ],
+              "worst_best_gain_pct": 17.876826322843918
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.876826322843918
+              ],
+              "worst_best_gain_pct": 17.876826322843918
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.876826322843918
+              ],
+              "worst_best_gain_pct": 17.876826322843918
+            },
+            "common_factor_headroom": 3.7657037999530494,
+            "old_strict_full_guard_count": 0
+          }
+        },
+        "selected_overlap": 3
+      },
+      {
+        "train_front": {
+          "enumerated_sets": 780,
+          "unique_objective_vectors": 104,
+          "pareto_vector_count": 1,
+          "pareto_objective_vectors": [
+            [
+              3.0,
+              16.89988854687734,
+              3.0,
+              17.57723429905671,
+              3.0,
+              18.467535111502663,
+              2.9552162427846693
+            ]
+          ],
+          "lex_winner_objectives": [
+            3.0,
+            16.89988854687734,
+            3.0,
+            17.57723429905671,
+            3.0,
+            18.467535111502663,
+            2.9552162427846693
+          ],
+          "eligible_rows": 12
+        },
+        "held": {
+          "baseline": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.29381077264006
+              ],
+              "worst_best_gain_pct": 18.29381077264006
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                3
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.7052112466768
+              ],
+              "worst_best_gain_pct": 17.7052112466768
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.29016876808712
+              ],
+              "worst_best_gain_pct": 17.29016876808712
+            },
+            "common_factor_headroom": 1.333262204149421,
+            "old_strict_full_guard_count": 0
+          },
+          "pareto": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.29381077264006
+              ],
+              "worst_best_gain_pct": 18.29381077264006
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                4
+              ],
+              "best_relative_gain_pct_by_tape": [
+                17.7052112466768
+              ],
+              "worst_best_gain_pct": 17.7052112466768
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                3
+              ],
+              "best_relative_gain_pct_by_tape": [
+                16.85505099079103
+              ],
+              "worst_best_gain_pct": 16.85505099079103
+            },
+            "common_factor_headroom": 3.0825636487689656,
+            "old_strict_full_guard_count": 0
+          }
+        },
+        "selected_overlap": 3
+      },
+      {
+        "train_front": {
+          "enumerated_sets": 780,
+          "unique_objective_vectors": 167,
+          "pareto_vector_count": 3,
+          "pareto_objective_vectors": [
+            [
+              3.0,
+              16.85505099079103,
+              3.0,
+              17.57723429905671,
+              3.0,
+              18.29381077264006,
+              2.9552162427846693
+            ],
+            [
+              3.0,
+              16.89988854687734,
+              3.0,
+              17.29016876808712,
+              3.0,
+              18.29381077264006,
+              2.9552162427846693
+            ],
+            [
+              3.0,
+              16.89988854687734,
+              3.0,
+              17.57723429905671,
+              3.0,
+              17.7052112466768,
+              2.9552162427846693
+            ]
+          ],
+          "lex_winner_objectives": [
+            3.0,
+            16.89988854687734,
+            3.0,
+            17.57723429905671,
+            3.0,
+            17.7052112466768,
+            2.9552162427846693
+          ],
+          "eligible_rows": 12
+        },
+        "held": {
+          "baseline": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                19.1144715247197
+              ],
+              "worst_best_gain_pct": 19.1144715247197
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.127871607848377
+              ],
+              "worst_best_gain_pct": 18.127871607848377
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                2
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.127871607848377
+              ],
+              "worst_best_gain_pct": 18.127871607848377
+            },
+            "common_factor_headroom": 1.3285800231860296,
+            "old_strict_full_guard_count": 0
+          },
+          "pareto": {
+            "raw": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                5
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.535750359834758
+              ],
+              "worst_best_gain_pct": 18.535750359834758
+            },
+            "F1": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                4
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.127871607848377
+              ],
+              "worst_best_gain_pct": 18.127871607848377
+            },
+            "F2": {
+              "covered_tapes": 1,
+              "passing_counts_by_tape": [
+                4
+              ],
+              "best_relative_gain_pct_by_tape": [
+                18.127871607848377
+              ],
+              "worst_best_gain_pct": 18.127871607848377
+            },
+            "common_factor_headroom": 3.1550185430781625,
+            "old_strict_full_guard_count": 0
+          }
+        },
+        "selected_overlap": 3
+      }
+    ],
+    "retrospective_pooled_diagnostics": {
+      "baseline": {
+        "raw": {
+          "covered_tapes": 4,
+          "worst_gain_if_all_four_pass": 18.29381077264006,
+          "conditional_gain_mean_among_covered_tapes": 18.716653339641816
+        },
+        "F1": {
+          "covered_tapes": 4,
+          "worst_gain_if_all_four_pass": 17.57723429905671,
+          "conditional_gain_mean_among_covered_tapes": 17.969463066271135
+        },
+        "F2": {
+          "covered_tapes": 3,
+          "worst_gain_if_all_four_pass": null,
+          "conditional_gain_mean_among_covered_tapes": 17.96185849581272
+        }
+      },
+      "pareto": {
+        "raw": {
+          "covered_tapes": 4,
+          "worst_gain_if_all_four_pass": 17.876826322843918,
+          "conditional_gain_mean_among_covered_tapes": 18.42429585125589
+        },
+        "F1": {
+          "covered_tapes": 4,
+          "worst_gain_if_all_four_pass": 17.57723429905671,
+          "conditional_gain_mean_among_covered_tapes": 17.82178586910645
+        },
+        "F2": {
+          "covered_tapes": 4,
+          "worst_gain_if_all_four_pass": 4.57139723179969,
+          "conditional_gain_mean_among_covered_tapes": 14.357786538320754
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "Independent static scalar recompute from existing archived *summary metrics*, no raw observations or draws/model/MC calls, no candidate IDs or coordinates; not prospectivity or score evidence",
+  "assertions_passed": 942,
+  "H4j_main_joint_front_2d": 8,
+  "H4j_main_weighted_grid_2d": 3,
+  "H4j_main_joint_front_3d": 12,
+  "H4j_main_weighted_grid_3d": 9,
+  "H5h_primary_front": 6,
+  "H5h_primary_weighted_grid": 5,
+  "H5f_eligible_group_counts_sorted": [
+    2,
+    3,
+    3,
+    4,
+    4
+  ],
+  "H5f_sets_vectors_front": [
+    288,
+    48,
+    5
+  ],
+  "H5h_selected_rows_covered": 3,
+  "H5h_holdout_complete": false,
+  "H4j_retrospective_F2": {
+    "baseline": {
+      "covered_tapes": 3,
+      "worst_gain_if_all_four_pass": null,
+      "conditional_gain_mean_among_covered_tapes": 17.96185849581272
+    },
+    "pareto": {
+      "covered_tapes": 4,
+      "worst_gain_if_all_four_pass": 4.57139723179969,
+      "conditional_gain_mean_among_covered_tapes": 14.357786538320754
+    }
+  },
+  "new_MC_calls": 0,
+  "new_model_calls": 0,
+  "adoption": false
+}
