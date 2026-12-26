@@ -118,3 +118,5 @@
 - [공통 RMS scaling 통제 실험](research/dot_followup_20261226/modern_wac_structural/wac_tabm_total_scale_ablation_20261226/REPORT.md)
 - [별도 기하 해시 분할의 재현성](research/dot_followup_20261226/modern_wac_structural/wac_total_newhash_scale_20261226/REPORT.md)
 - [공통 RMS 심층·저깊이 구간 실용 분석](research/dot_followup_20261226/modern_wac_structural/wac_scale_practical_panel_audit_20261226/REPORT.md)
+
+- [Task4·5 공식 점수 방식 중심 혼합 후보와 Task6 깊이 결정 검증](research/DOT_SCORE_FACING_REVIEWER_DECISION_REPRIORITIZATION_2026_12_26.md)

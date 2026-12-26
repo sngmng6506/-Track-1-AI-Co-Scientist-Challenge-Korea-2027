@@ -1,0 +1,13 @@
+{
+  "scope": "Static archived candidate lineage, tape binding/legality, raw/F1/F2 and same-bank anchor arithmetic, exact private CSV unscored predictions. No new model eval or private values/hashes output.",
+  "checks_passed": 511,
+  "rows": 5,
+  "distinct_full": 5,
+  "distinct_base": 3,
+  "raw_candidate_memberships": 40,
+  "samebank_anchor_worst_gain_pct": 16.650072404663696,
+  "raw_worst_best_gain_pct": 18.78040792469424,
+  "F2_worst_best_gain_pct": 17.819016891157446,
+  "old_strict_fresh_unknown": true,
+  "adopted": false
+}
