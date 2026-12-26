@@ -23,8 +23,9 @@
 - [2026-12-25 후속: 전체 표본·설계 frontier·회로 개선 실험](research/DOT_PRACTICAL_PROGRESS_2026_12_25.md)
 - [후속 검증 재현 코드와 사전 고정 계획](dot_followup_20261225/README.md)
 - [범용 위험 계산 및 소자 합산 수학 코드](src/tail_models.py)
+- [5개 중 최고점 방식의 후보 조합 가치 계산 코드](src/portfolio_value.py)
 
-**개발 상태:** R26까지 검증. 기존 R11 후보 유지. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다.
+**개발 상태 (2026-12-26):** 예선 단계. `offset_RBF` 계열의 Task1–6 임시 통합본을 비공개로 보관 중이며, 기존 R11/R19/R4 원본은 찾지 못했다. 가장 최근 제안은 [Task5 후보 5칸 재배분](research/DOT_SRAM_SLOT_VALUE_2026_12_26.md)으로, 비공개 환경의 확인 실험을 기다린다. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다.
 
 **공개 범위:** 코드·수학 및 연구 기록 일부만 이 저장소에 포함한다. 스타터키트 원본, 학습/평가 원자료, 실제 후보 좌표 및 CSV, 모델 아티팩트, 원시 MC 배열 등은 포함하지 않는다. 논의한 세부 실험의 원본은 별도로 보존되어 있다. 독립적으로 실행 가능한 예제는 `python -m unittest discover -s tests`로 검증할 수 있다 (Python, NumPy, SciPy).
 
@@ -120,3 +121,7 @@
 - [공통 RMS 심층·저깊이 구간 실용 분석](research/dot_followup_20261226/modern_wac_structural/wac_scale_practical_panel_audit_20261226/REPORT.md)
 
 - [Task4·5 공식 점수 방식 중심 혼합 후보와 Task6 깊이 결정 검증](research/DOT_SCORE_FACING_REVIEWER_DECISION_REPRIORITIZATION_2026_12_26.md)
+- [Task1–6 통합 점검과 누설·마진 여유](research/DOT_INTEGRATED_TASK1_6_FINAL_RISK_REVIEW_2026_12_26.md)
+- [공격적 누설 목표·고면적 절감 시험과 미채택 근거](research/DOT_AGGRESSIVE_SCORE_FACING_PORTFOLIO_FINAL_2026_12_26.md)
+- [n/p 공동 학습 명목 모델: 5분할](research/dot_followup_20261226/joint_physics/nominal_shared_classical_20261226/REPORT.md), [경계 조건](research/dot_followup_20261226/joint_physics/nominal_shared_classical_stress_20261226/REPORT.md)
+- [Task5 후보 5칸을 최고점 1개 방식에 맞게 재배분 (제안)](research/DOT_SRAM_SLOT_VALUE_2026_12_26.md)

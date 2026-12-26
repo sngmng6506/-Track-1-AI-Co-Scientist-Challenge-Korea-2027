@@ -1,0 +1,297 @@
+{
+  "scope": "retrospective arithmetic on published aggregates; no circuit evaluation, official score, candidate coordinate or adoption",
+  "reconstruction": {
+    "published_counts": 132,
+    "reproduced_exactly": 120,
+    "largest_count_error": 2,
+    "by_bank": {
+      "development": [
+        31,
+        36
+      ],
+      "max_area_confirmation": [
+        16,
+        16
+      ],
+      "archive": [
+        27,
+        32
+      ],
+      "fresh": [
+        32,
+        32
+      ],
+      "held_out_2.5pct": [
+        14,
+        16
+      ]
+    },
+    "geometry_offset_mV": {
+      "G1": 0.0,
+      "G2": -2.8925,
+      "G3": -6.0873,
+      "G4": -3.4227,
+      "G5": -5.6558
+    },
+    "offset_gap_between_banks_mV": [
+      0.5038,
+      1.1996,
+      0.0703,
+      0.235
+    ],
+    "seeds": 24,
+    "seeds_with_exact_margin": 16,
+    "lead_margin_mean_mV": 2.6173,
+    "lead_margin_seed_sd_mV": 3.3384,
+    "wm6_change_mV_per_pct_avt": -1.266,
+    "development_rms_mV": 0.4408,
+    "held_out_rms_mV": 1.1324,
+    "held_out_numbers": 28
+  },
+  "portfolios": {
+    "reserve": [
+      "G1@1.25",
+      "G2@1.50",
+      "G3@1.50",
+      "G4@1.75",
+      "G5@1.75"
+    ],
+    "current": [
+      "G1@1.25",
+      "G2@1.50",
+      "G3@1.50",
+      "G4@1.75",
+      "G1@2.00"
+    ],
+    "proposal": [
+      "G1@1.25",
+      "G1@2.00",
+      "G1@2.25",
+      "G1@2.50",
+      "G2@1.50"
+    ]
+  },
+  "scenarios": {
+    "surrogate_right": {
+      "reserve": {
+        "expected_best_pct": 1.7334,
+        "any_pass": 0.9995
+      },
+      "current": {
+        "expected_best_pct": 1.9764,
+        "any_pass": 0.9995
+      },
+      "proposal": {
+        "expected_best_pct": 2.3654,
+        "any_pass": 0.9995
+      },
+      "gain_pct_points": 0.3889,
+      "same_two_slots_chosen": true
+    },
+    "mismatch_3mV": {
+      "reserve": {
+        "expected_best_pct": 1.718,
+        "any_pass": 0.9966
+      },
+      "current": {
+        "expected_best_pct": 1.953,
+        "any_pass": 0.9966
+      },
+      "proposal": {
+        "expected_best_pct": 2.3125,
+        "any_pass": 0.9965
+      },
+      "gain_pct_points": 0.3595,
+      "same_two_slots_chosen": true
+    },
+    "mismatch_6mV": {
+      "reserve": {
+        "expected_best_pct": 1.6746,
+        "any_pass": 0.9791
+      },
+      "current": {
+        "expected_best_pct": 1.8892,
+        "any_pass": 0.9787
+      },
+      "proposal": {
+        "expected_best_pct": 2.2009,
+        "any_pass": 0.9761
+      },
+      "gain_pct_points": 0.3117,
+      "same_two_slots_chosen": false
+    },
+    "biased_minus5mV": {
+      "reserve": {
+        "expected_best_pct": 1.5535,
+        "any_pass": 0.9383
+      },
+      "current": {
+        "expected_best_pct": 1.7345,
+        "any_pass": 0.9382
+      },
+      "proposal": {
+        "expected_best_pct": 1.9267,
+        "any_pass": 0.9362
+      },
+      "gain_pct_points": 0.1922,
+      "same_two_slots_chosen": false
+    },
+    "biased_minus10mV": {
+      "reserve": {
+        "expected_best_pct": 1.2633,
+        "any_pass": 0.8038
+      },
+      "current": {
+        "expected_best_pct": 1.3825,
+        "any_pass": 0.8034
+      },
+      "proposal": {
+        "expected_best_pct": 1.4564,
+        "any_pass": 0.8001
+      },
+      "gain_pct_points": 0.0739,
+      "same_two_slots_chosen": false
+    },
+    "avt_at_p95": {
+      "reserve": {
+        "expected_best_pct": 1.6682,
+        "any_pass": 0.9987
+      },
+      "current": {
+        "expected_best_pct": 1.8793,
+        "any_pass": 0.9987
+      },
+      "proposal": {
+        "expected_best_pct": 2.0393,
+        "any_pass": 0.9987
+      },
+      "gain_pct_points": 0.16,
+      "same_two_slots_chosen": true
+    },
+    "seed_spread_x1.4": {
+      "reserve": {
+        "expected_best_pct": 1.7158,
+        "any_pass": 0.9968
+      },
+      "current": {
+        "expected_best_pct": 1.9507,
+        "any_pass": 0.9968
+      },
+      "proposal": {
+        "expected_best_pct": 2.3199,
+        "any_pass": 0.9968
+      },
+      "gain_pct_points": 0.3691,
+      "same_two_slots_chosen": true
+    }
+  },
+  "slot_worth_pct_points": {
+    "reserve": {
+      "G1@1.25": 0.0128,
+      "G2@1.50": 0.0073,
+      "G3@1.50": 0.0,
+      "G4@1.75": 0.0188,
+      "G5@1.75": 0.0003
+    },
+    "current": {
+      "G1@1.25": 0.0127,
+      "G2@1.50": 0.0056,
+      "G3@1.50": 0.0,
+      "G4@1.75": 0.0019,
+      "G1@2.00": 0.2431
+    },
+    "proposal": {
+      "G1@1.25": 0.0129,
+      "G1@2.00": 0.0433,
+      "G1@2.25": 0.0427,
+      "G1@2.50": 0.1744,
+      "G2@1.50": 0.0086
+    }
+  },
+  "unrestricted_best": {
+    "members": [
+      "G1@1.50",
+      "G1@1.75",
+      "G1@2.00",
+      "G1@2.25",
+      "G1@2.50"
+    ],
+    "expected_best_pct": 2.3732
+  },
+  "lead_geometry_fails": {
+    "gain_if_lead_holds": 0.3895,
+    "cost_if_lead_fails": 0.2364,
+    "break_even_probability": 0.6223
+  },
+  "known_seeds": {
+    "point": {
+      "reserve": {
+        "mean_best_pct": 1.75,
+        "worst_best_pct": 1.75
+      },
+      "current": {
+        "mean_best_pct": 2.0,
+        "worst_best_pct": 2.0
+      },
+      "proposal": {
+        "mean_best_pct": 2.4375,
+        "worst_best_pct": 2.25
+      },
+      "lead_pass_seeds": {
+        "1.25": 16,
+        "1.5": 16,
+        "1.75": 16,
+        "2.0": 16,
+        "2.25": 16,
+        "2.5": 12
+      }
+    },
+    "p95": {
+      "reserve": {
+        "mean_best_pct": 1.6719,
+        "worst_best_pct": 1.5
+      },
+      "current": {
+        "mean_best_pct": 1.875,
+        "worst_best_pct": 1.5
+      },
+      "proposal": {
+        "mean_best_pct": 2.0469,
+        "worst_best_pct": 1.5
+      },
+      "lead_pass_seeds": {
+        "1.25": 16,
+        "1.5": 16,
+        "1.75": 16,
+        "2.0": 12,
+        "2.25": 9,
+        "2.5": 2
+      }
+    }
+  },
+  "seed_by_seed": {
+    "seed_and_mode_cases": 48,
+    "proposal_worse": 0,
+    "proposal_better_throughout": 33
+  },
+  "confirmation_prediction": {
+    "G1@1.25": 0.9995,
+    "G1@2.00": 0.9548,
+    "G1@2.25": 0.8682,
+    "G1@2.50": 0.6974,
+    "G2@1.50": 0.9891,
+    "G3@1.50": 0.9493,
+    "G4@1.75": 0.945
+  },
+  "design_lever": {
+    "pull_down_minus_1nm": {
+      "RM6_mV": -3.4826,
+      "WM6_mV": 0.5078,
+      "read_uA": -0.871
+    },
+    "expected_best_with_2p75_slot_pct": {
+      "plus_0.0mV": 2.437,
+      "plus_2.5mV": 2.5811
+    }
+  }
+}
