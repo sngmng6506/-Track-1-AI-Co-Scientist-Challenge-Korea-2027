@@ -1,0 +1,204 @@
+{
+  "scope": "fixed existing 112 designs, conditioned helper-only nested-prefix budget audit; no new training, designs, adoption, physical safety or official score",
+  "candidates": 112,
+  "paired_modes": [
+    "full_geometry_residual",
+    "upper_marginal_nested_bc_p95_scenario"
+  ],
+  "actual_dev_calls": 224,
+  "actual_dev_draw_memberships": 448000,
+  "development_seed_tapes": 1,
+  "old_guard_unchanged": true,
+  "adopted": false,
+  "invalid_dev_calls": 0,
+  "logical_budget_per_mode": {
+    "uniform": 57344,
+    "racing": 57008
+  },
+  "logical_budget_paired": {
+    "uniform": 114688,
+    "racing": 114016
+  },
+  "confirmation": null,
+  "policies": {
+    "uniform": {
+      "visible": {
+        "rows": 5,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          5,
+          0
+        ]
+      },
+      "full2000": {
+        "rows": 5,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          5,
+          0
+        ]
+      },
+      "confusion_vs_same_bank_2000": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5
+      }
+    },
+    "racing": {
+      "visible": {
+        "rows": 5,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          5,
+          0
+        ]
+      },
+      "full2000": {
+        "rows": 5,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          5,
+          0
+        ]
+      },
+      "confusion_vs_same_bank_2000": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "all256",
+      "revealed": {
+        "rows": 112,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          112,
+          2
+        ]
+      },
+      "audit_full2000": {
+        "rows": 112,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          112,
+          2
+        ]
+      }
+    },
+    {
+      "stage": "all512",
+      "revealed": {
+        "rows": 112,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          112,
+          2
+        ]
+      },
+      "audit_full2000": {
+        "rows": 112,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          112,
+          2
+        ]
+      }
+    },
+    {
+      "stage": "promoted28",
+      "revealed": {
+        "rows": 28,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          28,
+          0
+        ]
+      },
+      "audit_full2000": {
+        "rows": 28,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          28,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "promoted7",
+      "revealed": {
+        "rows": 7,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          7,
+          0
+        ]
+      },
+      "audit_full2000": {
+        "rows": 7,
+        "raw_feasible": 0,
+        "best_feasible_area_pct": 0.0,
+        "preferred_strict_with_area": 0,
+        "component_fail_counts": [
+          0,
+          7,
+          0
+        ]
+      }
+    }
+  ],
+  "dedup_selected_overlap": 5,
+  "full_union2000": {
+    "rows": 112,
+    "raw_feasible": 0,
+    "best_feasible_area_pct": 0.0,
+    "preferred_strict_with_area": 0,
+    "component_fail_counts": [
+      0,
+      112,
+      2
+    ]
+  },
+  "development_gate": false,
+  "gate": "HOLD_DEVELOPMENT_STOP",
+  "old_guard_unknown_in_development": true,
+  "wall_seconds": 31.43,
+  "prior_inputs_unchanged": true
+}

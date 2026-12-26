@@ -1,0 +1,28 @@
+{
+  "scope": "Independent static verification, no simulator calls; original run interrupted/retry exact same planned seed",
+  "checkpoint_ordered_key_value_bindings_verified": 224,
+  "unique_archive_rows": 112,
+  "fresh_development_tape_count": 1,
+  "earlier_tapes_disjoint_count": 9,
+  "aggregate_arithmetic_checks": 74,
+  "scalar_stage_choices_exact": true,
+  "selector_only_visible_prefix_data_flow": true,
+  "logical_budget_per_mode": {
+    "uniform": 57344,
+    "racing": 57008
+  },
+  "successful_retry_calls": 224,
+  "successful_retry_modeled_draws": 448000,
+  "interrupted_completed_calls_lower_bound": 192,
+  "total_actual_calls_lower_bound": 416,
+  "total_actual_draw_memberships_lower_bound": 832000,
+  "both_selected_five_identical": true,
+  "full_union_raw_feasible": 0,
+  "full_union_wm6_fail": 112,
+  "full_union_iread_fail": 2,
+  "full_union_rm6_fail": 0,
+  "development_gate": false,
+  "confirmation": null,
+  "old_guard_changed": false,
+  "adopted": false
+}
