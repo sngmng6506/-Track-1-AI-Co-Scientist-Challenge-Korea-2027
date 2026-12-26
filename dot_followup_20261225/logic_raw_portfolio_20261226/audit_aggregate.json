@@ -1,0 +1,163 @@
+{
+  "scope": "independent aggregation of immutable nonlinear helper archive; no model execution",
+  "call_validity_parity": 48,
+  "distinct_paired_tapes": 4,
+  "scenarios": {
+    "1.0": {
+      "same_member_all_tapes_both_model_count": 5,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.08": {
+      "same_member_all_tapes_both_model_count": 5,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.13": {
+      "same_member_all_tapes_both_model_count": 5,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.2": {
+      "same_member_all_tapes_both_model_count": 3,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.25": {
+      "same_member_all_tapes_both_model_count": 1,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.3043478260869565": {
+      "same_member_all_tapes_both_model_count": 1,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.0869565217391304": {
+      "same_member_all_tapes_both_model_count": 5,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    },
+    "1.1494252873563218": {
+      "same_member_all_tapes_both_model_count": 5,
+      "joint_gain_pct_by_tape": [
+        16.735976842734836,
+        17.680067553416823,
+        16.652410841754104,
+        16.361195893707514
+      ],
+      "portfolio_valid_model_tapes": 8,
+      "lead_valid_model_tapes": 8,
+      "portfolio_faster_where_lead_valid": 6,
+      "portfolio_rescues": 0,
+      "mean_gain_delta_pp": 0.3519711003378623,
+      "worst_portfolio_gain_pct": 16.361195893707514,
+      "worst_lead_gain_pct": 16.18772058910046
+    }
+  },
+  "cap_2.3_nA": {
+    "both_models_per_tape_count": [
+      1,
+      5,
+      5,
+      5
+    ],
+    "all_model_tapes_same_count": 1
+  },
+  "cap_2.4_nA": {
+    "both_models_per_tape_count": [
+      1,
+      5,
+      5,
+      5
+    ],
+    "all_model_tapes_same_count": 1
+  },
+  "cap_3.0_nA": {
+    "both_models_per_tape_count": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "all_model_tapes_same_count": 5
+  },
+  "previous_scenarios_exact_counts_numeric_tolerance": 6
+}

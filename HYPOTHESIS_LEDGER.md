@@ -105,3 +105,7 @@
 
 ## 21. H5h: reserve 정책 model-only efficacy
 [보고서](research/DOT_SRAM_SCORE_FACING_RESERVE_POLICY_2026_12_26.md): 이전30행에만 근거하여 1.25/1.5% reserve 두 distinct geometry, 나머지 old max-area, fresh4×3×union7 ×2000=168k valid. Primary any-feasible2/4→4/4, best max0/2/2/0%, reserve1.5/1.75/1.75/1.5%, all8 fixed0→2. Naive/old strict0. Prelocked comparative diagnostic PASS; no official/physical or candidate promotion; STOP this family.
+
+
+## 22. H4j/k: score-facing headroom ladder & existing pool diversity
+[보고서](research/DOT_LOGIC_SCORE_FACING_P99_AND_PORTFOLIO_2026_12_26.md): 2 fixed geometry +5 targets each+anchors, 104 helper/208k fresh modeled memberships, serialization repair same-tape replay only; all12 raw8/8, old strict0; priority worst gain16.1674→18.2938% at2.55 with hypothetical multiplier pass2/8, supported conservative2.2 gain12.8248%, F1/F2 8/8 but tiny excess margin. Existing256 pool separate root target2.3/2.4, 5 distinct fixed portfolio, 96k fresh helper memberships, raw all5 across8, target1/5 only old lead; worst gain+.1735pp and no added coverage, old strict0. Model-relative tradeoff; no guard relaxation or official score. No identical sweep restart.

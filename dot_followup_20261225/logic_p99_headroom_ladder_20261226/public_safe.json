@@ -1,0 +1,2020 @@
+{
+  "archive_selection_verified": true,
+  "candidate_geometry_count": 2,
+  "caps_nA": {
+    "factor_plus": 2.458210422812193,
+    "factor_underestimate": 2.4012,
+    "old_scenario": 2.645,
+    "raw": 3.0,
+    "stress": 2.2222222222222223
+  },
+  "decision": "No adoption, original gates unchanged; no physical guarantee, test result is conditional on frozen models.",
+  "fresh_mc_seeds": [
+    271304,
+    271305,
+    271306,
+    271307
+  ],
+  "fresh_qmc_seeds": [
+    271302,
+    271303
+  ],
+  "fresh_quantile_cap_precision_nA": 1.7880797386169433e-06,
+  "geometries": {
+    "conservative": {
+      "arms": {
+        "2.05": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.3255,
+              "mean": 0.314,
+              "min": 0.3015
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  49,
+                  49
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  52,
+                  52
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  43,
+                  43
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  27,
+                  27
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  66,
+                  66
+                ]
+              }
+            },
+            "old_speed_all": false,
+            "p99_delay_ps": {
+              "max": 6.895152462220349,
+              "mean": 6.8457595832515725,
+              "min": 6.818987395313224
+            },
+            "p99_leak_nA": {
+              "max": 2.2344493774411216,
+              "mean": 2.0494572437147935,
+              "min": 1.7490239535550782
+            },
+            "raw_speed_support_all": false,
+            "reference_relative_speed_reduction_pct": {
+              "max": 12.966315240752257,
+              "mean": 12.563357632143896,
+              "min": 12.102533399456094
+            },
+            "speed_exceed_fraction": {
+              "max": 0.0125,
+              "mean": 0.010374999999999999,
+              "min": 0.009
+            },
+            "speed_pass_memberships": 6
+          },
+          "old_speed_cap_ps": 6.85,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 8.78509201087645,
+            "mean": 8.716929769030852,
+            "min": 8.681890309114948
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000018404301828,
+            "worst_pilot_probability_at_upper": 0.009999809697127495
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006023046671852073,
+                  "mean": 0.0059378119318187605,
+                  "min": 0.00584655719070734
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006458966714107129,
+                  "mean": 0.006409209786180198,
+                  "min": 0.006353300571196728
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00482948255822096,
+                  "mean": 0.0046600766803452974,
+                  "min": 0.004487684831830673
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.0031180123384249255,
+                  "mean": 0.00299724876467246,
+                  "min": 0.0028775183664080284
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.008282246465966715,
+                  "mean": 0.008168968258294251,
+                  "min": 0.008061045517585427
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.90850482109782,
+              "mean": 6.908134575079551,
+              "min": 6.9077643290612825
+            },
+            "ladder_target_nA": 2.05,
+            "old_fd_speed_both_pass": false,
+            "p99_upper_nA": {
+              "max": 2.086226405739784,
+              "mean": 2.0720344168543816,
+              "min": 2.0579461365938188
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010494981116038292,
+              "mean": 0.010299458236058111,
+              "min": 0.010106003634818894
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.31602025942016065
+        },
+        "2.2": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.3255,
+              "mean": 0.314,
+              "min": 0.3015
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  59,
+                  60
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  64,
+                  65
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  49,
+                  49
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  34,
+                  34
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  82,
+                  82
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.838414243786512,
+              "mean": 6.789280317819777,
+              "min": 6.762956359744865
+            },
+            "p99_leak_nA": {
+              "max": 2.4003035654303932,
+              "mean": 2.200406250027534,
+              "min": 1.8779930776649598
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 13.693689102470163,
+              "mean": 13.284717575171985,
+              "min": 12.824779356509586
+            },
+            "speed_exceed_fraction": {
+              "max": 0.009,
+              "mean": 0.008375,
+              "min": 0.0075
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.85,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 9.547409957701536,
+            "mean": 9.470034039545151,
+            "min": 9.432243397557672
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000165810798971,
+            "worst_pilot_probability_at_upper": 0.009999956848014023
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.007509371457358796,
+                  "mean": 0.007443204036441794,
+                  "min": 0.007382596460694156
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.008103642368562786,
+                  "mean": 0.008001472522105837,
+                  "min": 0.00790460468237544
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00597122033870438,
+                  "mean": 0.005884325362222657,
+                  "min": 0.0057915948065171
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.004027318145339602,
+                  "mean": 0.003854072779306446,
+                  "min": 0.0036805098930777934
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.01021231887799662,
+                  "mean": 0.010023263772336215,
+                  "min": 0.009836831603801579
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.849140308224089,
+              "mean": 6.848737756867191,
+              "min": 6.848335205510294
+            },
+            "ladder_target_nA": 2.2,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.2390231836438175,
+              "mean": 2.223912121772766,
+              "min": 2.2089101327657703
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.01049757985478569,
+              "mean": 0.010303232579260881,
+              "min": 0.010110913565335763
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.31602025942016065
+        },
+        "2.3": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.3255,
+              "mean": 0.314,
+              "min": 0.3015
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 6,
+                "pooled_count_each_model": [
+                  70,
+                  70
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 6,
+                "pooled_count_each_model": [
+                  74,
+                  74
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  55,
+                  55
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  38,
+                  39
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  90,
+                  90
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.802862795952997,
+              "mean": 6.753896682304644,
+              "min": 6.7278485358733215
+            },
+            "p99_leak_nA": {
+              "max": 2.510951750581804,
+              "mean": 2.301072398383411,
+              "min": 1.964010447864047
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 14.149542656734827,
+              "mean": 13.73664156558378,
+              "min": 13.27732290839938
+            },
+            "speed_exceed_fraction": {
+              "max": 0.008,
+              "mean": 0.007375,
+              "min": 0.0065
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.85,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 10.025163371495138,
+            "mean": 9.941845440185771,
+            "min": 9.90239826446846
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000167910658865,
+            "worst_pilot_probability_at_upper": 0.009999959606374561
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.008655694156059955,
+                  "mean": 0.00852449174572811,
+                  "min": 0.008398067007938478
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.009292284178110979,
+                  "mean": 0.009132522059476064,
+                  "min": 0.008976807812813146
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006815438174265606,
+                  "mean": 0.006795984637128216,
+                  "min": 0.006771634140881069
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.004658842211706393,
+                  "mean": 0.004486478207357326,
+                  "min": 0.004311741669906608
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.011493450236003344,
+                  "mean": 0.011297968642565274,
+                  "min": 0.011101874256585788
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.811857865606617,
+              "mean": 6.81143692015827,
+              "min": 6.811015974709923
+            },
+            "ladder_target_nA": 2.3,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.340884722113609,
+              "mean": 2.3251697363108392,
+              "min": 2.309568293571472
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010499120604596622,
+              "mean": 0.010305567898088477,
+              "min": 0.010114017682228055
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.31602025942016065
+        },
+        "2.4": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.3255,
+              "mean": 0.314,
+              "min": 0.3015
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 4,
+                "pooled_count_each_model": [
+                  78,
+                  78
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 2,
+                "pooled_count_each_model": [
+                  83,
+                  84
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  63,
+                  63
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  44,
+                  45
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  102,
+                  103
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.768942437513323,
+              "mean": 6.720223610848027,
+              "min": 6.694351681681382
+            },
+            "p99_leak_nA": {
+              "max": 2.6216525420622365,
+              "mean": 2.401757384849125,
+              "min": 2.050050876477748
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 14.576115111591626,
+              "mean": 14.166723298999194,
+              "min": 13.709100891239313
+            },
+            "speed_exceed_fraction": {
+              "max": 0.0075,
+              "mean": 0.006999999999999999,
+              "min": 0.0065
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.85,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 10.472228979806331,
+            "mean": 10.390849078272286,
+            "min": 10.350979443471896
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000037089602006,
+            "worst_pilot_probability_at_upper": 0.009999828170177118
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.009822687440070003,
+                  "mean": 0.009645358498588476,
+                  "min": 0.009471242845931972
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.010486185161199927,
+                  "mean": 0.010293651499085135,
+                  "min": 0.01010312452061497
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.007853384007839378,
+                  "mean": 0.007767184128825995,
+                  "min": 0.007686182791090782
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.005306691902930098,
+                  "mean": 0.0051701146040247885,
+                  "min": 0.005029038003942946
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.01277984180638022,
+                  "mean": 0.012622803270516205,
+                  "min": 0.012461920274457066
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.776226575168821,
+              "mean": 6.775790436729102,
+              "min": 6.7753542982893835
+            },
+            "ladder_target_nA": 2.4,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.4427373201847074,
+              "mean": 2.4264255627691744,
+              "min": 2.410230030536651
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010500452339668688,
+              "mean": 0.010307699058193572,
+              "min": 0.010116922481818735
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.31602025942016065
+        },
+        "2.55": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.3255,
+              "mean": 0.314,
+              "min": 0.3015
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 2,
+                "pooled_count_each_model": [
+                  90,
+                  90
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 2,
+                "pooled_count_each_model": [
+                  94,
+                  94
+                ]
+              },
+              "old_scenario": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 4,
+                "pooled_count_each_model": [
+                  75,
+                  75
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  50,
+                  51
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  122,
+                  122
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.720805030172216,
+              "mean": 6.672488042943783,
+              "min": 6.64681662447686
+            },
+            "p99_leak_nA": {
+              "max": 2.787844664161824,
+              "mean": 2.5528613977025056,
+              "min": 2.1791897163006175
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 15.190710182172928,
+              "mean": 14.776417831567144,
+              "min": 14.321832791266164
+            },
+            "speed_exceed_fraction": {
+              "max": 0.007,
+              "mean": 0.0063750000000000005,
+              "min": 0.006
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.85,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 11.115294611900417,
+            "mean": 11.027365456002281,
+            "min": 10.987556594347481
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000085471669818,
+            "worst_pilot_probability_at_upper": 0.009999876304921364
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.011565787953166616,
+                  "mean": 0.01137339630554085,
+                  "min": 0.011180268175484107
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.012266929495874827,
+                  "mean": 0.012091636967491583,
+                  "min": 0.011913762041631564
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00947224834562603,
+                  "mean": 0.009307736457793753,
+                  "min": 0.009146844661300037
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006361206046971333,
+                  "mean": 0.006311786993279188,
+                  "min": 0.006256768026615091
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.014832439561817994,
+                  "mean": 0.014772517154210418,
+                  "min": 0.014707378371086263
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.725591313215197,
+              "mean": 6.7251305071044545,
+              "min": 6.724669700993711
+            },
+            "ladder_target_nA": 2.55,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.5955448265671732,
+              "mean": 2.5783475226610895,
+              "min": 2.561272702217102
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.01050259645187396,
+              "mean": 0.010311036348452481,
+              "min": 0.010121413390662682
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.31602025942016065
+        },
+        "anchor": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.3255,
+              "mean": 0.314,
+              "min": 0.3015
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  2,
+                  2
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  2,
+                  2
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  2,
+                  2
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  2,
+                  2
+                ]
+              },
+              "stress": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  4,
+                  4
+                ]
+              }
+            },
+            "old_speed_all": false,
+            "p99_delay_ps": {
+              "max": 7.551871399014225,
+              "mean": 7.499486722723542,
+              "min": 7.467289257734015
+            },
+            "p99_leak_nA": {
+              "max": 1.015154138829831,
+              "mean": 0.9325783837337833,
+              "min": 0.7938498383293155
+            },
+            "raw_speed_support_all": false,
+            "reference_relative_speed_reduction_pct": {
+              "max": 4.587608060440362,
+              "mean": 4.213842980125074,
+              "min": 3.745854028209894
+            },
+            "speed_exceed_fraction": {
+              "max": 0.0795,
+              "mean": 0.0758125,
+              "min": 0.0735
+            },
+            "speed_pass_memberships": 0
+          },
+          "old_speed_cap_ps": 6.85,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.0004312263314395343,
+                  "mean": 0.0003967717359577644,
+                  "min": 0.00036376330786766736
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00048496125555765,
+                  "mean": 0.00043604207421647534,
+                  "min": 0.00038843465294086636
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00029644272022751105,
+                  "mean": 0.0002902296121867532,
+                  "min": 0.0002830379514132562
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00019066944012411237,
+                  "mean": 0.00017652354458993837,
+                  "min": 0.00016242173637186566
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.0006493982589677312,
+                  "mean": 0.000572512267540889,
+                  "min": 0.000495579330551277
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 7.575893359650979,
+              "mean": 7.575776585772996,
+              "min": 7.5756598118950125
+            },
+            "old_fd_speed_both_pass": false,
+            "p99_upper_nA": {
+              "max": 0.9511319307088855,
+              "mean": 0.9443944462537766,
+              "min": 0.9377141803503036
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.31602025942016065
+        }
+      },
+      "original_class": "B"
+    },
+    "priority": {
+      "arms": {
+        "2.05": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.721,
+              "mean": 0.7155,
+              "min": 0.7085
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  48,
+                  49
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  49,
+                  50
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  39,
+                  39
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  27,
+                  27
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  67,
+                  68
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.578054644618062,
+              "mean": 6.527519091834352,
+              "min": 6.493057927676082
+            },
+            "p99_leak_nA": {
+              "max": 2.2509167009256443,
+              "mean": 2.0544300820221357,
+              "min": 1.7682909963279718
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 17.035529297502038,
+              "mean": 16.628136553656212,
+              "min": 16.160390311235084
+            },
+            "speed_exceed_fraction": {
+              "max": 0.009,
+              "mean": 0.008,
+              "min": 0.007
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.6,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": -0.008320728044819425,
+            "mean": -0.008376722338179765,
+            "min": -0.008423138460522672
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.0100000238100185,
+            "worst_pilot_probability_at_upper": 0.009999810173309136
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.005973665896947922,
+                  "mean": 0.005918746445367856,
+                  "min": 0.005857312399761285
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006418401242288561,
+                  "mean": 0.0063987307438083596,
+                  "min": 0.006372768757489074
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.004771939905747303,
+                  "mean": 0.004628552147898403,
+                  "min": 0.004481518938128192
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.0030614719698459653,
+                  "mean": 0.002961900867039202,
+                  "min": 0.0028631683091427367
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.008333112382631774,
+                  "mean": 0.00820555108326534,
+                  "min": 0.00808241438909104
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.59338350740302,
+              "mean": 6.590993928692951,
+              "min": 6.588604349982882
+            },
+            "ladder_target_nA": 2.05,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.091710446298122,
+              "mean": 2.0773847984522575,
+              "min": 2.0631297797560686
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.01057181235135812,
+              "mean": 0.01037473073399307,
+              "min": 0.010178741656340303
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.7156544166127811
+        },
+        "2.2": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.721,
+              "mean": 0.7155,
+              "min": 0.7085
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  59,
+                  59
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 6,
+                "pooled_count_each_model": [
+                  66,
+                  66
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  48,
+                  48
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  35,
+                  35
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  82,
+                  82
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.523355652299569,
+              "mean": 6.473573677512116,
+              "min": 6.439460966416063
+            },
+            "p99_leak_nA": {
+              "max": 2.416279783056199,
+              "mean": 2.205260097456069,
+              "min": 1.8988596454116735
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 17.71707005101444,
+              "mean": 17.31714874052055,
+              "min": 16.85505099079103
+            },
+            "speed_exceed_fraction": {
+              "max": 0.008,
+              "mean": 0.0069375,
+              "min": 0.006
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.6,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 0.8231844210040196,
+            "mean": 0.8181135063004483,
+            "min": 0.8132327115102256
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000182847971145,
+            "worst_pilot_probability_at_upper": 0.009999969202370623
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.007539652534091636,
+                  "mean": 0.007459523149679377,
+                  "min": 0.007384539848995947
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.008150106783011075,
+                  "mean": 0.008033862942245168,
+                  "min": 0.007922077841040473
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.005920994548204587,
+                  "mean": 0.005864675299104666,
+                  "min": 0.005802051655620057
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.003969209494912372,
+                  "mean": 0.0038207652522726033,
+                  "min": 0.0036719099841670943
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.010287242373272089,
+                  "mean": 0.01009468637482444,
+                  "min": 0.009903632816362331
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.5362181870907605,
+              "mean": 6.533903826037429,
+              "min": 6.531589464984099
+            },
+            "ladder_target_nA": 2.2,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.244873780548572,
+              "mean": 2.2296576689928767,
+              "min": 2.214515762746334
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010574095650854876,
+              "mean": 0.010378707334260967,
+              "min": 0.010184417484002235
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.7156544166127811
+        },
+        "2.3": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.721,
+              "mean": 0.7155,
+              "min": 0.7085
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 6,
+                "pooled_count_each_model": [
+                  70,
+                  70
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 6,
+                "pooled_count_each_model": [
+                  73,
+                  75
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  56,
+                  56
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  38,
+                  38
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  91,
+                  91
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.489070128309867,
+              "mean": 6.439784522686992,
+              "min": 6.405870471731781
+            },
+            "p99_leak_nA": {
+              "max": 2.526533628406144,
+              "mean": 2.3058239712635773,
+              "min": 1.985947469175939
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 18.144112267948564,
+              "mean": 17.748717146902948,
+              "min": 17.29016876808712
+            },
+            "speed_exceed_fraction": {
+              "max": 0.0075,
+              "mean": 0.006500000000000001,
+              "min": 0.0055
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.6,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 1.344439013118326,
+            "mean": 1.3357915660981114,
+            "min": 1.3280045726929202
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000154906044065,
+            "worst_pilot_probability_at_upper": 0.00999994119566058
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.008714094389242175,
+                  "mean": 0.008570223939299904,
+                  "min": 0.0084298965387012
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.009360017602491446,
+                  "mean": 0.00919046883377598,
+                  "min": 0.009023563879870609
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006827576515212686,
+                  "mean": 0.0067946611968433095,
+                  "min": 0.0067673284037928294
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.004601187404087527,
+                  "mean": 0.004454703719127217,
+                  "min": 0.004305331869930438
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.011578508404164137,
+                  "mean": 0.011391233315495672,
+                  "min": 0.011203322442212003
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.500338339738996,
+              "mean": 6.498070739857511,
+              "min": 6.495803139976024
+            },
+            "ladder_target_nA": 2.3,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.3469749217033384,
+              "mean": 2.3311741080731148,
+              "min": 2.3154510759115214
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010575397435178732,
+              "mean": 0.01038111356897301,
+              "min": 0.010187933021832431
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.7156544166127811
+        },
+        "2.4": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.721,
+              "mean": 0.7155,
+              "min": 0.7085
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 4,
+                "pooled_count_each_model": [
+                  78,
+                  78
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 2,
+                "pooled_count_each_model": [
+                  84,
+                  84
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  63,
+                  64
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  45,
+                  45
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  101,
+                  101
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.456347106596447,
+              "mean": 6.407540585352026,
+              "min": 6.373809504779827
+            },
+            "p99_leak_nA": {
+              "max": 2.636804398987623,
+              "mean": 2.4064032038989946,
+              "min": 2.0730736953253914
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 18.551606578991542,
+              "mean": 18.160549297996063,
+              "min": 17.7052112466768
+            },
+            "speed_exceed_fraction": {
+              "max": 0.0065,
+              "mean": 0.005875,
+              "min": 0.005
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.6,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 1.8419383466883432,
+            "mean": 1.8297954218453776,
+            "min": 1.8192126935736685
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.010000125890852423,
+            "worst_pilot_probability_at_upper": 0.009999911357701913
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.009894920786266016,
+                  "mean": 0.009711561910265107,
+                  "min": 0.009530131969614327
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.010562286856242893,
+                  "mean": 0.010369179916074056,
+                  "min": 0.010177199840214403
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.007893320171686462,
+                  "mean": 0.007793409347766703,
+                  "min": 0.007697985099270765
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.005249684915344409,
+                  "mean": 0.005142138781043586,
+                  "min": 0.005029333891901198
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.012886918482952568,
+                  "mean": 0.012747100776192587,
+                  "min": 0.01260445345706323
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.466066157816396,
+              "mean": 6.463837327597586,
+              "min": 6.4616084973787755
+            },
+            "ladder_target_nA": 2.4,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.4490778509378432,
+              "mean": 2.432699040532112,
+              "min": 2.4163989056348796
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010576638045930698,
+              "mean": 0.010383438387939566,
+              "min": 0.010191346230534996
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.7156544166127811
+        },
+        "2.55": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.721,
+              "mean": 0.7155,
+              "min": 0.7085
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 2,
+                "pooled_count_each_model": [
+                  91,
+                  91
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 2,
+                "pooled_count_each_model": [
+                  94,
+                  94
+                ]
+              },
+              "old_scenario": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 6,
+                "pooled_count_each_model": [
+                  75,
+                  75
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  49,
+                  49
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  122,
+                  122
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.409906853404444,
+              "mean": 6.361787951629081,
+              "min": 6.328307986837381
+            },
+            "p99_leak_nA": {
+              "max": 2.8022529879697067,
+              "mean": 2.5573103996152056,
+              "min": 2.203841021749743
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 19.129807567222677,
+              "mean": 18.74491948556949,
+              "min": 18.29381077264006
+            },
+            "speed_exceed_fraction": {
+              "max": 0.006,
+              "mean": 0.005375,
+              "min": 0.004
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.6,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 2.547985459824287,
+            "mean": 2.530763417548422,
+            "min": 2.516130684141127
+          },
+          "pilot": {
+            "bracket_width_uV": 0.2384185791015625,
+            "status": "OK",
+            "worst_pilot_probability_at_lower": 0.01000019808591768,
+            "worst_pilot_probability_at_upper": 0.009999982810740346
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.01165158681302463,
+                  "mean": 0.0114686831417642,
+                  "min": 0.0112852146549288
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.012364096785225948,
+                  "mean": 0.012203391105678606,
+                  "min": 0.01204090075446938
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00954146207931721,
+                  "mean": 0.009368856158229927,
+                  "min": 0.009198496075663453
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006318578163481534,
+                  "mean": 0.006300163195784319,
+                  "min": 0.006276117772188555
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.014983949084437863,
+                  "mean": 0.014948511145420885,
+                  "min": 0.014909545733924952
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.417378498968506,
+              "mean": 6.415207412929372,
+              "min": 6.413036326890238
+            },
+            "ladder_target_nA": 2.55,
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.6022483375072474,
+              "mean": 2.5850130369067186,
+              "min": 2.567861776053905
+            },
+            "target_all_pass": false,
+            "target_pass_memberships": 0,
+            "target_tail_probability": {
+              "max": 0.010578521242347257,
+              "mean": 0.01038690588206204,
+              "min": 0.010196405119838194
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.7156544166127811
+        },
+        "anchor": {
+          "mc": {
+            "box_exit_fraction": {
+              "max": 0.721,
+              "mean": 0.7155,
+              "min": 0.7085
+            },
+            "caps": {
+              "factor_plus": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  48,
+                  49
+                ]
+              },
+              "factor_underestimate": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  50,
+                  51
+                ]
+              },
+              "old_scenario": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  39,
+                  39
+                ]
+              },
+              "raw": {
+                "all_pass": true,
+                "all_pass_and_speed_and_support": true,
+                "pass_memberships": 8,
+                "pooled_count_each_model": [
+                  27,
+                  27
+                ]
+              },
+              "stress": {
+                "all_pass": false,
+                "all_pass_and_speed_and_support": false,
+                "pass_memberships": 0,
+                "pooled_count_each_model": [
+                  68,
+                  68
+                ]
+              }
+            },
+            "old_speed_all": true,
+            "p99_delay_ps": {
+              "max": 6.577500612634218,
+              "mean": 6.526972340110367,
+              "min": 6.492515323382124
+            },
+            "p99_leak_nA": {
+              "max": 2.25252928071449,
+              "mean": 2.05590093522877,
+              "min": 1.769563971381977
+            },
+            "raw_speed_support_all": true,
+            "reference_relative_speed_reduction_pct": {
+              "max": 17.042431971130323,
+              "mean": 16.635119878206257,
+              "min": 16.16742861274203
+            },
+            "speed_exceed_fraction": {
+              "max": 0.009,
+              "mean": 0.008,
+              "min": 0.007
+            },
+            "speed_pass_memberships": 8
+          },
+          "old_speed_cap_ps": 6.6,
+          "old_support_pass": true,
+          "paired_helper_delay_reduction_from_anchor_pct": {
+            "max": 0.0,
+            "mean": 0.0,
+            "min": 0.0
+          },
+          "qmc": {
+            "caps": {
+              "factor_plus": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.00598665996221373,
+                  "mean": 0.005932832222789517,
+                  "min": 0.005872492324319781
+                }
+              },
+              "factor_underestimate": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.006432387705850763,
+                  "mean": 0.006413812023562269,
+                  "min": 0.006388958714774802
+                }
+              },
+              "old_scenario": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.004782569993977746,
+                  "mean": 0.004639692448876631,
+                  "min": 0.004493120258633155
+                }
+              },
+              "raw": {
+                "all_cap_and_speed_and_support": true,
+                "all_cap_pass": true,
+                "probability": {
+                  "max": 0.0030698134974217347,
+                  "mean": 0.002969641520556045,
+                  "min": 0.002870307619111826
+                }
+              },
+              "stress": {
+                "all_cap_and_speed_and_support": false,
+                "all_cap_pass": false,
+                "probability": {
+                  "max": 0.008352192360176508,
+                  "mean": 0.008223640520615002,
+                  "min": 0.008099484055434505
+                }
+              }
+            },
+            "fd_delay_ps": {
+              "max": 6.592802166247778,
+              "mean": 6.590415667537988,
+              "min": 6.588029168828198
+            },
+            "old_fd_speed_both_pass": true,
+            "p99_upper_nA": {
+              "max": 2.0932052809596056,
+              "mean": 2.0788697986751794,
+              "min": 2.064606733620167
+            }
+          },
+          "status": "OK",
+          "support_probability": 0.7156544166127811
+        }
+      },
+      "original_class": "A"
+    }
+  },
+  "hypothetical_adjusted_caps_nA": [
+    2.458210422812193,
+    2.4012000000000002
+  ],
+  "hypothetical_factors": [
+    1.2204,
+    1.249375312343828
+  ],
+  "loaded_parameter_state_unchanged": true,
+  "mc_distinct_seed_hash_count": 4,
+  "mc_helper_calls": 104,
+  "mc_modeled_memberships": 208000,
+  "mc_n_each": 2000,
+  "mc_tapes_paired": true,
+  "no_refit_no_raw_csv": true,
+  "pilot_seed": 271301,
+  "qmc_fresh_size_each": 8192,
+  "qmc_guard_flips": 0,
+  "qmc_original_solver_max_abs_probability_difference": 3.469446951953614e-18,
+  "reference": {
+    "fd_delay_ps": {
+      "max": 7.963860851513275,
+      "mean": 7.962305404758005,
+      "min": 7.960749958002734
+    },
+    "mc_p99_delay_ps": {
+      "max": 7.868835488442267,
+      "mean": 7.829505977815121,
+      "min": 7.757888434148599
+    },
+    "mc_p99_leak_nA": {
+      "max": 2.8246355287125153,
+      "mean": 2.6280122696478196,
+      "min": 2.308868219381906
+    },
+    "qmc_p99_upper_nA": {
+      "max": 2.7128964998126026,
+      "mean": 2.706918055206537,
+      "min": 2.700957491397857
+    }
+  },
+  "scope": "fixed-geometry shared Vth input scenario ladder; checkpoint-only; model-only, not official scoring or actual physical safety",
+  "source_inputs_unchanged": true,
+  "status": "COMPLETE",
+  "tail_targets": {
+    "factor_plus": 0.01,
+    "factor_underestimate": 0.01,
+    "old_scenario": 0.01,
+    "raw": 0.01,
+    "stress": 0.001090908
+  },
+  "targets_nA": [
+    2.05,
+    2.2,
+    2.3,
+    2.4,
+    2.55
+  ],
+  "technical_replay": {
+    "first_replay_aborted_before_arm_output": true,
+    "incremental_private_arm_receipts_preserved": true,
+    "initial_and_final_all_12_raw_speed_strict_gate_log_lines_exact": true,
+    "initial_final_serialization_failure": "NumPy boolean JSON serialization type; no numeric stage failure",
+    "initial_numerical_run_all_arms_complete": true,
+    "pre_fresh_root_lock_reused_without_reroot": true,
+    "replay_is_not_additional_independent_evidence": true,
+    "same_exact_seed_bank": true,
+    "unique_planned_helper_calls": 104
+  }
+}

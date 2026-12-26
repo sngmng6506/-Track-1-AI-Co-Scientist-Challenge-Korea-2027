@@ -1,0 +1,54 @@
+{
+  "scope": "screen before any fresh holdout",
+  "pilot": [
+    {
+      "cap_nA": 2.3,
+      "grid_finite": 243,
+      "grid_finite_monotone": 243,
+      "bracketed": 142,
+      "lower_endpoint": 0,
+      "bisection_calls": 1704,
+      "root_verified": 142,
+      "root_B": 108,
+      "pilot_best_delay_ps": 6.7163152560367125
+    },
+    {
+      "cap_nA": 2.4,
+      "grid_finite": 243,
+      "grid_finite_monotone": 243,
+      "bracketed": 145,
+      "lower_endpoint": 0,
+      "bisection_calls": 1740,
+      "root_verified": 145,
+      "root_B": 111,
+      "pilot_best_delay_ps": 6.68082174003165
+    }
+  ],
+  "shortlist": 26,
+  "finite": 26,
+  "qualified": 26,
+  "selected_slots": [
+    "fast_24_all",
+    "fast_23_B",
+    "fast_24_B",
+    "diverse_23"
+  ],
+  "selected_n": 5,
+  "missing_slots": 0,
+  "screen_qualified_cap_counts": [
+    16,
+    10
+  ],
+  "ref_delay_proxy_ps": [
+    7.960749958002734,
+    7.963860851513275
+  ],
+  "shape_range_normalized_pairwise_distance": {
+    "min": 0.5954676517351013,
+    "median": 0.9571692633947281,
+    "max": 1.4899988305282967,
+    "mean": 1.0050292169012909
+  },
+  "previous_saved_input_unchanged": true,
+  "seconds": 243.20470211499998
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "initial grid+root only; no portfolio selected",
+  "pilot": [
+    {
+      "cap_nA": 2.3,
+      "grid_finite": 243,
+      "grid_finite_monotone": 243,
+      "bracketed": 142,
+      "lower_endpoint": 0,
+      "bisection_calls": 1704,
+      "root_verified": 142,
+      "root_B": 108,
+      "pilot_best_delay_ps": 6.7163152560367125
+    },
+    {
+      "cap_nA": 2.4,
+      "grid_finite": 243,
+      "grid_finite_monotone": 243,
+      "bracketed": 145,
+      "lower_endpoint": 0,
+      "bisection_calls": 1740,
+      "root_verified": 145,
+      "root_B": 111,
+      "pilot_best_delay_ps": 6.68082174003165
+    }
+  ],
+  "parity_max": 8.673617379884035e-19,
+  "matching_old_lead_shape_count": 0,
+  "seconds": 190.16310963399997
+}

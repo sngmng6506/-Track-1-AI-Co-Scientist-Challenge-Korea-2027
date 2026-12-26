@@ -104,3 +104,5 @@
 - [SRAM score-facing 5개 후보 독립 확인·공통 실패 반례](research/DOT_SRAM_SCORE_FACING_PORTFOLIO_CONFIRMATION_2026_12_26.md)
 
 - [SRAM 면적 여유 포함 reserve portfolio fresh paired 비교](research/DOT_SRAM_SCORE_FACING_RESERVE_POLICY_2026_12_26.md)
+
+- [Task4 점수 중심 누설 여유·고정 pool portfolio fresh 검증](research/DOT_LOGIC_SCORE_FACING_P99_AND_PORTFOLIO_2026_12_26.md)

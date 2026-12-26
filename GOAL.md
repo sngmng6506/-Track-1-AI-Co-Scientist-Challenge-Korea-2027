@@ -127,3 +127,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [SRAM 낮은 면적 절감 여유 후보 포함 정책](research/DOT_SRAM_SCORE_FACING_RESERVE_POLICY_2026_12_26.md): 기존30개만 사용한 max-area vs reserve 5 each/union7 fresh84 calls,168k. Primary residual+p95 best area max 0/2/2/0%, reserve1.5/1.75/1.75/1.5, any-feasible2/4→4/4, worst0→1.5%, all8 fixed rows0→2. Naive sensitivity all0, old guard0. Model-relative portfolio utility, official score/true safety 미확인; 같은 family STOP·no adoption.
+
+
+[공식 raw 점수 중심 Task4 누설 여유 및 고정 pool portfolio](research/DOT_LOGIC_SCORE_FACING_P99_AND_PORTFOLIO_2026_12_26.md): 두 기하×5 Vth targets+anchors, fresh2model×4 seed, 104 calls/208k, raw 8/8 all12, strict0. Priority gain16.17→18.29%@2.55 but hypothetical F1/F2 2/8·2/8. Supported conservative2.2 gain12.82%, F1/F2 8/8 극박한 margin, strict0. 기존256 pool portfolio 5 distinct, 96000 modeled memberships, raw5/5 all8 but new intended targets0/4, worst paired gain16.1877→16.3612% (+.1735pp), no added coverage; strict0. 공식 score 미측정, guards 유지, 동일 sweep STOP.
