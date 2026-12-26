@@ -1,0 +1,15 @@
+{
+  "scope": "Independent static worker-transcribed aggregate arithmetic and reconstructed baseline cross-run metric parity only. Original RO runner source/receipts not persisted at audit; gradient/physical/split assertions not independently rerun. Equal-panel average p95 not pooled quantile.",
+  "checks": 132,
+  "all_pass": true,
+  "cell_baseline_cross_run_max_abs_delta": 3.2526065174565133e-18,
+  "historical_gate_totals_conditional_worker_physical_assertion": [
+    26,
+    27,
+    25,
+    28
+  ],
+  "material_gate": false,
+  "adopted": false,
+  "no_model_calls": true
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "One paired joint restricted Gaussian covariance MLE vs exact archived offset_RBF residual LS, 8 historical group folds 160 observed groups 6400 draws; not H6 exact recipe, population truth, official scorer or adoption.",
+  "held_groups": 160,
+  "observed_draws": 6400,
+  "archived_metric_max_abs_parity": 8.881784197001252e-16,
+  "pooled": {
+    "LS": {
+      "V_SD_MARE": 0.09298186904787946,
+      "V_SD_RMSE_mV": 3.045338504203122,
+      "Ion_SD_MARE": 0.09502353452352733,
+      "Ion_SD_RMSE_dec": 0.003903767751425536,
+      "predicted_rho_mean": -0.891163558353006,
+      "joint_NLL": 6.999548246129505,
+      "V_NLL": 3.796243073637138
+    },
+    "MLE": {
+      "V_SD_MARE": 0.09292604996514697,
+      "V_SD_RMSE_mV": 3.0290889413674043,
+      "Ion_SD_MARE": 0.09496010994660795,
+      "Ion_SD_RMSE_dec": 0.003895783950342002,
+      "predicted_rho_mean": -0.8911083301462023,
+      "joint_NLL": 6.999495078182827,
+      "V_NLL": 3.7961323530590034
+    }
+  },
+  "polarity": {
+    "n": {
+      "LS": {
+        "V_SD_MARE": 0.09497278343474998,
+        "V_SD_RMSE_mV": 2.911564107183971,
+        "Ion_SD_MARE": 0.09831845866452397,
+        "Ion_SD_RMSE_dec": 0.0039039944846403834,
+        "predicted_rho_mean": -0.8864783279513956,
+        "joint_NLL": 6.966684298742609,
+        "V_NLL": 3.7646733197045976
+      },
+      "MLE": {
+        "V_SD_MARE": 0.09527662266368914,
+        "V_SD_RMSE_mV": 2.8938363358065793,
+        "Ion_SD_MARE": 0.0982853427549134,
+        "Ion_SD_RMSE_dec": 0.003892640028294079,
+        "predicted_rho_mean": -0.8866942078106398,
+        "joint_NLL": 6.966605748518125,
+        "V_NLL": 3.764516817563789
+      }
+    },
+    "p": {
+      "LS": {
+        "V_SD_MARE": 0.09099095466100895,
+        "V_SD_RMSE_mV": 3.1734787946545704,
+        "Ion_SD_MARE": 0.09172861038253069,
+        "Ion_SD_RMSE_dec": 0.0039035410050411203,
+        "predicted_rho_mean": -0.8958487887546163,
+        "joint_NLL": 7.032412193516402,
+        "V_NLL": 3.8278128275696788
+      },
+      "MLE": {
+        "V_SD_MARE": 0.09057547726660482,
+        "V_SD_RMSE_mV": 3.1585551904302953,
+        "Ion_SD_MARE": 0.09163487713830251,
+        "Ion_SD_RMSE_dec": 0.0038989253372701733,
+        "predicted_rho_mean": -0.8955224524817649,
+        "joint_NLL": 7.032384407847528,
+        "V_NLL": 3.8277478885542187
+      }
+    }
+  },
+  "fold_wins": {
+    "V_SD_MARE": 4,
+    "V_SD_RMSE_mV": 5,
+    "Ion_SD_MARE": 5,
+    "Ion_SD_RMSE_dec": 5,
+    "joint_NLL": 3,
+    "V_NLL": 4
+  },
+  "relative_se_summary": {
+    "ls_fisher_model_relative": {
+      "mean": 0.0214004463014333,
+      "min": 0.02063028008064247,
+      "max": 0.02216121756554339
+    },
+    "joint_fisher_model_relative": {
+      "mean": 0.018688438305181992,
+      "min": 0.01818846845215775,
+      "max": 0.019139339928728284
+    },
+    "ls_group_sandwich_relative": {
+      "mean": 0.02112254725188247,
+      "min": 0.019253219685763562,
+      "max": 0.022423722241035858
+    },
+    "joint_group_sandwich_relative": {
+      "mean": 0.017677798841547916,
+      "min": 0.01651147906149771,
+      "max": 0.01870674449607016
+    },
+    "root_count": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "relative_avt_delta": {
+      "mean": -0.0008478613879740887,
+      "min": -0.011813996737980115,
+      "max": 0.014837088333524706
+    }
+  },
+  "gates": {
+    "pooled_MARE_5pct": false,
+    "pooled_RMSE_nonincrease": true,
+    "n_V_SD_MARE_nonharm": true,
+    "n_V_SD_RMSE_mV_nonharm": true,
+    "n_Ion_SD_MARE_nonharm": true,
+    "n_Ion_SD_RMSE_dec_nonharm": true,
+    "n_joint_NLL_material": false,
+    "p_V_SD_MARE_nonharm": true,
+    "p_V_SD_RMSE_mV_nonharm": true,
+    "p_Ion_SD_MARE_nonharm": true,
+    "p_Ion_SD_RMSE_dec_nonharm": true,
+    "p_joint_NLL_material": false
+  },
+  "all_pass": false,
+  "adoption": false,
+  "wall_seconds": 5.389916030000052
+}

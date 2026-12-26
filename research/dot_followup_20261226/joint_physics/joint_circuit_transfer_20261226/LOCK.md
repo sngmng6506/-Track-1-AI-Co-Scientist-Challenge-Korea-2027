@@ -1,0 +1,2 @@
+# Fixed transfer scope
+Full train-only geometry-to-compact fit, original and preselected joint rho .5. Reproduce exact fold0 and full fit native curves; fixed restored owner-only candidates; two independent common 2000-draw tapes per task. Task4 candidate and reference, Task5 candidate only. Fixed residual AVT (not p95 variant); conditional model diagnostics only. Do not retune, rerank, change old strict gates, access hidden labels or adopt any candidate. Aggregate-only public receipts.
