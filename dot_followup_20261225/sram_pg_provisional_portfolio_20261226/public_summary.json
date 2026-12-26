@@ -1,0 +1,322 @@
+{
+  "scope": "Frozen one-per-distinct-old-geometry selection from 30 completed development rows; data-supported primary + marginal-p95 stress, naive sensitivity; independent confirmation, model-only not physical yield/scorer truth. Old strict full admission unchanged.",
+  "source_sha256": "c8aeaaca88e1f2971e0dd364d73a214854e88e3ef7ac529d48d70a4434ec4cee",
+  "lock_sha256": "907a8b1b1eea44c9b70dba6941c916e1fed802d39e0e06ae7dbd47aa4d17fbd5",
+  "selected_count": 5,
+  "eligible_distinct_development_geometry": 5,
+  "selected_area_histogram_pct": {
+    "1.5": 1,
+    "1.7500000000000002": 2,
+    "2.0": 2
+  },
+  "seeds": [
+    2026122631,
+    2026122632,
+    2026122633,
+    2026122634
+  ],
+  "model_fitting_performed": false,
+  "calls": 60,
+  "modeled_draws": 120000,
+  "invalid_calls": 0,
+  "wall_seconds": 12.69652666799999,
+  "nominal_supported_selected_count": 5,
+  "adoption": false,
+  "mode_results": {
+    "kit_area": {
+      "raw": {
+        "pass_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 0,
+        "zero_pass_seeds": 4
+      },
+      "strict_circuit": {
+        "pass_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 0,
+        "zero_pass_seeds": 4
+      },
+      "metrics": {
+        "RM6_mV": {
+          "min": 24.85530588172105,
+          "mean": 31.367148347756046,
+          "median": 30.896936124442966,
+          "max": 35.46749232864982
+        },
+        "WM6_mV": {
+          "min": -26.09667452277001,
+          "mean": -16.82338979501643,
+          "median": -15.339004064127497,
+          "max": -10.071207073006267
+        },
+        "median_Iread_uA": {
+          "min": 39.34846874824753,
+          "mean": 44.337294023540395,
+          "median": 43.22455555593457,
+          "max": 52.53426121177151
+        }
+      },
+      "raw_component_fail_counts": {
+        "RM6_mV": 0,
+        "WM6_mV": 20,
+        "median_Iread_uA": 0
+      },
+      "box_exit_pct": {
+        "min": 98.0,
+        "mean": 98.985,
+        "median": 99.125,
+        "max": 99.7
+      }
+    },
+    "full_geometry_residual": {
+      "raw": {
+        "pass_counts": [
+          5,
+          3,
+          5,
+          5
+        ],
+        "best_observed_passing_area_pct": [
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "all_four_count": 3,
+        "any_four_count": 5,
+        "zero_pass_seeds": 0
+      },
+      "strict_circuit": {
+        "pass_counts": [
+          5,
+          0,
+          3,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          2.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 5,
+        "zero_pass_seeds": 2
+      },
+      "metrics": {
+        "RM6_mV": {
+          "min": 44.31624984703358,
+          "mean": 50.28033388374452,
+          "median": 49.8992363419633,
+          "max": 55.071828439792384
+        },
+        "WM6_mV": {
+          "min": -1.4676683660816148,
+          "mean": 6.486465137573378,
+          "median": 7.56765978787112,
+          "max": 11.897385378782488
+        },
+        "median_Iread_uA": {
+          "min": 39.444446601477466,
+          "mean": 44.38450939565591,
+          "median": 43.243624906956114,
+          "max": 52.55629701712113
+        }
+      },
+      "raw_component_fail_counts": {
+        "RM6_mV": 0,
+        "WM6_mV": 2,
+        "median_Iread_uA": 0
+      },
+      "box_exit_pct": {
+        "min": 98.0,
+        "mean": 98.985,
+        "median": 99.125,
+        "max": 99.7
+      }
+    },
+    "upper_marginal_nested_bc_p95_scenario": {
+      "raw": {
+        "pass_counts": [
+          5,
+          0,
+          5,
+          3
+        ],
+        "best_observed_passing_area_pct": [
+          2.0,
+          0.0,
+          2.0,
+          2.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 5,
+        "zero_pass_seeds": 1
+      },
+      "strict_circuit": {
+        "pass_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 0,
+        "zero_pass_seeds": 4
+      },
+      "metrics": {
+        "RM6_mV": {
+          "min": 39.87247391351487,
+          "mean": 45.9649266331548,
+          "median": 45.412099874890295,
+          "max": 50.57982631291752
+        },
+        "WM6_mV": {
+          "min": -7.266097211927086,
+          "mean": 1.006952622392976,
+          "median": 2.334336599535178,
+          "max": 6.332056820766624
+        },
+        "median_Iread_uA": {
+          "min": 39.423736809524506,
+          "mean": 44.37676629698716,
+          "median": 43.24358681018732,
+          "max": 52.59112357555742
+        }
+      },
+      "raw_component_fail_counts": {
+        "RM6_mV": 0,
+        "WM6_mV": 7,
+        "median_Iread_uA": 0
+      },
+      "box_exit_pct": {
+        "min": 98.0,
+        "mean": 98.985,
+        "median": 99.125,
+        "max": 99.7
+      }
+    }
+  },
+  "primary_joint_raw": {
+    "pass_counts": [
+      5,
+      0,
+      5,
+      3
+    ],
+    "best_observed_passing_area_pct": [
+      2.0,
+      0.0,
+      2.0,
+      2.0
+    ],
+    "all_four_count": 0,
+    "any_four_count": 5,
+    "zero_pass_seeds": 1
+  },
+  "primary_joint_strict_circuit": {
+    "pass_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_observed_passing_area_pct": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "all_four_count": 0,
+    "any_four_count": 0,
+    "zero_pass_seeds": 4
+  },
+  "primary_raw_all8_count": 0,
+  "primary_raw_all8_highest_area_pct": 0.0,
+  "all12_raw_count": 0,
+  "all12_strict_circuit_count": 0,
+  "old_strict_full_guard_count": 0,
+  "by_selected_area": {
+    "1.5": {
+      "selected_count": 1,
+      "primary_raw_all8": 0,
+      "primary_strict_circuit_all8": 0,
+      "all12_raw": 0,
+      "all12_strict_circuit": 0,
+      "mode_raw_all4": {
+        "kit_area": 0,
+        "full_geometry_residual": 1,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "mode_raw_seed_rows": {
+        "kit_area": 0,
+        "full_geometry_residual": 4,
+        "upper_marginal_nested_bc_p95_scenario": 3
+      }
+    },
+    "1.7500000000000002": {
+      "selected_count": 2,
+      "primary_raw_all8": 0,
+      "primary_strict_circuit_all8": 0,
+      "all12_raw": 0,
+      "all12_strict_circuit": 0,
+      "mode_raw_all4": {
+        "kit_area": 0,
+        "full_geometry_residual": 1,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "mode_raw_seed_rows": {
+        "kit_area": 0,
+        "full_geometry_residual": 7,
+        "upper_marginal_nested_bc_p95_scenario": 5
+      }
+    },
+    "2.0": {
+      "selected_count": 2,
+      "primary_raw_all8": 0,
+      "primary_strict_circuit_all8": 0,
+      "all12_raw": 0,
+      "all12_strict_circuit": 0,
+      "mode_raw_all4": {
+        "kit_area": 0,
+        "full_geometry_residual": 1,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "mode_raw_seed_rows": {
+        "kit_area": 0,
+        "full_geometry_residual": 7,
+        "upper_marginal_nested_bc_p95_scenario": 5
+      }
+    }
+  },
+  "same_seed_tapes_everywhere": true,
+  "gate": "HOLD"
+}

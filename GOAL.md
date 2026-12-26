@@ -121,3 +121,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [공식 raw 사양 중심 SRAM 중간 면적 비교](research/DOT_SRAM_SCORE_FACING_INTERMEDIATE_AREA_2026_12_26.md): 6 area×5 fixed controls×4 fresh seeds×3 mode 360/360 valid,720000 model draws. Full residual+p95 raw all8 1.25/1.5/1.75/2/2.25/2.5%→5/5/4/2/0/0; naive raw 0, old strict all12/area guard0. 2% observed conditional frontier, 공식 점수 미확인. 기존 채택/guard 그대로. 별도 고정된 기존 설계 portfolio fresh 검증 예정.
+
+
+[SRAM 최고면적 우선 5개 provisional portfolio 독립 확인](research/DOT_SRAM_SCORE_FACING_PORTFOLIO_CONFIRMATION_2026_12_26.md): 기존30개 중 geometry distinct 5 (1.5×1,1.75×2,2×2), new 60 calls/120000 model draws. Residual best2% all4, p95 raw counts5/0/5/3, best2/0/2/2%; primary raw all8 0/5, all12/strict0. 공통 난수 실패로 5개 분산만으로 안정성 보장 불가. 기존 후보/guard 유지, no adoption, reserve-policy 별도 한 번 검증.

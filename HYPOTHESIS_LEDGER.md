@@ -97,3 +97,7 @@
 
 ## 19. H5f: score-facing raw 면적 중간 구간 (기존 guard 유지)
 [보고서](research/DOT_SRAM_SCORE_FACING_INTERMEDIATE_AREA_2026_12_26.md): 사용자 성능 중심 검토. 원래 5 controls, PG-only 6 levels, 360 valid×2000, all legal/support. Preferred full residual+p95 raw-all8 area1.25/1.5/1.75/2/2.25/2.5%→5/5/4/2/0/0, strict preferred0 at intermediates, all-mode raw/strict0. 2% 잠재 conditional model evidence, actual score unknown; naive stress 별도 유지, 기존 ≥2.5% strict guard0. Independent recount 360 fixed tape and metrics, no new width search/adoption. Separate fixed portfolio for confirmation.
+
+
+## 20. H5g: provisional score-first max-area portfolio HOLD
+[보고서](research/DOT_SRAM_SCORE_FACING_PORTFOLIO_CONFIRMATION_2026_12_26.md): existing30 only, one per distinct geometry, 5 frozen, 1.5/1.75/2% counts1/2/2, fresh4×3mode×2000 valid60/120k. Residual best2% all4, p95 best2/0/2/2% (one tape all five fail), primary all8 zero, old strict all mode and area zero, no candidate adoption. One distinct prelocked lower-area reserve policy confirmation, no further width dialing.
