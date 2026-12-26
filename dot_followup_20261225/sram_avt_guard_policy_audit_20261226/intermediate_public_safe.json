@@ -1,0 +1,243 @@
+{
+  "scope": "Independent read-only geometry, nominal support, RNG tape hash and complete aggregate recount; no model/helper rerun, no private values",
+  "input_locks_match": 9,
+  "all_rng_digests_independently_match": true,
+  "old_area_and_strict_guard_unchanged": true,
+  "all_360_calls_exactly_once": true,
+  "draws": 720000,
+  "all_360_records_vm_bitwise_self_assertion": true,
+  "max_wm_mean_penalty_balance_mV": 2.930988785010413e-14,
+  "conditions": {
+    "0.025": {
+      "nominal_nn_supported": 5,
+      "primary_raw_all8_cells": 0,
+      "supported_primary_raw_all8_cells": 0,
+      "primary_strict_circuit_all8_cells": 0,
+      "supported_primary_strict_all8_cells": 0,
+      "all12_raw_cells": 0,
+      "supported_all12_raw_cells": 0,
+      "all12_strict_circuit_cells": 0,
+      "supported_all12_strict_circuit_cells": 0,
+      "old_strict_full_guard_cells": 0,
+      "modes": {
+        "kit_area": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        },
+        "full_geometry_residual": {
+          "raw_calls": 6,
+          "raw_all4_cells": 1,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 1,
+          "strict_supported_all4_cells": 0
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        }
+      }
+    },
+    "0.0125": {
+      "nominal_nn_supported": 5,
+      "primary_raw_all8_cells": 5,
+      "supported_primary_raw_all8_cells": 5,
+      "primary_strict_circuit_all8_cells": 2,
+      "supported_primary_strict_all8_cells": 2,
+      "all12_raw_cells": 0,
+      "supported_all12_raw_cells": 0,
+      "all12_strict_circuit_cells": 0,
+      "supported_all12_strict_circuit_cells": 0,
+      "old_strict_full_guard_cells": 0,
+      "modes": {
+        "kit_area": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        },
+        "full_geometry_residual": {
+          "raw_calls": 20,
+          "raw_all4_cells": 5,
+          "strict_circuit_calls": 20,
+          "strict_circuit_all4_cells": 5,
+          "raw_supported_all4_cells": 5,
+          "strict_supported_all4_cells": 5
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw_calls": 20,
+          "raw_all4_cells": 5,
+          "strict_circuit_calls": 12,
+          "strict_circuit_all4_cells": 2,
+          "raw_supported_all4_cells": 5,
+          "strict_supported_all4_cells": 2
+        }
+      }
+    },
+    "0.015": {
+      "nominal_nn_supported": 5,
+      "primary_raw_all8_cells": 5,
+      "supported_primary_raw_all8_cells": 5,
+      "primary_strict_circuit_all8_cells": 0,
+      "supported_primary_strict_all8_cells": 0,
+      "all12_raw_cells": 0,
+      "supported_all12_raw_cells": 0,
+      "all12_strict_circuit_cells": 0,
+      "supported_all12_strict_circuit_cells": 0,
+      "old_strict_full_guard_cells": 0,
+      "modes": {
+        "kit_area": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        },
+        "full_geometry_residual": {
+          "raw_calls": 20,
+          "raw_all4_cells": 5,
+          "strict_circuit_calls": 20,
+          "strict_circuit_all4_cells": 5,
+          "raw_supported_all4_cells": 5,
+          "strict_supported_all4_cells": 5
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw_calls": 20,
+          "raw_all4_cells": 5,
+          "strict_circuit_calls": 4,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 5,
+          "strict_supported_all4_cells": 0
+        }
+      }
+    },
+    "0.0175": {
+      "nominal_nn_supported": 5,
+      "primary_raw_all8_cells": 4,
+      "supported_primary_raw_all8_cells": 4,
+      "primary_strict_circuit_all8_cells": 0,
+      "supported_primary_strict_all8_cells": 0,
+      "all12_raw_cells": 0,
+      "supported_all12_raw_cells": 0,
+      "all12_strict_circuit_cells": 0,
+      "supported_all12_strict_circuit_cells": 0,
+      "old_strict_full_guard_cells": 0,
+      "modes": {
+        "kit_area": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        },
+        "full_geometry_residual": {
+          "raw_calls": 20,
+          "raw_all4_cells": 5,
+          "strict_circuit_calls": 11,
+          "strict_circuit_all4_cells": 2,
+          "raw_supported_all4_cells": 5,
+          "strict_supported_all4_cells": 2
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw_calls": 18,
+          "raw_all4_cells": 4,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 4,
+          "strict_supported_all4_cells": 0
+        }
+      }
+    },
+    "0.02": {
+      "nominal_nn_supported": 5,
+      "primary_raw_all8_cells": 2,
+      "supported_primary_raw_all8_cells": 2,
+      "primary_strict_circuit_all8_cells": 0,
+      "supported_primary_strict_all8_cells": 0,
+      "all12_raw_cells": 0,
+      "supported_all12_raw_cells": 0,
+      "all12_strict_circuit_cells": 0,
+      "supported_all12_strict_circuit_cells": 0,
+      "old_strict_full_guard_cells": 0,
+      "modes": {
+        "kit_area": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        },
+        "full_geometry_residual": {
+          "raw_calls": 20,
+          "raw_all4_cells": 5,
+          "strict_circuit_calls": 3,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 5,
+          "strict_supported_all4_cells": 0
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw_calls": 10,
+          "raw_all4_cells": 2,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 2,
+          "strict_supported_all4_cells": 0
+        }
+      }
+    },
+    "0.0225": {
+      "nominal_nn_supported": 5,
+      "primary_raw_all8_cells": 0,
+      "supported_primary_raw_all8_cells": 0,
+      "primary_strict_circuit_all8_cells": 0,
+      "supported_primary_strict_all8_cells": 0,
+      "all12_raw_cells": 0,
+      "supported_all12_raw_cells": 0,
+      "all12_strict_circuit_cells": 0,
+      "supported_all12_strict_circuit_cells": 0,
+      "old_strict_full_guard_cells": 0,
+      "modes": {
+        "kit_area": {
+          "raw_calls": 0,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        },
+        "full_geometry_residual": {
+          "raw_calls": 16,
+          "raw_all4_cells": 3,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 3,
+          "strict_supported_all4_cells": 0
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw_calls": 3,
+          "raw_all4_cells": 0,
+          "strict_circuit_calls": 0,
+          "strict_circuit_all4_cells": 0,
+          "raw_supported_all4_cells": 0,
+          "strict_supported_all4_cells": 0
+        }
+      }
+    }
+  },
+  "intermediate_primary_raw_diagnostic_supported": true,
+  "old_strict_guard_total_cells": 0,
+  "adoption": false
+}

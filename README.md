@@ -98,3 +98,5 @@
 - [동일 난수 SRAM 비선형 탈락판정 가속 검증](research/DOT_SRAM_NONLINEAR_REJECTION_ENCLOSURE_2026_12_26.md)
 
 - [고정 SRAM pool 비선형 FD 누락 여부 검증](research/DOT_SRAM_FIXED_POOL_NONLINEAR_RECHECK_2026_12_26.md)
+
+- [공식 사양 중심 SRAM 중간 면적 구간·산포 정책 구분](research/DOT_SRAM_SCORE_FACING_INTERMEDIATE_AREA_2026_12_26.md)

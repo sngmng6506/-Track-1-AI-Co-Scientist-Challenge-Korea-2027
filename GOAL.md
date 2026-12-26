@@ -118,3 +118,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [고정 282 pool 비선형 FD 누락 재검증](research/DOT_SRAM_FIXED_POOL_NONLINEAR_RECHECK_2026_12_26.md): 259 지원 적격, 256 pilot strict1(기존 FD 통과), raw6. 직접 FD-reject6·FD comparator6 중복1, fresh 4×2000 holdout 44/44 유효 strict0 raw2, all4 raw/strict0/11; adverse 미실행 per lock. 총154304 모델 draw·별도14100 deterministic FD 복원. 독립 선정/난수/비용 재검산, 결과 HOLD. 동일 SRAM pool 탐색 종료, 정식 score/물리 안전 미확인, 후보/guard 유지.
+
+
+[공식 raw 사양 중심 SRAM 중간 면적 비교](research/DOT_SRAM_SCORE_FACING_INTERMEDIATE_AREA_2026_12_26.md): 6 area×5 fixed controls×4 fresh seeds×3 mode 360/360 valid,720000 model draws. Full residual+p95 raw all8 1.25/1.5/1.75/2/2.25/2.5%→5/5/4/2/0/0; naive raw 0, old strict all12/area guard0. 2% observed conditional frontier, 공식 점수 미확인. 기존 채택/guard 그대로. 별도 고정된 기존 설계 portfolio fresh 검증 예정.

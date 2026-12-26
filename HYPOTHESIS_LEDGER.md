@@ -93,3 +93,7 @@
 
 ## 18. H5e: 기존 FD 누락 설계의 직접 nonlinear 검증
 [보고서](research/DOT_SRAM_FIXED_POOL_NONLINEAR_RECHECK_2026_12_26.md): 기존282 법적 설계/259 지원, archive FD parity exact, 259×256 pilot strict1(기존 FD pass), raw6. direct FD reject6/FD comparator6/union11 fixed. 독립 fresh 44×2000 full-residual strict0 raw2, all-four zero, no adverse calls; 154304 modeled memberships plus14100 deterministic reconstruction. No new strict false-negative recovery on selected candidates. JSON serialization repaired from stored scores only, independent recount exact. HOLD, 같은 pool 반복 STOP, no new design/adoption or physical claims.
+
+
+## 19. H5f: score-facing raw 면적 중간 구간 (기존 guard 유지)
+[보고서](research/DOT_SRAM_SCORE_FACING_INTERMEDIATE_AREA_2026_12_26.md): 사용자 성능 중심 검토. 원래 5 controls, PG-only 6 levels, 360 valid×2000, all legal/support. Preferred full residual+p95 raw-all8 area1.25/1.5/1.75/2/2.25/2.5%→5/5/4/2/0/0, strict preferred0 at intermediates, all-mode raw/strict0. 2% 잠재 conditional model evidence, actual score unknown; naive stress 별도 유지, 기존 ≥2.5% strict guard0. Independent recount 360 fixed tape and metrics, no new width search/adoption. Separate fixed portfolio for confirmation.
