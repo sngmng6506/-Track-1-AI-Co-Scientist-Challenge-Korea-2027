@@ -1,0 +1,27 @@
+{
+  "scope": "independent receipt/geometry/KDTree/LP/proposal/selector/static arithmetic; no new simulator or model calls",
+  "checks": 738,
+  "unique_designs_verified": 31,
+  "role_support_checks": 93,
+  "atomic_helper_receipts": 124,
+  "distinct_paired_tapes": 2,
+  "had_held": false,
+  "actual_all4_raw_lp_fractions": [
+    true,
+    true,
+    false
+  ],
+  "best_fixed_area_percent": [
+    1.749999999999985,
+    1.749999999999985,
+    1.8587402931320773
+  ],
+  "raw_feasible_population": [
+    3,
+    8,
+    12
+  ],
+  "development_gate": false,
+  "adopted": false,
+  "full_old_guard_known": false
+}

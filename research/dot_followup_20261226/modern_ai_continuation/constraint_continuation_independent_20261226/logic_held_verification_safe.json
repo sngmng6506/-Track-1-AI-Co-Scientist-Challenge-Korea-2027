@@ -1,0 +1,33 @@
+{
+  "scope": "static held receipt and arithmetic check, no simulator; QMC values source-receipt consistency only",
+  "checks": 48,
+  "receipt_rows": 32,
+  "same_paired_tapes": 4,
+  "previous_H4j_H4k_tapes_verified_disjoint": 8,
+  "candidate_memberships": 24,
+  "reference_memberships": 8,
+  "raw_pass_of8": [
+    8,
+    8,
+    8
+  ],
+  "F2_pass_of8": [
+    6,
+    6,
+    6
+  ],
+  "min_adaptive_gain_difference_pp": [
+    0.8741283807639384,
+    0.45274659984788457
+  ],
+  "gates": {
+    "adaptive_raw_f2_all": false,
+    "adaptive_conditional_raw_f2_all": true,
+    "paired_gain_material_all": true,
+    "empirical_stress_counts_nonregress": false,
+    "q_raw_stress_nonregress": true,
+    "old_strict_nonloss": true
+  },
+  "held_gate": false,
+  "adopted": false
+}

@@ -1,0 +1,72 @@
+{
+  "scope": "nominal continuous implicit derivative at unchanged discrete helper roots; NOT AD through bisection or MC gradient; frozen five SRAM anchors; per full legal normalized input derivative mV or microA",
+  "anchors": 5,
+  "carrier_relative_parity_max": 2.7842184532370745e-16,
+  "current_implicit_denom_min": 1.01219680738647,
+  "outer_root_abs_slope_min_uA_per_V": 32.04766886835172,
+  "derivative_tests": [
+    {
+      "h": 0.0016,
+      "probe_kinds": {
+        "central": 45,
+        "one_sided": 5,
+        "unavailable": 0
+      },
+      "valid": 150,
+      "within_absolute_or_2percent": 150,
+      "components_each": [
+        50,
+        50,
+        50
+      ],
+      "max_error_per_output": [
+        0.09961541685577302,
+        0.15073037975221837,
+        0.0060692300293681
+      ],
+      "mae_each": [
+        0.01996415248335985,
+        0.027963228108768213,
+        0.0020892857505116487
+      ],
+      "norm_relative_each": [
+        0.0008368975544525931,
+        0.001017772654465458,
+        0.00015955650882763748
+      ]
+    },
+    {
+      "h": 0.0008,
+      "probe_kinds": {
+        "central": 45,
+        "one_sided": 5,
+        "unavailable": 0
+      },
+      "valid": 150,
+      "within_absolute_or_2percent": 150,
+      "components_each": [
+        50,
+        50,
+        50
+      ],
+      "max_error_per_output": [
+        0.1545802940138774,
+        0.1641836653983404,
+        0.012306196478551357
+      ],
+      "mae_each": [
+        0.041882922975260986,
+        0.05789035001219645,
+        0.0049017880321776015
+      ],
+      "norm_relative_each": [
+        0.0014313493507106833,
+        0.001777669971395473,
+        0.0003605703632855442
+      ]
+    }
+  ],
+  "gate": true,
+  "mc_calls": 0,
+  "candidate_changes": 0
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "static independent receipt/shape/gradient/LP/root/selection recount; no model calls; reference scale internally cross-checked, not independently recomputed",
+  "checks": 422,
+  "logical_calls_each": 32,
+  "common_calls": 8,
+  "actual_risk_calls": 56,
+  "legal_receipts_verified": 56,
+  "shape_stencils": 8,
+  "adaptive_verified_roots": 1,
+  "sobol_verified_roots": 2,
+  "root_brackets_and_eligibility_verified": true,
+  "exact_sobol_and_lp_shape_reconstructed": true,
+  "development_gains_pct": [
+    15.819140424844736,
+    16.192690620744145,
+    16.789974827998055
+  ],
+  "development_gate": true,
+  "adopted": false,
+  "old_guard_changed": false
+}

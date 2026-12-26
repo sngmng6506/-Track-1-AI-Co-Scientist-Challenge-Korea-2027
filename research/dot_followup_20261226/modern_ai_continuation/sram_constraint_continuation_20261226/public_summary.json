@@ -1,0 +1,165 @@
+{
+  "scope": "constraint-directed local continuation; frozen supplied helper only, local finite differences not predictive training; empirical model-only",
+  "dev_seeds_count": 2,
+  "preferred_mode_count": 2,
+  "shared_anchors": 5,
+  "charged_per_arm": 18,
+  "held": null,
+  "old_guard_changed": false,
+  "adopted": false,
+  "probes": 10,
+  "baseline_additional": 13,
+  "lp_success": true,
+  "linear_proposals_evaluated": 3,
+  "proposal_fractions": [
+    0.5,
+    0.75,
+    1.0
+  ],
+  "all_measured": true,
+  "baseline_area_changing": 7,
+  "lp_prediction_diagnostic": [
+    {
+      "predicted_all4_raw": true,
+      "actual_all4_raw": true,
+      "max_abs_constraint_difference": [
+        0.008603003885248484,
+        0.017891332060482767,
+        0.010530047576324364
+      ]
+    },
+    {
+      "predicted_all4_raw": true,
+      "actual_all4_raw": true,
+      "max_abs_constraint_difference": [
+        0.0196422256292621,
+        0.05162971574541464,
+        0.007510916010510016
+      ]
+    },
+    {
+      "predicted_all4_raw": true,
+      "actual_all4_raw": false,
+      "max_abs_constraint_difference": [
+        0.035013056754721106,
+        0.10271108873579626,
+        0.018982622982477437
+      ]
+    }
+  ],
+  "population": {
+    "anchors": {
+      "evaluated": 5,
+      "valid": 5,
+      "raw_feasible": 3,
+      "best_area_pct": 1.749999999999985,
+      "hv": 0.5657662747285496,
+      "pareto_raw_count": 3,
+      "strict_both_modes_area_old": 0
+    },
+    "baseline": {
+      "evaluated": 18,
+      "valid": 18,
+      "raw_feasible": 8,
+      "best_area_pct": 1.749999999999985,
+      "hv": 0.6371336101505352,
+      "pareto_raw_count": 7,
+      "strict_both_modes_area_old": 0
+    },
+    "linear": {
+      "evaluated": 18,
+      "valid": 18,
+      "raw_feasible": 12,
+      "best_area_pct": 1.8587402931320773,
+      "hv": 0.5678873601646083,
+      "pareto_raw_count": 11,
+      "strict_both_modes_area_old": 0
+    }
+  },
+  "discovery": {
+    "policies": {
+      "anchors": {
+        "count": 5,
+        "valid": 5,
+        "raw_joint_by_tape": [
+          3,
+          5
+        ],
+        "coverage": 2,
+        "fixed_raw_all_preferred": 3,
+        "best_fixed_area_pct": 1.749999999999985,
+        "best_area_by_tape_pct": [
+          1.749999999999985,
+          1.749999999999985
+        ],
+        "worst_best_area_pct": 1.749999999999985,
+        "comparable_min_margin_max_mV": 8.93955792820908,
+        "comparable_rows": 3,
+        "preferred_strict_with_area": 0,
+        "all_mode_strict_count": 1,
+        "all_mode_raw_count": 3,
+        "old_guard_count": null,
+        "raw_naive_counts": null
+      },
+      "baseline": {
+        "count": 5,
+        "valid": 5,
+        "raw_joint_by_tape": [
+          5,
+          5
+        ],
+        "coverage": 2,
+        "fixed_raw_all_preferred": 5,
+        "best_fixed_area_pct": 1.749999999999985,
+        "best_area_by_tape_pct": [
+          1.749999999999985,
+          1.749999999999985
+        ],
+        "worst_best_area_pct": 1.749999999999985,
+        "comparable_min_margin_max_mV": 8.93955792820908,
+        "comparable_rows": 5,
+        "preferred_strict_with_area": 0,
+        "all_mode_strict_count": 1,
+        "all_mode_raw_count": 5,
+        "old_guard_count": null,
+        "raw_naive_counts": null
+      },
+      "linear": {
+        "count": 5,
+        "valid": 5,
+        "raw_joint_by_tape": [
+          5,
+          5
+        ],
+        "coverage": 2,
+        "fixed_raw_all_preferred": 5,
+        "best_fixed_area_pct": 1.8587402931320773,
+        "best_area_by_tape_pct": [
+          1.8587402931320773,
+          1.8587402931320773
+        ],
+        "worst_best_area_pct": 1.8587402931320773,
+        "comparable_min_margin_max_mV": 8.93955792820908,
+        "comparable_rows": 5,
+        "preferred_strict_with_area": 0,
+        "all_mode_strict_count": 1,
+        "all_mode_raw_count": 5,
+        "old_guard_count": null,
+        "raw_naive_counts": null
+      }
+    },
+    "coverage_nonregress": true,
+    "area_gain_pass": false,
+    "strict_nonregress": true,
+    "budget_complete": true,
+    "gate": false
+  },
+  "old_full_guard_unknown": true,
+  "actual_dev_calls": 124,
+  "dev_draw_memberships": 248000,
+  "gate": "HOLD_DEVELOPMENT_STOP",
+  "actual_total_calls": 124,
+  "total_draw_memberships": 248000,
+  "new_call_count": 124,
+  "recovered_calls": 0
+}
