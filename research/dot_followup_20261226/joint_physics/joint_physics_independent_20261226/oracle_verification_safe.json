@@ -1,0 +1,10 @@
+{
+  "scope": "Static independent oracle aggregate arithmetic/upper bound gate and source review only, no same-row recovery reexecution. Oracle uses supplied observed response; per-row inversion is not held prediction. No learned geometry predictor fit.",
+  "checks": 37,
+  "all_pass": true,
+  "all_mean_materiality_gates_fail": true,
+  "all_shared_signed_bias_gates_fail": true,
+  "warp_warranted": false,
+  "no_new_auditor_model_calls": true,
+  "official_score_verified": false
+}

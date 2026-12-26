@@ -1,0 +1,61 @@
+{
+  "scope": "Independent exact old SHA-ranked 5fold split and cross-polarity raw 8-D geometry leakage check. Input columns only; no fit, no external test, no raw IDs/geometries or digests output.",
+  "checks": 4820,
+  "all_pass": true,
+  "rows": 2400,
+  "exact_n_p_geometry_overlap": 0,
+  "exact_joint_geometry_unique": 2400,
+  "folds": [
+    {
+      "fold": 0,
+      "train_rows": 1920,
+      "held_rows": 480,
+      "train_held_geometry_overlap": 0,
+      "n_train": 960,
+      "p_train": 960,
+      "n_held": 240,
+      "p_held": 240
+    },
+    {
+      "fold": 1,
+      "train_rows": 1920,
+      "held_rows": 480,
+      "train_held_geometry_overlap": 0,
+      "n_train": 960,
+      "p_train": 960,
+      "n_held": 240,
+      "p_held": 240
+    },
+    {
+      "fold": 2,
+      "train_rows": 1920,
+      "held_rows": 480,
+      "train_held_geometry_overlap": 0,
+      "n_train": 960,
+      "p_train": 960,
+      "n_held": 240,
+      "p_held": 240
+    },
+    {
+      "fold": 3,
+      "train_rows": 1920,
+      "held_rows": 480,
+      "train_held_geometry_overlap": 0,
+      "n_train": 960,
+      "p_train": 960,
+      "n_held": 240,
+      "p_held": 240
+    },
+    {
+      "fold": 4,
+      "train_rows": 1920,
+      "held_rows": 480,
+      "train_held_geometry_overlap": 0,
+      "n_train": 960,
+      "p_train": 960,
+      "n_held": 240,
+      "p_held": 240
+    }
+  ],
+  "no_external_validation": true
+}

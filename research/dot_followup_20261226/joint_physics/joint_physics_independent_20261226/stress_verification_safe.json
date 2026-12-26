@@ -1,0 +1,37 @@
+{
+  "scope": "Independent static masks derived from authorized feature columns, stress aggregate gate arithmetic and prior public metric parity, reused overlapping held memberships; no new model fit or independent hidden validation",
+  "checks": 4325,
+  "all_pass": true,
+  "memberships": 2137,
+  "unique_held_per_polarity": {
+    "n": 765,
+    "p": 779
+  },
+  "old_stress_public_parity_max_abs_delta": 4.336808689942018e-19,
+  "gate_counts": {
+    "original_separate": 80,
+    "matched_separate": 80
+  },
+  "strict_reduction_counts": {
+    "original_separate": {
+      "IdVg_decade": 10,
+      "IdVd_relative": 10,
+      "Cgg_relative": 10,
+      "p95_Ioff": 10
+    },
+    "matched_separate": {
+      "IdVg_decade": 10,
+      "IdVd_relative": 10,
+      "Cgg_relative": 10,
+      "p95_Ioff": 10
+    }
+  },
+  "relative_reduction_vs_matched_pct": {
+    "IdVg_decade": 10.015457214246137,
+    "IdVd_relative": 6.118225590866999,
+    "Cgg_relative": 19.176229717933534,
+    "p95_Ioff": 13.409850598994733
+  },
+  "research_gate": true,
+  "adopted": false
+}

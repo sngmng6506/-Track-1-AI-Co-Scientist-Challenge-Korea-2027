@@ -1,0 +1,2 @@
+# Native compact forward + implicit Torch VJP
+Prelocked first32 supplied TRAIN rows per polarity, 64 total with recovered 7 log coordinates. Exact native kit.ids 24-step forward for fixed observed 44 IV bias points, analytic Torch Cgg 14, continuous implicit backward -F_z/F_I. No fit or generated labels. Forward absolute log and positive relative ≤1e-10; zero exact. Independent 48-step central FD h1e-4, 5e-5 over every 64×58×7 derivative, normalized by positive outputs; pass≥99.5% within max1e-6,.001 abs FD. CPU1, <60s.

@@ -1,0 +1,74 @@
+{
+  "scope": "Matched cell descriptive comparison to concurrent exact classical run; not prelocked gate and no pooled quantile averaging.",
+  "cells": {
+    "n_0": {
+      "offset_baseline_metric_parity": 0.0,
+      "joint_classical": {
+        "IdVg_decade": 0.000164375622942102,
+        "IdVd_relative": 0.00027746365229169433,
+        "Cgg_relative": 6.019236559950662e-05,
+        "p95_Ioff": 0.0008550072491023887,
+        "p95_Ioff_optimism": 0.000689538519500664
+      },
+      "joint_tabm_to_classical_error_ratio": {
+        "IdVg_decade": 55.23325414218992,
+        "IdVd_relative": 41.13836891592454,
+        "Cgg_relative": 54.95171197295543,
+        "p95_Ioff": 56.95527601360278,
+        "p95_Ioff_optimism": 42.997215555058375
+      }
+    },
+    "p_0": {
+      "offset_baseline_metric_parity": 0.0,
+      "joint_classical": {
+        "IdVg_decade": 0.0001470285882534727,
+        "IdVd_relative": 0.0002520261345353365,
+        "Cgg_relative": 6.127601685850789e-05,
+        "p95_Ioff": 0.0006729766721075944,
+        "p95_Ioff_optimism": 0.000437759244859892
+      },
+      "joint_tabm_to_classical_error_ratio": {
+        "IdVg_decade": 59.32050565162131,
+        "IdVd_relative": 40.57860108431577,
+        "Cgg_relative": 57.835852562211976,
+        "p95_Ioff": 86.18982774729147,
+        "p95_Ioff_optimism": 67.71580936094318
+      }
+    },
+    "n_1": {
+      "offset_baseline_metric_parity": 0.0,
+      "joint_classical": {
+        "IdVg_decade": 0.00017132826652388404,
+        "IdVd_relative": 0.00028791540164798947,
+        "Cgg_relative": 6.092163362876829e-05,
+        "p95_Ioff": 0.0009498695406613846,
+        "p95_Ioff_optimism": 0.0006653542327436746
+      },
+      "joint_tabm_to_classical_error_ratio": {
+        "IdVg_decade": 56.95196425407719,
+        "IdVd_relative": 42.52582430729492,
+        "Cgg_relative": 61.6268017075743,
+        "p95_Ioff": 54.2627161688708,
+        "p95_Ioff_optimism": 45.64553604410904
+      }
+    },
+    "p_1": {
+      "offset_baseline_metric_parity": 0.0,
+      "joint_classical": {
+        "IdVg_decade": 0.0001566223810435979,
+        "IdVd_relative": 0.000271527503060991,
+        "Cgg_relative": 5.658629236020112e-05,
+        "p95_Ioff": 0.0007790537595577787,
+        "p95_Ioff_optimism": 0.0006868384604348234
+      },
+      "joint_tabm_to_classical_error_ratio": {
+        "IdVg_decade": 47.09793140722123,
+        "IdVd_relative": 33.234584722014354,
+        "Cgg_relative": 48.4953628333776,
+        "p95_Ioff": 50.24991200571011,
+        "p95_Ioff_optimism": 34.848507175329964
+      }
+    }
+  },
+  "old_historical_full_pooled_not_compared_to_partial": true
+}

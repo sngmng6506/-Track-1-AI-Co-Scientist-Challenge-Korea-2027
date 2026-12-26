@@ -1,0 +1,31 @@
+{
+  "scope": "Static TabM matched-capacity/update budget, source/aggregate and gate audit. Fold-specific contextual baseline cross-agent reconstructed cell metric parity (not historic archived per-cell parity). CP diagnostic coordinate n means n\u22121; curve gating unaffected. No fit/evaluator/hidden score.",
+  "checks": 1377,
+  "all_pass": true,
+  "old_source_based_fold_baseline_reconstruction_cross_agent_max_abs_delta": 0,
+  "historical_gate_counts": {
+    "joint_vs_separate": 29,
+    "joint_vs_offset": 10,
+    "separate_vs_offset": 12
+  },
+  "noharm_counts": {
+    "joint_vs_separate": 30,
+    "joint_vs_offset": 10
+  },
+  "research_gate": false,
+  "joint_relative_reduction_vs_tabm_separate_pct": {
+    "IdVg_decade": 31.70110792924713,
+    "IdVd_relative": 30.131519525659613,
+    "Cgg_relative": 23.21009698757016,
+    "p95_Ioff": 24.590073367357423
+  },
+  "joint_error_multiple_of_offset_RBF": {
+    "IdVg_decade": 49.24147999940298,
+    "IdVd_relative": 37.04971660154969,
+    "Cgg_relative": 46.697195825787205,
+    "p95_Ioff": 51.958390797895504
+  },
+  "adopted": false,
+  "official_score_verified": false,
+  "no_new_auditor_fit": true
+}

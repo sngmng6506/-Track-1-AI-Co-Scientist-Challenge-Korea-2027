@@ -1,0 +1,55 @@
+{
+  "scope": "Independent static public historical parity, pooled arithmetic/threshold/physical and gate recount; p95 pooling checked necessary range only (no row predictions retained). Source/lock reviewed. No new fit, external validation or actual score.",
+  "checks": 1935,
+  "all_pass": true,
+  "old_pooled_baseline_exact": true,
+  "gate_counts": {
+    "original_separate": 80,
+    "matched_separate": 80
+  },
+  "material_pooled_gate": {
+    "original_separate": {
+      "IdVg_decade": true,
+      "IdVd_relative": true,
+      "Cgg_relative": true,
+      "p95_Ioff": true
+    },
+    "matched_separate": {
+      "IdVg_decade": true,
+      "IdVd_relative": true,
+      "Cgg_relative": true,
+      "p95_Ioff": true
+    }
+  },
+  "relative_error_reduction_pct": {
+    "original_separate": {
+      "IdVg_decade": 9.63522443803112,
+      "IdVd_relative": 5.321867135779601,
+      "Cgg_relative": 15.323227110669668,
+      "p95_Ioff": 14.926296294040842
+    },
+    "matched_separate": {
+      "IdVg_decade": 9.646333503593196,
+      "IdVd_relative": 5.312990454082323,
+      "Cgg_relative": 15.301006086159886,
+      "p95_Ioff": 15.176916455512101
+    }
+  },
+  "strict_reduction_cell_counts": {
+    "original_separate": {
+      "IdVg_decade": 10,
+      "IdVd_relative": 10,
+      "Cgg_relative": 10,
+      "p95_Ioff": 10
+    },
+    "matched_separate": {
+      "IdVg_decade": 10,
+      "IdVd_relative": 10,
+      "Cgg_relative": 10,
+      "p95_Ioff": 10
+    }
+  },
+  "research_gate": true,
+  "adopted": false,
+  "no_new_auditor_fit": true
+}

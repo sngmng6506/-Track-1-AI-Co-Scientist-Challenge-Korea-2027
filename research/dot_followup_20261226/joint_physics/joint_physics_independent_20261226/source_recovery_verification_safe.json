@@ -1,0 +1,36 @@
+{
+  "scope": "Public GitHub main dot_followup_20261225 source recovery; local true git blob hashes compared directly to returned API blob SHAs, no hashes emitted or private data read",
+  "all_five_exact": true,
+  "files": [
+    {
+      "path": "pilot/root_pilot.py",
+      "exactGitBlob": true,
+      "available": true,
+      "isError": false
+    },
+    {
+      "path": "recovered/cubic_pilot.py",
+      "exactGitBlob": true,
+      "available": true,
+      "isError": false
+    },
+    {
+      "path": "task1_vt_offset_oof/vt_offset_oof.py",
+      "exactGitBlob": true,
+      "available": true,
+      "isError": false
+    },
+    {
+      "path": "task1_oof/task1_oof.py",
+      "exactGitBlob": true,
+      "available": true,
+      "isError": false
+    },
+    {
+      "path": "latent_kernel/latent_kernel.py",
+      "exactGitBlob": true,
+      "available": true,
+      "isError": false
+    }
+  ]
+}
