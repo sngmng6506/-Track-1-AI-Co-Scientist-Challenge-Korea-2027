@@ -85,3 +85,7 @@
 
 ## 16. H5a–c: 실제 역할 제약·쓰기 마진 feasibility 진단
 [보고서](research/DOT_SRAM_FEASIBILITY_HEADROOM_AND_OBSERVED_DOPING_2026_12_26.md): 고정5×3mode×4seed PG-only 변화 180 calls, 독립540/540 bitwise. 1.25% raw 두 residual 5/5 all4, naive 0, 0% all12 raw2/5 strict0. 기존 area≥2.5% guard 유지. Role-matched lower-logN n8/p4 지원 부족, broad 관측 방향만 지지, FD 미실행. Covariance-free WM held MAE−32.68% but strict/raw false passes12→16/18→20, FAIL. 실용성 결과와 반례 보존; 신규 후보/채택/공식 점수 없음.
+
+
+## 17. H5d: finite-tape nonlinear rejection enclosure
+[보고서](research/DOT_SRAM_NONLINEAR_REJECTION_ENCLOSURE_2026_12_26.md): prior five 60 exact model tapes, nested root k8/10/12 strict29/59/60, raw19/42/51; no false rejection, raw unresolved9 exact fallback. Per-call median wall−49.67%, ids56/133, practical gate PASS on prior known failure tapes. No acceptance shortcut, independent audit and bounds. New fixed-pool FD false-negative test separately prelocked, no new geometry or candidate promotion.

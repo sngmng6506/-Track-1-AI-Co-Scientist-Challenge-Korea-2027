@@ -112,3 +112,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [SRAM 면적–쓰기 마진 상충 및 독립 검증](research/DOT_SRAM_FEASIBILITY_HEADROOM_AND_OBSERVED_DOPING_2026_12_26.md): PG-only 1.25% 절감에서 두 residual AVT raw 5/5 all4, naive 0/5; 0% 전체 raw2/5·strict0/5, 기존 ≥2.5% guard 미충족. 540/540 독립 bitwise. 음의 logN broad 관측 방향 긍정이나 실제 역할 지지 부족 HOLD, 미실행. 비선형 분산 추정 MAE −32.68%이나 거짓 통과 증가로 미채택. 기존 모델·후보·guard 유지. 실용적 다음은 고정 pool FD 오선별 검증(새 설계 아님), 동일 PG 탐색 STOP.
+
+
+[동일 난수 비선형 SRAM 탈락판정 수치 가속](research/DOT_SRAM_NONLINEAR_REJECTION_ENCLOSURE_2026_12_26.md): 기존60 tape/120000 모델 memberships exact, k12 strict60/60·raw51/60 조기 제외, false rejection0·raw9 exact fallback. per-call median wall−49.67%, ids56 vs133; 계산 gate PASS, 새 설계 성능이나 실제 안전성 아님. 기존 guard 유지, 고정 282 pool의 FD 누락 여부 별도 잠금 검증 진행.
