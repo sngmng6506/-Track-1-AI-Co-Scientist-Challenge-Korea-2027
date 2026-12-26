@@ -1,0 +1,1465 @@
+{
+  "scope": "Existing exact archived 2000-draw tape replay only, nested fixed subset sample-size diagnostic; empirical full bank not truth; no new seeds, designs, fit, or adoption",
+  "full_draws_per_call": 2000,
+  "paired_modes": [
+    "full_geometry_residual",
+    "upper_marginal_nested_bc_p95_scenario"
+  ],
+  "original_candidate_tape_pairs": 60,
+  "replay_helper_calls": 120,
+  "replayed_modeled_draw_memberships": 240000,
+  "new_random_tapes": 0,
+  "full_metric_vector_exact_matches": 120,
+  "full_tape_and_box_exit_exact_matches": 120,
+  "distinct_old_tape_banks": 2,
+  "distinct_old_seed_tapes": 8,
+  "original_archives_unchanged": true,
+  "adoption": false,
+  "metric_order": [
+    "RM6_mV",
+    "WM6_mV",
+    "median_Iread_uA"
+  ],
+  "groups": {
+    "sobol": {
+      "candidate_tape_pairs": 20,
+      "prefix": {
+        "256": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 2,
+            "tp": 0,
+            "tn": 18,
+            "fp": 2,
+            "fn": 0,
+            "agreement": 0.9,
+            "fp_rate_given_full_negative": 0.1,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 1,
+              "full_negative": 19,
+              "subset_positive": 4,
+              "tp": 0,
+              "tn": 15,
+              "fp": 4,
+              "fn": 1,
+              "agreement": 0.75,
+              "fp_rate_given_full_negative": 0.21052631578947367,
+              "fn_rate_given_full_positive": 1.0
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 2,
+              "tp": 0,
+              "tn": 18,
+              "fp": 2,
+              "fn": 0,
+              "agreement": 0.9,
+              "fp_rate_given_full_negative": 0.1,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            1.0842989011308908,
+            4.303552789065307,
+            0.03463460684260582
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            3.6539465121476162,
+            12.696847995488582,
+            0.19896581642723205
+          ],
+          "subset_component_failure_counts": [
+            0,
+            18,
+            0
+          ]
+        },
+        "512": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 1,
+              "full_negative": 19,
+              "subset_positive": 2,
+              "tp": 0,
+              "tn": 17,
+              "fp": 2,
+              "fn": 1,
+              "agreement": 0.85,
+              "fp_rate_given_full_negative": 0.10526315789473684,
+              "fn_rate_given_full_positive": 1.0
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            -0.035787352391945505,
+            1.8603385955378553,
+            0.03274068840064359
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            1.5887310312163887,
+            4.954257815682496,
+            0.17576558251014304
+          ],
+          "subset_component_failure_counts": [
+            0,
+            20,
+            0
+          ]
+        },
+        "1024": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 1,
+              "full_negative": 19,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 19,
+              "fp": 0,
+              "fn": 1,
+              "agreement": 0.95,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": 1.0
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            -0.6292746271124111,
+            -0.9537855350395557,
+            0.02110342641564209
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            1.904478803355652,
+            2.2220271768841364,
+            0.08569688616948348
+          ],
+          "subset_component_failure_counts": [
+            0,
+            20,
+            0
+          ]
+        },
+        "2000": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 1,
+              "full_negative": 19,
+              "subset_positive": 1,
+              "tp": 1,
+              "tn": 19,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": 0.0
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subset_component_failure_counts": [
+            0,
+            20,
+            0
+          ]
+        }
+      },
+      "blocks256": {
+        "all_seven_blocks": {
+          "n": 140,
+          "full_positive": 0,
+          "full_negative": 140,
+          "subset_positive": 7,
+          "tp": 0,
+          "tn": 133,
+          "fp": 7,
+          "fn": 0,
+          "agreement": 0.95,
+          "fp_rate_given_full_negative": 0.05,
+          "fn_rate_given_full_positive": null
+        },
+        "by_block": [
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 2,
+            "tp": 0,
+            "tn": 18,
+            "fp": 2,
+            "fn": 0,
+            "agreement": 0.9,
+            "fp_rate_given_full_negative": 0.1,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          }
+        ],
+        "mean_subset_minus_full_worst_mode_metrics": [
+          0.31354139772207595,
+          0.22273436745373135,
+          -0.019146152763541986
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          4.300613416358337,
+          8.408084533687486,
+          0.2151872710308214
+        ],
+        "subset_component_failure_counts": [
+          0,
+          133,
+          0
+        ]
+      }
+    },
+    "pareto": {
+      "candidate_tape_pairs": 20,
+      "prefix": {
+        "256": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 1,
+              "tp": 0,
+              "tn": 19,
+              "fp": 1,
+              "fn": 0,
+              "agreement": 0.95,
+              "fp_rate_given_full_negative": 0.05,
+              "fn_rate_given_full_positive": null
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 1,
+              "tp": 0,
+              "tn": 19,
+              "fp": 1,
+              "fn": 0,
+              "agreement": 0.95,
+              "fp_rate_given_full_negative": 0.05,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            1.3535552803820936,
+            3.853307996354059,
+            0.07577033682590262
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            3.9882197825523678,
+            11.767886326101102,
+            0.1911820690979898
+          ],
+          "subset_component_failure_counts": [
+            0,
+            19,
+            0
+          ]
+        },
+        "512": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 1,
+              "tp": 0,
+              "tn": 19,
+              "fp": 1,
+              "fn": 0,
+              "agreement": 0.95,
+              "fp_rate_given_full_negative": 0.05,
+              "fn_rate_given_full_positive": null
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            -0.021807302704875298,
+            2.1900690395698903,
+            0.013802563737381136
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            2.034169807547208,
+            4.57115776043253,
+            0.13396862160500583
+          ],
+          "subset_component_failure_counts": [
+            0,
+            20,
+            0
+          ]
+        },
+        "1024": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            -0.668588601552478,
+            -0.7570149068719779,
+            0.002417064838416394
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            1.9180171364585994,
+            2.071630640061481,
+            0.06893616461541825
+          ],
+          "subset_component_failure_counts": [
+            0,
+            20,
+            0
+          ]
+        },
+        "2000": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 0,
+              "full_negative": 20,
+              "subset_positive": 0,
+              "tp": 0,
+              "tn": 20,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": null
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subset_component_failure_counts": [
+            0,
+            20,
+            0
+          ]
+        }
+      },
+      "blocks256": {
+        "all_seven_blocks": {
+          "n": 140,
+          "full_positive": 0,
+          "full_negative": 140,
+          "subset_positive": 1,
+          "tp": 0,
+          "tn": 139,
+          "fp": 1,
+          "fn": 0,
+          "agreement": 0.9928571428571429,
+          "fp_rate_given_full_negative": 0.007142857142857143,
+          "fn_rate_given_full_positive": null
+        },
+        "by_block": [
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 1,
+            "tp": 0,
+            "tn": 19,
+            "fp": 1,
+            "fn": 0,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.05,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          },
+          {
+            "n": 20,
+            "full_positive": 0,
+            "full_negative": 20,
+            "subset_positive": 0,
+            "tp": 0,
+            "tn": 20,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": null
+          }
+        ],
+        "mean_subset_minus_full_worst_mode_metrics": [
+          0.294555229629326,
+          0.3040664441150135,
+          -0.01712230238376721
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          4.375466512677466,
+          7.940894978427756,
+          0.1913811300756989
+        ],
+        "subset_component_failure_counts": [
+          0,
+          139,
+          0
+        ]
+      }
+    },
+    "reserve": {
+      "candidate_tape_pairs": 20,
+      "prefix": {
+        "256": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 14,
+            "tp": 12,
+            "tn": 5,
+            "fp": 2,
+            "fn": 1,
+            "agreement": 0.85,
+            "fp_rate_given_full_negative": 0.2857142857142857,
+            "fn_rate_given_full_positive": 0.07692307692307693
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 20,
+              "full_negative": 0,
+              "subset_positive": 18,
+              "tp": 18,
+              "tn": 0,
+              "fp": 0,
+              "fn": 2,
+              "agreement": 0.9,
+              "fp_rate_given_full_negative": null,
+              "fn_rate_given_full_positive": 0.1
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 13,
+              "full_negative": 7,
+              "subset_positive": 14,
+              "tp": 12,
+              "tn": 5,
+              "fp": 2,
+              "fn": 1,
+              "agreement": 0.85,
+              "fp_rate_given_full_negative": 0.2857142857142857,
+              "fn_rate_given_full_positive": 0.07692307692307693
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            0.3295762073190641,
+            6.748974561619041,
+            0.013218627053328547
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            2.7703529771814406,
+            10.148525075858691,
+            0.32215852772522846
+          ],
+          "subset_component_failure_counts": [
+            0,
+            6,
+            0
+          ]
+        },
+        "512": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 14,
+            "tp": 12,
+            "tn": 5,
+            "fp": 2,
+            "fn": 1,
+            "agreement": 0.85,
+            "fp_rate_given_full_negative": 0.2857142857142857,
+            "fn_rate_given_full_positive": 0.07692307692307693
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 20,
+              "full_negative": 0,
+              "subset_positive": 17,
+              "tp": 17,
+              "tn": 0,
+              "fp": 0,
+              "fn": 3,
+              "agreement": 0.85,
+              "fp_rate_given_full_negative": null,
+              "fn_rate_given_full_positive": 0.15
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 13,
+              "full_negative": 7,
+              "subset_positive": 14,
+              "tp": 12,
+              "tn": 5,
+              "fp": 2,
+              "fn": 1,
+              "agreement": 0.85,
+              "fp_rate_given_full_negative": 0.2857142857142857,
+              "fn_rate_given_full_positive": 0.07692307692307693
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            1.3834258315851167,
+            1.51839099676446,
+            0.031662845672009964
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            1.4232638385037937,
+            5.070098108402402,
+            0.15470564942697643
+          ],
+          "subset_component_failure_counts": [
+            0,
+            6,
+            0
+          ]
+        },
+        "1024": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 13,
+            "tp": 11,
+            "tn": 5,
+            "fp": 2,
+            "fn": 2,
+            "agreement": 0.8,
+            "fp_rate_given_full_negative": 0.2857142857142857,
+            "fn_rate_given_full_positive": 0.15384615384615385
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 20,
+              "full_negative": 0,
+              "subset_positive": 19,
+              "tp": 19,
+              "tn": 0,
+              "fp": 0,
+              "fn": 1,
+              "agreement": 0.95,
+              "fp_rate_given_full_negative": null,
+              "fn_rate_given_full_positive": 0.05
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 13,
+              "full_negative": 7,
+              "subset_positive": 13,
+              "tp": 11,
+              "tn": 5,
+              "fp": 2,
+              "fn": 2,
+              "agreement": 0.8,
+              "fp_rate_given_full_negative": 0.2857142857142857,
+              "fn_rate_given_full_positive": 0.15384615384615385
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            0.6713160892283767,
+            1.037732073166818,
+            -0.006809525180240783
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            1.5463903563561452,
+            3.357202298532873,
+            0.0881162918879479
+          ],
+          "subset_component_failure_counts": [
+            0,
+            7,
+            0
+          ]
+        },
+        "2000": {
+          "both_modes": {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 13,
+            "tp": 13,
+            "tn": 7,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": 0.0
+          },
+          "individual_modes": {
+            "full_geometry_residual": {
+              "n": 20,
+              "full_positive": 20,
+              "full_negative": 0,
+              "subset_positive": 20,
+              "tp": 20,
+              "tn": 0,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": null,
+              "fn_rate_given_full_positive": 0.0
+            },
+            "upper_marginal_nested_bc_p95_scenario": {
+              "n": 20,
+              "full_positive": 13,
+              "full_negative": 7,
+              "subset_positive": 13,
+              "tp": 13,
+              "tn": 7,
+              "fp": 0,
+              "fn": 0,
+              "agreement": 1.0,
+              "fp_rate_given_full_negative": 0.0,
+              "fn_rate_given_full_positive": 0.0
+            }
+          },
+          "mean_subset_minus_full_worst_mode_metrics": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_abs_subset_minus_full_worst_mode_metrics": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subset_component_failure_counts": [
+            0,
+            7,
+            0
+          ]
+        }
+      },
+      "blocks256": {
+        "all_seven_blocks": {
+          "n": 140,
+          "full_positive": 91,
+          "full_negative": 49,
+          "subset_positive": 92,
+          "tp": 69,
+          "tn": 26,
+          "fp": 23,
+          "fn": 22,
+          "agreement": 0.6785714285714286,
+          "fp_rate_given_full_negative": 0.46938775510204084,
+          "fn_rate_given_full_positive": 0.24175824175824176
+        },
+        "by_block": [
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 14,
+            "tp": 12,
+            "tn": 5,
+            "fp": 2,
+            "fn": 1,
+            "agreement": 0.85,
+            "fp_rate_given_full_negative": 0.2857142857142857,
+            "fn_rate_given_full_positive": 0.07692307692307693
+          },
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 10,
+            "tp": 7,
+            "tn": 4,
+            "fp": 3,
+            "fn": 6,
+            "agreement": 0.55,
+            "fp_rate_given_full_negative": 0.42857142857142855,
+            "fn_rate_given_full_positive": 0.46153846153846156
+          },
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 12,
+            "tp": 9,
+            "tn": 4,
+            "fp": 3,
+            "fn": 4,
+            "agreement": 0.65,
+            "fp_rate_given_full_negative": 0.42857142857142855,
+            "fn_rate_given_full_positive": 0.3076923076923077
+          },
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 14,
+            "tp": 11,
+            "tn": 4,
+            "fp": 3,
+            "fn": 2,
+            "agreement": 0.75,
+            "fp_rate_given_full_negative": 0.42857142857142855,
+            "fn_rate_given_full_positive": 0.15384615384615385
+          },
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 20,
+            "tp": 13,
+            "tn": 0,
+            "fp": 7,
+            "fn": 0,
+            "agreement": 0.65,
+            "fp_rate_given_full_negative": 1.0,
+            "fn_rate_given_full_positive": 0.0
+          },
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 10,
+            "tp": 7,
+            "tn": 4,
+            "fp": 3,
+            "fn": 6,
+            "agreement": 0.55,
+            "fp_rate_given_full_negative": 0.42857142857142855,
+            "fn_rate_given_full_positive": 0.46153846153846156
+          },
+          {
+            "n": 20,
+            "full_positive": 13,
+            "full_negative": 7,
+            "subset_positive": 12,
+            "tp": 10,
+            "tn": 5,
+            "fp": 2,
+            "fn": 3,
+            "agreement": 0.75,
+            "fp_rate_given_full_negative": 0.2857142857142857,
+            "fn_rate_given_full_positive": 0.23076923076923078
+          }
+        ],
+        "mean_subset_minus_full_worst_mode_metrics": [
+          0.44388173572624057,
+          1.1538688266848165,
+          0.008085612524136566
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          3.6133797811523647,
+          5.903999083373632,
+          0.2182814614345824
+        ],
+        "subset_component_failure_counts": [
+          0,
+          48,
+          0
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "candidate_tape_pairs": 60,
+    "prefix": {
+      "256": {
+        "both_modes": {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 17,
+          "tp": 12,
+          "tn": 42,
+          "fp": 5,
+          "fn": 1,
+          "agreement": 0.9,
+          "fp_rate_given_full_negative": 0.10638297872340426,
+          "fn_rate_given_full_positive": 0.07692307692307693
+        },
+        "individual_modes": {
+          "full_geometry_residual": {
+            "n": 60,
+            "full_positive": 21,
+            "full_negative": 39,
+            "subset_positive": 23,
+            "tp": 18,
+            "tn": 34,
+            "fp": 5,
+            "fn": 3,
+            "agreement": 0.8666666666666667,
+            "fp_rate_given_full_negative": 0.1282051282051282,
+            "fn_rate_given_full_positive": 0.14285714285714285
+          },
+          "upper_marginal_nested_bc_p95_scenario": {
+            "n": 60,
+            "full_positive": 13,
+            "full_negative": 47,
+            "subset_positive": 17,
+            "tp": 12,
+            "tn": 42,
+            "fp": 5,
+            "fn": 1,
+            "agreement": 0.9,
+            "fp_rate_given_full_negative": 0.10638297872340426,
+            "fn_rate_given_full_positive": 0.07692307692307693
+          }
+        },
+        "mean_subset_minus_full_worst_mode_metrics": [
+          0.9224767962773494,
+          4.968611782346134,
+          0.041207856907278996
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          3.4708397572938097,
+          11.537753132482795,
+          0.23743547108348342
+        ],
+        "subset_component_failure_counts": [
+          0,
+          43,
+          0
+        ]
+      },
+      "512": {
+        "both_modes": {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 14,
+          "tp": 12,
+          "tn": 45,
+          "fp": 2,
+          "fn": 1,
+          "agreement": 0.95,
+          "fp_rate_given_full_negative": 0.0425531914893617,
+          "fn_rate_given_full_positive": 0.07692307692307693
+        },
+        "individual_modes": {
+          "full_geometry_residual": {
+            "n": 60,
+            "full_positive": 21,
+            "full_negative": 39,
+            "subset_positive": 20,
+            "tp": 17,
+            "tn": 36,
+            "fp": 3,
+            "fn": 4,
+            "agreement": 0.8833333333333333,
+            "fp_rate_given_full_negative": 0.07692307692307693,
+            "fn_rate_given_full_positive": 0.19047619047619047
+          },
+          "upper_marginal_nested_bc_p95_scenario": {
+            "n": 60,
+            "full_positive": 13,
+            "full_negative": 47,
+            "subset_positive": 14,
+            "tp": 12,
+            "tn": 45,
+            "fp": 2,
+            "fn": 1,
+            "agreement": 0.95,
+            "fp_rate_given_full_negative": 0.0425531914893617,
+            "fn_rate_given_full_positive": 0.07692307692307693
+          }
+        },
+        "mean_subset_minus_full_worst_mode_metrics": [
+          0.4419437254960986,
+          1.856266210624068,
+          0.026068699270011562
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          1.6820548924224636,
+          4.865171228172476,
+          0.15481328451404178
+        ],
+        "subset_component_failure_counts": [
+          0,
+          46,
+          0
+        ]
+      },
+      "1024": {
+        "both_modes": {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 13,
+          "tp": 11,
+          "tn": 45,
+          "fp": 2,
+          "fn": 2,
+          "agreement": 0.9333333333333333,
+          "fp_rate_given_full_negative": 0.0425531914893617,
+          "fn_rate_given_full_positive": 0.15384615384615385
+        },
+        "individual_modes": {
+          "full_geometry_residual": {
+            "n": 60,
+            "full_positive": 21,
+            "full_negative": 39,
+            "subset_positive": 19,
+            "tp": 19,
+            "tn": 39,
+            "fp": 0,
+            "fn": 2,
+            "agreement": 0.9666666666666667,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": 0.09523809523809523
+          },
+          "upper_marginal_nested_bc_p95_scenario": {
+            "n": 60,
+            "full_positive": 13,
+            "full_negative": 47,
+            "subset_positive": 13,
+            "tp": 11,
+            "tn": 45,
+            "fp": 2,
+            "fn": 2,
+            "agreement": 0.9333333333333333,
+            "fp_rate_given_full_negative": 0.0425531914893617,
+            "fn_rate_given_full_positive": 0.15384615384615385
+          }
+        },
+        "mean_subset_minus_full_worst_mode_metrics": [
+          -0.20884904647883745,
+          -0.22435612291490525,
+          0.005570322024605901
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          1.789628765390132,
+          2.5502867051594964,
+          0.08091644755761654
+        ],
+        "subset_component_failure_counts": [
+          0,
+          47,
+          0
+        ]
+      },
+      "2000": {
+        "both_modes": {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 13,
+          "tp": 13,
+          "tn": 47,
+          "fp": 0,
+          "fn": 0,
+          "agreement": 1.0,
+          "fp_rate_given_full_negative": 0.0,
+          "fn_rate_given_full_positive": 0.0
+        },
+        "individual_modes": {
+          "full_geometry_residual": {
+            "n": 60,
+            "full_positive": 21,
+            "full_negative": 39,
+            "subset_positive": 21,
+            "tp": 21,
+            "tn": 39,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": 0.0
+          },
+          "upper_marginal_nested_bc_p95_scenario": {
+            "n": 60,
+            "full_positive": 13,
+            "full_negative": 47,
+            "subset_positive": 13,
+            "tp": 13,
+            "tn": 47,
+            "fp": 0,
+            "fn": 0,
+            "agreement": 1.0,
+            "fp_rate_given_full_negative": 0.0,
+            "fn_rate_given_full_positive": 0.0
+          }
+        },
+        "mean_subset_minus_full_worst_mode_metrics": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_abs_subset_minus_full_worst_mode_metrics": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "subset_component_failure_counts": [
+          0,
+          47,
+          0
+        ]
+      }
+    },
+    "blocks256": {
+      "all_seven_blocks": {
+        "n": 420,
+        "full_positive": 91,
+        "full_negative": 329,
+        "subset_positive": 100,
+        "tp": 69,
+        "tn": 298,
+        "fp": 31,
+        "fn": 22,
+        "agreement": 0.8738095238095238,
+        "fp_rate_given_full_negative": 0.09422492401215805,
+        "fn_rate_given_full_positive": 0.24175824175824176
+      },
+      "by_block": [
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 17,
+          "tp": 12,
+          "tn": 42,
+          "fp": 5,
+          "fn": 1,
+          "agreement": 0.9,
+          "fp_rate_given_full_negative": 0.10638297872340426,
+          "fn_rate_given_full_positive": 0.07692307692307693
+        },
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 10,
+          "tp": 7,
+          "tn": 44,
+          "fp": 3,
+          "fn": 6,
+          "agreement": 0.85,
+          "fp_rate_given_full_negative": 0.06382978723404255,
+          "fn_rate_given_full_positive": 0.46153846153846156
+        },
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 13,
+          "tp": 9,
+          "tn": 43,
+          "fp": 4,
+          "fn": 4,
+          "agreement": 0.8666666666666667,
+          "fp_rate_given_full_negative": 0.0851063829787234,
+          "fn_rate_given_full_positive": 0.3076923076923077
+        },
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 15,
+          "tp": 11,
+          "tn": 43,
+          "fp": 4,
+          "fn": 2,
+          "agreement": 0.9,
+          "fp_rate_given_full_negative": 0.0851063829787234,
+          "fn_rate_given_full_positive": 0.15384615384615385
+        },
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 21,
+          "tp": 13,
+          "tn": 39,
+          "fp": 8,
+          "fn": 0,
+          "agreement": 0.8666666666666667,
+          "fp_rate_given_full_negative": 0.1702127659574468,
+          "fn_rate_given_full_positive": 0.0
+        },
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 11,
+          "tp": 7,
+          "tn": 43,
+          "fp": 4,
+          "fn": 6,
+          "agreement": 0.8333333333333334,
+          "fp_rate_given_full_negative": 0.0851063829787234,
+          "fn_rate_given_full_positive": 0.46153846153846156
+        },
+        {
+          "n": 60,
+          "full_positive": 13,
+          "full_negative": 47,
+          "subset_positive": 13,
+          "tp": 10,
+          "tn": 44,
+          "fp": 3,
+          "fn": 3,
+          "agreement": 0.9,
+          "fp_rate_given_full_negative": 0.06382978723404255,
+          "fn_rate_given_full_positive": 0.23076923076923078
+        }
+      ],
+      "mean_subset_minus_full_worst_mode_metrics": [
+        0.35065945435921403,
+        0.5602232127511867,
+        -0.009394280874390877
+      ],
+      "mean_abs_subset_minus_full_worst_mode_metrics": [
+        4.096486570062721,
+        7.41765953182963,
+        0.20828328751370084
+      ],
+      "subset_component_failure_counts": [
+        0,
+        320,
+        0
+      ]
+    }
+  }
+}

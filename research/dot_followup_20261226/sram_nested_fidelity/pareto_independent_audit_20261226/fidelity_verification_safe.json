@@ -1,0 +1,39 @@
+{
+  "scope": "static independent source/receipt and archived full-bank arithmetic; no subset arrays or new MC",
+  "aggregate_arithmetic_checks": 1003,
+  "archive_full_candidate_tape_pairs": 60,
+  "paired_AVT_modes_verified": 2,
+  "original_tape_banks_verified": 2,
+  "distinct_existing_seed_tapes_verified": 8,
+  "replay_progress_log_asserted_calls": 120,
+  "source_and_receipt_claim_full_vector_and_tape_box_exact_matches": 120,
+  "independently_regenerated_replay_vectors": false,
+  "full_reference_positive_counts": {
+    "sobol": 0,
+    "pareto": 0,
+    "reserve": 13,
+    "pooled": 13
+  },
+  "fp_by_prefix": [
+    5,
+    2,
+    2
+  ],
+  "fn_by_prefix": [
+    1,
+    1,
+    2
+  ],
+  "wm6_mae_by_prefix_mV": [
+    11.537753132482795,
+    4.865171228172476,
+    2.5502867051594964
+  ],
+  "seven_nonoverlap_blocks_each_n": 256,
+  "block_memberships": 420,
+  "block_confusion_fp": 31,
+  "block_confusion_fn": 22,
+  "all_pooled_component_failures_wm6_only": true,
+  "subset_arrays_independently_verified": false,
+  "no_new_simulator_calls": true
+}
