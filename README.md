@@ -113,3 +113,8 @@
 - [기존 112 SRAM 후보의 adaptive fidelity budget racing 검증](research/dot_followup_20261226/sram_pareto_budget_racing/REPORT.md)
 - [동일 예산 feasible warm-start trust-region Pareto 비교](research/dot_followup_20261226/sram_warm_trust_pareto/REPORT.md)
 - [제약 경계 최적화 및 실제 최신 AI TabM 첫 비교](research/DOT_MODERN_AI_AND_CONSTRAINT_CONTINUATION_2026_12_26.md)
+
+- [물리 총량 기반 최신 AI 구조·학습·loss 검증](research/DOT_MODERN_WAC_NESTED_AND_STRUCTURAL_LEARNING_2026_12_26.md)
+- [공통 RMS scaling 통제 실험](research/dot_followup_20261226/modern_wac_structural/wac_tabm_total_scale_ablation_20261226/REPORT.md)
+- [별도 기하 해시 분할의 재현성](research/dot_followup_20261226/modern_wac_structural/wac_total_newhash_scale_20261226/REPORT.md)
+- [공통 RMS 심층·저깊이 구간 실용 분석](research/dot_followup_20261226/modern_wac_structural/wac_scale_practical_panel_audit_20261226/REPORT.md)
