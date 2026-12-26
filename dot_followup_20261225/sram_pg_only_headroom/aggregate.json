@@ -1,0 +1,347 @@
+{
+  "arms": {
+    "0.025": {
+      "joint": {
+        "strict": {
+          "all3x4_cells": 0,
+          "calls_pass": 0,
+          "any_cells": 0
+        },
+        "raw": {
+          "all3x4_cells": 0,
+          "calls_pass": 6,
+          "any_cells": 3
+        }
+      },
+      "by_mode": {
+        "kit_area": {
+          "strict": {
+            "calls_pass": 0,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              20,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 0,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              20,
+              0
+            ]
+          },
+          "paired_change_means": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minima": [
+            28.939886491980012,
+            -39.11195036560258,
+            38.72523375614105
+          ],
+          "mean_box_exit_pct": 99.0025
+        },
+        "full_geometry_residual": {
+          "strict": {
+            "calls_pass": 0,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              20,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 5,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              15,
+              0
+            ]
+          },
+          "paired_change_means": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minima": [
+            47.87777703491844,
+            -10.316057732262324,
+            38.779455634241515
+          ],
+          "mean_box_exit_pct": 99.0025
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "strict": {
+            "calls_pass": 0,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              20,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 1,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              19,
+              0
+            ]
+          },
+          "paired_change_means": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minima": [
+            43.56258416455436,
+            -16.965568609651122,
+            38.78434891277087
+          ],
+          "mean_box_exit_pct": 99.0025
+        }
+      },
+      "nominal_supported_cells": 5,
+      "max_nn_ratio": 0.9933841529639499
+    },
+    "0.0125": {
+      "joint": {
+        "strict": {
+          "all3x4_cells": 0,
+          "calls_pass": 27,
+          "any_cells": 5
+        },
+        "raw": {
+          "all3x4_cells": 0,
+          "calls_pass": 40,
+          "any_cells": 5
+        }
+      },
+      "by_mode": {
+        "kit_area": {
+          "strict": {
+            "calls_pass": 0,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              20,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 0,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              20,
+              0
+            ]
+          },
+          "paired_change_means": [
+            -3.4428344098888943,
+            16.329004696550296,
+            0.8021022191326036
+          ],
+          "minima": [
+            25.472295639482418,
+            -19.95885932225483,
+            39.44247414356684
+          ],
+          "mean_box_exit_pct": 99.005
+        },
+        "full_geometry_residual": {
+          "strict": {
+            "calls_pass": 18,
+            "all_four_cells": 3,
+            "component_fails": [
+              0,
+              2,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 20,
+            "all_four_cells": 5,
+            "component_fails": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired_change_means": [
+            -3.4272033224007528,
+            14.719178002774175,
+            0.8064773357501185
+          ],
+          "minima": [
+            44.42629583726767,
+            6.6691946611388,
+            39.53409371511389
+          ],
+          "mean_box_exit_pct": 99.005
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "strict": {
+            "calls_pass": 9,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              11,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 20,
+            "all_four_cells": 5,
+            "component_fails": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired_change_means": [
+            -3.4290468752933294,
+            15.065268853649519,
+            0.8028746207010797
+          ],
+          "minima": [
+            40.10896684758913,
+            0.4782334947167899,
+            39.501933137915245
+          ],
+          "mean_box_exit_pct": 99.005
+        }
+      },
+      "nominal_supported_cells": 5,
+      "max_nn_ratio": 0.9956698411335067
+    },
+    "0.0": {
+      "joint": {
+        "strict": {
+          "all3x4_cells": 0,
+          "calls_pass": 42,
+          "any_cells": 5
+        },
+        "raw": {
+          "all3x4_cells": 2,
+          "calls_pass": 55,
+          "any_cells": 5
+        }
+      },
+      "by_mode": {
+        "kit_area": {
+          "strict": {
+            "calls_pass": 2,
+            "all_four_cells": 0,
+            "component_fails": [
+              0,
+              18,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 15,
+            "all_four_cells": 2,
+            "component_fails": [
+              0,
+              5,
+              0
+            ]
+          },
+          "paired_change_means": [
+            -6.793842383254008,
+            30.146221336575003,
+            1.5843721811004667
+          ],
+          "minima": [
+            22.102240692167126,
+            -3.8716882896743243,
+            40.1388400215593
+          ],
+          "mean_box_exit_pct": 99.1275
+        },
+        "full_geometry_residual": {
+          "strict": {
+            "calls_pass": 20,
+            "all_four_cells": 5,
+            "component_fails": [
+              0,
+              0,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 20,
+            "all_four_cells": 5,
+            "component_fails": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired_change_means": [
+            -6.767201704135184,
+            27.24631517060984,
+            1.583018122276803
+          ],
+          "minima": [
+            41.06774438328084,
+            19.83538656070902,
+            40.23030205860084
+          ],
+          "mean_box_exit_pct": 99.1275
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "strict": {
+            "calls_pass": 20,
+            "all_four_cells": 5,
+            "component_fails": [
+              0,
+              0,
+              0
+            ]
+          },
+          "raw": {
+            "calls_pass": 20,
+            "all_four_cells": 5,
+            "component_fails": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired_change_means": [
+            -6.76996840284872,
+            27.868600125856496,
+            1.5840823743405346
+          ],
+          "minima": [
+            36.74920621520111,
+            14.548123875898462,
+            40.20515857138843
+          ],
+          "mean_box_exit_pct": 99.1275
+        }
+      },
+      "nominal_supported_cells": 3,
+      "max_nn_ratio": 1.1193525678734113
+    }
+  },
+  "max_baseline_parity_error": 0.0,
+  "max_wm_vw_identity_abs_V": 3.469446951953614e-18,
+  "all_vm_bitwise": true,
+  "source_sha256": "b810e3822dddf3bcdad7d8f7d478a1a08ffe4555473c5df27c1a0ade098b7a5f",
+  "lock_sha256": "d039fd38797614993bbd8785fec1bdf0113eb900a60cee3d3b0c766018a3e856",
+  "metrics": [
+    "RM6_mV",
+    "WM6_mV",
+    "median_Iread_uA"
+  ]
+}

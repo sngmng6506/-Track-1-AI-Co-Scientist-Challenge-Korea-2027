@@ -81,3 +81,7 @@
 
 ## 15. 예선 근거 통합 및 실험 재개 조건 (04:30 KST)
 [검토 기록](research/DOT_PRELIM_EVIDENCE_CONSOLIDATION_2026_12_26.md): 신규 실험이 아니라 검증된 H4g/h/i의 실용성·정성 결과 및 실패를 공식 양식에 통합. 독립 검토에서 현 자료만으로 기존 결정을 바꿀 새 실험 미발견. 기존 STOP·HOLD 유지, R11/R19/R4 또는 허용된 독립 평가 자료 확보 후 실험 재개. 공식 5쪽 native 확인 및 팀/자원 확정 필요. 비공개 초안·원자료 미공개.
+
+
+## 16. H5a–c: 실제 역할 제약·쓰기 마진 feasibility 진단
+[보고서](research/DOT_SRAM_FEASIBILITY_HEADROOM_AND_OBSERVED_DOPING_2026_12_26.md): 고정5×3mode×4seed PG-only 변화 180 calls, 독립540/540 bitwise. 1.25% raw 두 residual 5/5 all4, naive 0, 0% all12 raw2/5 strict0. 기존 area≥2.5% guard 유지. Role-matched lower-logN n8/p4 지원 부족, broad 관측 방향만 지지, FD 미실행. Covariance-free WM held MAE−32.68% but strict/raw false passes12→16/18→20, FAIL. 실용성 결과와 반례 보존; 신규 후보/채택/공식 점수 없음.

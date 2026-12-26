@@ -1,0 +1,24 @@
+{
+  "independent_checkpoint_vs_refit": true,
+  "calls": 180,
+  "scalars": 540,
+  "identical_all_metrics": true,
+  "maximum_differences_RM_mV_WM_mV_I_uA": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "identical_box_exits": true,
+  "joint_all12_cells": {
+    "raw": [
+      0,
+      0,
+      2
+    ],
+    "strict": [
+      0,
+      0,
+      0
+    ]
+  }
+}

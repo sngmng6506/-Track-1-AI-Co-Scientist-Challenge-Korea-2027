@@ -109,3 +109,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [예선 계획서 최신 과학적 근거 통합](research/DOT_PRELIM_EVIDENCE_CONSOLIDATION_2026_12_26.md): H4g 설명 전용 구성비 정량 개선, H4h WAC 전이 기준 실패 및 H4i 정성 동일을 4개 공식 양식 필드에 반영. 19필드·8표 구조 검증, 실제 한컴 페이지 수/사람·자원 항목 미확정. 신규 실험·후보 채택 없음. 기존 실험 반복 중단 유지, 다음 유의미한 실험은 독립 평가/원본 확보 시 실행.
+
+
+[SRAM 면적–쓰기 마진 상충 및 독립 검증](research/DOT_SRAM_FEASIBILITY_HEADROOM_AND_OBSERVED_DOPING_2026_12_26.md): PG-only 1.25% 절감에서 두 residual AVT raw 5/5 all4, naive 0/5; 0% 전체 raw2/5·strict0/5, 기존 ≥2.5% guard 미충족. 540/540 독립 bitwise. 음의 logN broad 관측 방향 긍정이나 실제 역할 지지 부족 HOLD, 미실행. 비선형 분산 추정 MAE −32.68%이나 거짓 통과 증가로 미채택. 기존 모델·후보·guard 유지. 실용적 다음은 고정 pool FD 오선별 검증(새 설계 아님), 동일 PG 탐색 STOP.
