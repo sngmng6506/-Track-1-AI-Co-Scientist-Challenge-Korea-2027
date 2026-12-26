@@ -1,0 +1,12 @@
+{
+  "scope": "Static source and aggregate matrix invariants, archived primary/minimax replay arithmetic, private RMS index count vs old primary. No delay vectors retained, so not independently recomputed cross-regret values; no model calls or choices output.",
+  "checks_passed": 151,
+  "models": 5,
+  "contexts": 15,
+  "cross_diagonal_zero": true,
+  "RMS_changed_contexts": 10,
+  "RMS_worst_old_committee_regret_pct": 0.15919555250220707,
+  "old_primary_worst_committee_regret_pct": 0.036777082790167746,
+  "adopted": false,
+  "actual_regret_available": false
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Static archived-row and exact tape matching, geometry/area/old and fresh summary arithmetic. No new MC, no row coordinates or labels output. Prior support lineage not independently re-estimated.",
+  "checks_passed": 1713,
+  "mixed_distinct_rows": 5,
+  "mixed_distinct_knob_geometry": 4,
+  "fresh_calls": 48,
+  "fresh_relevance_gate": true,
+  "reserve_worst_best_area_pct": 1.7500000000000002,
+  "mixed_worst_best_area_pct": 2.0,
+  "old_strict_count": 0,
+  "adopted": false
+}

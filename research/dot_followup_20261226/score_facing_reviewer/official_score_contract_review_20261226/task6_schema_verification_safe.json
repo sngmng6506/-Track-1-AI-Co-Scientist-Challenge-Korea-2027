@@ -1,0 +1,11 @@
+{
+  "scope": "Static private input/CSV bindings, format/context checks and aggregate receipt arithmetic, no model calls/CSV values emitted",
+  "checks_passed": 107,
+  "rows": 15,
+  "grid_points": 21,
+  "modeled_regret_pct": 0.036777082790167746,
+  "model_replay_receipt_only": true,
+  "schema_ok": true,
+  "adopted": false,
+  "official_score_verified": false
+}

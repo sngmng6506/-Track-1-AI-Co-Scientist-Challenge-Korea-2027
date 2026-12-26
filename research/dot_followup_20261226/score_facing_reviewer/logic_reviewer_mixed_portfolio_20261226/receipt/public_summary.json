@@ -1,0 +1,367 @@
+{
+  "scope": "One new common model-only bank for user specified exact existing mixed portfolio; no new inputs/root/fits; strict unchanged, no adoption.",
+  "labels": [
+    "priority_2.55",
+    "priority_2.3",
+    "priority_anchor",
+    "conservative_2.2",
+    "H4k_fast_24_all"
+  ],
+  "full_distinct": 5,
+  "base_distinct": 3,
+  "prior_csv_full_input_overlap": {
+    "H4K_FROZEN": 2,
+    "H4J_PRIORITY_LADDER": 2,
+    "MIXED": 4
+  },
+  "all_archived_nominal_input_legal": true,
+  "old_h4j_manifest_entries": 31,
+  "old_h4j_input_entries": 15,
+  "archive_h4j_h4k_disjoint": true,
+  "archived_raw_pass_memberships": [
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "archived_F1_pass_memberships": [
+    2,
+    6,
+    8,
+    8,
+    6
+  ],
+  "archived_F2_pass_memberships": [
+    2,
+    6,
+    8,
+    8,
+    6
+  ],
+  "archived_gain_min": [
+    18.29381077264006,
+    17.29016876808712,
+    16.16742861274203,
+    12.824779356509586,
+    16.361195893707514
+  ],
+  "strict_old_archived_joint_pass_count": 0,
+  "official_contract": "supplied README \u00a76: best score among 5, invalid design 0, hidden fixed MC p99 leak<=3nA and FO3 p99 minimized; predictions unscored.",
+  "fresh_old_tapes_disjoint": true,
+  "prior_tape_digests_checked": 24,
+  "draws_per_panel": 2000,
+  "seed_tapes": 4,
+  "carriers": [
+    "B_RBF",
+    "offset_RBF"
+  ],
+  "helper_calls": 48,
+  "model_draw_memberships": 96000,
+  "all_finite_legal_helper": true,
+  "reference_p99_leak_range_nA": [
+    2.3476563683635905,
+    2.650403980295199
+  ],
+  "reference_p99_delay_range_ps": [
+    7.764679786984616,
+    8.00036661139466
+  ],
+  "candidates": [
+    {
+      "role": "priority_2.55",
+      "raw_pass_memberships": 8,
+      "max_leak_nA": 2.587725477510831,
+      "min_leak_nA": 2.334881610207592,
+      "max_delay_ps": 6.494724470115371,
+      "min_delay_ps": 6.305063374925882,
+      "worst_paired_reference_gain_pct": 18.78040792469424,
+      "range_box_exit_pct": [
+        69.15,
+        71.25
+      ],
+      "empirical_old_stress_pass_memberships": 0,
+      "old_speed_pass_memberships": 8,
+      "nominal_support_pass": true
+    },
+    {
+      "role": "priority_2.3",
+      "raw_pass_memberships": 8,
+      "max_leak_nA": 2.332459760942213,
+      "min_leak_nA": 2.107325941528396,
+      "max_delay_ps": 6.5747799335557255,
+      "min_delay_ps": 6.3821644570115454,
+      "worst_paired_reference_gain_pct": 17.77597434584608,
+      "range_box_exit_pct": [
+        69.15,
+        71.25
+      ],
+      "empirical_old_stress_pass_memberships": 0,
+      "old_speed_pass_memberships": 8,
+      "nominal_support_pass": true
+    },
+    {
+      "role": "priority_anchor",
+      "raw_pass_memberships": 8,
+      "max_leak_nA": 2.0788561131247194,
+      "min_leak_nA": 1.88093948873944,
+      "max_delay_ps": 6.6642390923841885,
+      "min_delay_ps": 6.468327120222526,
+      "worst_paired_reference_gain_pct": 16.650072404663696,
+      "range_box_exit_pct": [
+        69.15,
+        71.25
+      ],
+      "empirical_old_stress_pass_memberships": 0,
+      "old_speed_pass_memberships": 6,
+      "nominal_support_pass": true
+    },
+    {
+      "role": "conservative_2.2",
+      "raw_pass_memberships": 8,
+      "max_leak_nA": 2.214990989699416,
+      "min_leak_nA": 2.0069419415258616,
+      "max_delay_ps": 6.929473349285005,
+      "min_delay_ps": 6.719203638841793,
+      "worst_paired_reference_gain_pct": 13.191522543696777,
+      "range_box_exit_pct": [
+        30.049999999999997,
+        32.550000000000004
+      ],
+      "empirical_old_stress_pass_memberships": 0,
+      "old_speed_pass_memberships": 6,
+      "nominal_support_pass": true
+    },
+    {
+      "role": "H4k_fast_24_all",
+      "raw_pass_memberships": 8,
+      "max_leak_nA": 2.3544123585030876,
+      "min_leak_nA": 2.018648722144832,
+      "max_delay_ps": 6.632997221897193,
+      "min_delay_ps": 6.445205515368132,
+      "worst_paired_reference_gain_pct": 16.464017353934178,
+      "range_box_exit_pct": [
+        64.1,
+        66.35
+      ],
+      "empirical_old_stress_pass_memberships": 0,
+      "old_speed_pass_memberships": 6,
+      "nominal_support_pass": true
+    }
+  ],
+  "portfolio": {
+    "raw": {
+      "joint_both_carrier": {
+        "coverage": 4,
+        "best_gain_pct": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "anchor_coverage": 4,
+        "anchor_worst_gain_pct": 16.650072404663696,
+        "paired_gain_improvement_min_pctpoints": 2.0955548849010057,
+        "paired_gain_improvement_mean_pctpoints": 2.113510773162977,
+        "speed_wins_vs_anchor": 4,
+        "new_coverage_rescues": 0,
+        "winning_slot_ids": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "both_models_passing_set_memberships_per_tape": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "same_member_all8": 5
+      },
+      "offset_only_score_facing": {
+        "coverage": 4,
+        "best_gain_pct": [
+          19.515272101643887,
+          19.073716318920464,
+          18.81966432806782,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 18.78040792469424,
+        "anchor_coverage": 4,
+        "anchor_worst_gain_pct": 16.664110138060106,
+        "paired_gain_improvement_min_pctpoints": 2.0955548849010057,
+        "paired_gain_improvement_mean_pctpoints": 2.1100013398138744,
+        "speed_wins_vs_anchor": 4,
+        "new_coverage_rescues": 0,
+        "winning_slot_ids": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "same_member_all4": 5
+      },
+      "per_candidate_raw_like_pass_memberships": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "per_candidate_joint_pass_tapes": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "F1_hypothetical": {
+      "joint_both_carrier": {
+        "coverage": 4,
+        "best_gain_pct": [
+          19.515272101643887,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "anchor_coverage": 4,
+        "anchor_worst_gain_pct": 16.650072404663696,
+        "paired_gain_improvement_min_pctpoints": 1.1131105955519693,
+        "paired_gain_improvement_mean_pctpoints": 1.6142973108176024,
+        "speed_wins_vs_anchor": 4,
+        "new_coverage_rescues": 0,
+        "winning_slot_ids": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "both_models_passing_set_memberships_per_tape": [
+          5,
+          4,
+          4,
+          5
+        ],
+        "same_member_all8": 4
+      },
+      "offset_only_score_facing": {
+        "coverage": 4,
+        "best_gain_pct": [
+          19.515272101643887,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "anchor_coverage": 4,
+        "anchor_worst_gain_pct": 16.664110138060106,
+        "paired_gain_improvement_min_pctpoints": 1.1131105955519693,
+        "paired_gain_improvement_mean_pctpoints": 1.6107878774684998,
+        "speed_wins_vs_anchor": 4,
+        "new_coverage_rescues": 0,
+        "winning_slot_ids": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "same_member_all4": 4
+      },
+      "per_candidate_raw_like_pass_memberships": [
+        4,
+        8,
+        8,
+        8,
+        8
+      ],
+      "per_candidate_joint_pass_tapes": [
+        2,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "F2_hypothetical": {
+      "joint_both_carrier": {
+        "coverage": 4,
+        "best_gain_pct": [
+          18.52597388179602,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "anchor_coverage": 4,
+        "anchor_worst_gain_pct": 16.650072404663696,
+        "paired_gain_improvement_min_pctpoints": 1.106256665053138,
+        "paired_gain_improvement_mean_pctpoints": 1.3669727558556355,
+        "speed_wins_vs_anchor": 4,
+        "new_coverage_rescues": 0,
+        "winning_slot_ids": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "both_models_passing_set_memberships_per_tape": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "same_member_all8": 4
+      },
+      "offset_only_score_facing": {
+        "coverage": 4,
+        "best_gain_pct": [
+          18.52597388179602,
+          18.07750990644934,
+          17.819016891157446,
+          18.78040792469424
+        ],
+        "worst_best_gain_pct": 17.819016891157446,
+        "anchor_coverage": 4,
+        "anchor_worst_gain_pct": 16.664110138060106,
+        "paired_gain_improvement_min_pctpoints": 1.106256665053138,
+        "paired_gain_improvement_mean_pctpoints": 1.363463322506533,
+        "speed_wins_vs_anchor": 4,
+        "new_coverage_rescues": 0,
+        "winning_slot_ids": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "same_member_all4": 4
+      },
+      "per_candidate_raw_like_pass_memberships": [
+        3,
+        8,
+        8,
+        8,
+        8
+      ],
+      "per_candidate_joint_pass_tapes": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "old_strict_joint_fresh_unknown": true,
+  "empirical_strict_diagnostic_all_members_count": 0,
+  "source_unchanged": true,
+  "checkpoint_fingerprint_unchanged": true,
+  "no_new_qmc": true,
+  "no_new_fit": true,
+  "hidden_actual_score_unknown": true,
+  "adoption": false,
+  "wall_seconds": 15.008882563000043
+}

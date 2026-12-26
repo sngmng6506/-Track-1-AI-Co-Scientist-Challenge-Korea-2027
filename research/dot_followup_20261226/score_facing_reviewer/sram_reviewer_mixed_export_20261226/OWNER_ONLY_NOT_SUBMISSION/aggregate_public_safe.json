@@ -1,0 +1,36 @@
+{
+  "scope": "Static owner-review export of exact frozen mixed 5 rows; no fit, model, MC or candidate change.",
+  "upstream_lock_entries_verified": 34,
+  "fresh_locked_input_bindings_verified": 16,
+  "replayed_dev_policy_exact": true,
+  "fresh_existing_records_recounted": 48,
+  "selected_existing_panel_records": 40,
+  "template_shape": [
+    5,
+    14
+  ],
+  "template_fields_exact": true,
+  "unique_actual_rows": 5,
+  "distinct_seven_knob_geometries": 4,
+  "nominal_bounds_contact_support_pass_rows": 5,
+  "exact_roundtrip_rows": 5,
+  "area_formula_verified_rows": 5,
+  "area_histogram_pct": {
+    "1.25": 1,
+    "1.5": 2,
+    "1.75": 1,
+    "2.0": 1
+  },
+  "prediction_panel_raw_pass_rows": 5,
+  "full_primary_raw_all8_rows": 5,
+  "strict_full_guard_pass_rows": 0,
+  "first_seed_prediction_convention": "full residual fresh seed0",
+  "Iread_missing_from_template": true,
+  "private_receipt_includes_current_and_all_primary_records": true,
+  "checkpoint_stage_identity_static": 3,
+  "tamper_rejections": 2,
+  "new_model_or_mc_calls": 0,
+  "official_score_verified": false,
+  "submission_ready": false,
+  "adopted": false
+}
