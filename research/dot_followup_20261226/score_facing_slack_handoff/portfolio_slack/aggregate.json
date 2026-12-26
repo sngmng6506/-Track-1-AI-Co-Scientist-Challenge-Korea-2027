@@ -1,0 +1,1005 @@
+{
+  "scope": "retrospective arithmetic on existing separate fixed simulator-model banks; no new draws, candidates, fitting, adoption, estimates of hidden score or physical probability",
+  "logic": {
+    "H4j": {
+      "priority": {
+        "fixed_anchor_alone": {
+          "candidate_count": 1,
+          "common_leakage_factor_ceiling_any_candidate_each_tape": 1.3318361833007633,
+          "common_leakage_factor_ceiling_one_fixed_candidate_all_tapes": 1.3318361833007633,
+          "scenarios": [
+            {
+              "leakage_factor": 1.0,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.16742861274203,
+              "best_gain_pct_by_tape": [
+                16.89988854687734,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            },
+            {
+              "leakage_factor": 1.13,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.16742861274203,
+              "best_gain_pct_by_tape": [
+                16.89988854687734,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            },
+            {
+              "leakage_factor": 1.2204,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.16742861274203,
+              "best_gain_pct_by_tape": [
+                16.89988854687734,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            },
+            {
+              "leakage_factor": 1.249375312343828,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.16742861274203,
+              "best_gain_pct_by_tape": [
+                16.89988854687734,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            },
+            {
+              "leakage_factor": 1.25,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.16742861274203,
+              "best_gain_pct_by_tape": [
+                16.89988854687734,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            },
+            {
+              "leakage_factor": 1.3,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.16742861274203,
+              "best_gain_pct_by_tape": [
+                16.89988854687734,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            },
+            {
+              "leakage_factor": 1.35,
+              "feasible_tapes": 3,
+              "fixed_candidates_all_four_tapes": 0,
+              "worst_best_gain_pct": null,
+              "best_gain_pct_by_tape": [
+                null,
+                16.335783027979733,
+                16.16742861274203,
+                17.025018286502313
+              ]
+            }
+          ]
+        },
+        "retrospective_existing_five_target_set": {
+          "candidate_count": 5,
+          "common_leakage_factor_ceiling_any_candidate_each_tape": 1.3327903243893078,
+          "common_leakage_factor_ceiling_one_fixed_candidate_all_tapes": 1.3327903243893078,
+          "scenarios": [
+            {
+              "leakage_factor": 1.0,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 5,
+              "worst_best_gain_pct": 18.29381077264006,
+              "best_gain_pct_by_tape": [
+                18.990795949704832,
+                18.467535111502663,
+                18.29381077264006,
+                19.1144715247197
+              ]
+            },
+            {
+              "leakage_factor": 1.13,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 4,
+              "worst_best_gain_pct": 18.29381077264006,
+              "best_gain_pct_by_tape": [
+                18.412228353731763,
+                18.467535111502663,
+                18.29381077264006,
+                19.1144715247197
+              ]
+            },
+            {
+              "leakage_factor": 1.2204,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 2,
+              "worst_best_gain_pct": 17.57723429905671,
+              "best_gain_pct_by_tape": [
+                17.57723429905671,
+                18.467535111502663,
+                17.7052112466768,
+                18.127871607848377
+              ]
+            },
+            {
+              "leakage_factor": 1.249375312343828,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.89291994460436,
+              "best_gain_pct_by_tape": [
+                16.89291994460436,
+                18.467535111502663,
+                17.29016876808712,
+                18.127871607848377
+              ]
+            },
+            {
+              "leakage_factor": 1.25,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.89291994460436,
+              "best_gain_pct_by_tape": [
+                16.89291994460436,
+                18.467535111502663,
+                17.29016876808712,
+                18.127871607848377
+              ]
+            },
+            {
+              "leakage_factor": 1.3,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 16.85505099079103,
+              "best_gain_pct_by_tape": [
+                16.89291994460436,
+                18.467535111502663,
+                16.85505099079103,
+                17.700393939469006
+              ]
+            },
+            {
+              "leakage_factor": 1.35,
+              "feasible_tapes": 3,
+              "fixed_candidates_all_four_tapes": 0,
+              "worst_best_gain_pct": null,
+              "best_gain_pct_by_tape": [
+                null,
+                18.467535111502663,
+                16.160390311235084,
+                17.018105007889993
+              ]
+            }
+          ]
+        },
+        "arm_aggregates": [
+          {
+            "target_label": "anchor",
+            "max_empirical_leak_nA_over_eight": 2.25252928071449,
+            "leakage_factor_ceiling_all_eight": 1.3318361833007633,
+            "worst_paired_model_gain_pct": 16.16742861274203,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1928537839792348,
+            "F1_memberships_passing": 8,
+            "F2_memberships_passing": 8
+          },
+          {
+            "target_label": "2.05",
+            "max_empirical_leak_nA_over_eight": 2.2509167009256443,
+            "leakage_factor_ceiling_all_eight": 1.3327903243893078,
+            "worst_paired_model_gain_pct": 16.160390311235084,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1927536443839228,
+            "F1_memberships_passing": 8,
+            "F2_memberships_passing": 8
+          },
+          {
+            "target_label": "2.2",
+            "max_empirical_leak_nA_over_eight": 2.416279783056199,
+            "leakage_factor_ceiling_all_eight": 1.2415780742929905,
+            "worst_paired_model_gain_pct": 16.85505099079103,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.2027188806012041,
+            "F1_memberships_passing": 8,
+            "F2_memberships_passing": 6
+          },
+          {
+            "target_label": "2.3",
+            "max_empirical_leak_nA_over_eight": 2.526533628406144,
+            "leakage_factor_ceiling_all_eight": 1.1873976131845674,
+            "worst_paired_model_gain_pct": 17.29016876808712,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.2090461135098516,
+            "F1_memberships_passing": 6,
+            "F2_memberships_passing": 6
+          },
+          {
+            "target_label": "2.4",
+            "max_empirical_leak_nA_over_eight": 2.636804398987623,
+            "leakage_factor_ceiling_all_eight": 1.1377408203474715,
+            "worst_paired_model_gain_pct": 17.7052112466768,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.2151437717368445,
+            "F1_memberships_passing": 4,
+            "F2_memberships_passing": 2
+          },
+          {
+            "target_label": "2.55",
+            "max_empirical_leak_nA_over_eight": 2.8022529879697067,
+            "leakage_factor_ceiling_all_eight": 1.0705671518164979,
+            "worst_paired_model_gain_pct": 18.29381077264006,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.2238974910668607,
+            "F1_memberships_passing": 2,
+            "F2_memberships_passing": 2
+          }
+        ]
+      },
+      "conservative": {
+        "fixed_anchor_alone": {
+          "candidate_count": 1,
+          "common_leakage_factor_ceiling_any_candidate_each_tape": 2.9552162427846693,
+          "common_leakage_factor_ceiling_one_fixed_candidate_all_tapes": 2.9552162427846693,
+          "scenarios": [
+            {
+              "leakage_factor": 1.0,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            },
+            {
+              "leakage_factor": 1.13,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            },
+            {
+              "leakage_factor": 1.2204,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            },
+            {
+              "leakage_factor": 1.249375312343828,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            },
+            {
+              "leakage_factor": 1.25,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            },
+            {
+              "leakage_factor": 1.3,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            },
+            {
+              "leakage_factor": 1.35,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 3.745854028209894,
+              "best_gain_pct_by_tape": [
+                4.57139723179969,
+                3.9341597470066048,
+                3.745854028209894,
+                4.583925283764334
+              ]
+            }
+          ]
+        },
+        "retrospective_existing_five_target_set": {
+          "candidate_count": 5,
+          "common_leakage_factor_ceiling_any_candidate_each_tape": 1.3426126500281614,
+          "common_leakage_factor_ceiling_one_fixed_candidate_all_tapes": 1.3426126500281614,
+          "scenarios": [
+            {
+              "leakage_factor": 1.0,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 5,
+              "worst_best_gain_pct": 14.321832791266164,
+              "best_gain_pct_by_tape": [
+                15.07401745051158,
+                14.508022899228234,
+                14.321832791266164,
+                15.17722382428971
+              ]
+            },
+            {
+              "leakage_factor": 1.13,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 4,
+              "worst_best_gain_pct": 14.321832791266164,
+              "best_gain_pct_by_tape": [
+                14.468185368005692,
+                14.508022899228234,
+                14.321832791266164,
+                15.17722382428971
+              ]
+            },
+            {
+              "leakage_factor": 1.2204,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 2,
+              "worst_best_gain_pct": 13.27732290839938,
+              "best_gain_pct_by_tape": [
+                13.59319325613667,
+                14.508022899228234,
+                13.27732290839938,
+                14.573672087578826
+              ]
+            },
+            {
+              "leakage_factor": 1.249375312343828,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 2,
+              "worst_best_gain_pct": 13.27732290839938,
+              "best_gain_pct_by_tape": [
+                13.59319325613667,
+                14.508022899228234,
+                13.27732290839938,
+                14.13891453706838
+              ]
+            },
+            {
+              "leakage_factor": 1.25,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 12.878016887839905,
+              "best_gain_pct_by_tape": [
+                12.878016887839905,
+                14.508022899228234,
+                13.27732290839938,
+                14.13891453706838
+              ]
+            },
+            {
+              "leakage_factor": 1.3,
+              "feasible_tapes": 4,
+              "fixed_candidates_all_four_tapes": 1,
+              "worst_best_gain_pct": 12.824779356509586,
+              "best_gain_pct_by_tape": [
+                12.878016887839905,
+                14.508022899228234,
+                12.824779356509586,
+                13.683310150659189
+              ]
+            },
+            {
+              "leakage_factor": 1.35,
+              "feasible_tapes": 3,
+              "fixed_candidates_all_four_tapes": 0,
+              "worst_best_gain_pct": null,
+              "best_gain_pct_by_tape": [
+                null,
+                14.508022899228234,
+                12.102533399456094,
+                12.956379975280829
+              ]
+            }
+          ]
+        },
+        "arm_aggregates": [
+          {
+            "target_label": "anchor",
+            "max_empirical_leak_nA_over_eight": 1.015154138829831,
+            "leakage_factor_ceiling_all_eight": 2.9552162427846693,
+            "worst_paired_model_gain_pct": 3.745854028209894,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.0389162876091356,
+            "F1_memberships_passing": 8,
+            "F2_memberships_passing": 8
+          },
+          {
+            "target_label": "2.05",
+            "max_empirical_leak_nA_over_eight": 2.2344493774411216,
+            "leakage_factor_ceiling_all_eight": 1.3426126500281614,
+            "worst_paired_model_gain_pct": 12.102533399456094,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1376892175340718,
+            "F1_memberships_passing": 8,
+            "F2_memberships_passing": 8
+          },
+          {
+            "target_label": "2.2",
+            "max_empirical_leak_nA_over_eight": 2.4003035654303932,
+            "leakage_factor_ceiling_all_eight": 1.2498419130007319,
+            "worst_paired_model_gain_pct": 12.824779356509586,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1471149629658808,
+            "F1_memberships_passing": 8,
+            "F2_memberships_passing": 8
+          },
+          {
+            "target_label": "2.3",
+            "max_empirical_leak_nA_over_eight": 2.510951750581804,
+            "leakage_factor_ceiling_all_eight": 1.1947660879205984,
+            "worst_paired_model_gain_pct": 13.27732290839938,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1531009345384395,
+            "F1_memberships_passing": 6,
+            "F2_memberships_passing": 6
+          },
+          {
+            "target_label": "2.4",
+            "max_empirical_leak_nA_over_eight": 2.6216525420622365,
+            "leakage_factor_ceiling_all_eight": 1.1443164003877297,
+            "worst_paired_model_gain_pct": 13.709100891239313,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1588707619555618,
+            "F1_memberships_passing": 4,
+            "F2_memberships_passing": 2
+          },
+          {
+            "target_label": "2.55",
+            "max_empirical_leak_nA_over_eight": 2.787844664161824,
+            "leakage_factor_ceiling_all_eight": 1.0761001280184173,
+            "worst_paired_model_gain_pct": 14.321832791266164,
+            "relative_delay_factor_ceiling_for_nonnegative_gain": 1.1671584869033733,
+            "F1_memberships_passing": 2,
+            "F2_memberships_passing": 2
+          }
+        ]
+      }
+    },
+    "H4k": {
+      "candidate_count": 5,
+      "common_leakage_factor_ceiling_any_candidate_each_tape": 1.3166570221161649,
+      "common_leakage_factor_ceiling_one_fixed_candidate_all_tapes": 1.3166570221161649,
+      "scenarios": [
+        {
+          "leakage_factor": 1.0,
+          "feasible_tapes": 4,
+          "fixed_candidates_all_four_tapes": 5,
+          "worst_best_gain_pct": 16.361195893707514,
+          "best_gain_pct_by_tape": [
+            16.735976842734836,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        },
+        {
+          "leakage_factor": 1.13,
+          "feasible_tapes": 4,
+          "fixed_candidates_all_four_tapes": 5,
+          "worst_best_gain_pct": 16.361195893707514,
+          "best_gain_pct_by_tape": [
+            16.735976842734836,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        },
+        {
+          "leakage_factor": 1.2204,
+          "feasible_tapes": 4,
+          "fixed_candidates_all_four_tapes": 3,
+          "worst_best_gain_pct": 16.361195893707514,
+          "best_gain_pct_by_tape": [
+            16.735976842734836,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        },
+        {
+          "leakage_factor": 1.249375312343828,
+          "feasible_tapes": 4,
+          "fixed_candidates_all_four_tapes": 1,
+          "worst_best_gain_pct": 16.361195893707514,
+          "best_gain_pct_by_tape": [
+            16.735976842734836,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        },
+        {
+          "leakage_factor": 1.25,
+          "feasible_tapes": 4,
+          "fixed_candidates_all_four_tapes": 1,
+          "worst_best_gain_pct": 16.361195893707514,
+          "best_gain_pct_by_tape": [
+            16.735976842734836,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        },
+        {
+          "leakage_factor": 1.3,
+          "feasible_tapes": 4,
+          "fixed_candidates_all_four_tapes": 1,
+          "worst_best_gain_pct": 16.361195893707514,
+          "best_gain_pct_by_tape": [
+            16.735976842734836,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        },
+        {
+          "leakage_factor": 1.35,
+          "feasible_tapes": 3,
+          "fixed_candidates_all_four_tapes": 0,
+          "worst_best_gain_pct": null,
+          "best_gain_pct_by_tape": [
+            null,
+            17.680067553416823,
+            16.652410841754104,
+            16.361195893707514
+          ]
+        }
+      ]
+    },
+    "tape_banks_disjoint": true
+  },
+  "sram": {
+    "H5h": {
+      "max_area": {
+        "summary_error_ceilings": [
+          {
+            "hypothetical_read_current_loss_uA": 0.0,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": -0.9540792886099936,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": -0.9540792886099936
+          },
+          {
+            "hypothetical_read_current_loss_uA": 0.5,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": -0.9540792886099936,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": -0.9540792886099936
+          },
+          {
+            "hypothetical_read_current_loss_uA": 1.0,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": -0.9540792886099936,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": -0.9540792886099936
+          },
+          {
+            "hypothetical_read_current_loss_uA": 2.0,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": -0.9540792886099936,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": -0.9540792886099936
+          }
+        ],
+        "scenarios": [
+          {
+            "hypothetical_common_margin_loss_mV": 0.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 2,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              5,
+              3,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              2.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 0.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 2,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              5,
+              3,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              2.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 1.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 1,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 1.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 1,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 2.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 1,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 2.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 1,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 4.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 1,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              3,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 4.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 1,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              3,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 8.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 0,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 8.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 0,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "naive_raw_all_panel_passes": 0,
+        "original_strict_full_guard_count": 0
+      },
+      "reserve": {
+        "summary_error_ceilings": [
+          {
+            "hypothetical_read_current_loss_uA": 0.0,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": 7.005813001815603,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": 7.005813001815603
+          },
+          {
+            "hypothetical_read_current_loss_uA": 0.5,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": 7.005813001815603,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": 7.005813001815603
+          },
+          {
+            "hypothetical_read_current_loss_uA": 1.0,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": 7.005813001815603,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": 7.005813001815603
+          },
+          {
+            "hypothetical_read_current_loss_uA": 2.0,
+            "common_margin_loss_ceiling_any_candidate_each_tape_mV": 7.005813001815603,
+            "common_margin_loss_ceiling_one_fixed_candidate_all_tapes_mV": 7.005813001815603
+          }
+        ],
+        "scenarios": [
+          {
+            "hypothetical_common_margin_loss_mV": 0.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 2,
+            "passing_counts_by_tape": [
+              2,
+              5,
+              4,
+              2
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.5
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 0.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 2,
+            "passing_counts_by_tape": [
+              2,
+              5,
+              4,
+              2
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.5
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 1.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 2,
+            "passing_counts_by_tape": [
+              2,
+              5,
+              2,
+              2
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.5,
+              1.7500000000000002,
+              1.5,
+              1.5
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 1.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 2,
+            "passing_counts_by_tape": [
+              2,
+              5,
+              2,
+              2
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.5,
+              1.7500000000000002,
+              1.5,
+              1.5
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 2.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 1,
+            "passing_counts_by_tape": [
+              2,
+              5,
+              2,
+              1
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.5,
+              1.7500000000000002,
+              1.5,
+              1.25
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 2.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 1,
+            "passing_counts_by_tape": [
+              2,
+              5,
+              2,
+              1
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.5,
+              1.7500000000000002,
+              1.5,
+              1.25
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 4.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 1,
+            "passing_counts_by_tape": [
+              1,
+              4,
+              1,
+              1
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 4.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 4,
+            "fixed_candidates_all_four_tapes": 1,
+            "passing_counts_by_tape": [
+              1,
+              4,
+              1,
+              1
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              1.25,
+              1.7500000000000002,
+              1.25,
+              1.25
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 8.0,
+            "hypothetical_read_current_loss_uA": 0.0,
+            "feasible_tapes": 2,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              2,
+              1,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              1.5,
+              1.25,
+              0.0
+            ]
+          },
+          {
+            "hypothetical_common_margin_loss_mV": 8.0,
+            "hypothetical_read_current_loss_uA": 1.0,
+            "feasible_tapes": 2,
+            "fixed_candidates_all_four_tapes": 0,
+            "passing_counts_by_tape": [
+              0,
+              2,
+              1,
+              0
+            ],
+            "best_area_pct_by_tape_no_pass_zero": [
+              0.0,
+              1.5,
+              1.25,
+              0.0
+            ]
+          }
+        ],
+        "naive_raw_all_panel_passes": 0,
+        "original_strict_full_guard_count": 0
+      }
+    }
+  },
+  "verification": {
+    "original_record_counts_and_primary_raw_results_checked": true,
+    "common_tape_within_bank_checked": true,
+    "old_strict_guard_unchanged": true
+  },
+  "experimental_calls": 0
+}

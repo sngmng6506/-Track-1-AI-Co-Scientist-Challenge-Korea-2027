@@ -1,0 +1,502 @@
+{
+  "scope": "prior fixed model-only evidence; no official score, safety, adoption, new evaluations or new joint evidence for mixed",
+  "variants": {
+    "H4J_PRIORITY_LADDER": {
+      "distinct_base_geometries": 1,
+      "family": "H4J_PRIORITY_LADDER",
+      "five_candidate_exact_input_rows": 5,
+      "full_precision_round_trip": true,
+      "geometry_bounds_contact_ok": 5,
+      "new_model_calls": 0,
+      "primary_prediction": "offset_RBF only; each field separately max empirical p99 across each existing candidate\u2019s own 2,000-draw tape(s); not a joint record/scorer value",
+      "rank_source_summary": [
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.8022529879697067,
+          "offset_RBF_pred_tpd_p99_ps": 6.409906853404444,
+          "rank": 1,
+          "role": "priority_2.55",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.409906853404444,
+              "offset_RBF_max_archived_leak_nA": 2.8022529879697067,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_2.55",
+              "two_carrier_aggregate": {
+                "F1_pass": 2,
+                "F2_pass": 2,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.409906853404444,
+                "worst_leak_nA": 2.8022529879697067,
+                "worst_paired_reference_gain_pct": 18.29381077264006
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.636804398987623,
+          "offset_RBF_pred_tpd_p99_ps": 6.456347106596447,
+          "rank": 2,
+          "role": "priority_2.4",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.456347106596447,
+              "offset_RBF_max_archived_leak_nA": 2.636804398987623,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_2.4",
+              "two_carrier_aggregate": {
+                "F1_pass": 4,
+                "F2_pass": 2,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.456347106596447,
+                "worst_leak_nA": 2.636804398987623,
+                "worst_paired_reference_gain_pct": 17.7052112466768
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.526533628406144,
+          "offset_RBF_pred_tpd_p99_ps": 6.489070128309867,
+          "rank": 3,
+          "role": "priority_2.3",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.489070128309867,
+              "offset_RBF_max_archived_leak_nA": 2.526533628406144,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_2.3",
+              "two_carrier_aggregate": {
+                "F1_pass": 6,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.489070128309867,
+                "worst_leak_nA": 2.526533628406144,
+                "worst_paired_reference_gain_pct": 17.29016876808712
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.416279783056199,
+          "offset_RBF_pred_tpd_p99_ps": 6.523355652299569,
+          "rank": 4,
+          "role": "priority_2.2",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.523355652299569,
+              "offset_RBF_max_archived_leak_nA": 2.416279783056199,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_2.2",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.523355652299569,
+                "worst_leak_nA": 2.416279783056199,
+                "worst_paired_reference_gain_pct": 16.85505099079103
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.2509167009256443,
+          "offset_RBF_pred_tpd_p99_ps": 6.578054644618062,
+          "rank": 5,
+          "role": "priority_2.05",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.578054644618062,
+              "offset_RBF_max_archived_leak_nA": 2.2509167009256443,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_2.05",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 8,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.578054644618062,
+                "worst_leak_nA": 2.2509167009256443,
+                "worst_paired_reference_gain_pct": 16.160390311235084
+              }
+            }
+          ],
+          "strict": "HOLD"
+        }
+      ],
+      "same_bank_only_two_carrier_joint_summary": {
+        "F1": {
+          "both_models_each_tape_any": 4,
+          "same_fixed_member_all8": 2,
+          "worst_paired_best_gain_pct": 17.57723429905671
+        },
+        "F2": {
+          "both_models_each_tape_any": 4,
+          "same_fixed_member_all8": 1,
+          "worst_paired_best_gain_pct": 16.89291994460436
+        },
+        "raw": {
+          "both_models_each_tape_any": 4,
+          "same_fixed_member_all8": 5,
+          "worst_paired_best_gain_pct": 18.29381077264006
+        }
+      },
+      "strict_guard_remains": "HOLD",
+      "template_exact": true
+    },
+    "H4K_FROZEN": {
+      "distinct_base_geometries": 5,
+      "family": "H4K_FROZEN",
+      "five_candidate_exact_input_rows": 5,
+      "full_precision_round_trip": true,
+      "geometry_bounds_contact_ok": 5,
+      "new_model_calls": 0,
+      "primary_prediction": "offset_RBF only; each field separately max empirical p99 across each existing candidate\u2019s own 2,000-draw tape(s); not a joint record/scorer value",
+      "rank_source_summary": [
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.2784977025970843,
+          "offset_RBF_pred_tpd_p99_ps": 6.632200114297852,
+          "rank": 1,
+          "role": "old_lead",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.632200114297852,
+              "offset_RBF_max_archived_leak_nA": 2.2784977025970843,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "old_lead",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 8,
+                "memberships": 8,
+                "old_speed_pass": 6,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.632200114297852,
+                "worst_leak_nA": 2.2784977025970843,
+                "worst_paired_reference_gain_pct": 16.18772058910046
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.5961168252676283,
+          "offset_RBF_pred_tpd_p99_ps": 6.645445036459998,
+          "rank": 2,
+          "role": "fast_24_all",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.645445036459998,
+              "offset_RBF_max_archived_leak_nA": 2.5961168252676283,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "fast_24_all",
+              "two_carrier_aggregate": {
+                "F1_pass": 6,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 6,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.645445036459998,
+                "worst_leak_nA": 2.5961168252676283,
+                "worst_paired_reference_gain_pct": 16.361195893707514
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.558320298966433,
+          "offset_RBF_pred_tpd_p99_ps": 6.843406880901939,
+          "rank": 3,
+          "role": "fast_24_B",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.843406880901939,
+              "offset_RBF_max_archived_leak_nA": 2.558320298966433,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "fast_24_B",
+              "two_carrier_aggregate": {
+                "F1_pass": 6,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.843406880901939,
+                "worst_leak_nA": 2.558320298966433,
+                "worst_paired_reference_gain_pct": 14.08437936340341
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.4528089362064693,
+          "offset_RBF_pred_tpd_p99_ps": 6.887048419513497,
+          "rank": 4,
+          "role": "fast_23_B",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.887048419513497,
+              "offset_RBF_max_archived_leak_nA": 2.4528089362064693,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "fast_23_B",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 6,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.887048419513497,
+                "worst_leak_nA": 2.4528089362064693,
+                "worst_paired_reference_gain_pct": 13.03018905040515
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.421831283430656,
+          "offset_RBF_pred_tpd_p99_ps": 7.85636662294179,
+          "rank": 5,
+          "role": "diverse_23",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 7.85636662294179,
+              "offset_RBF_max_archived_leak_nA": 2.421831283430656,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "diverse_23",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 0,
+                "raw_pass": 8,
+                "worst_delay_ps": 7.85636662294179,
+                "worst_leak_nA": 2.421831283430656,
+                "worst_paired_reference_gain_pct": -0.07182566126793244
+              }
+            }
+          ],
+          "strict": "HOLD"
+        }
+      ],
+      "same_bank_only_two_carrier_joint_summary": {
+        "F1": {
+          "both_models_each_tape_any": 4,
+          "same_fixed_member_all8": 3,
+          "worst_paired_best_gain_pct": 16.361195893707514
+        },
+        "F2": {
+          "both_models_each_tape_any": 4,
+          "same_fixed_member_all8": 1,
+          "worst_paired_best_gain_pct": 16.361195893707514
+        },
+        "raw": {
+          "both_models_each_tape_any": 4,
+          "same_fixed_member_all8": 5,
+          "worst_paired_best_gain_pct": 16.361195893707514
+        }
+      },
+      "strict_guard_remains": "HOLD",
+      "template_exact": true
+    },
+    "MIXED": {
+      "distinct_base_geometries": 4,
+      "family": "MIXED",
+      "five_candidate_exact_input_rows": 5,
+      "full_precision_round_trip": true,
+      "geometry_bounds_contact_ok": 5,
+      "new_model_calls": 0,
+      "primary_prediction": "offset_RBF only; each field separately max empirical p99 across each existing candidate\u2019s own 2,000-draw tape(s); not a joint record/scorer value",
+      "rank_source_summary": [
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.8022529879697067,
+          "offset_RBF_pred_tpd_p99_ps": 6.409906853404444,
+          "rank": 1,
+          "role": "aggressive_priority",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.409906853404444,
+              "offset_RBF_max_archived_leak_nA": 2.8022529879697067,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_2.55",
+              "two_carrier_aggregate": {
+                "F1_pass": 2,
+                "F2_pass": 2,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.409906853404444,
+                "worst_leak_nA": 2.8022529879697067,
+                "worst_paired_reference_gain_pct": 18.29381077264006
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.2784977025970843,
+          "offset_RBF_pred_tpd_p99_ps": 6.632200114297852,
+          "rank": 2,
+          "role": "unchanged_lead",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.577500612634218,
+              "offset_RBF_max_archived_leak_nA": 2.25252928071449,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "priority_anchor",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 8,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.577500612634218,
+                "worst_leak_nA": 2.25252928071449,
+                "worst_paired_reference_gain_pct": 16.16742861274203
+              }
+            },
+            {
+              "offset_RBF_max_archived_delay_ps": 6.632200114297852,
+              "offset_RBF_max_archived_leak_nA": 2.2784977025970843,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "old_lead",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 8,
+                "memberships": 8,
+                "old_speed_pass": 6,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.632200114297852,
+                "worst_leak_nA": 2.2784977025970843,
+                "worst_paired_reference_gain_pct": 16.18772058910046
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.5961168252676283,
+          "offset_RBF_pred_tpd_p99_ps": 6.645445036459998,
+          "rank": 3,
+          "role": "distinct_fast_alternative",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.645445036459998,
+              "offset_RBF_max_archived_leak_nA": 2.5961168252676283,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "fast_24_all",
+              "two_carrier_aggregate": {
+                "F1_pass": 6,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 6,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.645445036459998,
+                "worst_leak_nA": 2.5961168252676283,
+                "worst_paired_reference_gain_pct": 16.361195893707514
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.4003035654303932,
+          "offset_RBF_pred_tpd_p99_ps": 6.838414243786512,
+          "rank": 4,
+          "role": "supported_reserve",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.838414243786512,
+              "offset_RBF_max_archived_leak_nA": 2.4003035654303932,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4j",
+              "source_role": "conservative_2.2",
+              "two_carrier_aggregate": {
+                "F1_pass": 8,
+                "F2_pass": 8,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.838414243786512,
+                "worst_leak_nA": 2.4003035654303932,
+                "worst_paired_reference_gain_pct": 12.824779356509586
+              }
+            }
+          ],
+          "strict": "HOLD"
+        },
+        {
+          "offset_RBF_pred_leak_p99_nA": 2.558320298966433,
+          "offset_RBF_pred_tpd_p99_ps": 6.843406880901939,
+          "rank": 5,
+          "role": "distinct_supported_alternative",
+          "source_panels": [
+            {
+              "offset_RBF_max_archived_delay_ps": 6.843406880901939,
+              "offset_RBF_max_archived_leak_nA": 2.558320298966433,
+              "offset_RBF_raw_pass": 4,
+              "old_conditional_strict_pass": false,
+              "source": "H4k",
+              "source_role": "fast_24_B",
+              "two_carrier_aggregate": {
+                "F1_pass": 6,
+                "F2_pass": 6,
+                "memberships": 8,
+                "old_speed_pass": 8,
+                "raw_pass": 8,
+                "worst_delay_ps": 6.843406880901939,
+                "worst_leak_nA": 2.558320298966433,
+                "worst_paired_reference_gain_pct": 14.08437936340341
+              }
+            }
+          ],
+          "strict": "HOLD"
+        }
+      ],
+      "same_bank_only_two_carrier_joint_summary": null,
+      "strict_guard_remains": "HOLD",
+      "template_exact": true
+    }
+  }
+}

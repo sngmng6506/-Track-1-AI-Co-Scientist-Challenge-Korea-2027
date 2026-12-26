@@ -1,0 +1,110 @@
+{
+  "scope": "Static private export of existing H5h reserve policy only; no new geometry, fitting, model or Monte Carlo calls",
+  "upstream_lock_entries_verified": 34,
+  "old_policy_selection_reconstructed_exactly": true,
+  "candidate_membership_union_identity_verified": true,
+  "existing_confirmation_records_recounted": 84,
+  "template_exact_shape": [
+    5,
+    14
+  ],
+  "template_header_order_exact": true,
+  "finite_rows": 5,
+  "distinct_geometries": 5,
+  "nominal_bounds_pass_rows": 5,
+  "nominal_contact_pass_rows": 5,
+  "nominal_support_pass_rows": 5,
+  "exact_roundtrip_rows": 5,
+  "area_formula_matches_rows": 5,
+  "area_histogram_pct": {
+    "1.25": 1,
+    "1.5": 2,
+    "1.75": 2
+  },
+  "prediction_convention": "All unscored margin predictions copied from full-residual existing first prespecified 2000-draw panel; not an averaged or best-seed metric. Read-current absent from template; remains separately audited.",
+  "pred_columns_existing_panel_raw_pass_count": 5,
+  "recount": {
+    "max_area": {
+      "raw_by_mode_passing_counts": {
+        "kit_area": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full_geometry_residual": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "upper_marginal_nested_bc_p95_scenario": [
+          0,
+          5,
+          3,
+          0
+        ]
+      },
+      "primary_joint_passing_counts": [
+        0,
+        5,
+        3,
+        0
+      ],
+      "primary_joint_best_area_pct": [
+        0.0,
+        2.0,
+        2.0,
+        0.0
+      ],
+      "primary_raw_all8": 0,
+      "all12_raw_count": 0,
+      "old_strict_full_guard_count": 0,
+      "primary_any_feasible_tapes": 2
+    },
+    "reserve": {
+      "raw_by_mode_passing_counts": {
+        "kit_area": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "full_geometry_residual": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "upper_marginal_nested_bc_p95_scenario": [
+          2,
+          5,
+          4,
+          2
+        ]
+      },
+      "primary_joint_passing_counts": [
+        2,
+        5,
+        4,
+        2
+      ],
+      "primary_joint_best_area_pct": [
+        1.5,
+        1.7500000000000002,
+        1.7500000000000002,
+        1.5
+      ],
+      "primary_raw_all8": 2,
+      "all12_raw_count": 0,
+      "old_strict_full_guard_count": 0,
+      "primary_any_feasible_tapes": 4
+    }
+  },
+  "mutation_checks_passed": 2,
+  "new_mc_repeats": 0,
+  "status": "PROVISIONAL_STATIC_FORMAT_VALID_HOLD",
+  "official_score_verified": false,
+  "submission_ready": false,
+  "adopted": false
+}

@@ -1,0 +1,17 @@
+{
+  "archived_nominal_family": "offset_RBF",
+  "same_nominal_checkpoint_static_binding_stages_1_2_3": 3,
+  "checkpoint_file_and_stored_array_metadata_verified": 2,
+  "same_checkpoint_in_h5h_and_intermediate_input_locks": 2,
+  "archived_source_uses_checkpoint_load_and_separate_avt_scenarios": true,
+  "selected_existing_metrics_records_linked": 60,
+  "mode_seed_coverage_per_candidate": [
+    3,
+    4
+  ],
+  "live_model_or_mc_replay_performed": false,
+  "old_strict_full_guard_pass_count": 0,
+  "official_score_verified": false,
+  "submission_ready": false,
+  "adopted": false
+}
