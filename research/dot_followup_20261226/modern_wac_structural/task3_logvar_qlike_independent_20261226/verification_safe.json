@@ -1,0 +1,10 @@
+{
+  "scope": "Static source, held nominal/group exclusions and aggregate replay. FD/KKT receipt only; paired win count range only, no raw per-group values. No model reruns.",
+  "checks_passed": 352,
+  "baseline_fold_max_abs_difference": 0.0,
+  "matched_gate_pass_count": 4,
+  "strong_gate_pass_count": 4,
+  "proper_gate_pass_count": 0,
+  "research_gate": false,
+  "paired_win_count_reported": 70
+}
