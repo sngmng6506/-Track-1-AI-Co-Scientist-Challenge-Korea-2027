@@ -1,0 +1,10 @@
+{
+  "scope": "Static private mixed Task5 exact coordinate lineage, area and same-first-seed prediction fields, no model calls/values emitted",
+  "checks_passed": 179,
+  "rows": 5,
+  "distinct_knob_groups": 4,
+  "all_primary_raw_all8_rows": 5,
+  "schema_ok": true,
+  "official_score_verified": false,
+  "adopted": false
+}
