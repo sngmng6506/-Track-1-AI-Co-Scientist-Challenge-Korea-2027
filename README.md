@@ -125,3 +125,4 @@
 - [공격적 누설 목표·고면적 절감 시험과 미채택 근거](research/DOT_AGGRESSIVE_SCORE_FACING_PORTFOLIO_FINAL_2026_12_26.md)
 - [n/p 공동 학습 명목 모델: 5분할](research/dot_followup_20261226/joint_physics/nominal_shared_classical_20261226/REPORT.md), [경계 조건](research/dot_followup_20261226/joint_physics/nominal_shared_classical_stress_20261226/REPORT.md)
 - [Task5 후보 5칸을 최고점 1개 방식에 맞게 재배분 (제안)](research/DOT_SRAM_SLOT_VALUE_2026_12_26.md)
+- [물리식 발견과 파레토 재탐색 진행 기록 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)
