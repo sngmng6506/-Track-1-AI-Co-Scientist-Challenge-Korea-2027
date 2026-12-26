@@ -1,0 +1,12 @@
+{
+  "scope": "independent scalar recount, prior84/current60 exact index identities, common tapes and component/pass summaries checked; no new simulations; no raw information emitted",
+  "old_records": 84,
+  "new_records": 60,
+  "exact_same_tape_records": 60,
+  "modes": 3,
+  "seeds": 4,
+  "delta_margin_loss_ceiling_mV": 0.5647475269364435,
+  "recount": "PASS",
+  "stage1_gate": "HOLD_STOP",
+  "confirmation_calls": 0
+}

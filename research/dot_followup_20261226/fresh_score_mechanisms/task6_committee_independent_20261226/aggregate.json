@@ -1,0 +1,29 @@
+{
+  "method": "Independent same frozen recipe via normal equations, scalar argmin/minimax loops; no candidate output or nominal model update",
+  "array_shape": [25, 15, 21],
+  "positive_finite_count": 7875,
+  "wac_train_reads": 2,
+  "primary": {
+    "worst_scenario_mean": 0.036777082790160565,
+    "full_mean": 0.0,
+    "mean_per_context_max": 0.07254791566872294,
+    "maximum_context": 0.3189418959217001,
+    "mean_scenario_mean": 0.012259158100468856,
+    "scenario_means_below_point3": 25,
+    "contexts_max_below_point3": 13
+  },
+  "pointwise_minimax": {
+    "worst_scenario_mean": 0.04606842800188064,
+    "full_mean": 0.001169383753604783,
+    "mean_per_context_max": 0.05850977549986876,
+    "maximum_context": 0.3189418959217001,
+    "mean_scenario_mean": 0.008230844000163905,
+    "scenario_means_below_point3": 25,
+    "contexts_max_below_point3": 14
+  },
+  "changed_rows": 3,
+  "rows_worst_regret_improved": 3,
+  "pointwise_domination": true,
+  "gate_worst_scenario_mean_improved": false,
+  "gate_full_mean_below_0p3": true
+}

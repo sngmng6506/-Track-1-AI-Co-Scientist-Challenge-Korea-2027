@@ -1,0 +1,152 @@
+{
+  "scope": "fixed one-shot PD/PD2\u22121 nm on 5 prior H5h reserve inputs, model-only paired same existing H5h tapes, no fit/adoption",
+  "static": {
+    "legal_rows": 5,
+    "same_area_rows": 5,
+    "all_role_nn_supported_rows": 5
+  },
+  "calls": 60,
+  "modeled_draws": 120000,
+  "invalid": 0,
+  "adoption": false,
+  "actual_score_verified": false,
+  "metric_order": [
+    "RM6_mV",
+    "WM6_mV",
+    "median_Iread_uA"
+  ],
+  "modeled_paired_tapes": 4,
+  "observed_same_tape_hashes_verified": true,
+  "old": {
+    "joint_raw_counts": [
+      2,
+      5,
+      4,
+      2
+    ],
+    "joint_raw_all4_members": 2,
+    "any_tapes": 4,
+    "best_area_each_tape_pct": [
+      1.5000000000000013,
+      1.749999999999985,
+      1.749999999999985,
+      1.5000000000000013
+    ]
+  },
+  "new": {
+    "joint_raw_counts": [
+      4,
+      5,
+      4,
+      2
+    ],
+    "joint_raw_all4_members": 2,
+    "any_tapes": 4,
+    "best_area_each_tape_pct": [
+      1.749999999999985,
+      1.749999999999985,
+      1.749999999999985,
+      1.5000000000000013
+    ]
+  },
+  "preferred_losses": 0,
+  "preferred_gains": 2,
+  "common_margin_loss_ceiling_mV": {
+    "30": {
+      "old": 7.005813001815603,
+      "new": 7.570560528752046
+    },
+    "31": {
+      "old": 7.005813001815603,
+      "new": 7.570560528752046
+    },
+    "32": {
+      "old": 7.005813001815603,
+      "new": 7.570560528752046
+    }
+  },
+  "modes": {
+    "kit_area": {
+      "raw_old_count": 0,
+      "raw_new_count": 0,
+      "strict_old_count": 0,
+      "strict_new_count": 0,
+      "raw_old_all4": 0,
+      "raw_new_all4": 0,
+      "paired_metric_change_mean": [
+        -3.7903016879528293,
+        0.39965668692136525,
+        -0.883878452397392
+      ],
+      "paired_metric_change_min": [
+        -3.8622353042762327,
+        0.3294814917522437,
+        -1.0655020821189467
+      ],
+      "paired_metric_change_max": [
+        -3.678659381637612,
+        0.4965162625046595,
+        -0.7776057792412345
+      ],
+      "raw_new_vs_old_gains": 0,
+      "raw_new_vs_old_losses": 0
+    },
+    "full_geometry_residual": {
+      "raw_old_count": 20,
+      "raw_new_count": 20,
+      "strict_old_count": 10,
+      "strict_new_count": 11,
+      "raw_old_all4": 5,
+      "raw_new_all4": 5,
+      "paired_metric_change_mean": [
+        -3.4825635544003064,
+        0.5077655278397171,
+        -0.8710110786427545
+      ],
+      "paired_metric_change_min": [
+        -3.5531740198951596,
+        0.45218820715423114,
+        -1.0388836372929973
+      ],
+      "paired_metric_change_max": [
+        -3.370155758028538,
+        0.5979780923087699,
+        -0.782408435505964
+      ],
+      "raw_new_vs_old_gains": 0,
+      "raw_new_vs_old_losses": 0
+    },
+    "upper_marginal_nested_bc_p95_scenario": {
+      "raw_old_count": 13,
+      "raw_new_count": 15,
+      "strict_old_count": 3,
+      "strict_new_count": 4,
+      "raw_old_all4": 2,
+      "raw_new_all4": 2,
+      "paired_metric_change_mean": [
+        -3.54545110000763,
+        0.48474506412370655,
+        -0.875953671645691
+      ],
+      "paired_metric_change_min": [
+        -3.6164049472573723,
+        0.42593132548152113,
+        -1.0189583954347654
+      ],
+      "paired_metric_change_max": [
+        -3.4329449278932316,
+        0.5761582271684436,
+        -0.8078358920918802
+      ],
+      "raw_new_vs_old_gains": 2,
+      "raw_new_vs_old_losses": 0
+    }
+  },
+  "all12_raw_old": 0,
+  "all12_raw_new": 0,
+  "all12_strict_circuit_old": 0,
+  "all12_strict_circuit_new": 0,
+  "old_full_guard_old": 0,
+  "old_full_guard_new": 0,
+  "gate": "HOLD_STOP"
+}

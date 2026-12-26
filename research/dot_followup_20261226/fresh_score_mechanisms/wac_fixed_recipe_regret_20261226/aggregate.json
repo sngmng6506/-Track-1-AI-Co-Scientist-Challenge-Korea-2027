@@ -1,0 +1,46 @@
+{
+  "scope": "conditional WAC fit-variation decision robustness, 25 deterministic combinations; not official score, no independent circuit labels, no adopted depths",
+  "old_metric_max_delta": 0.0,
+  "old_cells_checked": 8,
+  "old_gates_passed": 56,
+  "old_gates_total": 56,
+  "fit_count": 10,
+  "nominal_checkpoint_reloaded": true,
+  "WAC_train_CSV_reads": 2,
+  "test_or_nominal_or_mc_CSV_reads": 0,
+  "contexts": 15,
+  "depth_grid_count": 21,
+  "scenario_count": 25,
+  "primary": {
+    "mean_worst_model_pct": 0.036777082790167746,
+    "worst_context_pct": 0.31894189592187594,
+    "mean_full_model_pct": 0.0,
+    "median_model_mean_pct": 0.008779402228153247,
+    "mean_over_25_model_means_pct": 0.012259158100474761,
+    "models_at_most_0p3_mean": 25,
+    "contexts_max_regret_at_most_0p3": 13,
+    "max_per_context_marginal_price_pct": 0.0
+  },
+  "robust": {
+    "mean_worst_model_pct": 0.04606842800189378,
+    "worst_context_pct": 0.31894189592187594,
+    "mean_full_model_pct": 0.0011693837536001321,
+    "median_model_mean_pct": 0.006407952853007733,
+    "mean_over_25_model_means_pct": 0.008230844000163214,
+    "models_at_most_0p3_mean": 25,
+    "contexts_max_regret_at_most_0p3": 14,
+    "max_per_context_marginal_price_pct": 0.006787390262275039
+  },
+  "changed_contexts": 3,
+  "mean_worst_model_regret_improvement_pp": -0.009291345211726032,
+  "decision_variant_diversity_contexts": 12,
+  "gates": {
+    "held_exact_gates": true,
+    "material_at_least_0p05pp": false,
+    "worst_mean_at_most_0p3": true,
+    "primary_price_at_most_0p3": true
+  },
+  "provisional_research_gate_all": false,
+  "old_R4_unchanged": true,
+  "adopted": false
+}
