@@ -1,0 +1,66 @@
+{
+  "scope": "Static architecture/aggregate audit, no duplicate fitting, simulation or private row exposure. Gradient receipt only.",
+  "checks_passed": 615,
+  "cells": {
+    "n_low": {
+      "direct3": 128,
+      "geometry_poly9": 128,
+      "depth_poly9": 128
+    },
+    "n_high": {
+      "direct3": 128,
+      "geometry_poly9": 128,
+      "depth_poly9": 128
+    },
+    "n_random": {
+      "direct3": 64,
+      "geometry_poly9": 64,
+      "depth_poly9": 64
+    },
+    "n_random_new": {
+      "direct3": 128,
+      "geometry_poly9": 64,
+      "depth_poly9": 64
+    },
+    "p_low": {
+      "direct3": 128,
+      "geometry_poly9": 64,
+      "depth_poly9": 64
+    },
+    "p_high": {
+      "direct3": 128,
+      "geometry_poly9": 64,
+      "depth_poly9": 128
+    },
+    "p_random": {
+      "direct3": 64,
+      "geometry_poly9": 32,
+      "depth_poly9": 32
+    },
+    "p_random_new": {
+      "direct3": 32,
+      "geometry_poly9": 64,
+      "depth_poly9": 32
+    }
+  },
+  "historical_fixed_ridge_metric_max_difference": 2.400857290751901e-15,
+  "complete": true,
+  "mandatory_pooled_pass": {
+    "direct3": 2,
+    "geometry_poly9": 2,
+    "depth_poly9": 2,
+    "classical_total": 2
+  },
+  "cell_pass": {
+    "direct3": 64,
+    "geometry_poly9": 60,
+    "depth_poly9": 61,
+    "classical_total": 66
+  },
+  "research_gate": {
+    "direct3": false,
+    "geometry_poly9": false,
+    "depth_poly9": false,
+    "classical_total": false
+  }
+}

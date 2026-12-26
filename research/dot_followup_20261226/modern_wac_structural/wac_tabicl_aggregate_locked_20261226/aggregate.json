@@ -1,0 +1,169 @@
+{
+  "scope": "Official TabICLv2 2.2.1 public BSD-3 generic pretrained model; three-total local WAC TRAIN ICL only, fixed nominal and shares; no independent circuit labels, chosen depth or official score.",
+  "targets": [
+    "log total Rs residual",
+    "log Cint residual",
+    "log total Cside residual"
+  ],
+  "version": "2.2.1",
+  "torch": "2.10.0+cpu",
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "config": {
+    "n_estimators": 2,
+    "batch_size": 1,
+    "kv_cache": false,
+    "n_jobs": 2,
+    "random_state": 20261226,
+    "zero_anchor": "m(x,w)-m(x,0)"
+  },
+  "pilot_gate": false,
+  "pilot_no_harm_pass": 11,
+  "pilot_no_harm_total": 18,
+  "expanded": false,
+  "diagnostic_group_gates": {
+    "pilot2": {
+      "restricted_ion_mare": false,
+      "restricted_ioff_log_mae": false,
+      "direct_RBF_ion_mare": false,
+      "direct_RBF_ioff_log_mae": true
+    }
+  },
+  "groups": {
+    "pilot2": {
+      "restricted": {
+        "ion_mare": 0.002083637930898233,
+        "ioff_log_mae": 0.000270719883108897,
+        "Rs_mare": 0.014327745519196078,
+        "Cside_mare": 0.011758919766480282,
+        "Cint_mare": 0.013288354644047453,
+        "Ieff_cp_proxy_mare": 0.010957825730440894,
+        "self_polarity_delay_cp_proxy_mare": 0.013563663021508812
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0007253810838345951,
+        "ioff_log_mae": 0.004266614414021974
+      },
+      "TabICLv2": {
+        "ion_mare": 0.004428831129930807,
+        "ioff_log_mae": 0.00027855936347985223,
+        "Rs_mare": 0.022503708768618312,
+        "Cside_mare": 0.015486786863610224,
+        "Cint_mare": 0.012344387512549192,
+        "Ieff_cp_proxy_mare": 0.012032925067314734,
+        "self_polarity_delay_cp_proxy_mare": 0.012751929413812597
+      }
+    }
+  },
+  "cells": {
+    "n_low": {
+      "train": 640,
+      "held": 160,
+      "restricted": {
+        "ion_mare": 0.0006587824598482683,
+        "ioff_log_mae": 0.00025547582899172473,
+        "Rs_mare": 0.008992445237475276,
+        "Cside_mare": 0.010054373623585595,
+        "Cint_mare": 0.012726183855652235,
+        "Ieff_cp_proxy_mare": 0.010719288962157864,
+        "self_polarity_delay_cp_proxy_mare": 0.013220648707431898
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0007272608545130538,
+        "ioff_log_mae": 0.0033534618919974835
+      },
+      "TabICLv2": {
+        "ion_mare": 0.006552508047858621,
+        "ioff_log_mae": 0.0002802406699795812,
+        "Rs_mare": 0.029596341411468073,
+        "Cside_mare": 0.021496671937189488,
+        "Cint_mare": 0.012614707145218201,
+        "Ieff_cp_proxy_mare": 0.01358083325891204,
+        "self_polarity_delay_cp_proxy_mare": 0.013270965397762397
+      },
+      "diagnostics": {
+        "heads": 3,
+        "head_wall_s": [
+          3.041208294000171,
+          3.665527885999836,
+          2.9590086890000293
+        ],
+        "total_wall_s": 10.126769377999835,
+        "peak_rss_MiB": 712.80859375,
+        "zero_depth_exact": true,
+        "intrinsic_exact": true,
+        "total_log_closure_le_1e_14": true,
+        "share_log_closure_le_1e_14": true
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": false,
+        "vs_restricted_ioff_log_mae": false,
+        "vs_restricted_Rs_mare": false,
+        "vs_restricted_Cside_mare": false,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": false,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      }
+    },
+    "p_high": {
+      "train": 640,
+      "held": 160,
+      "restricted": {
+        "ion_mare": 0.0035084934019481975,
+        "ioff_log_mae": 0.0002859639372260692,
+        "Rs_mare": 0.019663045800916882,
+        "Cside_mare": 0.013463465909374967,
+        "Cint_mare": 0.013850525432442671,
+        "Ieff_cp_proxy_mare": 0.011196362498723925,
+        "self_polarity_delay_cp_proxy_mare": 0.013906677335585729
+      },
+      "direct_RBF": {
+        "ion_mare": 0.0007235013131561364,
+        "ioff_log_mae": 0.005179766936046465
+      },
+      "TabICLv2": {
+        "ion_mare": 0.0023051542120029926,
+        "ioff_log_mae": 0.00027687805698012324,
+        "Rs_mare": 0.015411076125768548,
+        "Cside_mare": 0.009476901790030962,
+        "Cint_mare": 0.012074067879880185,
+        "Ieff_cp_proxy_mare": 0.010485016875717425,
+        "self_polarity_delay_cp_proxy_mare": 0.012232893429862796
+      },
+      "diagnostics": {
+        "heads": 3,
+        "head_wall_s": [
+          3.006582734000176,
+          3.056195649999836,
+          2.7796676919999754
+        ],
+        "total_wall_s": 9.238669257000083,
+        "peak_rss_MiB": 760.3515625,
+        "zero_depth_exact": true,
+        "intrinsic_exact": true,
+        "total_log_closure_le_1e_14": true,
+        "share_log_closure_le_1e_14": true
+      },
+      "no_harm_gates": {
+        "vs_restricted_ion_mare": true,
+        "vs_restricted_ioff_log_mae": true,
+        "vs_restricted_Rs_mare": true,
+        "vs_restricted_Cside_mare": true,
+        "vs_restricted_Cint_mare": true,
+        "vs_restricted_Ieff_cp_proxy_mare": true,
+        "vs_restricted_self_polarity_delay_cp_proxy_mare": true,
+        "vs_direct_RBF_ion_mare": false,
+        "vs_direct_RBF_ioff_log_mae": true
+      }
+    }
+  },
+  "parity_max": {
+    "restricted": 0.0,
+    "direct_RBF": 2.9753977059954195e-14
+  },
+  "cell_no_harm_pass": 11,
+  "cell_no_harm_total": 18,
+  "research_gate": false,
+  "adopted": false
+}

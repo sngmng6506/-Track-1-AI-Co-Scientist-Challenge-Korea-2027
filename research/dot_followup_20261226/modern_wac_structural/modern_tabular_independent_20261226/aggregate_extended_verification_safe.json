@@ -1,0 +1,58 @@
+{
+  "scope": "Static receipt & metric recalculation only; no additional model training, validation predictions, or private row exposure.",
+  "complete": true,
+  "cells": {
+    "n_low": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 9
+    },
+    "n_high": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 8
+    },
+    "n_random": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 7
+    },
+    "n_random_new": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 8
+    },
+    "p_low": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 9
+    },
+    "p_high": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 8
+    },
+    "p_random": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 8
+    },
+    "p_random_new": {
+      "selected_config": 1,
+      "selected_epoch": 256,
+      "inner_cutoffs": 12,
+      "cell_pass": 8
+    }
+  },
+  "checks_passed": 865,
+  "mandatory_pooled_pass": 2,
+  "mandatory_cell_pass": 65,
+  "research_gate": false
+}

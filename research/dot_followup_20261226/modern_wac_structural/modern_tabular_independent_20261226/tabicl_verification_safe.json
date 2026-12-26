@@ -1,0 +1,11 @@
+{
+  "scope": "Static source, local public checkpoint and aggregate metric checks; no inference or model training repeated.",
+  "checks_passed": 71,
+  "panel_count": 2,
+  "pilot_complete": true,
+  "pilot_no_harm_pass": 6,
+  "expanded": false,
+  "research_gate": false,
+  "cell_no_harm_pass": 6,
+  "cell_no_harm_total": 18
+}

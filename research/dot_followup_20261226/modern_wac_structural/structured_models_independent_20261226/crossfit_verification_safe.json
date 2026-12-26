@@ -1,0 +1,51 @@
+{
+  "scope": "Static source/receipt checks; OOF inputs independent split rebuild, no model repeats; no private rows exposed",
+  "checks_passed": 1122,
+  "complete": true,
+  "cells": {
+    "n_low": {
+      "base": 0,
+      "epoch": 128,
+      "noharm": 9
+    },
+    "n_high": {
+      "base": 0,
+      "epoch": 0,
+      "noharm": 8
+    },
+    "n_random": {
+      "base": 0,
+      "epoch": 64,
+      "noharm": 7
+    },
+    "n_random_new": {
+      "base": 0,
+      "epoch": 64,
+      "noharm": 8
+    },
+    "p_low": {
+      "base": 0,
+      "epoch": 64,
+      "noharm": 9
+    },
+    "p_high": {
+      "base": 0,
+      "epoch": 64,
+      "noharm": 8
+    },
+    "p_random": {
+      "base": 0,
+      "epoch": 64,
+      "noharm": 8
+    },
+    "p_random_new": {
+      "base": 0,
+      "epoch": 64,
+      "noharm": 8
+    }
+  },
+  "mandatory_pooled_pass": 2,
+  "mandatory_cell_pass": 65,
+  "chosen_classical_cell_pass": 53,
+  "research_gate": false
+}

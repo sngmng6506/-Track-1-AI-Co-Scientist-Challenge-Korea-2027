@@ -1,0 +1,8 @@
+# TabICLv2 (ICML 2026) fixed local WAC pilot, HOLD
+Official tabicl2.2.1 BSD-3, CPU torch2.10.0, official public generic pretrained checkpoint tabicl-regressor-v2-20260212.ckpt (immutable HF revision 4dcd344ece2c00be9e831fdd35bed57b5ad83e19, exact SHA256 0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a; public provenance only). Actual checksum verified via HF LFS API before inference; no upload/network at inference and no new self-simulated learner labels. External model disclosed under currently available overview rules; recheck final rules before adoption.
+Two prelocked pilot cells n_low,p_high only, 640 observed TRAIN contexts per polarity/held160 each, seven independent scalar CP log residual regressors, local ICL 2 estimators, shared depth-zero subtraction, original nominal core and comparators unchanged. Gate both cells all18 no-harm to expand. Exact zero by construction; frozen core exact, restricted parity0/direct endpoint parity ~4.31e−15. 14 heads local CPU2, 30.8s total, peak ~718MiB.
+| Pilot2 average | restricted | direct RBF | TabICLv2 |
+|---|---:|---:|---:|
+| Ion MARE (%) | .208364 | .072538 | .733172 |
+| Ioff log MAE | .000270720 | .004266614 | .000287418 |
+6/18 noharm, pilot expansion gate FAIL, no other outer views executed. TabICLv2 fixed generic-prior setting not better on this pilot (does substantially beat direct RBF Ioff but not restricted). No broad conclusion on TabICLv2 or actual performance. No additional optimization/selection. Independent static 71 checks of official installed metadata/checkpoint and source, logs/gates. Public source and aggregate safe, pretrained weights not published.

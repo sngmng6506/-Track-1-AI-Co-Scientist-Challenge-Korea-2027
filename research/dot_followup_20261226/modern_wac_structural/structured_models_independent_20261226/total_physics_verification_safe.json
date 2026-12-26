@@ -1,0 +1,45 @@
+{
+  "scope": "Static source, split reconstruction and aggregate verification; no duplicate training or model/evaluator calls. Per-row derivative claims not independently re-executed.",
+  "checks_passed": 612,
+  "cells": {
+    "n_low": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 9
+    },
+    "n_high": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 4
+    },
+    "n_random": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 8
+    },
+    "n_random_new": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 7
+    },
+    "p_low": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 9
+    },
+    "p_high": {
+      "selected_lambda": 0.1,
+      "selected_cell_pass": 5
+    },
+    "p_random": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 8
+    },
+    "p_random_new": {
+      "selected_lambda": 0.0,
+      "selected_cell_pass": 8
+    }
+  },
+  "complete": true,
+  "cell_no_harm_count": {
+    "CP_only": 60,
+    "selected": 58
+  },
+  "pooled_pass": 2,
+  "research_gate": false
+}
