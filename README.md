@@ -25,7 +25,7 @@
 - [범용 위험 계산 및 소자 합산 수학 코드](src/tail_models.py)
 - [5개 중 최고점 방식의 후보 조합 가치 계산 코드](src/portfolio_value.py)
 
-**개발 상태 (2026-12-26):** 예선 단계. `offset_RBF` 계열의 Task1–6 임시 통합본을 비공개로 보관 중이며, 기존 R11/R19/R4 원본은 찾지 못했다. 최신 결과는 [물리식 발견과 파레토 재탐색 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)이며, 새 Task1–6 파일을 비공개로 보관한다. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다.
+**개발 상태 (2026-12-26):** 예선 단계. `offset_RBF` 계열의 Task1–6 임시 통합본을 비공개로 보관 중이며, 기존 R11/R19/R4 원본은 찾지 못했다. 최신 결과는 [한계의 정체와 실제 수율 (H7–H8)](research/DOT_LIMIT_AND_REAL_YIELD_2026_12_26.md)과 [물리식 발견과 파레토 재탐색 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)이며, 새 Task1–6 파일을 비공개로 보관한다. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다.
 
 **공개 범위:** 코드·수학 및 연구 기록 일부만 이 저장소에 포함한다. 스타터키트 원본, 학습/평가 원자료, 실제 후보 좌표 및 CSV, 모델 아티팩트, 원시 MC 배열 등은 포함하지 않는다. 논의한 세부 실험의 원본은 별도로 보존되어 있다. 독립적으로 실행 가능한 예제는 `python -m unittest discover -s tests`로 검증할 수 있다 (Python, NumPy, SciPy).
 
@@ -126,6 +126,7 @@
 - [n/p 공동 학습 명목 모델: 5분할](research/dot_followup_20261226/joint_physics/nominal_shared_classical_20261226/REPORT.md), [경계 조건](research/dot_followup_20261226/joint_physics/nominal_shared_classical_stress_20261226/REPORT.md)
 - [Task5 후보 5칸을 최고점 1개 방식에 맞게 재배분 (제안)](research/DOT_SRAM_SLOT_VALUE_2026_12_26.md)
 - [물리식 발견과 파레토 재탐색 진행 기록 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)
+- [한계의 정체와 실제 수율: 공식 6σ 합격 셀은 실제로 4.2σ (H7–H8)](research/DOT_LIMIT_AND_REAL_YIELD_2026_12_26.md)
 
 - [n/p 공동학습과 Compact 물리 손실 비교](research/dot_followup_20261226/joint_physics/JOINT_COMPACT_RESEARCH_20261226.md)
 - [H6 독립 근거·성능 병목 검토](research/dot_followup_20261226/joint_physics/h6_independent_evidence_20261226/REPORT.md)
