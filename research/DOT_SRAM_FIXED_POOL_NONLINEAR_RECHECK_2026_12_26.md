@@ -1,0 +1,21 @@
+# H5e: fixed-pool direct nonlinear screening versus first-order FD — HOLD (26 Dec 2026)
+
+Distinct question after the fixed-five nonlinear failures and numerical rejection-accelerator: could an existing FD-rejected supported input be genuinely feasible on fresh *conditional model* tapes? Not another design optimization, no new geometry, no changed model or process law, no old R11/R19/R4 archive or source labels. Prior fixed pool: 282 legal rows (192 original, 63 and27 fixed transformations); exact all-role input support 259 (86/87/86 at 2.5/3.5/5% saving), 23 unsupported excluded. Same validated frozen nominal checkpoint, exact old full-residual FD summary parity max0 and all five historical FD strict rows. FD uses nominal current, not sample median.
+
+Prelock pilot one new 256-draw exact nonlinear tape per every eligible row, unaffected by FD. Four completely separate fixed 2000-draw confirmation tapes shared via CRN for matched comparisons. Original strict thresholds RM6/WM6>=8mV and median Iread>=31µA; raw descriptive 0/0/30. No threshold change. Ranking score min engineering slack (margins divisor3mV, current1µA), top2 each area from prior FD rejects (direct selection) and top2 each area from unchanged FD scores (comparator). Same confirmation quota, **not equal total search cost**: direct runs all eligible on pilot. Deterministic tie handling, immutable union before any confirmation. No adaptation/retry based on results.
+
+## Results
+Pilot 259/259 valid, strict1 (already FD-pass; not in selected union), raw6; none of FD rejects strict. Direct six, FD comparator six, overlap1, union11 (4/4/3 across area). Four fresh full-residual tapes on every selected row; all 44 unique calls valid, exact unchanged helper.
+
+| Selected arm | Unique rows within arm | Strict calls | Raw calls | All-four strict/raw rows |
+|--|--:|--:|--:|--:|
+|Direct old FD rejects|6|0/24|0/24|0/6,0/6|
+|FD comparator|6|0/24|2/24|0/6,0/6|
+|Deduplicated union|11|0/44|2/44|0/11,0/11|
+
+Best WM6 direct −0.928mV, comparator +2.325mV vs +8mV strict. Mean full-confirmation WM6−FD −7.316mV direct, −16.996mV comparator (different selected sets; not paired superiority). No full-residual all-four strict survivor, so kit-area/upper adverse stages **not evaluated** per locked early-stop. No all-mode basis. Total 154,304 modeled memberships, pilot66,304 + holdout88,000; separate 14,100 deterministic FD scenarios reconstructed, no actual runtime advantage or cost-normalized method superiority claim. Pilot/holdout conditions are a finite sample of same model law, not actual physical observations. This negative selection result does not estimate FD false-negative rate for all 282 or prove global infeasibility.
+
+## Execution/reproduction
+All raw private results and immutable shortlist saved; initial final JSON serialization failed on numpy integer, repaired aggregation **only** from stored results, no helper rerun or seed changes. Independent recount separately reconstructs geometry/support and frozen rank order, exact 259 eligibility and selection, confirms all44 ordered confirmation seed/cell rows, gates and cost with no substitution. [Lock](../dot_followup_20261225/sram_fixed_pool_nonlinear_20261226/LOCK.md), [original source](../dot_followup_20261225/sram_fixed_pool_nonlinear_20261226/fixed_pool_nonlinear.py), [aggregate-only recovery](../dot_followup_20261225/sram_fixed_pool_nonlinear_20261226/aggregate_only.py), [public aggregate](../dot_followup_20261225/sram_fixed_pool_nonlinear_20261226/public_summary.json), [independent recount](../dot_followup_20261225/sram_fixed_pool_nonlinear_audit_20261226/aggregate_public_safe.json). Source requires authorized starter kit and previously generated private checkpoint/pool, not complete public executable bundle.
+
+**HOLD**; no missed strict candidate recovered in the selected finite pool. The separate interval-rejection calculation benefit remains valid on its prior fixed tapes; it does not improve design feasibility. Stop this fixed-pool nonlinear screening and do not rerun same width/dose/FD/seed selection. Preserve prior candidates/model/strict and area gates. No official score, new design or submission. User cannot provide previous archives; seek only genuinely distinct engineering evidence on other tasks if warranted, not repeated speculative SRAM sweeps.

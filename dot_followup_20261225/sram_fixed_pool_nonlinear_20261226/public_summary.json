@@ -1,0 +1,349 @@
+{
+  "scope": "Unchanged historical 282-row pool, filtered by nominal all-role support. Direct exact supplied nonlinear helper screening and independent fixed confirmation tapes, model conditional not physical validation or global feasibility. No fitting, new geometry, promotion or actual yield claim.",
+  "lock_sha256": "aedb063a2a222f397f6ffa3327bf99c4e94f9d0d83c1aefe1ad3c1ee5f08e7b8",
+  "source_sha256": "1d71a01c0306d74626f92dfba6720968b492050312ff0fb783b7eb2d1d0367b2",
+  "aggregation_source_sha256": "e35e5e88b9a5d952d9bf25ce7448c41577617fd8087fcbea08c6eb13fcd8faee",
+  "serialization_recovery_only_no_solver_rerun": true,
+  "checkpoint_validation": {
+    "strict_loader_passed": true,
+    "no_model_fit": true,
+    "max_fd_history_abs_delta_mV_or_uA": 0.0,
+    "five_exact_prior_fd_passes": true
+  },
+  "total_legal": 282,
+  "eligible_nominal_support": 259,
+  "excluded_support": 23,
+  "eligible_by_area": {
+    "0.025": 86,
+    "0.035": 87,
+    "0.05": 86
+  },
+  "pilot_seed": 2026122607,
+  "holdout_seeds": [
+    2026122608,
+    2026122609,
+    2026122610,
+    2026122611
+  ],
+  "pilot_n": 256,
+  "holdout_n": 2000,
+  "pilot": {
+    "all_eligible": 259,
+    "strict": 1,
+    "raw": 6,
+    "fd_strict": 5,
+    "strict_nl_old_fd_reject": 0,
+    "strict_fd_only": 4,
+    "actual_metrics": {
+      "RM6_mV": {
+        "mean": -21.266523310740553,
+        "min": -118.48420040849233,
+        "median": -19.32462611047947,
+        "max": 59.86601884314338
+      },
+      "WM6_mV": {
+        "mean": -43.26587120357811,
+        "min": -90.10432679099098,
+        "median": -43.45209865060451,
+        "max": 8.505717730747264
+      },
+      "Iread_uA": {
+        "mean": 68.13872770643553,
+        "min": 32.91030759361097,
+        "median": 64.15356654900994,
+        "max": 112.56721296638244
+      }
+    },
+    "fd_metrics": {
+      "RM6_mV": {
+        "mean": -23.90967262486055,
+        "min": -125.6999791629288,
+        "median": -21.353783670027994,
+        "max": 59.71775467470686
+      },
+      "WM6_mV": {
+        "mean": -42.91279778330262,
+        "min": -94.56045020490875,
+        "median": -44.5140657691368,
+        "max": 13.612972943560342
+      },
+      "Iread_uA": {
+        "mean": 68.69479067551293,
+        "min": 33.426123637829726,
+        "median": 64.60439583721362,
+        "max": 113.29603568828827
+      }
+    }
+  },
+  "selection_overlap": 1,
+  "unique_confirmation_rows": 11,
+  "arms": {
+    "direct_fd_reject": {
+      "selected_count": 6,
+      "fd_strict_selected_count": 0,
+      "pilot_strict": 0,
+      "pilot_raw": 2,
+      "selection_counts_by_area": {
+        "0.025": 2,
+        "0.035": 2,
+        "0.05": 2
+      },
+      "full_residual": {
+        "attempted": 24,
+        "valid": 24,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 0,
+        "metrics": {
+          "RM6_mV": {
+            "mean": 36.99243260651848,
+            "min": 25.199198405543633,
+            "median": 35.71373296849531,
+            "max": 49.48140608590859
+          },
+          "WM6_mV": {
+            "mean": -14.592183241931233,
+            "min": -32.327476646770684,
+            "median": -10.728951309004906,
+            "max": -0.9280011279335643
+          },
+          "Iread_uA": {
+            "mean": 50.95175705428201,
+            "min": 42.386343053116754,
+            "median": 51.5715475096398,
+            "max": 56.87717403694975
+          }
+        }
+      },
+      "kit_area": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6,
+        "metrics": {
+          "RM6_mV": null,
+          "WM6_mV": null,
+          "Iread_uA": null
+        }
+      },
+      "upper_adverse": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6,
+        "metrics": {
+          "RM6_mV": null,
+          "WM6_mV": null,
+          "Iread_uA": null
+        }
+      },
+      "confirmation_full_residual_WM6_minus_FD_mV": {
+        "mean": -7.3163562770239,
+        "min": -15.511364985750728,
+        "median": -7.142008306185984,
+        "max": -2.5497875919422985
+      },
+      "confirmation_full_residual_WM6_minus_pilot_mV": {
+        "mean": -5.497190687775549,
+        "min": -10.253908045332796,
+        "median": -5.708032181873184,
+        "max": -2.0980358220097917
+      },
+      "full_residual_survivors": 0,
+      "strict_all_modes_and_tapes": 0
+    },
+    "fd_comparator": {
+      "selected_count": 6,
+      "fd_strict_selected_count": 2,
+      "pilot_strict": 0,
+      "pilot_raw": 1,
+      "selection_counts_by_area": {
+        "0.025": 2,
+        "0.035": 2,
+        "0.05": 2
+      },
+      "full_residual": {
+        "attempted": 24,
+        "valid": 24,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 2,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 0,
+        "metrics": {
+          "RM6_mV": {
+            "mean": 52.565209449111364,
+            "min": 46.65744434064922,
+            "median": 53.15872955085542,
+            "max": 56.088574008304946
+          },
+          "WM6_mV": {
+            "mean": -17.800379133977337,
+            "min": -41.64730896322968,
+            "median": -16.711333602196927,
+            "max": 2.3253386631708617
+          },
+          "Iread_uA": {
+            "mean": 41.7189453269831,
+            "min": 37.660612331383405,
+            "median": 41.00426514134877,
+            "max": 48.468743133544805
+          }
+        }
+      },
+      "kit_area": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6,
+        "metrics": {
+          "RM6_mV": null,
+          "WM6_mV": null,
+          "Iread_uA": null
+        }
+      },
+      "upper_adverse": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6,
+        "metrics": {
+          "RM6_mV": null,
+          "WM6_mV": null,
+          "Iread_uA": null
+        }
+      },
+      "confirmation_full_residual_WM6_minus_FD_mV": {
+        "mean": -16.996464425402788,
+        "min": -24.663061647261593,
+        "median": -17.236286272209522,
+        "max": -9.764122181771224
+      },
+      "confirmation_full_residual_WM6_minus_pilot_mV": {
+        "mean": -4.2973819685018775,
+        "min": -10.253908045332796,
+        "median": -4.403096987432409,
+        "max": 1.3773895813297687
+      },
+      "full_residual_survivors": 0,
+      "strict_all_modes_and_tapes": 0
+    }
+  },
+  "union": {
+    "selected_count": 11,
+    "fd_strict_selected_count": 2,
+    "pilot_strict": 0,
+    "pilot_raw": 3,
+    "selection_counts_by_area": {
+      "0.025": 4,
+      "0.035": 4,
+      "0.05": 3
+    },
+    "full_residual": {
+      "attempted": 44,
+      "valid": 44,
+      "strict_seed_rows": 0,
+      "raw_seed_rows": 2,
+      "all_four_strict": 0,
+      "all_four_raw": 0,
+      "none_evaluated": 0,
+      "metrics": {
+        "RM6_mV": {
+          "mean": 44.45890488491385,
+          "min": 25.199198405543633,
+          "median": 49.14328801781635,
+          "max": 56.088574008304946
+        },
+        "WM6_mV": {
+          "mean": -15.003187722199982,
+          "min": -41.64730896322968,
+          "median": -11.103729022072422,
+          "max": 2.3253386631708617
+        },
+        "Iread_uA": {
+          "mean": 46.158362371679516,
+          "min": 37.660612331383405,
+          "median": 43.29505236250316,
+          "max": 56.87717403694975
+        }
+      }
+    },
+    "kit_area": {
+      "attempted": 0,
+      "valid": 0,
+      "strict_seed_rows": 0,
+      "raw_seed_rows": 0,
+      "all_four_strict": 0,
+      "all_four_raw": 0,
+      "none_evaluated": 11,
+      "metrics": {
+        "RM6_mV": null,
+        "WM6_mV": null,
+        "Iread_uA": null
+      }
+    },
+    "upper_adverse": {
+      "attempted": 0,
+      "valid": 0,
+      "strict_seed_rows": 0,
+      "raw_seed_rows": 0,
+      "all_four_strict": 0,
+      "all_four_raw": 0,
+      "none_evaluated": 11,
+      "metrics": {
+        "RM6_mV": null,
+        "WM6_mV": null,
+        "Iread_uA": null
+      }
+    },
+    "confirmation_full_residual_WM6_minus_FD_mV": {
+      "mean": -12.124793324029856,
+      "min": -24.663061647261593,
+      "median": -11.403379548031943,
+      "max": -2.5497875919422985
+    },
+    "confirmation_full_residual_WM6_minus_pilot_mV": {
+      "mean": -4.683699566168252,
+      "min": -10.253908045332796,
+      "median": -4.403096987432409,
+      "max": 1.3773895813297687
+    },
+    "full_residual_survivors": 0,
+    "strict_all_modes_and_tapes": 0
+  },
+  "objects_frozen_before_confirmation": true,
+  "all_strict_gate_pass_rows": 0,
+  "new_fd_rejected_strict_full_residual_survivors": 0,
+  "new_fd_rejected_strict_all_modes_survivors": 0,
+  "tape_consistency_runtime_assertions_passed": true,
+  "attempted_helper_calls": {
+    "pilot": 259,
+    "confirm_full": 44,
+    "confirm_kit_area": 0,
+    "confirm_upper": 0
+  },
+  "charged_draws_by_stage": {
+    "pilot": 66304,
+    "confirm_full": 88000,
+    "confirm_kit_area": 0,
+    "confirm_upper": 0
+  },
+  "charged_draws_total": 154304,
+  "fd_comparator_reconstruction_deterministic_scenarios": 14100,
+  "invalid": [],
+  "gate": "HOLD"
+}

@@ -89,3 +89,7 @@
 
 ## 17. H5d: finite-tape nonlinear rejection enclosure
 [보고서](research/DOT_SRAM_NONLINEAR_REJECTION_ENCLOSURE_2026_12_26.md): prior five 60 exact model tapes, nested root k8/10/12 strict29/59/60, raw19/42/51; no false rejection, raw unresolved9 exact fallback. Per-call median wall−49.67%, ids56/133, practical gate PASS on prior known failure tapes. No acceptance shortcut, independent audit and bounds. New fixed-pool FD false-negative test separately prelocked, no new geometry or candidate promotion.
+
+
+## 18. H5e: 기존 FD 누락 설계의 직접 nonlinear 검증
+[보고서](research/DOT_SRAM_FIXED_POOL_NONLINEAR_RECHECK_2026_12_26.md): 기존282 법적 설계/259 지원, archive FD parity exact, 259×256 pilot strict1(기존 FD pass), raw6. direct FD reject6/FD comparator6/union11 fixed. 독립 fresh 44×2000 full-residual strict0 raw2, all-four zero, no adverse calls; 154304 modeled memberships plus14100 deterministic reconstruction. No new strict false-negative recovery on selected candidates. JSON serialization repaired from stored scores only, independent recount exact. HOLD, 같은 pool 반복 STOP, no new design/adoption or physical claims.

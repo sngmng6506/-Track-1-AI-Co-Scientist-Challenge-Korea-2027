@@ -115,3 +115,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [동일 난수 비선형 SRAM 탈락판정 수치 가속](research/DOT_SRAM_NONLINEAR_REJECTION_ENCLOSURE_2026_12_26.md): 기존60 tape/120000 모델 memberships exact, k12 strict60/60·raw51/60 조기 제외, false rejection0·raw9 exact fallback. per-call median wall−49.67%, ids56 vs133; 계산 gate PASS, 새 설계 성능이나 실제 안전성 아님. 기존 guard 유지, 고정 282 pool의 FD 누락 여부 별도 잠금 검증 진행.
+
+
+[고정 282 pool 비선형 FD 누락 재검증](research/DOT_SRAM_FIXED_POOL_NONLINEAR_RECHECK_2026_12_26.md): 259 지원 적격, 256 pilot strict1(기존 FD 통과), raw6. 직접 FD-reject6·FD comparator6 중복1, fresh 4×2000 holdout 44/44 유효 strict0 raw2, all4 raw/strict0/11; adverse 미실행 per lock. 총154304 모델 draw·별도14100 deterministic FD 복원. 독립 선정/난수/비용 재검산, 결과 HOLD. 동일 SRAM pool 탐색 종료, 정식 score/물리 안전 미확인, 후보/guard 유지.

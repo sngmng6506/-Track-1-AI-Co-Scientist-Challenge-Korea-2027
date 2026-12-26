@@ -1,0 +1,198 @@
+{
+  "scope": "Independent read-only geometry, fixed shortlist, full confirmation, stage and aggregate recount; no model fit or helper rerun; no per-row data",
+  "geometry_arm_counts": [
+    192,
+    63,
+    27
+  ],
+  "eligible": 259,
+  "eligible_by_area": {
+    "0.025": 86,
+    "0.035": 87,
+    "0.05": 86
+  },
+  "historical_five_fd_abs_max": 0.0,
+  "input_locks_match": 12,
+  "pilot": {
+    "all_eligible": 259,
+    "strict": 1,
+    "raw": 6,
+    "fd_strict": 5,
+    "strict_nl_old_fd_reject": 0,
+    "strict_fd_only": 4
+  },
+  "selection_exact": true,
+  "no_posthoc_substitution": true,
+  "full_holdout_complete": true,
+  "adverse_first_fail_exact": true,
+  "stage_counts_exact": true,
+  "selected_union": 11,
+  "selection_overlap": 1,
+  "arm_summaries": {
+    "direct_fd_reject": {
+      "full_residual": {
+        "attempted": 24,
+        "valid": 24,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 0
+      },
+      "kit_area": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6
+      },
+      "upper_adverse": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6
+      },
+      "by_area": {
+        "0.025": {
+          "selected": 2,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        },
+        "0.035": {
+          "selected": 2,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        },
+        "0.05": {
+          "selected": 2,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        }
+      }
+    },
+    "fd_comparator": {
+      "full_residual": {
+        "attempted": 24,
+        "valid": 24,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 2,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 0
+      },
+      "kit_area": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6
+      },
+      "upper_adverse": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 6
+      },
+      "by_area": {
+        "0.025": {
+          "selected": 2,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        },
+        "0.035": {
+          "selected": 2,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        },
+        "0.05": {
+          "selected": 2,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        }
+      }
+    },
+    "union": {
+      "full_residual": {
+        "attempted": 44,
+        "valid": 44,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 2,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 0
+      },
+      "kit_area": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 11
+      },
+      "upper_adverse": {
+        "attempted": 0,
+        "valid": 0,
+        "strict_seed_rows": 0,
+        "raw_seed_rows": 0,
+        "all_four_strict": 0,
+        "all_four_raw": 0,
+        "none_evaluated": 11
+      },
+      "by_area": {
+        "0.025": {
+          "selected": 4,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        },
+        "0.035": {
+          "selected": 4,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        },
+        "0.05": {
+          "selected": 3,
+          "full_residual_all_four_strict": 0,
+          "strict_all_12": 0,
+          "full_residual_all_four_raw": 0
+        }
+      }
+    }
+  },
+  "attempted_helper_calls": {
+    "pilot": 259,
+    "confirm_full": 44,
+    "confirm_kit_area": 0,
+    "confirm_upper": 0
+  },
+  "charged_draws_by_stage": {
+    "pilot": 66304,
+    "confirm_full": 88000,
+    "confirm_kit_area": 0,
+    "confirm_upper": 0
+  },
+  "charged_draws_total": 154304,
+  "deterministic_fd_scenarios": 14100,
+  "gate": "HOLD",
+  "new_fd_rejected_strict_full_residual_survivors": 0,
+  "new_fd_rejected_strict_all_modes_survivors": 0,
+  "public_summary_compared": true
+}

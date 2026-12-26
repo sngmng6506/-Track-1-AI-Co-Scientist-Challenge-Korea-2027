@@ -96,3 +96,5 @@
 - [SRAM 면적–쓰기 마진 tradeoff, 도핑 관측, 분산 screen 검증](research/DOT_SRAM_FEASIBILITY_HEADROOM_AND_OBSERVED_DOPING_2026_12_26.md)
 
 - [동일 난수 SRAM 비선형 탈락판정 가속 검증](research/DOT_SRAM_NONLINEAR_REJECTION_ENCLOSURE_2026_12_26.md)
+
+- [고정 SRAM pool 비선형 FD 누락 여부 검증](research/DOT_SRAM_FIXED_POOL_NONLINEAR_RECHECK_2026_12_26.md)
