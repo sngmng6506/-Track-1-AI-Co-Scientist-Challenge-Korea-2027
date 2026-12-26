@@ -1,0 +1,34 @@
+{
+  "scope": "Input-only exact four prelocked local high-area proposals, no model outputs",
+  "arms": 4,
+  "nominal_legal": 2,
+  "legal_supported": 0,
+  "cells": [
+    {
+      "direction": "Tsp_minus_0p75",
+      "saving": 0.025,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "saving": 0.025,
+      "nominal_legal": true,
+      "nominal_support": false
+    },
+    {
+      "direction": "Tsp_minus_0p75",
+      "saving": 0.0225,
+      "nominal_legal": false,
+      "nominal_support": false
+    },
+    {
+      "direction": "logN_minus_0p4",
+      "saving": 0.0225,
+      "nominal_legal": true,
+      "nominal_support": false
+    }
+  ],
+  "new_model_calls": 0,
+  "adopted": false
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "static independent exhaustive same-development-bank enumeration and aggregate arithmetic only; input support based on prior independent archive checks; no model rerun or actual score",
+  "independent_checks": 631,
+  "all_pass": true,
+  "eligible_rows": 19,
+  "enumerated_sets": 1390,
+  "material_dev_gate": false,
+  "unrestricted_upper_bound_gate": false,
+  "best_minus_current_worst_pp": 0.0,
+  "best_minus_current_mean_pp": 0.1875,
+  "envelope_minus_current_worst_pp": 0.0,
+  "envelope_minus_current_mean_pp": 0.1875,
+  "official_score_verified": false,
+  "adopted": false,
+  "no_new_model_calls": true,
+  "no_private_values_emitted": true
+}

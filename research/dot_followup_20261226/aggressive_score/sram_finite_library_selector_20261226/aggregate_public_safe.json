@@ -1,0 +1,154 @@
+{
+  "scope": "development-only finite common-bank portfolio optimization; no new candidate, model fit or actual scorer. Earlier 288 static sets constrained individual raw-all8 and one per geometry; current allows partial pass.",
+  "development_helper_calls": 360,
+  "draws_per_existing_call": 2000,
+  "development_tape_count": 4,
+  "library_actual_rows": 30,
+  "supported_rows": 30,
+  "partial_or_full_individual_eligible_rows": 19,
+  "individual_all4_primary_rows": 16,
+  "enumerated_admissible_five_sets": 1390,
+  "current_mixed": {
+    "best_area_pct": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "passing_counts": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 2.0,
+    "mean_best_area_pct": 2.0,
+    "min_passing_slots": 5,
+    "total_passing_slots": 20,
+    "geometry_groups": 4,
+    "old_strict_full_guard_count": 0
+  },
+  "best_admissible_development": {
+    "best_area_pct": [
+      2.0,
+      2.25,
+      2.25,
+      2.25
+    ],
+    "passing_counts": [
+      4,
+      5,
+      5,
+      5
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 2.0,
+    "mean_best_area_pct": 2.1875,
+    "min_passing_slots": 4,
+    "total_passing_slots": 19,
+    "geometry_groups": 4,
+    "old_strict_full_guard_count": 0
+  },
+  "unrestricted_full_library_upper_envelope": {
+    "best_area_pct": [
+      2.0,
+      2.25,
+      2.25,
+      2.25
+    ],
+    "passing_counts": [
+      17,
+      17,
+      18,
+      19
+    ],
+    "any_feasible_tapes": 4,
+    "worst_best_area_pct": 2.0,
+    "mean_best_area_pct": 2.1875,
+    "min_passing_slots": 17,
+    "total_passing_slots": 71,
+    "geometry_groups": 5,
+    "old_strict_full_guard_count": 0
+  },
+  "area_level_evidence": {
+    "2.5": {
+      "evaluated_rows": 5,
+      "supported_rows": 5,
+      "primary_raw_row_tape_passes": 0,
+      "primary_raw_any_tape_rows": 0,
+      "primary_raw_all4_rows": 0,
+      "primary_tapes_any_row": 0,
+      "upper_marginal_p95_raw_row_tape_passes": 0,
+      "naive_raw_row_tape_passes": 0,
+      "old_strict_area_guard_rows": 0
+    },
+    "1.25": {
+      "evaluated_rows": 5,
+      "supported_rows": 5,
+      "primary_raw_row_tape_passes": 20,
+      "primary_raw_any_tape_rows": 5,
+      "primary_raw_all4_rows": 5,
+      "primary_tapes_any_row": 4,
+      "upper_marginal_p95_raw_row_tape_passes": 20,
+      "naive_raw_row_tape_passes": 0,
+      "old_strict_area_guard_rows": 0
+    },
+    "1.5": {
+      "evaluated_rows": 5,
+      "supported_rows": 5,
+      "primary_raw_row_tape_passes": 20,
+      "primary_raw_any_tape_rows": 5,
+      "primary_raw_all4_rows": 5,
+      "primary_tapes_any_row": 4,
+      "upper_marginal_p95_raw_row_tape_passes": 20,
+      "naive_raw_row_tape_passes": 0,
+      "old_strict_area_guard_rows": 0
+    },
+    "1.75": {
+      "evaluated_rows": 5,
+      "supported_rows": 5,
+      "primary_raw_row_tape_passes": 18,
+      "primary_raw_any_tape_rows": 5,
+      "primary_raw_all4_rows": 4,
+      "primary_tapes_any_row": 4,
+      "upper_marginal_p95_raw_row_tape_passes": 18,
+      "naive_raw_row_tape_passes": 0,
+      "old_strict_area_guard_rows": 0
+    },
+    "2.0": {
+      "evaluated_rows": 5,
+      "supported_rows": 5,
+      "primary_raw_row_tape_passes": 10,
+      "primary_raw_any_tape_rows": 3,
+      "primary_raw_all4_rows": 2,
+      "primary_tapes_any_row": 4,
+      "upper_marginal_p95_raw_row_tape_passes": 10,
+      "naive_raw_row_tape_passes": 0,
+      "old_strict_area_guard_rows": 0
+    },
+    "2.25": {
+      "evaluated_rows": 5,
+      "supported_rows": 5,
+      "primary_raw_row_tape_passes": 3,
+      "primary_raw_any_tape_rows": 1,
+      "primary_raw_all4_rows": 0,
+      "primary_tapes_any_row": 3,
+      "upper_marginal_p95_raw_row_tape_passes": 3,
+      "naive_raw_row_tape_passes": 0,
+      "old_strict_area_guard_rows": 0
+    }
+  },
+  "material_worst_improvement_pp": 0.0,
+  "material_mean_improvement_pp": 0.1875,
+  "unrestricted_mean_improvement_upper_pp": 0.1875,
+  "material_dev_gate": false,
+  "unrestricted_upper_bound_gate": false,
+  "old_strict_unchanged": true,
+  "adopted": false,
+  "official_score_verified": false,
+  "previous_fresh_outcomes_read": false,
+  "new_eval_calls": 0,
+  "wall_s": 0.19001678500035268,
+  "decision": "STOP_UNRESTRICTED_LIBRARY_UPPER_BOUND_FAILS"
+}
