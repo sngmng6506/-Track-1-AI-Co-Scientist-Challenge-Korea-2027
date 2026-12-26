@@ -101,3 +101,7 @@
 
 ## 20. H5g: provisional score-first max-area portfolio HOLD
 [보고서](research/DOT_SRAM_SCORE_FACING_PORTFOLIO_CONFIRMATION_2026_12_26.md): existing30 only, one per distinct geometry, 5 frozen, 1.5/1.75/2% counts1/2/2, fresh4×3mode×2000 valid60/120k. Residual best2% all4, p95 best2/0/2/2% (one tape all five fail), primary all8 zero, old strict all mode and area zero, no candidate adoption. One distinct prelocked lower-area reserve policy confirmation, no further width dialing.
+
+
+## 21. H5h: reserve 정책 model-only efficacy
+[보고서](research/DOT_SRAM_SCORE_FACING_RESERVE_POLICY_2026_12_26.md): 이전30행에만 근거하여 1.25/1.5% reserve 두 distinct geometry, 나머지 old max-area, fresh4×3×union7 ×2000=168k valid. Primary any-feasible2/4→4/4, best max0/2/2/0%, reserve1.5/1.75/1.75/1.5%, all8 fixed0→2. Naive/old strict0. Prelocked comparative diagnostic PASS; no official/physical or candidate promotion; STOP this family.

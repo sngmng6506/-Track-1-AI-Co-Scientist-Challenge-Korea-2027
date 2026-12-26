@@ -102,3 +102,5 @@
 - [공식 사양 중심 SRAM 중간 면적 구간·산포 정책 구분](research/DOT_SRAM_SCORE_FACING_INTERMEDIATE_AREA_2026_12_26.md)
 
 - [SRAM score-facing 5개 후보 독립 확인·공통 실패 반례](research/DOT_SRAM_SCORE_FACING_PORTFOLIO_CONFIRMATION_2026_12_26.md)
+
+- [SRAM 면적 여유 포함 reserve portfolio fresh paired 비교](research/DOT_SRAM_SCORE_FACING_RESERVE_POLICY_2026_12_26.md)

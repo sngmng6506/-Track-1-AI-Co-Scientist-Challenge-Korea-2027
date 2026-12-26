@@ -1,0 +1,377 @@
+{
+  "scope": "Final fixed reserve-vs-max policy falsification from same 30 prior development rows; no confirmation-based selection, new designs or fit. Dedup actual rows, new paired seed tapes; model-only, no true yield/scorer or adoption.",
+  "source_sha256": "a2bc76f83600f38c643487e87e9cda7a9ffaf16a829ea599839eac3c387a885b",
+  "lock_sha256": "6c4b6273510eac6f19f9d7dce21c89763c0961527432fb888082fe336831182a",
+  "union_rows": 7,
+  "policy_overlap_rows": 3,
+  "fresh_seeds": [
+    2026122635,
+    2026122636,
+    2026122637,
+    2026122638
+  ],
+  "calls": 84,
+  "modeled_draws": 168000,
+  "invalid_calls": 0,
+  "wall_seconds": 19.159924217999958,
+  "adoption": false,
+  "policies": {
+    "max_area": {
+      "selected_count": 5,
+      "area_histogram_pct": {
+        "1.5": 1,
+        "1.75": 2,
+        "2.0": 2
+      },
+      "by_model": {
+        "kit_area": {
+          "raw": {
+            "passing_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "any_feasible_tapes": 0,
+            "zero_feasible_tapes": 4,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.0,
+            "fixed_cells_all_four": 0
+          },
+          "strict_circuit": {
+            "passing_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "any_feasible_tapes": 0,
+            "zero_feasible_tapes": 4,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.0,
+            "fixed_cells_all_four": 0
+          }
+        },
+        "full_geometry_residual": {
+          "raw": {
+            "passing_counts": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "best_area_pct": [
+              2.0,
+              2.0,
+              2.0,
+              2.0
+            ],
+            "any_feasible_tapes": 4,
+            "zero_feasible_tapes": 0,
+            "worst_best_area_pct": 2.0,
+            "mean_best_area_pct": 2.0,
+            "fixed_cells_all_four": 5
+          },
+          "strict_circuit": {
+            "passing_counts": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ],
+            "any_feasible_tapes": 1,
+            "zero_feasible_tapes": 3,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.5,
+            "fixed_cells_all_four": 0
+          }
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw": {
+            "passing_counts": [
+              0,
+              5,
+              3,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              2.0,
+              2.0,
+              0.0
+            ],
+            "any_feasible_tapes": 2,
+            "zero_feasible_tapes": 2,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 1.0,
+            "fixed_cells_all_four": 0
+          },
+          "strict_circuit": {
+            "passing_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "any_feasible_tapes": 0,
+            "zero_feasible_tapes": 4,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.0,
+            "fixed_cells_all_four": 0
+          }
+        }
+      },
+      "primary_joint_raw": {
+        "passing_counts": [
+          0,
+          5,
+          3,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          2.0,
+          2.0,
+          0.0
+        ],
+        "any_feasible_tapes": 2,
+        "zero_feasible_tapes": 2,
+        "worst_best_area_pct": 0.0,
+        "mean_best_area_pct": 1.0,
+        "fixed_cells_all_four": 0
+      },
+      "primary_joint_strict_circuit": {
+        "passing_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_feasible_tapes": 0,
+        "zero_feasible_tapes": 4,
+        "worst_best_area_pct": 0.0,
+        "mean_best_area_pct": 0.0,
+        "fixed_cells_all_four": 0
+      },
+      "primary_raw_all8": 0,
+      "all12_raw_count": 0,
+      "all12_strict_circuit_count": 0,
+      "old_strict_full_guard_count": 0
+    },
+    "reserve": {
+      "selected_count": 5,
+      "area_histogram_pct": {
+        "1.25": 1,
+        "1.5": 2,
+        "1.75": 2
+      },
+      "by_model": {
+        "kit_area": {
+          "raw": {
+            "passing_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "any_feasible_tapes": 0,
+            "zero_feasible_tapes": 4,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.0,
+            "fixed_cells_all_four": 0
+          },
+          "strict_circuit": {
+            "passing_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "any_feasible_tapes": 0,
+            "zero_feasible_tapes": 4,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.0,
+            "fixed_cells_all_four": 0
+          }
+        },
+        "full_geometry_residual": {
+          "raw": {
+            "passing_counts": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "best_area_pct": [
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.7500000000000002
+            ],
+            "any_feasible_tapes": 4,
+            "zero_feasible_tapes": 0,
+            "worst_best_area_pct": 1.7500000000000002,
+            "mean_best_area_pct": 1.7500000000000002,
+            "fixed_cells_all_four": 5
+          },
+          "strict_circuit": {
+            "passing_counts": [
+              2,
+              5,
+              2,
+              1
+            ],
+            "best_area_pct": [
+              1.5,
+              1.7500000000000002,
+              1.5,
+              1.25
+            ],
+            "any_feasible_tapes": 4,
+            "zero_feasible_tapes": 0,
+            "worst_best_area_pct": 1.25,
+            "mean_best_area_pct": 1.5,
+            "fixed_cells_all_four": 1
+          }
+        },
+        "upper_marginal_nested_bc_p95_scenario": {
+          "raw": {
+            "passing_counts": [
+              2,
+              5,
+              4,
+              2
+            ],
+            "best_area_pct": [
+              1.5,
+              1.7500000000000002,
+              1.7500000000000002,
+              1.5
+            ],
+            "any_feasible_tapes": 4,
+            "zero_feasible_tapes": 0,
+            "worst_best_area_pct": 1.5,
+            "mean_best_area_pct": 1.625,
+            "fixed_cells_all_four": 2
+          },
+          "strict_circuit": {
+            "passing_counts": [
+              0,
+              2,
+              1,
+              0
+            ],
+            "best_area_pct": [
+              0.0,
+              1.5,
+              1.25,
+              0.0
+            ],
+            "any_feasible_tapes": 2,
+            "zero_feasible_tapes": 2,
+            "worst_best_area_pct": 0.0,
+            "mean_best_area_pct": 0.6875,
+            "fixed_cells_all_four": 0
+          }
+        }
+      },
+      "primary_joint_raw": {
+        "passing_counts": [
+          2,
+          5,
+          4,
+          2
+        ],
+        "best_area_pct": [
+          1.5,
+          1.7500000000000002,
+          1.7500000000000002,
+          1.5
+        ],
+        "any_feasible_tapes": 4,
+        "zero_feasible_tapes": 0,
+        "worst_best_area_pct": 1.5,
+        "mean_best_area_pct": 1.625,
+        "fixed_cells_all_four": 2
+      },
+      "primary_joint_strict_circuit": {
+        "passing_counts": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "best_area_pct": [
+          0.0,
+          1.5,
+          1.25,
+          0.0
+        ],
+        "any_feasible_tapes": 2,
+        "zero_feasible_tapes": 2,
+        "worst_best_area_pct": 0.0,
+        "mean_best_area_pct": 0.6875,
+        "fixed_cells_all_four": 0
+      },
+      "primary_raw_all8": 2,
+      "all12_raw_count": 0,
+      "all12_strict_circuit_count": 0,
+      "old_strict_full_guard_count": 0
+    }
+  },
+  "paired_primary": {
+    "reserve_minus_max_area_pct": [
+      1.5,
+      -0.24999999999999978,
+      -0.24999999999999978,
+      1.5
+    ],
+    "formerly_zero_converted": 2,
+    "formerly_positive_lost": 0,
+    "meaningful_reliability_distinction": true
+  },
+  "same_seed_tapes_everywhere": true,
+  "gate": "MODEL_ONLY_RESERVE_DISTINCTION_STOP"
+}

@@ -124,3 +124,6 @@ R26 K-only 검증 완료: 4개 I–V 개선 조건 모두 실패. R25의 K 관�
 
 
 [SRAM 최고면적 우선 5개 provisional portfolio 독립 확인](research/DOT_SRAM_SCORE_FACING_PORTFOLIO_CONFIRMATION_2026_12_26.md): 기존30개 중 geometry distinct 5 (1.5×1,1.75×2,2×2), new 60 calls/120000 model draws. Residual best2% all4, p95 raw counts5/0/5/3, best2/0/2/2%; primary raw all8 0/5, all12/strict0. 공통 난수 실패로 5개 분산만으로 안정성 보장 불가. 기존 후보/guard 유지, no adoption, reserve-policy 별도 한 번 검증.
+
+
+[SRAM 낮은 면적 절감 여유 후보 포함 정책](research/DOT_SRAM_SCORE_FACING_RESERVE_POLICY_2026_12_26.md): 기존30개만 사용한 max-area vs reserve 5 each/union7 fresh84 calls,168k. Primary residual+p95 best area max 0/2/2/0%, reserve1.5/1.75/1.75/1.5, any-feasible2/4→4/4, worst0→1.5%, all8 fixed rows0→2. Naive sensitivity all0, old guard0. Model-relative portfolio utility, official score/true safety 미확인; 같은 family STOP·no adoption.

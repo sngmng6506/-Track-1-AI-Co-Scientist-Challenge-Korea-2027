@@ -1,0 +1,216 @@
+{
+  "scope": "Read-only independent prior-record selection, distinct geometry, fresh kit RNG digest, 60 panel count and aggregate verification; no new model or helper execution",
+  "input_locks_match": 9,
+  "selection_exact_from_development": true,
+  "unique_old_geometry_count": 5,
+  "selected_area_histogram_pct": {
+    "1.5": 1,
+    "1.7500000000000002": 2,
+    "2.0": 2
+  },
+  "all_60_records_exactly_once": true,
+  "all_rng_hashes_independently_match": true,
+  "modeled_draws": 120000,
+  "mode_results": {
+    "kit_area": {
+      "raw": {
+        "pass_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 0,
+        "zero_pass_seeds": 4
+      },
+      "strict_circuit": {
+        "pass_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 0,
+        "zero_pass_seeds": 4
+      }
+    },
+    "full_geometry_residual": {
+      "raw": {
+        "pass_counts": [
+          5,
+          3,
+          5,
+          5
+        ],
+        "best_observed_passing_area_pct": [
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "all_four_count": 3,
+        "any_four_count": 5,
+        "zero_pass_seeds": 0
+      },
+      "strict_circuit": {
+        "pass_counts": [
+          5,
+          0,
+          3,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          2.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 5,
+        "zero_pass_seeds": 2
+      }
+    },
+    "upper_marginal_nested_bc_p95_scenario": {
+      "raw": {
+        "pass_counts": [
+          5,
+          0,
+          5,
+          3
+        ],
+        "best_observed_passing_area_pct": [
+          2.0,
+          0.0,
+          2.0,
+          2.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 5,
+        "zero_pass_seeds": 1
+      },
+      "strict_circuit": {
+        "pass_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "best_observed_passing_area_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_four_count": 0,
+        "any_four_count": 0,
+        "zero_pass_seeds": 4
+      }
+    }
+  },
+  "primary_joint_raw": {
+    "pass_counts": [
+      5,
+      0,
+      5,
+      3
+    ],
+    "best_observed_passing_area_pct": [
+      2.0,
+      0.0,
+      2.0,
+      2.0
+    ],
+    "all_four_count": 0,
+    "any_four_count": 5,
+    "zero_pass_seeds": 1
+  },
+  "primary_joint_strict_circuit": {
+    "pass_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_observed_passing_area_pct": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "all_four_count": 0,
+    "any_four_count": 0,
+    "zero_pass_seeds": 4
+  },
+  "all12_raw": 0,
+  "all12_strict": 0,
+  "old_strict_full_guard": 0,
+  "by_selected_area": {
+    "1.5": {
+      "selected_count": 1,
+      "primary_raw_all8": 0,
+      "primary_strict_circuit_all8": 0,
+      "all12_raw": 0,
+      "all12_strict_circuit": 0,
+      "mode_raw_all4": {
+        "kit_area": 0,
+        "full_geometry_residual": 1,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "mode_raw_seed_rows": {
+        "kit_area": 0,
+        "full_geometry_residual": 4,
+        "upper_marginal_nested_bc_p95_scenario": 3
+      }
+    },
+    "1.7500000000000002": {
+      "selected_count": 2,
+      "primary_raw_all8": 0,
+      "primary_strict_circuit_all8": 0,
+      "all12_raw": 0,
+      "all12_strict_circuit": 0,
+      "mode_raw_all4": {
+        "kit_area": 0,
+        "full_geometry_residual": 1,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "mode_raw_seed_rows": {
+        "kit_area": 0,
+        "full_geometry_residual": 7,
+        "upper_marginal_nested_bc_p95_scenario": 5
+      }
+    },
+    "2.0": {
+      "selected_count": 2,
+      "primary_raw_all8": 0,
+      "primary_strict_circuit_all8": 0,
+      "all12_raw": 0,
+      "all12_strict_circuit": 0,
+      "mode_raw_all4": {
+        "kit_area": 0,
+        "full_geometry_residual": 1,
+        "upper_marginal_nested_bc_p95_scenario": 0
+      },
+      "mode_raw_seed_rows": {
+        "kit_area": 0,
+        "full_geometry_residual": 7,
+        "upper_marginal_nested_bc_p95_scenario": 5
+      }
+    }
+  },
+  "gate": "HOLD",
+  "adoption": false
+}
