@@ -1,0 +1,204 @@
+{
+  "public_source_commit": "3e16ac728b5128f9551cfbd7ebd1d987a9e25176",
+  "rows": [
+    {
+      "scope": "space",
+      "risk_bin": "1e-6",
+      "cells": 16974,
+      "direct_count": 110,
+      "is_expected_count": 115.9,
+      "gaussian_expected_rounded": 38.7,
+      "count_over_is": 0.9490940465918896,
+      "count_over_gaussian": 2.842377260981912,
+      "conditional_bernoulli_simultaneous_mean95": [
+        77.82702561949941,
+        150.0117967676712
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.6715015152674668,
+        1.2943209384613563
+      ]
+    },
+    {
+      "scope": "space",
+      "risk_bin": "1e-5",
+      "cells": 33711,
+      "direct_count": 2211,
+      "is_expected_count": 2206.7,
+      "gaussian_expected_rounded": 946.6,
+      "count_over_is": 1.0019486110481715,
+      "count_over_gaussian": 2.3357278681597293,
+      "conditional_bernoulli_simultaneous_mean95": [
+        2053.5669281772075,
+        2376.280746276357
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.9306053963734118,
+        1.0768481199421567
+      ]
+    },
+    {
+      "scope": "space",
+      "risk_bin": "1e-4",
+      "cells": 11674,
+      "direct_count": 7527,
+      "is_expected_count": 7547.3,
+      "gaussian_expected_rounded": 4071.2,
+      "count_over_is": 0.9973102963973871,
+      "count_over_gaussian": 1.8488406366673218,
+      "conditional_bernoulli_simultaneous_mean95": [
+        7233.23774095559,
+        7828.6102613734265
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.9583874684927842,
+        1.0372729666733038
+      ]
+    },
+    {
+      "scope": "space",
+      "risk_bin": "1e-3",
+      "cells": 4752,
+      "direct_count": 29313,
+      "is_expected_count": 29393.2,
+      "gaussian_expected_rounded": 19917.2,
+      "count_over_is": 0.9972714777567601,
+      "count_over_gaussian": 1.4717430160865985,
+      "conditional_bernoulli_simultaneous_mean95": [
+        28729.483472571166,
+        29904.364631117212
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.9774193851833474,
+        1.0173905743885392
+      ]
+    },
+    {
+      "scope": "space",
+      "risk_bin": "1e-2",
+      "cells": 6350,
+      "direct_count": 379418,
+      "is_expected_count": 379367.7,
+      "gaussian_expected_rounded": 341819.9,
+      "count_over_is": 1.0001325890422406,
+      "count_over_gaussian": 1.1099938885945493,
+      "conditional_bernoulli_simultaneous_mean95": [
+        377308.4919451353,
+        381535.35619086964
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.9945719995274644,
+        1.0057138659692684
+      ]
+    },
+    {
+      "scope": "boundary",
+      "risk_bin": "1e-7",
+      "cells": 8318,
+      "direct_count": 8,
+      "is_expected_count": 5.6,
+      "gaussian_expected_rounded": 0.0,
+      "count_over_is": 1.4285714285714286,
+      "count_over_gaussian": null,
+      "conditional_bernoulli_simultaneous_mean95": [
+        1.7563151094964538,
+        21.966846364170625
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.31362769812436675,
+        3.92265113645904
+      ]
+    },
+    {
+      "scope": "boundary",
+      "risk_bin": "1e-6",
+      "cells": 16540,
+      "direct_count": 108,
+      "is_expected_count": 94.2,
+      "gaussian_expected_rounded": 0.3,
+      "count_over_is": 1.1464968152866242,
+      "count_over_gaussian": 360.0,
+      "conditional_bernoulli_simultaneous_mean95": [
+        76.15459081780526,
+        147.6840593492563
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.8084351466858307,
+        1.5677713306715106
+      ]
+    },
+    {
+      "scope": "boundary",
+      "risk_bin": "1e-5",
+      "cells": 18365,
+      "direct_count": 989,
+      "is_expected_count": 990.8,
+      "gaussian_expected_rounded": 8.2,
+      "count_over_is": 0.9981832862333468,
+      "count_over_gaussian": 120.60975609756099,
+      "conditional_bernoulli_simultaneous_mean95": [
+        884.9864624466933,
+        1100.8606384858317
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.893203938682573,
+        1.1110825983910293
+      ]
+    },
+    {
+      "scope": "boundary",
+      "risk_bin": "1e-4",
+      "cells": 6450,
+      "direct_count": 2653,
+      "is_expected_count": 2716.9,
+      "gaussian_expected_rounded": 26.0,
+      "count_over_is": 0.9764805476830211,
+      "count_over_gaussian": 102.03846153846153,
+      "conditional_bernoulli_simultaneous_mean95": [
+        2480.1772552504544,
+        2833.6704965443255
+      ],
+      "conditional_bernoulli_mean_over_is95": [
+        0.9128702768782267,
+        1.0429793133881724
+      ]
+    }
+  ],
+  "totals": {
+    "space": {
+      "cells": 73461,
+      "direct_count": 418579,
+      "is_expected_count": 418630.8,
+      "gaussian_expected_rounded": 366793.60000000003
+    },
+    "boundary": {
+      "cells": 49673,
+      "direct_count": 3758,
+      "is_expected_count": 3807.5,
+      "gaussian_expected_rounded": 34.5
+    }
+  },
+  "observed_over_is_range_counts_gt100": [
+    0.9490940465918896,
+    1.1464968152866242
+  ],
+  "rounded_0p3_gaussian_ratio_range_if_nearest_tenth": [
+    308.5714285714286,
+    432.0
+  ],
+  "conditional_retained_membership_draw_upper": 246312000,
+  "conditional_400_is_each": 49262400,
+  "conditional_direct_upper_before_finite_diff": 197049600,
+  "if_all_boundary_cells_pass_same_moments_upper_gaussian_count": {
+    "1e-7": 0.016412872062847087,
+    "1e-6": 0.03263631929784694,
+    "1e-5": 0.03623736420223452,
+    "1e-4": 0.01272698062098626
+  },
+  "illustrative_same_shape_laplace_ratio": {
+    "2": 1.2990198627548344,
+    "4": 55.15238864099293,
+    "5": 1481.4600512239824
+  },
+  "additional_model_evaluations": 0
+}
