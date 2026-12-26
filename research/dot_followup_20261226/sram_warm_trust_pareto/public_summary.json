@@ -1,0 +1,195 @@
+{
+  "scope": "same-budget full2000 warm-start local constrained MOEA; exploratory frozen-model decision only; no new training or official score or adoption",
+  "charged_rows_each": 32,
+  "charged_helper_calls_each": 128,
+  "common_initial": 8,
+  "exact_H5h_anchors": 5,
+  "crossarm_overlap": 8,
+  "actual_discovery_helper_calls": 224,
+  "actual_discovery_draw_memberships": 448000,
+  "development_fresh_tapes": 2,
+  "old_guard_changed": false,
+  "adopted": false,
+  "prefilter": {
+    "sobol": {
+      "proposed": 106,
+      "accepted": 27,
+      "geo_bounds": 39,
+      "width_bounds": 36,
+      "support": 4
+    },
+    "pareto": {
+      "proposed": 43,
+      "accepted": 27,
+      "geo_bounds": 8,
+      "width_bounds": 7,
+      "support": 1
+    }
+  },
+  "discovery_curves": {
+    "sobol": {
+      "8": {
+        "evaluated": 8,
+        "valid": 8,
+        "raw_feasible": 6,
+        "best_area_pct": 1.776894938706619,
+        "hv": 0.8197516727029235,
+        "pareto_raw_count": 6,
+        "strict_both_modes_area_old": 0
+      },
+      "16": {
+        "evaluated": 16,
+        "valid": 16,
+        "raw_feasible": 8,
+        "best_area_pct": 1.776894938706619,
+        "hv": 0.8207229469911973,
+        "pareto_raw_count": 7,
+        "strict_both_modes_area_old": 0
+      },
+      "24": {
+        "evaluated": 24,
+        "valid": 24,
+        "raw_feasible": 11,
+        "best_area_pct": 1.776894938706619,
+        "hv": 0.894808622669377,
+        "pareto_raw_count": 10,
+        "strict_both_modes_area_old": 0
+      },
+      "32": {
+        "evaluated": 32,
+        "valid": 32,
+        "raw_feasible": 14,
+        "best_area_pct": 1.776894938706619,
+        "hv": 0.9327017524180738,
+        "pareto_raw_count": 11,
+        "strict_both_modes_area_old": 0
+      }
+    },
+    "pareto": {
+      "8": {
+        "evaluated": 8,
+        "valid": 8,
+        "raw_feasible": 6,
+        "best_area_pct": 1.776894938706619,
+        "hv": 0.8197516727029235,
+        "pareto_raw_count": 6,
+        "strict_both_modes_area_old": 0
+      },
+      "16": {
+        "evaluated": 16,
+        "valid": 16,
+        "raw_feasible": 13,
+        "best_area_pct": 1.776894938706619,
+        "hv": 0.827276067459054,
+        "pareto_raw_count": 11,
+        "strict_both_modes_area_old": 0
+      },
+      "24": {
+        "evaluated": 24,
+        "valid": 24,
+        "raw_feasible": 21,
+        "best_area_pct": 1.8193963205565544,
+        "hv": 0.9170690212802445,
+        "pareto_raw_count": 19,
+        "strict_both_modes_area_old": 0
+      },
+      "32": {
+        "evaluated": 32,
+        "valid": 32,
+        "raw_feasible": 27,
+        "best_area_pct": 1.8193963205565544,
+        "hv": 0.9240466813425053,
+        "pareto_raw_count": 25,
+        "strict_both_modes_area_old": 0
+      }
+    }
+  },
+  "invalid_discovery_calls": 0,
+  "confirmation": null,
+  "discovery": {
+    "policies": {
+      "anchors": {
+        "count": 5,
+        "valid": 5,
+        "raw_joint_by_tape": [
+          5,
+          5
+        ],
+        "coverage": 2,
+        "fixed_raw_all_preferred": 5,
+        "best_fixed_area_pct": 1.749999999999985,
+        "best_area_by_tape_pct": [
+          1.749999999999985,
+          1.749999999999985
+        ],
+        "worst_best_area_pct": 1.749999999999985,
+        "comparable_min_margin_max_mV": null,
+        "comparable_rows": 0,
+        "preferred_strict_with_area": 0,
+        "all_mode_strict_count": 1,
+        "all_mode_raw_count": 5,
+        "old_guard_count": null,
+        "raw_naive_counts": null
+      },
+      "sobol": {
+        "count": 5,
+        "valid": 5,
+        "raw_joint_by_tape": [
+          5,
+          5
+        ],
+        "coverage": 2,
+        "fixed_raw_all_preferred": 5,
+        "best_fixed_area_pct": 1.776894938706619,
+        "best_area_by_tape_pct": [
+          1.776894938706619,
+          1.776894938706619
+        ],
+        "worst_best_area_pct": 1.776894938706619,
+        "comparable_min_margin_max_mV": 0.5183232728634413,
+        "comparable_rows": 1,
+        "preferred_strict_with_area": 0,
+        "all_mode_strict_count": 2,
+        "all_mode_raw_count": 5,
+        "old_guard_count": null,
+        "raw_naive_counts": null
+      },
+      "pareto": {
+        "count": 5,
+        "valid": 5,
+        "raw_joint_by_tape": [
+          5,
+          5
+        ],
+        "coverage": 2,
+        "fixed_raw_all_preferred": 5,
+        "best_fixed_area_pct": 1.8193963205565544,
+        "best_area_by_tape_pct": [
+          1.8193963205565544,
+          1.8193963205565544
+        ],
+        "worst_best_area_pct": 1.8193963205565544,
+        "comparable_min_margin_max_mV": 0.18786006906448827,
+        "comparable_rows": 1,
+        "preferred_strict_with_area": 0,
+        "all_mode_strict_count": 1,
+        "all_mode_raw_count": 5,
+        "old_guard_count": null,
+        "raw_naive_counts": null
+      }
+    },
+    "area_floor_pct": 1.776894938706619,
+    "coverage_nonregress": true,
+    "area_nonregress": true,
+    "area_gain_pass": false,
+    "slack_gain_pass": false,
+    "strict_nonregress": true,
+    "gate": false
+  },
+  "gate": "HOLD_DEVELOPMENT_STOP",
+  "prior_inputs_unchanged": true,
+  "new_completed_calls": 224,
+  "unique_completed_receipts": 224,
+  "resume_cache_loaded": 0,
+  "wall_seconds": 32.086630818
+}

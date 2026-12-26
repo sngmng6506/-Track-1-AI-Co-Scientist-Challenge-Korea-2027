@@ -111,3 +111,4 @@
 - [동일 예산 Pareto 제약 최적화 및 portfolio 검증](research/DOT_PARETO_CONSTRAINED_OPTIMIZATION_2026_12_26.md)
 - [SRAM nested Monte Carlo 평가 정밀도 진단](research/dot_followup_20261226/sram_nested_fidelity/sram_pareto_fidelity_audit_20261226/REPORT.md)
 - [기존 112 SRAM 후보의 adaptive fidelity budget racing 검증](research/dot_followup_20261226/sram_pareto_budget_racing/REPORT.md)
+- [동일 예산 feasible warm-start trust-region Pareto 비교](research/dot_followup_20261226/sram_warm_trust_pareto/REPORT.md)

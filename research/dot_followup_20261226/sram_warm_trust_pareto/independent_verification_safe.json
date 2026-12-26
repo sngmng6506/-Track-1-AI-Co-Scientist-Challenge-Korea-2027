@@ -1,0 +1,37 @@
+{
+  "scope": "Independent static source, proposal and saved receipt audit, no new MC",
+  "exact_warm_anchors": 5,
+  "common_initial": 8,
+  "charged_rows_each": 32,
+  "charged_calls_each": 128,
+  "actual_helper_calls": 224,
+  "actual_draw_memberships": 448000,
+  "disjoint_fresh_paired_tapes": 2,
+  "role_support_checks": 192,
+  "ordered_atomic_call_binding_checks": 224,
+  "aggregate_arithmetic_checks": 101,
+  "exact_hypervolume_checks": 8,
+  "exact_proposal_and_selected_policy_reconstruction": true,
+  "raw_feasible_sobol_pareto": [
+    14,
+    27
+  ],
+  "raw_nondominated_sobol_pareto": [
+    11,
+    25
+  ],
+  "selected_each_fixed_joint_raw": 5,
+  "area_floor_pct": 1.776894938706619,
+  "anchor_comparable_slack_available": false,
+  "comparable_slack_mV": {
+    "sobol": 0.5183232728634413,
+    "pareto": 0.18786006906448827
+  },
+  "best_area_gain_vs_sobol_pp": 0.0425013818499354,
+  "development_gate": false,
+  "confirmation": null,
+  "preferred_strict_area_count": 0,
+  "full_old_strict_unknown": true,
+  "old_guard_changed": false,
+  "adopted": false
+}
