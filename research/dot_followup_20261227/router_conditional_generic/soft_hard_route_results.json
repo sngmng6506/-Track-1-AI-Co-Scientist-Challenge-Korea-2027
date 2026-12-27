@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "seed": 60401,
+    "train_groups": 2600,
+    "group_rows": 4,
+    "hardware_timing_claim": false,
+    "registration": "see source constants",
+    "unit": "dimensionless"
+  },
+  "iid": {
+    "t2": {
+      "mae": 0.060759480783628333,
+      "false_pass_pct": 1.825,
+      "false_pass_count": 73,
+      "cost_units": 1.0,
+      "combined": 0.08423448078362833,
+      "selection_pct": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "equal_cost_static_oracle_diff": 0.0,
+      "paired_bootstrap_conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "matched_static_mix": [
+        2,
+        2,
+        0
+      ]
+    },
+    "t3": {
+      "mae": 0.029605400434374186,
+      "false_pass_pct": 0.75,
+      "false_pass_count": 30,
+      "cost_units": 2.0,
+      "combined": 0.06785540043437417,
+      "selection_pct": [
+        0.0,
+        100.0,
+        0.0
+      ],
+      "equal_cost_static_oracle_diff": 0.0,
+      "paired_bootstrap_conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        1.0
+      ]
+    },
+    "t4": {
+      "mae": 0.01826848323228907,
+      "false_pass_pct": 0.6,
+      "false_pass_count": 24,
+      "cost_units": 3.0,
+      "combined": 0.07406848323228905,
+      "selection_pct": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "equal_cost_static_oracle_diff": 0.0,
+      "paired_bootstrap_conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "matched_static_mix": [
+        2,
+        4,
+        1.0
+      ]
+    },
+    "rule": {
+      "mae": 0.02431103548444517,
+      "false_pass_pct": 0.65,
+      "false_pass_count": 26,
+      "cost_units": 1.70975,
+      "combined": 0.057036535484445164,
+      "selection_pct": [
+        49.75,
+        29.525,
+        20.725
+      ],
+      "equal_cost_static_oracle_diff": -0.015572893021300023,
+      "paired_bootstrap_conditional_ci": [
+        -0.0178406968812132,
+        -0.013289721072551768
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        0.7097500000000001
+      ]
+    },
+    "linear": {
+      "mae": 0.024088964100891917,
+      "false_pass_pct": 0.7250000000000001,
+      "false_pass_count": 29,
+      "cost_units": 1.7005,
+      "combined": 0.05687296410089192,
+      "selection_pct": [
+        56.525,
+        16.9,
+        26.575
+      ],
+      "equal_cost_static_oracle_diff": -0.015887970898083886,
+      "paired_bootstrap_conditional_ci": [
+        -0.0183414665903323,
+        -0.013600124162859606
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        0.7004999999999999
+      ]
+    },
+    "neural": {
+      "mae": 0.023438758723914113,
+      "false_pass_pct": 0.65,
+      "false_pass_count": 26,
+      "cost_units": 1.67125,
+      "combined": 0.055471258723914105,
+      "selection_pct": [
+        54.5,
+        23.875,
+        21.625
+      ],
+      "equal_cost_static_oracle_diff": -0.01776876437527738,
+      "paired_bootstrap_conditional_ci": [
+        -0.020084472810718946,
+        -0.015376189264040033
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        0.6712499999999999
+      ]
+    },
+    "groups": 1000,
+    "rows": 4000,
+    "true_unsafe_count": 1939
+  },
+  "family_holdout": {
+    "t2": {
+      "mae": 0.03516558958100895,
+      "false_pass_pct": 0.575,
+      "false_pass_count": 23,
+      "cost_units": 1.0,
+      "combined": 0.05489058958100895,
+      "selection_pct": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "equal_cost_static_oracle_diff": 0.0,
+      "paired_bootstrap_conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "matched_static_mix": [
+        2,
+        2,
+        0
+      ]
+    },
+    "t3": {
+      "mae": 0.023625257069242053,
+      "false_pass_pct": 0.42500000000000004,
+      "false_pass_count": 17,
+      "cost_units": 2.0,
+      "combined": 0.06090025706924204,
+      "selection_pct": [
+        0.0,
+        100.0,
+        0.0
+      ],
+      "equal_cost_static_oracle_diff": 0.0,
+      "paired_bootstrap_conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        1.0
+      ]
+    },
+    "t4": {
+      "mae": 0.015494602610852838,
+      "false_pass_pct": 0.325,
+      "false_pass_count": 13,
+      "cost_units": 3.0,
+      "combined": 0.07046960261085283,
+      "selection_pct": [
+        0.0,
+        0.0,
+        100.0
+      ],
+      "equal_cost_static_oracle_diff": 0.0,
+      "paired_bootstrap_conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "matched_static_mix": [
+        2,
+        4,
+        1.0
+      ]
+    },
+    "rule": {
+      "mae": 0.02057998846631338,
+      "false_pass_pct": 0.625,
+      "false_pass_count": 25,
+      "cost_units": 1.6555,
+      "combined": 0.05225398846631337,
+      "selection_pct": [
+        52.675,
+        29.1,
+        18.225
+      ],
+      "equal_cost_static_oracle_diff": -0.006575938153232368,
+      "paired_bootstrap_conditional_ci": [
+        -0.008231619072822164,
+        -0.004950477468010737
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        0.6555
+      ]
+    },
+    "linear": {
+      "mae": 0.020042924265370396,
+      "false_pass_pct": 0.675,
+      "false_pass_count": 27,
+      "cost_units": 1.67275,
+      "combined": 0.05217742426537039,
+      "selection_pct": [
+        57.55,
+        17.625,
+        24.825
+      ],
+      "equal_cost_static_oracle_diff": -0.006756169118347378,
+      "paired_bootstrap_conditional_ci": [
+        -0.008148722401294243,
+        -0.0054207180483901145
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        0.67275
+      ]
+    },
+    "neural": {
+      "mae": 0.01931609329012312,
+      "false_pass_pct": 0.525,
+      "false_pass_count": 21,
+      "cost_units": 1.63125,
+      "combined": 0.05025359329012312,
+      "selection_pct": [
+        55.5,
+        25.875,
+        18.625
+      ],
+      "equal_cost_static_oracle_diff": -0.008430598892832973,
+      "paired_bootstrap_conditional_ci": [
+        -0.010009912407835829,
+        -0.006909243581897927
+      ],
+      "matched_static_mix": [
+        2,
+        3,
+        0.6312500000000001
+      ]
+    },
+    "groups": 1000,
+    "rows": 4000,
+    "true_unsafe_count": 1950
+  },
+  "whole_experiment_seconds": 1.5025382879999967
+}
