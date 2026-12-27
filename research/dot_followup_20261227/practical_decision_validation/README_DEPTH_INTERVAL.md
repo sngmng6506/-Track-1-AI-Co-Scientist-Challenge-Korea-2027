@@ -1,0 +1,6 @@
+# Conditional depth interval audit
+Use only if simultaneous *actual* delay bounds (or independent validated relative CL and Ieff envelopes) are supplied. The formula propagates a load bound c and both polarity drive bounds i through positive delay proportional to CL*(1/Ieff_n+1/Ieff_p). It does not estimate these envelopes from endpoint prediction errors. Observed Ion/Ioff alone do not establish Cside/Cgg, effective current or actual depth regret.
+
+For a finite grid and valid intervals [L_j,U_j], max relative regret of chosen k over a rectangular box is max(0,max_{j≠k} U_k/L_j−1). Excluding the chosen index is essential. The bound is still an upper bound for correlated subsets; sharpness is only claimed over the whole box. Robust dominance/minimax and possible/guaranteed minimizers are conditional on these input intervals. No claim for continuous optimum, rearranged data, or physical truth.
+
+Synthetic tests only: `python -B -m unittest -v test_depth_interval_audit` in this directory. Ten tests, including 160 randomly generated finite boxes with exhaustive corner comparison. Fractions are exact; decimal strings preserve decimal boundaries. No data, candidate coordinates, models, scoring or MC.
