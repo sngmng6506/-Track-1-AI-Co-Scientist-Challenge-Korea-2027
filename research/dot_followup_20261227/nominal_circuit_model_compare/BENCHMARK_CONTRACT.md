@@ -1,0 +1,13 @@
+# Same-carrier comparison across six semiconductor tasks
+
+Two pre-fitted nominal compact-parameter carriers consume the same design inputs and polarity, then the **same deterministic compact decoder**. Downstream task-specific estimators are held fixed so a carrier change is not confused with a different optimization policy. This does not assert that an unavailable external PINN is reproduced.
+
+- Task1: actual supplied nominal TRAIN, identical geometry-held folds, compare observed I–V/C–V errors and p95 log-Ioff error/underprediction across polarity; also physical output and bias-shape checks. Match fixed training budget/control and report runtime/artifact size. Bulk CP prediction speed does not establish end-to-end solver speed.
+- Task2: deterministic same-leak root and knob sign/rank diagnostic, not independent intervention labels. Keep out-of-domain roots explicit HOLD, no clipping.
+- Task3: nominal held predictions on the focal design, same finite-difference/area variance recipe, held observed grouped variation labels, macro MARE and RMSE. Crossfit nominal models are not the same as a fully nested group holdout; note any out-of-box stencil.
+- Tasks4/5: use the same frozen legal five-slot candidate panel. The generic comparator calculates **nominal** delay/leak and SRAM RM/WM/Iread/area and tests consistency; these are not p99/6σ/median-under-variation, not official feasibility scores, and not a fresh candidate optimization. Do not run new MC when cumulative per-design history is unknown or over cap.
+- Task6: same fixed depth-transfer head, nominal carrier frozen before depth-label fitting, held WAC observed Ion/Ioff endpoints, compare a direct endpoint RBF control and diagnostic noisy CP errors. With no true paired depth-specific FO3 labels, actual depth optimum remains unverified.
+
+The supplied answer generator is not public, so neither aggregate model-only scores nor nominal comparisons establish official competition performance. Report runtime/constraints/accuracy as separate outputs rather than fabricating a combined score. Historical and owner-private outputs stay private; no fitted arrays, input coordinates or per-design results belong in the public repository.
+
+The accompanying comparator has five synthetic unit tests. It does not call a Monte Carlo routine. Actual downstream evaluations must use a verified frozen deterministic carrier. Related practical engineering metrics are discussed in [Tung & Hu, IEEE TED 2023](https://doi.org/10.1109/TED.2023.3244901) and [SPICE-Compatible Neural Network Compact Model](https://escholarship.org/uc/item/7fh7q151). These practices do not imply that physics-based NN is a novel general method.
