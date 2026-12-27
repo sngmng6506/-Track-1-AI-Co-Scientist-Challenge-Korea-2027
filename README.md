@@ -24,8 +24,9 @@
 - [후속 검증 재현 코드와 사전 고정 계획](dot_followup_20261225/README.md)
 - [범용 위험 계산 및 소자 합산 수학 코드](src/tail_models.py)
 - [5개 중 최고점 방식의 후보 조합 가치 계산 코드](src/portfolio_value.py)
+- [같은 쓰기 실패를 셀 안쪽과 비트라인에서 재는 교과서 모델 예제](src/write_margin_rulers.py)
 
-**개발 상태 (2026-12-27):** 예선 단계. `offset_RBF` 계열의 Task1–6 임시 통합본을 비공개로 보관 중이며, 기존 R11/R19/R4 원본은 찾지 못했다. 최신 결과는 [모형 기반 합격선 인근 꼬리 비교 (H9)](research/DOT_TAIL_WITHIN_BUDGET_2026_12_27.md), [모형 기반 탐색 경계와 SRAM 꼬리 (H7–H8)](research/DOT_LIMIT_AND_REAL_YIELD_2026_12_26.md)과 [물리식 발견과 파레토 재탐색 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)이며, 새 Task1–6 파일을 비공개로 보관한다. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다. H6–H9의 정확한 후보와 누적 계산 장부의 독립 복원 및 제출안 채택은 보류 상태다.
+**개발 상태 (2026-12-27):** 예선 단계. `offset_RBF` 계열의 Task1–6 임시 통합본을 비공개로 보관 중이며, 기존 R11/R19/R4 원본은 찾지 못했다. 최신 결과는 [합격한 셀의 실제 수준과 비트라인에서 재는 쓰기 여유 (H10–H11)](research/DOT_PASS_LEVEL_AND_BIT_LINE_MARGIN_2026_12_27.md), [모형 기반 합격선 인근 꼬리 비교 (H9)](research/DOT_TAIL_WITHIN_BUDGET_2026_12_27.md), [모형 기반 탐색 경계와 SRAM 꼬리 (H7–H8)](research/DOT_LIMIT_AND_REAL_YIELD_2026_12_26.md)과 [물리식 발견과 파레토 재탐색 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)이며, 새 Task1–6 파일을 비공개로 보관한다. 결과는 공개 스타터데이터 및 제공 계산기·학습 모델에 대한 개발용 분석이며 공식 블라인드 점수, 실측 수율, 본선 진출을 주장하지 않는다. H6–H9의 정확한 후보와 누적 계산 장부의 독립 복원 및 제출안 채택은 보류 상태다.
 
 **공개 범위:** 코드·수학 및 연구 기록 일부만 이 저장소에 포함한다. 스타터키트 원본, 학습/평가 원자료, 실제 후보 좌표 및 CSV, 모델 아티팩트, 원시 MC 배열 등은 포함하지 않는다. 논의한 세부 실험의 원본은 별도로 보존되어 있다. 독립적으로 실행 가능한 예제는 `python -m unittest discover -s tests`로 검증할 수 있다 (Python, NumPy, SciPy).
 
@@ -126,6 +127,7 @@
 - [n/p 공동 학습 명목 모델: 5분할](research/dot_followup_20261226/joint_physics/nominal_shared_classical_20261226/REPORT.md), [경계 조건](research/dot_followup_20261226/joint_physics/nominal_shared_classical_stress_20261226/REPORT.md)
 - [Task5 후보 5칸을 최고점 1개 방식에 맞게 재배분 (제안)](research/DOT_SRAM_SLOT_VALUE_2026_12_26.md)
 - [물리식 발견과 파레토 재탐색 진행 기록 (H6)](research/DOT_PHYSICS_LAW_DISCOVERY_2026_12_26.md)
+- [H10–H11: 공식 기준에 합격한 셀은 모형 안에서 4.7σ, 같은 실패를 비트라인에서 재면 평균과 σ가 실제 수준을 맞힌다](research/DOT_PASS_LEVEL_AND_BIT_LINE_MARGIN_2026_12_27.md)
 - [H9: 합격선 인근 모형 기반 실패 건수의 Gaussian 과소평가 102–121배(두 주요 구간)](research/DOT_TAIL_WITHIN_BUDGET_2026_12_27.md) · [독립 검산: 통과 셀 분리 및 누적 한도 미확인](research/dot_followup_20261227/h9_public_count_audit/REPORT.md)
 - [H7–H8: 모형 기반 탐색 경계와 SRAM 꼬리](research/DOT_LIMIT_AND_REAL_YIELD_2026_12_26.md) · [독립 근거·한도 검토](research/dot_followup_20261226/h8_independent_tail_rule_audit/REPORT.md)
 
