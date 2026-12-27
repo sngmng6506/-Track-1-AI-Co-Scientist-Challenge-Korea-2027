@@ -31,4 +31,6 @@ From the repository root, with NumPy installed:
 ```
 PYTHONPATH=.:research/dot_followup_20261227/h9_cached_gate python research/dot_followup_20261227/h9_cached_gate/test_cached_decision_audit.py
 ```
-The tests use invented rows only (19 cases). No actual score or design recommendation is returned.
+The tests use invented rows only (25 cases). No actual score or design recommendation is returned.
+
+Additional guards: risk tape IDs cannot cross selection/held across designs; tied winners use worst proposal and best incumbent risk for a conservative ratio, zero empirical risk is not reserve evidence, and risk tradeoff cannot lose paired family-drop coverage. Unattested IS summaries remain raw only; risk inputs must refer to the same frozen judge and failure event. No claim about accuracy or uncertainty of arbitrary point estimates.

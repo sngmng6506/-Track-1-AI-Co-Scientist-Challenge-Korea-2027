@@ -38,5 +38,20 @@ def main():
     x=bl_fixture();x['rows']=x['rows'][:10];assert not bitline_audit(x)['gate']
     x=bl_fixture();x['rows'][0]['prior_draws']=1;assert not bitline_audit(x)['gate']
     x=bl_fixture();x['calibration_receipt_id']='held';expect_fail(lambda:bitline_audit(x))
-    print('SYNTHETIC CHECKS PASS 19 cases; no simulation')
+    x=fixture(5);x['rows'][0]['evals'][0]['draws']=350;x['rows'][0]['risk_receipts'][0]['tape']='h_a';x['rows'][0]['risk_receipts'].append({'phase':'selection','tape':'risk','draws':50,'estimate':2e-6});expect_fail(lambda:decision_audit(x))
+    x=fixture(5)
+    for r in x['rows']:r['family']='P' if r['design_id'] in x['policies']['proposal'] else 'E'
+    assert not decision_audit(x)['risk_tradeoff_point_estimate_gate']
+    x=fixture(5)
+    for r in x['rows']:
+        if r['design_id'] in ('a','b','f'):
+            r['area']=97
+            r['risk_receipts'][0]['estimate']={'a':2e-6,'b':1e-7,'f':2e-7}[r['design_id']]
+    x['policies']['proposal']=['b','c','d','e','f'];z=decision_audit(x);assert math.isclose(z['ratio_incumbent_to_proposal_mean_winner_risk_point_estimate'],.5);assert not z['reserve_decision_impact_gate'] and not z['risk_tradeoff_point_estimate_gate']
+    x=fixture(5);x['rows'][5]['risk_receipts'][0]['estimate']=0;assert not decision_audit(x)['reserve_availability_gate']
+    x=fixture(5);x['rows'][5]['risk_receipts'][0]['estimate']=1e-320;z=decision_audit(x);assert z['ratio_incumbent_to_proposal_mean_winner_risk_point_estimate'] is None and not z['risk_tradeoff_point_estimate_gate']
+    x=bl_fixture()
+    for k in H.IS_FLAGS:x['flags'][k]=False
+    z=bitline_audit(x);assert z['gate'] and all(g['IS_expected'] is None and g['IS_expected_raw']>0 for g in z['groups'])
+    print('SYNTHETIC CHECKS PASS 25 cases; no simulation')
 if __name__=='__main__':main()
